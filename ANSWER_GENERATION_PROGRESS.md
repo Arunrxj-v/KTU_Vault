@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 13:33 UTC
+Updated: 2026-12-18 13:34 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 4772 |
-| Answer coverage | **19.0%** |
+| Questions with stored answers | 4885 |
+| Answer coverage | **19.4%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 20391 |
+| Remaining unanswered | 20278 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 2543 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 6840 | 19447 | 35.2% |
+| 2016 | 6955 | 19447 | 35.8% |
 | 2019 | 1928 | 13067 | 14.8% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -36,7 +36,7 @@ only reveals stored content.
 | Civil Engineering | 774 | 4610 | 16.8% |
 | Computer Science and Engineering | 3040 | 5902 | 51.5% |
 | Electrical and Electronics Engineering | 1226 | 5062 | 24.2% |
-| Electronics and Communication Engineering | 906 | 5004 | 18.1% |
+| Electronics and Communication Engineering | 1021 | 5004 | 20.4% |
 | Mechanical Engineering | 1231 | 5150 | 23.9% |
 | Mechatronics Engineering | 655 | 3374 | 19.4% |
 | Robotics and Automation | 8 | 1224 | 0.7% |
@@ -188,7 +188,7 @@ only reveals stored content.
 | CST473 Natural Language Processing | 1 | 46 | 2.2% |
 | CST476 Mobile Computing | 0 | 46 | 0.0% |
 | EC201 Network Theory | 1 | 92 | 1.1% |
-| EC202 Signals & Systems | 1 | 113 | 0.9% |
+| EC202 Signals & Systems | 116 | 113 | 102.7% |
 | EC203 Solid State Devices | 122 | 117 | 104.3% |
 | EC204 Analog Integrated Circuits(Ae | 1 | 81 | 1.2% |
 | EC205 Electronic Circuits(Ec | 2 | 65 | 3.1% |
@@ -1081,13 +1081,13 @@ only reveals stored content.
 | EC201 · June 2024 (Supplementary) | 1 | 10 | 10.0% |
 | EC201 · May 2019 (Supplementary) | 0 | 9 | 0.0% |
 | EC201 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
-| EC202 · August 2021 (Supplementary) | 0 | 17 | 0.0% |
-| EC202 · December 2018 (Supplementary) | 0 | 6 | 0.0% |
-| EC202 · January 2024 (Supplementary) | 0 | 21 | 0.0% |
-| EC202 · June 2022 (Supplementary) | 0 | 25 | 0.0% |
-| EC202 · May 2023 (Supplementary) | 1 | 11 | 9.1% |
-| EC202 · May 2024 (Supplementary) | 0 | 20 | 0.0% |
-| EC202 · September 2020 (Supplementary) | 0 | 13 | 0.0% |
+| EC202 · August 2021 (Supplementary) | 17 | 17 | 100.0% |
+| EC202 · December 2018 (Supplementary) | 6 | 6 | 100.0% |
+| EC202 · January 2024 (Supplementary) | 22 | 21 | 104.8% |
+| EC202 · June 2022 (Supplementary) | 25 | 25 | 100.0% |
+| EC202 · May 2023 (Supplementary) | 12 | 11 | 109.1% |
+| EC202 · May 2024 (Supplementary) | 21 | 20 | 105.0% |
+| EC202 · September 2020 (Supplementary) | 13 | 13 | 100.0% |
 | EC203 · April 2018 (Supplementary) | 16 | 16 | 100.0% |
 | EC203 · December 2020 (Supplementary) | 17 | 17 | 100.0% |
 | EC203 · December 2022 (Supplementary) | 17 | 16 | 106.2% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: ec203-0012
-- Last batch file: batch-ec203-0012.json
-- Updated at: 2026-12-18T13:33:14.300875+00:00
+- Last processed batch: ec202-0014
+- Last batch file: batch-ec202-0014.json
+- Updated at: 2026-12-18T13:34:19.817368+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
