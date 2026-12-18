@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 07:19 UTC
+Updated: 2026-12-18 07:20 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,25 +11,25 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 776 |
-| Questions with stored answers | 308 |
-| Answer coverage | **39.7%** |
+| Questions with stored answers | 366 |
+| Answer coverage | **47.2%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 468 |
-| Predicted questions answered | 347 / 921 (37.7%) |
-| Open review jobs | 57 |
+| Remaining unanswered | 410 |
+| Predicted questions answered | 414 / 921 (45.0%) |
+| Open review jobs | 61 |
 
 ## Scheme coverage
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2019 | 313 | 776 | 40.3% |
+| 2019 | 371 | 776 | 47.8% |
 
 ## Branch coverage
 
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
-| Computer Science and Engineering | 313 | 776 | 40.3% |
+| Computer Science and Engineering | 371 | 776 | 47.8% |
 
 ## Subject coverage
 
@@ -52,7 +52,7 @@ only reveals stored content.
 | CST401 Artificial Intelligence | 0 | 52 | 0.0% |
 | CST402 Distributed Computing | 67 | 65 | 103.1% |
 | CST413 Machine Learning | 0 | 24 | 0.0% |
-| MAT206 Graph Theory | 0 | 59 | 0.0% |
+| MAT206 Graph Theory | 58 | 59 | 98.3% |
 
 ## Paper coverage
 
@@ -107,15 +107,15 @@ only reveals stored content.
 | CST402 · September 2026 (Supplementary) | 8 | 8 | 100.0% |
 | CST413 · May 2023 (Supplementary) | 0 | 23 | 0.0% |
 | CST413 · May 2024 (Supplementary) | 0 | 1 | 0.0% |
-| MAT206 · January 2024 (Supplementary) | 0 | 18 | 0.0% |
-| MAT206 · June 2023 (Supplementary) | 0 | 15 | 0.0% |
-| MAT206 · May 2026 (Supplementary) | 0 | 26 | 0.0% |
+| MAT206 · January 2024 (Supplementary) | 18 | 18 | 100.0% |
+| MAT206 · June 2023 (Supplementary) | 15 | 15 | 100.0% |
+| MAT206 · May 2026 (Supplementary) | 25 | 26 | 96.2% |
 
 ## Checkpoint
 
-- Last processed batch: cst402-0008
-- Last batch file: batch-cst402-0008.json
-- Updated at: 2026-12-18T07:19:10.899319+00:00
+- Last processed batch: mat206-0007
+- Last batch file: batch-mat206-0007.json
+- Updated at: 2026-12-18T07:20:55.534965+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
