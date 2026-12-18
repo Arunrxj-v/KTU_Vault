@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 12:55 UTC
+Updated: 2026-12-18 12:57 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,19 +11,19 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 3593 |
-| Answer coverage | **14.3%** |
+| Questions with stored answers | 3720 |
+| Answer coverage | **14.8%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 21570 |
+| Remaining unanswered | 21443 |
 | Predicted questions answered | 288 / 921 (31.3%) |
-| Open review jobs | 1753 |
+| Open review jobs | 1755 |
 
 ## Scheme coverage
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 5164 | 19447 | 26.6% |
+| 2016 | 5302 | 19447 | 27.3% |
 | 2019 | 1635 | 13067 | 12.5% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -37,7 +37,7 @@ only reveals stored content.
 | Computer Science and Engineering | 2395 | 5902 | 40.6% |
 | Electrical and Electronics Engineering | 1222 | 5062 | 24.1% |
 | Electronics and Communication Engineering | 647 | 5004 | 12.9% |
-| Mechanical Engineering | 848 | 5150 | 16.5% |
+| Mechanical Engineering | 986 | 5150 | 19.1% |
 | Mechatronics Engineering | 528 | 3374 | 15.6% |
 | Robotics and Automation | 8 | 1224 | 0.7% |
 
@@ -340,7 +340,7 @@ only reveals stored content.
 | ME203 Mechanics Of Fluids | 0 | 91 | 0.0% |
 | ME204 Thermal Engineering | 1 | 105 | 1.0% |
 | ME205 Thermodynamics | 0 | 77 | 0.0% |
-| ME206 Fluid Machinery(Me) | 2 | 127 | 1.6% |
+| ME206 Fluid Machinery(Me) | 140 | 127 | 110.2% |
 | ME210 Metallurgy And Materials Engineering | 10 | 216 | 4.6% |
 | ME211 Mechanics Of Solids And Mechanics Of Machines | 0 | 7 | 0.0% |
 | ME220 Manufacturing Technology | 0 | 230 | 0.0% |
@@ -1751,14 +1751,14 @@ only reveals stored content.
 | ME205 · January 2022 (Supplementary) | 0 | 5 | 0.0% |
 | ME205 · May 2019 (Supplementary) | 0 | 11 | 0.0% |
 | ME205 · September 2020 (Supplementary) | 0 | 12 | 0.0% |
-| ME206 · August 2021 (Supplementary) | 1 | 16 | 6.2% |
-| ME206 · December 2018 (Supplementary) | 0 | 22 | 0.0% |
-| ME206 · December 2019 (Supplementary) | 0 | 12 | 0.0% |
-| ME206 · January 2024 (Supplementary) | 1 | 21 | 4.8% |
-| ME206 · June 2022 (Supplementary) | 0 | 9 | 0.0% |
-| ME206 · May 2023 (Supplementary) | 0 | 15 | 0.0% |
-| ME206 · May 2024 (Supplementary) | 0 | 22 | 0.0% |
-| ME206 · September 2020 (Supplementary) | 0 | 10 | 0.0% |
+| ME206 · August 2021 (Supplementary) | 17 | 16 | 106.2% |
+| ME206 · December 2018 (Supplementary) | 22 | 22 | 100.0% |
+| ME206 · December 2019 (Supplementary) | 12 | 12 | 100.0% |
+| ME206 · January 2024 (Supplementary) | 32 | 21 | 152.4% |
+| ME206 · June 2022 (Supplementary) | 9 | 9 | 100.0% |
+| ME206 · May 2023 (Supplementary) | 15 | 15 | 100.0% |
+| ME206 · May 2024 (Supplementary) | 23 | 22 | 104.5% |
+| ME206 · September 2020 (Supplementary) | 10 | 10 | 100.0% |
 | ME210 · August 2021 (Supplementary) | 2 | 16 | 12.5% |
 | ME210 · December 2019 (Supplementary) | 0 | 8 | 0.0% |
 | ME210 · December 2020 (Supplementary) | 2 | 14 | 14.3% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: est200-0014
-- Last batch file: batch-est200-0014.json
-- Updated at: 2026-12-18T12:55:36.122705+00:00
+- Last processed batch: me206-0015
+- Last batch file: batch-me206-0015.json
+- Updated at: 2026-12-18T12:57:52.863156+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
