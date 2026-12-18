@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 11:18 UTC
+Updated: 2026-12-18 11:19 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 2070 |
-| Answer coverage | **8.2%** |
+| Questions with stored answers | 2201 |
+| Answer coverage | **8.7%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 23093 |
+| Remaining unanswered | 22962 |
 | Predicted questions answered | 496 / 921 (53.9%) |
 | Open review jobs | 1753 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 2707 | 19447 | 13.9% |
+| 2016 | 2844 | 19447 | 14.6% |
 | 2019 | 716 | 13067 | 5.5% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -34,7 +34,7 @@ only reveals stored content.
 | Artificial Intelligence and Data Science | 66 | 1713 | 3.9% |
 | CSE (Cyber Security) | 65 | 642 | 10.1% |
 | Civil Engineering | 367 | 4610 | 8.0% |
-| Computer Science and Engineering | 1306 | 5902 | 22.1% |
+| Computer Science and Engineering | 1443 | 5902 | 24.4% |
 | Electrical and Electronics Engineering | 548 | 5062 | 10.8% |
 | Electronics and Communication Engineering | 379 | 5004 | 7.6% |
 | Mechanical Engineering | 446 | 5150 | 8.7% |
@@ -124,7 +124,7 @@ only reveals stored content.
 | CS201 Discrete Computational Structures | 176 | 171 | 102.9% |
 | CS202 Computer Organisation And Architecture(Cs | 0 | 85 | 0.0% |
 | CS203 Switching Theory And Logic Design | 2 | 105 | 1.9% |
-| CS204 Operating Systems(Cs) | 2 | 133 | 1.5% |
+| CS204 Operating Systems(Cs) | 139 | 133 | 104.5% |
 | CS205 Data Structures | 151 | 143 | 105.6% |
 | CS206 Object Oriented Design And Programming(Cs) | 4 | 126 | 3.2% |
 | CS207 Electronic Devices And Circuits | 4 | 108 | 3.7% |
@@ -803,14 +803,14 @@ only reveals stored content.
 | CS203 · June 2024 (Supplementary) | 0 | 11 | 0.0% |
 | CS203 · May 2019 (Supplementary) | 1 | 12 | 8.3% |
 | CS203 · September 2020 (Supplementary) | 0 | 9 | 0.0% |
-| CS204 · August 2021 (Supplementary) | 0 | 15 | 0.0% |
-| CS204 · December 2018 (Supplementary) | 1 | 23 | 4.3% |
-| CS204 · December 2019 (Supplementary) | 1 | 21 | 4.8% |
-| CS204 · January 2024 (Supplementary) | 0 | 17 | 0.0% |
-| CS204 · June 2022 (Supplementary) | 0 | 11 | 0.0% |
-| CS204 · May 2023 (Supplementary) | 0 | 20 | 0.0% |
-| CS204 · May 2024 (Supplementary) | 0 | 9 | 0.0% |
-| CS204 · September 2020 (Supplementary) | 0 | 17 | 0.0% |
+| CS204 · August 2021 (Supplementary) | 16 | 15 | 106.7% |
+| CS204 · December 2018 (Supplementary) | 23 | 23 | 100.0% |
+| CS204 · December 2019 (Supplementary) | 21 | 21 | 100.0% |
+| CS204 · January 2024 (Supplementary) | 21 | 17 | 123.5% |
+| CS204 · June 2022 (Supplementary) | 11 | 11 | 100.0% |
+| CS204 · May 2023 (Supplementary) | 20 | 20 | 100.0% |
+| CS204 · May 2024 (Supplementary) | 10 | 9 | 111.1% |
+| CS204 · September 2020 (Supplementary) | 17 | 17 | 100.0% |
 | CS205 · April 2018 (Supplementary) | 18 | 18 | 100.0% |
 | CS205 · December 2020 (Supplementary) | 18 | 17 | 105.9% |
 | CS205 · December 2022 (Supplementary) | 14 | 13 | 107.7% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: ee207-0015
-- Last batch file: batch-ee207-0015.json
-- Updated at: 2026-12-18T11:18:21.271527+00:00
+- Last processed batch: cs204-0014
+- Last batch file: batch-cs204-0014.json
+- Updated at: 2026-12-18T11:19:44.111631+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
