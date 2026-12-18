@@ -103,6 +103,37 @@ def _quality_score(text: str) -> str:
     return "native_noisy" if ratio > 0.02 else "native"
 
 
+COMMON_ENGLISH = {
+    "the", "and", "of", "is", "a", "to", "in", "for", "with", "what", "explain",
+    "module", "part", "marks", "question", "answer", "write", "find", "consider",
+    "number", "paper", "pages", "university", "course", "code", "name", "max",
+    "duration", "hours", "how", "why", "define", "draw", "describe", "compare",
+    "differentiate", "list", "state", "give", "show", "calculate", "determine",
+    "design", "if", "by", "from", "on", "be", "are", "was", "that", "this", "it",
+    "as", "at", "or", "an", "which", "using", "following", "any", "all",
+}
+
+
+def _english_ratio(text: str) -> float:
+    words = re.findall(r"[A-Za-z]{2,}", text)
+    if not words:
+        return 0.0
+    hits = sum(1 for w in words if w.lower() in COMMON_ENGLISH)
+    return hits / len(words)
+
+
+def _looks_unusable(text: str) -> bool:
+    """Detect pages whose text layer is mirrored/rotated OCR gibberish.
+
+    Such pages still contain many letter tokens but almost no English function
+    words, so OCR on the rendered page is likely to be better than the layer.
+    """
+    words = re.findall(r"[A-Za-z]{2,}", text)
+    if len(words) < 15:
+        return True
+    return _english_ratio(text) < 0.05
+
+
 def _extract_text(path: Path, doc: pymupdf.Document, *,
                   use_ocr: bool = True,
                   force_ocr: bool = False) -> tuple[list[str], str, list[str]]:
@@ -120,7 +151,7 @@ def _extract_text(path: Path, doc: pymupdf.Document, *,
             list(range(1, len(pages) + 1)) if force_ocr
             else [
                 i + 1 for i, text in enumerate(pages)
-                if len(re.findall(r"[A-Za-z]{2,}", text)) < 15
+                if _looks_unusable(text)
             ]
         )
         if needs_ocr:

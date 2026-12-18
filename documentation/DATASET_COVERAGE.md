@@ -4,7 +4,7 @@ Generated from the live database on 2026-12-18.
 
 ## Summary
 
-- Source documents stored: **1647** (1647 verified/parsed)
+- Source documents stored: **1669** (1669 verified/parsed)
 - Original document storage: **1873.1 MB**
 - Schemes indexed: **3**
 
@@ -81,7 +81,7 @@ Generated from the live database on 2026-12-18.
 | 2016 | CS204 Operating Systems(Cs) | no | 8 | 8 | 139 | 2 | 0 | 0 |
 | 2016 | CS205 Data Structures | no | 8 | 8 | 151 | 151 | 0 | 0 |
 | 2016 | CS206 Object Oriented Design And Programming(Cs) | no | 8 | 8 | 139 | 4 | 0 | 0 |
-| 2016 | CS207 Electronic Devices And Circuits | no | 7 | 7 | 116 | 3 | 0 | 0 |
+| 2016 | CS207 Electronic Devices And Circuits | no | 7 | 7 | 116 | 4 | 0 | 0 |
 | 2016 | CS208 Principles Of Database Design(Cs | no | 8 | 8 | 176 | 174 | 0 | 0 |
 | 2016 | CS301 Theory Of Computation | no | 6 | 6 | 63 | 3 | 0 | 0 |
 | 2016 | CS302 Design And Analysis Of Algorithms | no | 6 | 6 | 87 | 1 | 0 | 0 |
@@ -243,7 +243,7 @@ Generated from the live database on 2026-12-18.
 | 2016 | ME402 Design Of Machine Elements-Ii | no | 7 | 7 | 68 | 0 | 0 | 0 |
 | 2016 | ME403 Advanced Energy Engineering | no | 4 | 4 | 19 | 0 | 0 | 0 |
 | 2016 | ME404 Industrial Engineering | no | 5 | 5 | 97 | 0 | 0 | 0 |
-| 2016 | ME405 Refrigeration And Air Conditioning | no | 7 | 7 | 147 | 2 | 0 | 0 |
+| 2016 | ME405 Refrigeration And Air Conditioning | no | 7 | 7 | 147 | 142 | 0 | 0 |
 | 2016 | ME407 Mechatronics | no | 6 | 6 | 32 | 0 | 0 | 0 |
 | 2016 | ME409 Compressible Fluid Flow | no | 6 | 6 | 95 | 1 | 0 | 0 |
 | 2016 | ME462 Propulsion Engineering | no | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -279,7 +279,7 @@ Generated from the live database on 2026-12-18.
 | 2016 | MR469 Industrial Psychology And Organisational Beha | no | 1 | 1 | 14 | 0 | 0 | 0 |
 | 2016 | PH100 Engineering Physics | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | ADT301 Foundations Of Data Science | no | 3 | 3 | 85 | 0 | 0 | 0 |
-| 2019 | ADT302 Concepts In Big Data Analytics | no | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2019 | ADT302 Concepts In Big Data Analytics | no | 1 | 1 | 20 | 0 | 0 | 0 |
 | 2019 | ADT308 Comprehensive Course Work | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | ADT402 Business Analytics | no | 2 | 2 | 32 | 0 | 0 | 0 |
 | 2019 | ADT453 Information Extraction And Retrieval | no | 1 | 1 | 23 | 0 | 0 | 0 |
@@ -299,16 +299,16 @@ Generated from the live database on 2026-12-18.
 | 2019 | CCT308 Comprehensive Course Work | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | CCT352 Malware Forensics | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | CCT394 Wireless And Email Security | no | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2019 | CET201 Mechanics Of Solids | no | 2 | 2 | 51 | 0 | 0 | 0 |
+| 2019 | CET201 Mechanics Of Solids | no | 3 | 3 | 74 | 0 | 0 | 0 |
 | 2019 | CET202 Engineering Geology | no | 4 | 4 | 96 | 0 | 0 | 0 |
-| 2019 | CET203 Fluid Mechanics And Hydraulics | no | 1 | 1 | 30 | 0 | 0 | 0 |
+| 2019 | CET203 Fluid Mechanics And Hydraulics | no | 2 | 2 | 44 | 0 | 0 | 0 |
 | 2019 | CET204 Geotechnical Engineering-1 | no | 4 | 4 | 55 | 0 | 0 | 0 |
 | 2019 | CET205 Surveying & Geomatics | no | 3 | 3 | 51 | 0 | 0 | 0 |
 | 2019 | CET206 Transportation Engineering | no | 4 | 4 | 73 | 0 | 0 | 0 |
 | 2019 | CET294 Pavement Construction And Management | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | CET296 Geographical Information Systems | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | CET301 Structural Analysis-I | no | 3 | 3 | 58 | 1 | 0 | 0 |
-| 2019 | CET302 Structural Analysis-Ii | no | 2 | 2 | 23 | 1 | 0 | 0 |
+| 2019 | CET302 Structural Analysis-Ii | no | 3 | 3 | 39 | 1 | 0 | 0 |
 | 2019 | CET303 Design Of Concrete Structures | no | 3 | 3 | 79 | 1 | 0 | 0 |
 | 2019 | CET304 Environmental Engineering | no | 3 | 3 | 59 | 0 | 0 | 0 |
 | 2019 | CET305 Geotechnical Engineering-Ii | no | 2 | 2 | 60 | 0 | 0 | 0 |
@@ -349,7 +349,7 @@ Generated from the live database on 2026-12-18.
 | 2019 | CSQ413 Seminar | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | CST201 Data Structures | no | 4 | 4 | 45 | 0 | 0 | 3 |
 | 2019 | CST202 Computerorganis Ation And Architecture | no | 4 | 4 | 71 | 71 | 0 | 3 |
-| 2019 | CST203 Logic System Design | no | 1 | 1 | 4 | 0 | 0 | 3 |
+| 2019 | CST203 Logic System Design | no | 2 | 2 | 19 | 0 | 0 | 3 |
 | 2019 | CST204 Database Management Systems | no | 4 | 4 | 58 | 0 | 0 | 3 |
 | 2019 | CST205 Objectoriented Programming Using Java | no | 3 | 3 | 32 | 0 | 0 | 3 |
 | 2019 | CST206 Operating Systems | no | 3 | 3 | 67 | 67 | 0 | 3 |
@@ -361,7 +361,7 @@ Generated from the live database on 2026-12-18.
 | 2019 | CST292 Number Theory | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | CST294 Computational Fundamentals For Machine Learni | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | CST301 Formal Languages And Automata Theory | yes | 3 | 3 | 42 | 42 | 0 | 3 |
-| 2019 | CST302 Compiler Design | yes | 2 | 2 | 35 | 5 | 0 | 3 |
+| 2019 | CST302 Compiler Design | yes | 3 | 3 | 63 | 5 | 0 | 3 |
 | 2019 | CST303 Computer Networks | yes | 3 | 3 | 57 | 57 | 0 | 3 |
 | 2019 | CST304 Computer Graphics And Image Processing | yes | 3 | 3 | 50 | 0 | 0 | 3 |
 | 2019 | CST305 System Software | yes | 2 | 2 | 11 | 11 | 0 | 3 |
@@ -410,9 +410,9 @@ Generated from the live database on 2026-12-18.
 | 2019 | CST476 Mobile Computing | no | 1 | 1 | 24 | 0 | 0 | 0 |
 | 2019 | CYL120 Engineering Chemistry Lab | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | CYT100 Engineering Chemistry | no | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2019 | ECT201 Solid State Devices | no | 2 | 2 | 32 | 0 | 0 | 0 |
+| 2019 | ECT201 Solid State Devices | no | 3 | 3 | 53 | 0 | 0 | 0 |
 | 2019 | ECT202 Analog Circuits | no | 4 | 4 | 88 | 0 | 0 | 0 |
-| 2019 | ECT203 Logic Circuit Design | no | 1 | 1 | 16 | 0 | 0 | 0 |
+| 2019 | ECT203 Logic Circuit Design | no | 2 | 2 | 53 | 0 | 0 | 0 |
 | 2019 | ECT204 Signals And Systems | no | 4 | 4 | 73 | 0 | 0 | 0 |
 | 2019 | ECT205 Network Theory | no | 2 | 2 | 51 | 0 | 0 | 0 |
 | 2019 | ECT206 Computer Architecture And Microcontrollers | no | 4 | 4 | 85 | 1 | 0 | 0 |
@@ -423,7 +423,7 @@ Generated from the live database on 2026-12-18.
 | 2019 | ECT292 Nanoelectronics | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | ECT294 Stochastic Processes For Communication | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | ECT301 Linear Integrated Circuits | no | 3 | 3 | 81 | 0 | 0 | 0 |
-| 2019 | ECT302 Electromagnetics | no | 2 | 2 | 53 | 0 | 0 | 0 |
+| 2019 | ECT302 Electromagnetics | no | 3 | 3 | 76 | 0 | 0 | 0 |
 | 2019 | ECT303 Digital Signal Processing | no | 3 | 3 | 94 | 0 | 0 | 0 |
 | 2019 | ECT304 Vlsi Circuit Design | no | 3 | 3 | 77 | 0 | 0 | 0 |
 | 2019 | ECT305 Analog And Digital Communication | no | 1 | 1 | 24 | 0 | 0 | 0 |
@@ -445,9 +445,9 @@ Generated from the live database on 2026-12-18.
 | 2019 | ECT456 Speech And Audio Processing | no | 3 | 3 | 44 | 0 | 0 | 0 |
 | 2019 | ECT458 Internet Of Things | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | ECT468 Renewable Energy Systems | no | 2 | 2 | 42 | 0 | 0 | 0 |
-| 2019 | EET201 Circuits And Networks | no | 2 | 2 | 52 | 0 | 0 | 0 |
+| 2019 | EET201 Circuits And Networks | no | 3 | 3 | 77 | 0 | 0 | 0 |
 | 2019 | EET202 Dc Machines And Transformers | no | 4 | 4 | 97 | 0 | 0 | 0 |
-| 2019 | EET203 Measurements And Instrumentation | no | 1 | 1 | 18 | 0 | 0 | 0 |
+| 2019 | EET203 Measurements And Instrumentation | no | 2 | 2 | 32 | 0 | 0 | 0 |
 | 2019 | EET204 Electromagnetic Theory | no | 3 | 3 | 73 | 1 | 0 | 0 |
 | 2019 | EET205 Analog Electronics | no | 3 | 3 | 65 | 0 | 0 | 0 |
 | 2019 | EET206 Digital Electronics | no | 4 | 4 | 84 | 0 | 0 | 0 |
@@ -455,7 +455,7 @@ Generated from the live database on 2026-12-18.
 | 2019 | EET284 Energy Systems | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | EET292 Network Analysis And Synthesis | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | EET301 Power Systems I | no | 3 | 3 | 71 | 0 | 0 | 0 |
-| 2019 | EET302 Linear Control Systems | no | 2 | 2 | 49 | 1 | 0 | 0 |
+| 2019 | EET302 Linear Control Systems | no | 3 | 3 | 65 | 1 | 0 | 0 |
 | 2019 | EET303 Microprocessors And Microcontrollers | no | 3 | 3 | 79 | 0 | 0 | 0 |
 | 2019 | EET304 Power Systems Ii | no | 3 | 3 | 66 | 0 | 0 | 0 |
 | 2019 | EET305 Signals And Systems | no | 1 | 1 | 23 | 0 | 0 | 0 |
@@ -497,9 +497,9 @@ Generated from the live database on 2026-12-18.
 | 2019 | ITT206 Database Management Systems | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | MAT101 Linear Algebra And Calculus | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | MAT102 Vectorcalculus , Differential Equations And T | no | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2019 | MAT201 Partial Differential Equations And Complex An | no | 1 | 1 | 17 | 0 | 0 | 0 |
+| 2019 | MAT201 Partial Differential Equations And Complex An | no | 2 | 2 | 32 | 0 | 0 | 0 |
 | 2019 | MAT202 Probability | no | 4 | 4 | 89 | 1 | 0 | 0 |
-| 2019 | MAT203 Discrete Mathematical Structures | no | 1 | 1 | 18 | 0 | 0 | 0 |
+| 2019 | MAT203 Discrete Mathematical Structures | no | 2 | 2 | 33 | 0 | 0 | 0 |
 | 2019 | MAT204 Probability | no | 4 | 4 | 97 | 1 | 0 | 0 |
 | 2019 | MAT206 Graph Theory | no | 4 | 4 | 82 | 58 | 0 | 3 |
 | 2019 | MAT208 Probability | no | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -511,16 +511,16 @@ Generated from the live database on 2026-12-18.
 | 2019 | MCN202 Constitution Of India | no | 4 | 4 | 67 | 0 | 0 | 0 |
 | 2019 | MCN301 Disaster Management | no | 1 | 1 | 12 | 0 | 0 | 0 |
 | 2019 | MCN401 Industrial Safety Engineering | no | 4 | 4 | 77 | 1 | 0 | 0 |
-| 2019 | MET201 Mechanics Of Solids | no | 2 | 2 | 40 | 0 | 0 | 0 |
+| 2019 | MET201 Mechanics Of Solids | no | 3 | 3 | 62 | 0 | 0 | 0 |
 | 2019 | MET202 Engineering Thermodynamics | no | 4 | 4 | 74 | 1 | 0 | 0 |
-| 2019 | MET203 Mechanics Of Fluids | no | 1 | 1 | 15 | 0 | 0 | 0 |
+| 2019 | MET203 Mechanics Of Fluids | no | 2 | 2 | 32 | 0 | 0 | 0 |
 | 2019 | MET204 Manufacturing Process | no | 4 | 4 | 95 | 2 | 0 | 0 |
 | 2019 | MET205 Metallurgy And Material Science | no | 3 | 3 | 78 | 0 | 0 | 0 |
 | 2019 | MET206 Fluid Machinery | no | 4 | 4 | 65 | 0 | 0 | 0 |
 | 2019 | MET285 Material Science And Technology (Minor) | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | MET296 Materials In Manufacturing | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | MET301 Mechanics Of Machinery | no | 3 | 3 | 78 | 0 | 0 | 0 |
-| 2019 | MET302 Heat And Mass Transfer | no | 2 | 2 | 35 | 0 | 0 | 0 |
+| 2019 | MET302 Heat And Mass Transfer | no | 3 | 3 | 55 | 0 | 0 | 0 |
 | 2019 | MET303 Thermal Engineering | no | 3 | 3 | 78 | 0 | 0 | 0 |
 | 2019 | MET304 Dynamics And Design Of Machinery | no | 3 | 3 | 65 | 1 | 0 | 0 |
 | 2019 | MET305 Industrial & Systems Engineering | no | 1 | 1 | 25 | 0 | 0 | 0 |
@@ -548,9 +548,9 @@ Generated from the live database on 2026-12-18.
 | 2019 | MNC202 Constitution Of India | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | MNC301 Disaster Management | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | MNC401 In Dus Tr Ial Sa Fe Ty Engineering | no | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2019 | MRT201 Electrical Machines & Drives | no | 2 | 2 | 42 | 0 | 0 | 0 |
+| 2019 | MRT201 Electrical Machines & Drives | no | 3 | 3 | 60 | 0 | 0 | 0 |
 | 2019 | MRT202 Thermodynamics | no | 4 | 4 | 85 | 1 | 0 | 0 |
-| 2019 | MRT203 Analog And Digital Electronics | no | 1 | 1 | 19 | 0 | 0 | 0 |
+| 2019 | MRT203 Analog And Digital Electronics | no | 2 | 2 | 45 | 0 | 0 | 0 |
 | 2019 | MRT204 Sensors And Actuators | no | 4 | 4 | 81 | 0 | 0 | 0 |
 | 2019 | MRT205 Mechanics Of Solids | no | 3 | 3 | 70 | 0 | 0 | 0 |
 | 2019 | MRT206 Microprocessor And Embedded Systems | no | 4 | 4 | 104 | 2 | 0 | 0 |
@@ -583,9 +583,9 @@ Generated from the live database on 2026-12-18.
 | 2019 | PHL120 Engineering Physics Lab | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | PHT100 Engineering Physics A | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | PHT110 Engineering Physics B | no | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2019 | RAT201 Processing And Properties Of Materials | no | 2 | 2 | 49 | 0 | 0 | 0 |
+| 2019 | RAT201 Processing And Properties Of Materials | no | 3 | 3 | 78 | 0 | 0 | 0 |
 | 2019 | RAT202 Kinematics And Dynamics Of Mechanisms | no | 4 | 4 | 70 | 0 | 0 | 0 |
-| 2019 | RAT203 Electronic Devices And Circuits | no | 1 | 1 | 19 | 0 | 0 | 0 |
+| 2019 | RAT203 Electronic Devices And Circuits | no | 2 | 2 | 40 | 0 | 0 | 0 |
 | 2019 | RAT204 Manufacturing Processes | no | 1 | 1 | 17 | 0 | 0 | 0 |
 | 2019 | RAT205 Digital Electronics | no | 3 | 3 | 59 | 0 | 0 | 0 |
 | 2019 | RAT206 Microcontrollers And Embedded Systems | no | 4 | 4 | 97 | 1 | 0 | 0 |
@@ -593,7 +593,7 @@ Generated from the live database on 2026-12-18.
 | 2019 | RAT282 Introduction To Industrial Automation | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | RAT292 Sensors And Actuators For Robots | no | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2019 | RAT301 Introduction To Robotics | no | 1 | 1 | 31 | 0 | 0 | 0 |
-| 2019 | RAT302 Design Of Machine Elements | no | 1 | 1 | 18 | 0 | 0 | 0 |
+| 2019 | RAT302 Design Of Machine Elements | no | 2 | 2 | 41 | 0 | 0 | 0 |
 | 2019 | RAT303 Solid Mechanics | no | 3 | 3 | 84 | 0 | 0 | 0 |
 | 2019 | RAT304 Electric Drives And Control | no | 2 | 2 | 43 | 1 | 0 | 0 |
 | 2019 | RAT305 Industrial Automation | no | 1 | 1 | 26 | 0 | 0 | 0 |

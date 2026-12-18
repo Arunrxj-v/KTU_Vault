@@ -83,3 +83,41 @@ def test_missing_marks_are_flagged_not_invented(paper_pdf):
     for q in parsed.questions:
         if q.marks is None:
             assert "marks_missing" in q.review_flags
+
+
+def test_mirrored_text_layer_detected_as_unusable():
+    """Upside-down OCR output has letters but no English function words."""
+    from ingestion.question_parser import _looks_unusable
+
+    mirrored = (
+        "Zjo| est2d (4) (4) Sxpt3IN H0 sost2o esn.s|! u|!iM urt|}!JO8|t2 N|DG u!t2|dxH"
+        " •out3uoos jo ed4 S!u} ul St2 t2pep Je}|Ij o| pot||eur eA!}oe]je euo ¢!|uep| .}"
+        " u}!ih peJe|s!8eJ seult2ulesn jo suo![[!un 8u!uonees {q eun2uresnjo 4!|!ap|!t2^t3"
+    )
+    readable = (
+        "Course Code: CST303 Course Name: Computer Networks Max. Marks: 100 Duration:"
+        " 3 Hours PART A Answer all questions. Each question carries 3 marks. Explain"
+        " the layers of the OSI reference model with a diagram."
+    )
+    assert _looks_unusable(mirrored) is True
+    assert _looks_unusable(readable) is False
+
+
+def test_part_heading_variants_resolved():
+    """Part headings may be split ('PART' alone), OCR'd as '8', or be C/D/E."""
+    import sys
+    from pathlib import Path
+
+    import pytest
+
+    audit = Path("/home/arun/.local/share/ktu-supplyprep/audit")
+    if not (audit / "clean_question_parser.py").exists():
+        pytest.skip("audit parser not present in this environment")
+    sys.path.insert(0, str(audit))
+    from clean_question_parser import resolve_part
+
+    assert resolve_part("A", "") == "Part A"
+    assert resolve_part("8", "") == "Part B"
+    assert resolve_part("C", "") == "Part C"
+    assert resolve_part("", "Answer all questions, each carries 3 marks") == "Part A"
+    assert resolve_part("", "Answer any one full question from each module") == "Part B"

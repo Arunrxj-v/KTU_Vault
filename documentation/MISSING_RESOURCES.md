@@ -75,7 +75,7 @@ silently substituted.
 - `CS204` Operating Systems(Cs): syllabus, answers (2/139), human-reviewed answers, predicted papers
 - `CS205` Data Structures: syllabus, human-reviewed answers, predicted papers
 - `CS206` Object Oriented Design And Programming(Cs): syllabus, answers (4/139), human-reviewed answers, predicted papers
-- `CS207` Electronic Devices And Circuits: syllabus, answers (3/116), human-reviewed answers, predicted papers
+- `CS207` Electronic Devices And Circuits: syllabus, answers (4/116), human-reviewed answers, predicted papers
 - `CS208` Principles Of Database Design(Cs: syllabus, answers (174/176), human-reviewed answers, predicted papers
 - `CS301` Theory Of Computation: syllabus, answers (3/63), human-reviewed answers, predicted papers
 - `CS302` Design And Analysis Of Algorithms: syllabus, answers (1/87), human-reviewed answers, predicted papers
@@ -237,7 +237,7 @@ silently substituted.
 - `ME402` Design Of Machine Elements-Ii: syllabus, answers (0/68), predicted papers
 - `ME403` Advanced Energy Engineering: syllabus, answers (0/19), predicted papers
 - `ME404` Industrial Engineering: syllabus, answers (0/97), predicted papers
-- `ME405` Refrigeration And Air Conditioning: syllabus, answers (2/147), human-reviewed answers, predicted papers
+- `ME405` Refrigeration And Air Conditioning: syllabus, answers (142/147), human-reviewed answers, predicted papers
 - `ME407` Mechatronics: syllabus, answers (0/32), predicted papers
 - `ME409` Compressible Fluid Flow: syllabus, answers (1/95), human-reviewed answers, predicted papers
 - `ME462` Propulsion Engineering: syllabus, supplementary papers
@@ -276,7 +276,7 @@ silently substituted.
 ### 2019 Scheme
 
 - `ADT301` Foundations Of Data Science: syllabus, answers (0/85), predicted papers
-- `ADT302` Concepts In Big Data Analytics: syllabus, supplementary papers
+- `ADT302` Concepts In Big Data Analytics: syllabus, answers (0/20), predicted papers
 - `ADT308` Comprehensive Course Work: syllabus, supplementary papers
 - `ADT402` Business Analytics: syllabus, answers (0/32), predicted papers
 - `ADT453` Information Extraction And Retrieval: syllabus, answers (0/23), predicted papers
@@ -296,16 +296,16 @@ silently substituted.
 - `CCT308` Comprehensive Course Work: syllabus, supplementary papers
 - `CCT352` Malware Forensics: syllabus, supplementary papers
 - `CCT394` Wireless And Email Security: syllabus, supplementary papers
-- `CET201` Mechanics Of Solids: syllabus, answers (0/51), predicted papers
+- `CET201` Mechanics Of Solids: syllabus, answers (0/74), predicted papers
 - `CET202` Engineering Geology: syllabus, answers (0/96), predicted papers
-- `CET203` Fluid Mechanics And Hydraulics: syllabus, answers (0/30), predicted papers
+- `CET203` Fluid Mechanics And Hydraulics: syllabus, answers (0/44), predicted papers
 - `CET204` Geotechnical Engineering-1: syllabus, answers (0/55), predicted papers
 - `CET205` Surveying & Geomatics: syllabus, answers (0/51), predicted papers
 - `CET206` Transportation Engineering: syllabus, answers (0/73), predicted papers
 - `CET294` Pavement Construction And Management: syllabus, supplementary papers
 - `CET296` Geographical Information Systems: syllabus, supplementary papers
 - `CET301` Structural Analysis-I: syllabus, answers (1/58), human-reviewed answers, predicted papers
-- `CET302` Structural Analysis-Ii: syllabus, answers (1/23), human-reviewed answers, predicted papers
+- `CET302` Structural Analysis-Ii: syllabus, answers (1/39), human-reviewed answers, predicted papers
 - `CET303` Design Of Concrete Structures: syllabus, answers (1/79), human-reviewed answers, predicted papers
 - `CET304` Environmental Engineering: syllabus, answers (0/59), predicted papers
 - `CET305` Geotechnical Engineering-Ii: syllabus, answers (0/60), predicted papers
@@ -346,7 +346,7 @@ silently substituted.
 - `CSQ413` Seminar: syllabus, supplementary papers
 - `CST201` Data Structures: syllabus, answers (0/45)
 - `CST202` Computerorganis Ation And Architecture: syllabus, human-reviewed answers
-- `CST203` Logic System Design: syllabus, answers (0/4)
+- `CST203` Logic System Design: syllabus, answers (0/19)
 - `CST204` Database Management Systems: syllabus, answers (0/58)
 - `CST205` Objectoriented Programming Using Java: syllabus, answers (0/32)
 - `CST206` Operating Systems: syllabus, human-reviewed answers
@@ -358,7 +358,7 @@ silently substituted.
 - `CST292` Number Theory: syllabus, supplementary papers
 - `CST294` Computational Fundamentals For Machine Learning: syllabus, supplementary papers
 - `CST301` Formal Languages And Automata Theory: human-reviewed answers
-- `CST302` Compiler Design: answers (5/35), human-reviewed answers
+- `CST302` Compiler Design: answers (5/63), human-reviewed answers
 - `CST303` Computer Networks: human-reviewed answers
 - `CST304` Computer Graphics And Image Processing: answers (0/50)
 - `CST305` System Software: human-reviewed answers
@@ -407,9 +407,9 @@ silently substituted.
 - `CST476` Mobile Computing: syllabus, answers (0/24), predicted papers
 - `CYL120` Engineering Chemistry Lab: syllabus, supplementary papers
 - `CYT100` Engineering Chemistry: syllabus, supplementary papers
-- `ECT201` Solid State Devices: syllabus, answers (0/32), predicted papers
+- `ECT201` Solid State Devices: syllabus, answers (0/53), predicted papers
 - `ECT202` Analog Circuits: syllabus, answers (0/88), predicted papers
-- `ECT203` Logic Circuit Design: syllabus, answers (0/16), predicted papers
+- `ECT203` Logic Circuit Design: syllabus, answers (0/53), predicted papers
 - `ECT204` Signals And Systems: syllabus, answers (0/73), predicted papers
 - `ECT205` Network Theory: syllabus, answers (0/51), predicted papers
 - `ECT206` Computer Architecture And Microcontrollers: syllabus, answers (1/85), human-reviewed answers, predicted papers
@@ -420,7 +420,7 @@ silently substituted.
 - `ECT292` Nanoelectronics: syllabus, supplementary papers
 - `ECT294` Stochastic Processes For Communication: syllabus, supplementary papers
 - `ECT301` Linear Integrated Circuits: syllabus, answers (0/81), predicted papers
-- `ECT302` Electromagnetics: syllabus, answers (0/53), predicted papers
+- `ECT302` Electromagnetics: syllabus, answers (0/76), predicted papers
 - `ECT303` Digital Signal Processing: syllabus, answers (0/94), predicted papers
 - `ECT304` Vlsi Circuit Design: syllabus, answers (0/77), predicted papers
 - `ECT305` Analog And Digital Communication: syllabus, answers (0/24), predicted papers
@@ -442,9 +442,9 @@ silently substituted.
 - `ECT456` Speech And Audio Processing: syllabus, answers (0/44), predicted papers
 - `ECT458` Internet Of Things: syllabus, supplementary papers
 - `ECT468` Renewable Energy Systems: syllabus, answers (0/42), predicted papers
-- `EET201` Circuits And Networks: syllabus, answers (0/52), predicted papers
+- `EET201` Circuits And Networks: syllabus, answers (0/77), predicted papers
 - `EET202` Dc Machines And Transformers: syllabus, answers (0/97), predicted papers
-- `EET203` Measurements And Instrumentation: syllabus, answers (0/18), predicted papers
+- `EET203` Measurements And Instrumentation: syllabus, answers (0/32), predicted papers
 - `EET204` Electromagnetic Theory: syllabus, answers (1/73), human-reviewed answers, predicted papers
 - `EET205` Analog Electronics: syllabus, answers (0/65), predicted papers
 - `EET206` Digital Electronics: syllabus, answers (0/84), predicted papers
@@ -452,7 +452,7 @@ silently substituted.
 - `EET284` Energy Systems: syllabus, supplementary papers
 - `EET292` Network Analysis And Synthesis: syllabus, supplementary papers
 - `EET301` Power Systems I: syllabus, answers (0/71), predicted papers
-- `EET302` Linear Control Systems: syllabus, answers (1/49), human-reviewed answers, predicted papers
+- `EET302` Linear Control Systems: syllabus, answers (1/65), human-reviewed answers, predicted papers
 - `EET303` Microprocessors And Microcontrollers: syllabus, answers (0/79), predicted papers
 - `EET304` Power Systems Ii: syllabus, answers (0/66), predicted papers
 - `EET305` Signals And Systems: syllabus, answers (0/23), predicted papers
@@ -494,9 +494,9 @@ silently substituted.
 - `ITT206` Database Management Systems: syllabus, supplementary papers
 - `MAT101` Linear Algebra And Calculus: syllabus, supplementary papers
 - `MAT102` Vectorcalculus , Differential Equations And Transforms: syllabus, supplementary papers
-- `MAT201` Partial Differential Equations And Complex Analysis: syllabus, answers (0/17), predicted papers
+- `MAT201` Partial Differential Equations And Complex Analysis: syllabus, answers (0/32), predicted papers
 - `MAT202` Probability: syllabus, answers (1/89), human-reviewed answers, predicted papers
-- `MAT203` Discrete Mathematical Structures: syllabus, answers (0/18), predicted papers
+- `MAT203` Discrete Mathematical Structures: syllabus, answers (0/33), predicted papers
 - `MAT204` Probability: syllabus, answers (1/97), human-reviewed answers, predicted papers
 - `MAT206` Graph Theory: syllabus, answers (58/82), human-reviewed answers
 - `MAT208` Probability: syllabus, supplementary papers
@@ -508,16 +508,16 @@ silently substituted.
 - `MCN202` Constitution Of India: syllabus, answers (0/67), predicted papers
 - `MCN301` Disaster Management: syllabus, answers (0/12), predicted papers
 - `MCN401` Industrial Safety Engineering: syllabus, answers (1/77), human-reviewed answers, predicted papers
-- `MET201` Mechanics Of Solids: syllabus, answers (0/40), predicted papers
+- `MET201` Mechanics Of Solids: syllabus, answers (0/62), predicted papers
 - `MET202` Engineering Thermodynamics: syllabus, answers (1/74), human-reviewed answers, predicted papers
-- `MET203` Mechanics Of Fluids: syllabus, answers (0/15), predicted papers
+- `MET203` Mechanics Of Fluids: syllabus, answers (0/32), predicted papers
 - `MET204` Manufacturing Process: syllabus, answers (2/95), human-reviewed answers, predicted papers
 - `MET205` Metallurgy And Material Science: syllabus, answers (0/78), predicted papers
 - `MET206` Fluid Machinery: syllabus, answers (0/65), predicted papers
 - `MET285` Material Science And Technology (Minor): syllabus, supplementary papers
 - `MET296` Materials In Manufacturing: syllabus, supplementary papers
 - `MET301` Mechanics Of Machinery: syllabus, answers (0/78), predicted papers
-- `MET302` Heat And Mass Transfer: syllabus, answers (0/35), predicted papers
+- `MET302` Heat And Mass Transfer: syllabus, answers (0/55), predicted papers
 - `MET303` Thermal Engineering: syllabus, answers (0/78), predicted papers
 - `MET304` Dynamics And Design Of Machinery: syllabus, answers (1/65), human-reviewed answers, predicted papers
 - `MET305` Industrial & Systems Engineering: syllabus, answers (0/25), predicted papers
@@ -545,9 +545,9 @@ silently substituted.
 - `MNC202` Constitution Of India: syllabus, supplementary papers
 - `MNC301` Disaster Management: syllabus, supplementary papers
 - `MNC401` In Dus Tr Ial Sa Fe Ty Engineering: syllabus, supplementary papers
-- `MRT201` Electrical Machines & Drives: syllabus, answers (0/42), predicted papers
+- `MRT201` Electrical Machines & Drives: syllabus, answers (0/60), predicted papers
 - `MRT202` Thermodynamics: syllabus, answers (1/85), human-reviewed answers, predicted papers
-- `MRT203` Analog And Digital Electronics: syllabus, answers (0/19), predicted papers
+- `MRT203` Analog And Digital Electronics: syllabus, answers (0/45), predicted papers
 - `MRT204` Sensors And Actuators: syllabus, answers (0/81), predicted papers
 - `MRT205` Mechanics Of Solids: syllabus, answers (0/70), predicted papers
 - `MRT206` Microprocessor And Embedded Systems: syllabus, answers (2/104), human-reviewed answers, predicted papers
@@ -580,9 +580,9 @@ silently substituted.
 - `PHL120` Engineering Physics Lab: syllabus, supplementary papers
 - `PHT100` Engineering Physics A: syllabus, supplementary papers
 - `PHT110` Engineering Physics B: syllabus, supplementary papers
-- `RAT201` Processing And Properties Of Materials: syllabus, answers (0/49), predicted papers
+- `RAT201` Processing And Properties Of Materials: syllabus, answers (0/78), predicted papers
 - `RAT202` Kinematics And Dynamics Of Mechanisms: syllabus, answers (0/70), predicted papers
-- `RAT203` Electronic Devices And Circuits: syllabus, answers (0/19), predicted papers
+- `RAT203` Electronic Devices And Circuits: syllabus, answers (0/40), predicted papers
 - `RAT204` Manufacturing Processes: syllabus, answers (0/17), predicted papers
 - `RAT205` Digital Electronics: syllabus, answers (0/59), predicted papers
 - `RAT206` Microcontrollers And Embedded Systems: syllabus, answers (1/97), human-reviewed answers, predicted papers
@@ -590,7 +590,7 @@ silently substituted.
 - `RAT282` Introduction To Industrial Automation: syllabus, supplementary papers
 - `RAT292` Sensors And Actuators For Robots: syllabus, supplementary papers
 - `RAT301` Introduction To Robotics: syllabus, answers (0/31), predicted papers
-- `RAT302` Design Of Machine Elements: syllabus, answers (0/18), predicted papers
+- `RAT302` Design Of Machine Elements: syllabus, answers (0/41), predicted papers
 - `RAT303` Solid Mechanics: syllabus, answers (0/84), predicted papers
 - `RAT304` Electric Drives And Control: syllabus, answers (1/43), human-reviewed answers, predicted papers
 - `RAT305` Industrial Automation: syllabus, answers (0/26), predicted papers
@@ -744,3 +744,12 @@ silently substituted.
 - Extracted diagrams: scanned papers have no separable embedded figures (full-page scans).
 - 2016 and 2024 scheme curricula: no verified public source ingested yet.
 - Examination date calendar: no officially verified supplementary timetable loaded.
+
+## OCR paper rebuild (2026-12-18)
+
+- 258 noisy archive papers were targeted; 242 are now recovered in the database
+  (22 recovered in the final pass, adding 458 questions), 16 remain unreadable.
+- Unreadable list with per-paper flags:
+  `/home/arun/.local/share/ktu-supplyprep/audit/archive_clean_unreadable.tsv`
+- Full before/after counts and causes: `documentation/OCR_REBUILD_REPORT.md`.
+- These papers are kept flagged `needs_review`; no question text was invented.
