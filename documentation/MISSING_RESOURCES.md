@@ -7,8 +7,156 @@ silently substituted.
 
 | Scheme | Missing |
 |---|---|
+### 2016 Scheme
+
+- `BT362` Sustainable Energy Processes: syllabus, answers (0/17), predicted papers
+- `CE201` Mechanics Of Solids: syllabus, answers (0/115), predicted papers
+- `CE202` Structural Analysis-I: syllabus, answers (0/74), predicted papers
+- `CE203` Fluid Mechanics-I: syllabus, answers (0/115), predicted papers
+- `CE204` Construction Technology: syllabus, answers (0/42), predicted papers
+- `CE205` Engineering Geology: syllabus, answers (0/67), predicted papers
+- `CE206` Fluid Mechanics Ii: syllabus, answers (0/139), predicted papers
+- `CE207` Surveying: syllabus, answers (0/99), predicted papers
+- `CE208` Geotechnical Engineering I: syllabus, answers (0/124), predicted papers
+- `CE301` Design Of Concrete Structures I: syllabus, answers (0/79), predicted papers
+- `CE302` Design Of Hydraulic Structures: syllabus, answers (0/88), predicted papers
+- `CE303` Structural Analysis -Ii: syllabus, answers (0/48), predicted papers
+- `CE304` Design Of Concrete Structures-Ii: syllabus, answers (0/37), predicted papers
+- `CE305` Geotechnical Engineering-Ii: syllabus, answers (0/115), predicted papers
+- `CE306` Computer Programming And Computational Techniques: syllabus, answers (0/75), predicted papers
+- `CE307` Geomatics: syllabus, answers (0/58), predicted papers
+- `CE308` Transportation Engineering-1: syllabus, answers (0/77), predicted papers
+- `CE309` Water Resources Engineering: syllabus, answers (0/109), predicted papers
+- `CE361` Advanced Concrete Technology: syllabus, answers (0/13), predicted papers
+- `CE362` Ground Improvement Techniques: syllabus, answers (0/32), predicted papers
+- `CE365` Functional Design Of Buildings: syllabus, answers (0/23), predicted papers
+- `CE366` Traffic Engineering And Management: syllabus, answers (0/56), predicted papers
+- `CE371` Environment And Pollution: syllabus, answers (0/35), predicted papers
+- `CE401` Design Of Steel Structures: syllabus, answers (0/93), predicted papers
+- `CE402` Environmental Engineering-Ii: syllabus, answers (0/78), predicted papers
+- `CE403` Structural Analysis-Iii: syllabus, answers (0/66), predicted papers
+- `CE404` Civil Engineering Project Management: syllabus, answers (0/78), predicted papers
+- `CE405` Environmental Engineering-I: syllabus, answers (0/62), predicted papers
+- `CE407` Transportation Engineering-I: syllabus, answers (0/90), predicted papers
+- `CE409` Quantity Surveying And Valuation: syllabus, answers (0/85), predicted papers
+- `CE465` Geo-Environmental Engineering: syllabus, answers (0/45), predicted papers
+- `CE469` Environmental Impact Assessment: syllabus, answers (0/36), predicted papers
+- `CE473` Advanced Computational Techniques And Optimization: syllabus, answers (0/21), predicted papers
+- `CE474` Municipal Solid Waste Management: syllabus, answers (0/50), predicted papers
+- `CE482` Environmental Impact Assessment: syllabus, answers (0/33), predicted papers
+- `CE488` Disaster Management: syllabus, answers (0/81), predicted papers
+- `CH307` Computer Programming In C++: syllabus, answers (0/12), predicted papers
+- `CS201` Discrete Computational Structures: syllabus, answers (0/177), predicted papers
+- `CS202` Computer Organisation And Architecture(Cs: syllabus, answers (0/97), predicted papers
+- `CS203` Switching Theory And Logic Design: syllabus, answers (0/113), predicted papers
+- `CS204` Operating Systems(Cs): syllabus, answers (2/139), human-reviewed answers, predicted papers
+- `CS205` Data Structures: syllabus, answers (0/151), predicted papers
+- `CS206` Object Oriented Design And Programming(Cs): syllabus, answers (0/139), predicted papers
+- `CS207` Electronic Devices And Circuits: syllabus, answers (0/98), predicted papers
+- `CS208` Principles Of Database Design(Cs: syllabus, answers (0/176), predicted papers
+- `CS301` Theory Of Computation: syllabus, answers (0/63), predicted papers
+- `CS302` Design And Analysis Of Algorithms: syllabus, supplementary papers
+- `CS303` System Software: syllabus, supplementary papers
+- `CS304` Compiler Design: syllabus, supplementary papers
+- `CS305` Microprocessors And Microcontrollers: syllabus, supplementary papers
+- `CS306` Computer Networks: syllabus, supplementary papers
+- `CS307` Data Communication: syllabus, supplementary papers
+- `CS308` Software Engineering And Project Management: syllabus, supplementary papers
+- `CS309` Graph Theory And Combinatorics: syllabus, supplementary papers
+- `CS352` Comprehensive Exam: syllabus, supplementary papers
+- `CS361` Soft Computing: syllabus, supplementary papers
+- `CS364` Mobile Computing: syllabus, supplementary papers
+- `CS365` Cs 365 Optimization Techniqes: syllabus, answers (0/18), predicted papers
+- `CS366` Natural Language Processing: syllabus, supplementary papers
+- `CS367` Logic For Computer Science: syllabus, supplementary papers
+- `CS368` Web Technologies: syllabus, supplementary papers
+- `CS401` Computer Graphics: syllabus, supplementary papers
+- `CS402` Data Mining And Warehousing: syllabus, supplementary papers
+- `CS403` Programming Paradigms: syllabus, supplementary papers
+- `CS404` Embedded Systems: syllabus, supplementary papers
+- `CS405` Computer System Architecture: syllabus, supplementary papers
+- `CS407` Distributed Computing: syllabus, supplementary papers
+- `CS409` Cryptography And Network Security: syllabus, supplementary papers
+- `CS463` Digital Image Processing: syllabus, supplementary papers
+- `CS465` Bioinformatics: syllabus, supplementary papers
+- `CS467` Machine Learning: syllabus, supplementary papers
+- `CS468` Cloud Computing: syllabus, supplementary papers
+- `CS472` Principles Of Information Security: syllabus, supplementary papers
+- `EC201` Network Theory: syllabus, supplementary papers
+- `EC202` Signals & Systems: syllabus, supplementary papers
+- `EC203` Solid State Devices: syllabus, supplementary papers
+- `EC204` Analog Integrated Circuits(Ae: syllabus, supplementary papers
+- `EC205` Electronic Circuits(Ec: syllabus, supplementary papers
+- `EC206` Computer Organisation: syllabus, supplementary papers
+- `EC207` Logic Circuit Design: syllabus, supplementary papers
+- `EC208` Analog Communication Engineering: syllabus, supplementary papers
+- `EC209` Analog Electronics(Mc): syllabus, supplementary papers
+- `EC212` Linear Integrated Circuits And Digital Electronics(Mc): syllabus, supplementary papers
+- `EC301` Digital Signal Processing: syllabus, supplementary papers
+- `EC302` Digital Communication: syllabus, supplementary papers
+- `EC303` Applied Electromagnetic Theory: syllabus, supplementary papers
+- `EC304` Vlsi: syllabus, supplementary papers
+- `EC305` Microprocessors & Microcontrollers: syllabus, supplementary papers
+- `EC306` Antenna & Wave Propagation: syllabus, supplementary papers
+- `EC307` Power Electronics & Instrumentation: syllabus, supplementary papers
+- `EC308` Embedded Systems: syllabus, supplementary papers
+- `EC312` Object Oriented Programmimng: syllabus, supplementary papers
+- `EC360` Soft Computing: syllabus, supplementary papers
+- `EC361` Digital System Design: syllabus, supplementary papers
+- `EC363` Optimization Techniques: syllabus, supplementary papers
+- `EC365` Biomedical Engineering: syllabus, supplementary papers
+- `EC368` Robotics: syllabus, supplementary papers
+- `EC370` Digital Image Processing: syllabus, supplementary papers
+- `HS200` Business Economics: syllabus, answers (0/126), predicted papers
+- `HS210` Life Skills: syllabus, answers (0/15), predicted papers
+- `HS300` Principles Of Management: syllabus, answers (0/9), predicted papers
+- `MA201` Linear Algebra And Complex Analysis: syllabus, answers (0/54), predicted papers
+- `MA202` Probability Distributions: syllabus, answers (0/105), predicted papers
+- `MA204` Probability: syllabus, answers (0/41), predicted papers
+- `MA205` Probability: syllabus, answers (0/16), predicted papers
+- `MP469` Industrial Psychology And Organizational Behaviour: syllabus, answers (0/6), predicted papers
+
 ### 2019 Scheme
 
+- `ADT301` Foundations Of Data Science: syllabus, answers (0/30), predicted papers
+- `ADT302` Concepts In Big Data Analytics: syllabus, supplementary papers
+- `ADT402` Business Analytics: syllabus, answers (0/10), predicted papers
+- `ADT453` Information Extraction And Retrieval: syllabus, answers (0/23), predicted papers
+- `AIT304` Robotics And Intelligent System: syllabus, answers (0/27), predicted papers
+- `AIT307` Introduction To Artificial Intelligence: syllabus, answers (0/49), predicted papers
+- `AIT322` Concepts In Computer Graphics And Image Processing: syllabus, answers (0/25), predicted papers
+- `AIT362` Programming In R: syllabus, answers (0/24), predicted papers
+- `AIT401` Foundations Of Deep Learning: syllabus, answers (0/23), predicted papers
+- `AMT305` Introduction To Machine Learning: syllabus, supplementary papers
+- `AMT416` Human Computer Interaction: syllabus, supplementary papers
+- `CCT305` Systems & Network Security: syllabus, supplementary papers
+- `CCT307` Applied Cryptography: syllabus, answers (0/18), predicted papers
+- `CET201` Mechanics Of Solids: syllabus, supplementary papers
+- `CET202` Engineering Geology: syllabus, answers (0/72), predicted papers
+- `CET203` Fluid Mechanics And Hydraulics: syllabus, supplementary papers
+- `CET204` Geotechnical Engineering-1: syllabus, answers (0/30), predicted papers
+- `CET205` Surveying & Geomatics: syllabus, supplementary papers
+- `CET206` Transportation Engineering: syllabus, answers (0/49), predicted papers
+- `CET301` Structural Analysis-I: syllabus, answers (0/11), predicted papers
+- `CET302` Structural Analysis-Ii: syllabus, answers (0/23), predicted papers
+- `CET303` Design Of Concrete Structures: syllabus, answers (0/30), predicted papers
+- `CET304` Environmental Engineering: syllabus, answers (0/37), predicted papers
+- `CET305` Geotechnical Engineering-Ii: syllabus, supplementary papers
+- `CET306` Design Of Hydraulic Structures: syllabus, answers (0/30), predicted papers
+- `CET307` Hydrology & Water Resources Engineering: syllabus, answers (0/38), predicted papers
+- `CET309` Construction Technology And Management: syllabus, answers (0/2), predicted papers
+- `CET352` Advanced Concrete Technology: syllabus, answers (0/23), predicted papers
+- `CET362` Environmental Impact Assessment: syllabus, answers (0/18), predicted papers
+- `CET401` Design Of Steel Structures: syllabus, answers (0/38), predicted papers
+- `CET402` Quantity Surveying And Valuation: syllabus, answers (0/39), predicted papers
+- `CET415` Environmental Impact Assessment: syllabus, answers (0/60), predicted papers
+- `CET423` Ground Improvement Techniques: syllabus, answers (0/63), predicted papers
+- `CET445` Natural Disasters And Mitigation: syllabus, answers (0/41), predicted papers
+- `CET453` Construction Planning And Management: syllabus, supplementary papers
+- `CET456` Repair And Rehabilitation Of Buildings: syllabus, answers (0/39), predicted papers
+- `CET458` Sustainable Construction: syllabus, answers (0/38), predicted papers
+- `CET464` Air Quality Management: syllabus, answers (0/28), predicted papers
+- `CET468` Climate Change And Sustainability: syllabus, answers (0/18), predicted papers
 - `CSD334` Mini Project: supplementary papers
 - `CSD415` Project Phase I: syllabus, supplementary papers
 - `CSD416` Project Phase Ii: syllabus, supplementary papers
@@ -20,11 +168,11 @@ silently substituted.
 - `CSL362` Programming In Python: supplementary papers
 - `CSQ413` Seminar: syllabus, supplementary papers
 - `CST201` Data Structures: syllabus, answers (0/45)
-- `CST202` Computerorganis Ation And Architecture: syllabus, answers (0/71)
+- `CST202` Computerorganis Ation And Architecture: syllabus, human-reviewed answers
 - `CST203` Logic System Design: syllabus, answers (0/4)
 - `CST204` Database Management Systems: syllabus, answers (0/58)
 - `CST205` Objectoriented Programming Using Java: syllabus, answers (0/32)
-- `CST206` Operating Systems: syllabus, answers (0/67)
+- `CST206` Operating Systems: syllabus, human-reviewed answers
 - `CST301` Formal Languages And Automata Theory: human-reviewed answers
 - `CST302` Compiler Design: answers (0/35)
 - `CST303` Computer Networks: human-reviewed answers
@@ -38,6 +186,7 @@ silently substituted.
 - `CST322` Data Analytics: supplementary papers
 - `CST332` Foundations Of Security In Computing: supplementary papers
 - `CST342` A U T O M A T E D Verification: supplementary papers
+- `CST362` Programming In Python: syllabus, supplementary papers
 - `CST372` Data And Computer Communication: supplementary papers
 - `CST381` Concepts In Software Engineering: supplementary papers
 - `CST382` Introduction To Software Testing: supplementary papers
@@ -52,36 +201,91 @@ silently substituted.
 - `CST397` Principles Of Model Checking: supplementary papers
 - `CST398` Theory Of Computability And Complexity: supplementary papers
 - `CST401` Artificial Intelligence: syllabus, answers (0/57)
-- `CST402` Distributed Computing: syllabus, answers (0/67)
+- `CST402` Distributed Computing: syllabus, human-reviewed answers
 - `CST404` Comprehensive Course Viva: syllabus, supplementary papers
 - `CST413` Machine Learning: syllabus, answers (0/25)
 - `CST414` Deep Learning: syllabus, supplementary papers
 - `CST415` Introduction To Mobile Computing: syllabus, supplementary papers
+- `CST423` Cloud Computing: syllabus, supplementary papers
 - `CST424` Programming Paradigms: syllabus, supplementary papers
 - `CST426` Clientserver Architecture: syllabus, supplementary papers
+- `CST428` Blockchain Technologies: syllabus, supplementary papers
+- `CST433` Security In Computing: syllabus, supplementary papers
+- `CST438` Image Processing Technique: syllabus, supplementary papers
+- `CST444` Soft Computing: syllabus, supplementary papers
+- `CST454` Fuzzy Set Theory And Applications: syllabus, supplementary papers
+- `CST458` Software Testing: syllabus, supplementary papers
+- `CST463` Web Programming: syllabus, supplementary papers
+- `CST464` Embedded Systems: syllabus, supplementary papers
+- `CST466` Data Mining: syllabus, supplementary papers
+- `CST473` Natural Language Processing: syllabus, supplementary papers
+- `CST476` Mobile Computing: syllabus, supplementary papers
 - `CYL120` Engineering Chemistry Lab: syllabus, supplementary papers
 - `CYT100` Engineering Chemistry: syllabus, supplementary papers
+- `ECT201` Solid State Devices: syllabus, supplementary papers
+- `ECT202` Analog Circuits: syllabus, supplementary papers
+- `ECT203` Logic Circuit Design: syllabus, supplementary papers
+- `ECT204` Signals And Systems: syllabus, supplementary papers
+- `ECT205` Network Theory: syllabus, supplementary papers
+- `ECT206` Computer Architecture And Microcontrollers: syllabus, supplementary papers
+- `ECT301` Linear Integrated Circuits: syllabus, supplementary papers
+- `ECT302` Electromagnetics: syllabus, supplementary papers
+- `ECT303` Digital Signal Processing: syllabus, supplementary papers
+- `ECT304` Vlsi Circuit Design: syllabus, supplementary papers
+- `ECT305` Analog And Digital Communication: syllabus, supplementary papers
+- `ECT306` Information Theory And Coding: syllabus, supplementary papers
+- `ECT307` Control Systems: syllabus, supplementary papers
+- `ECT312` Digital System Design: syllabus, supplementary papers
+- `ECT322` Power Electronics: syllabus, supplementary papers
+- `ECT352` Digital Image Processing: syllabus, supplementary papers
 - `ESL120` Civil & Mechanical Workshop: syllabus, supplementary papers
 - `ESL130` Electrical & Electronics Workshop: syllabus, supplementary papers
 - `EST100` Engineering Mechanics: syllabus, supplementary papers
 - `EST110` Engineering Graphics: syllabus, supplementary papers
 - `EST120` Basics Of Civil & Mechanical Engineering: syllabus, supplementary papers
 - `EST130` Basics Of Electrical & Electronics Engineering: syllabus, supplementary papers
-- `EST200` Design & Engineering: syllabus, supplementary papers
+- `EST200` Design & Engineering: syllabus, answers (0/33), predicted papers
 - `HUN101` Life Skills: syllabus, supplementary papers
 - `HUT102` Professional Communication: syllabus, supplementary papers
-- `HUT200` Professional Ethics: syllabus, supplementary papers
+- `HUT200` Professional Ethics: syllabus, answers (0/11), predicted papers
 - `HUT300` Industrial Economics & Foreign Trade: syllabus, supplementary papers
 - `MAT101` Linear Algebra And Calculus: syllabus, supplementary papers
 - `MAT102` Vectorcalculus , Differential Equations And Transforms: syllabus, supplementary papers
+- `MAT202` Probability: syllabus, answers (0/60), predicted papers
 - `MAT203` Discrete Mathematical Structures: syllabus, supplementary papers
-- `MAT206` Graph Theory: syllabus, answers (0/62)
+- `MAT204` Probability: syllabus, supplementary papers
+- `MAT206` Graph Theory: syllabus, answers (58/62), human-reviewed answers
+- `MAT236` Mathematics For Artificial Intelligence: syllabus, answers (0/69), predicted papers
+- `MAT256` Probability And Statistical Modelling: syllabus, answers (0/117), predicted papers
+- `MAT266` Mathematical Foundations For Security Systems: syllabus, answers (0/3), predicted papers
+- `MCN201` Sustainable Engineering: syllabus, supplementary papers
 - `MNC201` Sustainable Engineering: syllabus, supplementary papers
 - `MNC202` Constitution Of India: syllabus, supplementary papers
 - `MNC301` Disaster Management: syllabus, supplementary papers
 - `MNC401` In Dus Tr Ial Sa Fe Ty Engineering: syllabus, supplementary papers
 - `PHL120` Engineering Physics Lab: syllabus, supplementary papers
 - `PHT100` Engineering Physics A: syllabus, supplementary papers
+
+### 2024 Scheme
+
+- `GAEST305` Digital Electronics And Logic Design: syllabus, supplementary papers
+- `GAMAT301` Mathematics For Information Science-3: syllabus, supplementary papers
+- `GNEST305` Introduction To Artificial Intelligence And Data Science: syllabus, supplementary papers
+- `GYMAT301` Mathematics For Electrical Science And Physical Science-3: syllabus, supplementary papers
+- `PBADT304` Introduction To Data Science: syllabus, supplementary papers
+- `PBCCT304` Basic Concepts In Computer Networks: syllabus, supplementary papers
+- `PBCET304` Surveying & Geomatics: syllabus, supplementary papers
+- `PBCST304` Object Oriented Programming: syllabus, supplementary papers
+- `PBECT304` Logic Circuit Design: syllabus, supplementary papers
+- `PCAIT302` Foundations Of Artificial Intelligence: syllabus, supplementary papers
+- `PCCET302` Fluid Mechanics: syllabus, supplementary papers
+- `PCCET303` Structural Analysis-1: syllabus, supplementary papers
+- `PCCST302` Theory Of Computation: syllabus, supplementary papers
+- `PCCST303` Data Structures And Algorithms: syllabus, supplementary papers
+- `PCECT302` Solid State Devices: syllabus, supplementary papers
+- `PCECT303` Analog Circuits: syllabus, supplementary papers
+- `UCHUT346` Economics For Engineers: syllabus, supplementary papers
+- `UCHUT347` Engineering Ethics And Sustainable Development: syllabus, supplementary papers
 
 ## Platform-level gaps
 
