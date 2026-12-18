@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 07:11 UTC
+Updated: 2026-12-18 07:18 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,32 +11,32 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 776 |
-| Questions with stored answers | 172 |
-| Answer coverage | **22.2%** |
+| Questions with stored answers | 243 |
+| Answer coverage | **31.3%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 604 |
-| Predicted questions answered | 239 / 921 (26.0%) |
+| Remaining unanswered | 533 |
+| Predicted questions answered | 305 / 921 (33.1%) |
 | Open review jobs | 57 |
 
 ## Scheme coverage
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2019 | 175 | 776 | 22.6% |
+| 2019 | 246 | 776 | 31.7% |
 
 ## Branch coverage
 
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
-| Computer Science and Engineering | 175 | 776 | 22.6% |
+| Computer Science and Engineering | 246 | 776 | 31.7% |
 
 ## Subject coverage
 
 | Subject | Answered | Eligible | Coverage |
 |---|---|---|---|
 | CST201 Data Structures | 0 | 45 | 0.0% |
-| CST202 Computerorganis Ation And Architecture | 0 | 71 | 0.0% |
+| CST202 Computerorganis Ation And Architecture | 71 | 71 | 100.0% |
 | CST203 Logic System Design | 0 | 3 | 0.0% |
 | CST204 Database Management Systems | 0 | 58 | 0.0% |
 | CST205 Objectoriented Programming Using Java | 0 | 32 | 0.0% |
@@ -62,10 +62,10 @@ only reveals stored content.
 | CST201 · December 2025 (Supplementary) | 0 | 12 | 0.0% |
 | CST201 · June 2026 (Supplementary) | 0 | 13 | 0.0% |
 | CST201 · May 2025 (Supplementary) | 0 | 18 | 0.0% |
-| CST202 · January 2024 (Supplementary) | 0 | 24 | 0.0% |
-| CST202 · January 2026 (Supplementary) | 0 | 20 | 0.0% |
-| CST202 · June 2023 (Supplementary) | 0 | 21 | 0.0% |
-| CST202 · May 2026 (Supplementary) | 0 | 6 | 0.0% |
+| CST202 · January 2024 (Supplementary) | 24 | 24 | 100.0% |
+| CST202 · January 2026 (Supplementary) | 20 | 20 | 100.0% |
+| CST202 · June 2023 (Supplementary) | 21 | 21 | 100.0% |
+| CST202 · May 2026 (Supplementary) | 6 | 6 | 100.0% |
 | CST203 · June 2026 (Supplementary) | 0 | 3 | 0.0% |
 | CST204 · December 2025 (Supplementary) | 0 | 9 | 0.0% |
 | CST204 · January 2024 (Supplementary) | 0 | 21 | 0.0% |
@@ -113,9 +113,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cst307-0007
-- Last batch file: batch-cst307-0007.json
-- Updated at: 2026-12-18T06:24:01.836561+00:00
+- Last processed batch: cst202-0008
+- Last batch file: batch-cst202-0008.json
+- Updated at: 2026-12-18T07:17:56.737112+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
