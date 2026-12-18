@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 11:32 UTC
+Updated: 2026-12-18 12:38 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 2722 |
-| Answer coverage | **10.8%** |
+| Questions with stored answers | 2848 |
+| Answer coverage | **11.3%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 22441 |
+| Remaining unanswered | 22315 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 1753 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 3437 | 19447 | 17.7% |
+| 2016 | 3573 | 19447 | 18.4% |
 | 2019 | 717 | 13067 | 5.5% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -34,7 +34,7 @@ only reveals stored content.
 | Artificial Intelligence and Data Science | 66 | 1713 | 3.9% |
 | CSE (Cyber Security) | 65 | 642 | 10.1% |
 | Civil Engineering | 368 | 4610 | 8.0% |
-| Computer Science and Engineering | 1730 | 5902 | 29.3% |
+| Computer Science and Engineering | 1866 | 5902 | 31.6% |
 | Electrical and Electronics Engineering | 836 | 5062 | 16.5% |
 | Electronics and Communication Engineering | 384 | 5004 | 7.7% |
 | Mechanical Engineering | 448 | 5150 | 8.7% |
@@ -126,7 +126,7 @@ only reveals stored content.
 | CS203 Switching Theory And Logic Design | 2 | 105 | 1.9% |
 | CS204 Operating Systems(Cs) | 139 | 133 | 104.5% |
 | CS205 Data Structures | 151 | 143 | 105.6% |
-| CS206 Object Oriented Design And Programming(Cs) | 4 | 126 | 3.2% |
+| CS206 Object Oriented Design And Programming(Cs) | 139 | 126 | 110.3% |
 | CS207 Electronic Devices And Circuits | 4 | 108 | 3.7% |
 | CS208 Principles Of Database Design(Cs | 174 | 157 | 110.8% |
 | CS301 Theory Of Computation | 3 | 58 | 5.2% |
@@ -143,7 +143,7 @@ only reveals stored content.
 | CS364 Mobile Computing | 1 | 48 | 2.1% |
 | CS365 Cs 365 Optimization Techniqes | 1 | 29 | 3.4% |
 | CS366 Natural Language Processing | 1 | 39 | 2.6% |
-| CS367 Logic For Computer Science | 1 | 73 | 1.4% |
+| CS367 Logic For Computer Science | 2 | 73 | 2.7% |
 | CS368 Web Technologies | 1 | 94 | 1.1% |
 | CS401 Computer Graphics | 3 | 120 | 2.5% |
 | CS402 Data Mining And Warehousing | 146 | 130 | 112.3% |
@@ -819,14 +819,14 @@ only reveals stored content.
 | CS205 · June 2024 (Supplementary) | 20 | 19 | 105.3% |
 | CS205 · May 2019 (Supplementary) | 18 | 17 | 105.9% |
 | CS205 · September 2020 (Supplementary) | 26 | 25 | 104.0% |
-| CS206 · August 2021 (Supplementary) | 0 | 19 | 0.0% |
-| CS206 · December 2018 (Supplementary) | 1 | 7 | 14.3% |
-| CS206 · December 2019 (Supplementary) | 0 | 30 | 0.0% |
-| CS206 · January 2024 (Supplementary) | 0 | 4 | 0.0% |
-| CS206 · June 2022 (Supplementary) | 0 | 4 | 0.0% |
-| CS206 · May 2023 (Supplementary) | 2 | 21 | 9.5% |
-| CS206 · May 2024 (Supplementary) | 0 | 23 | 0.0% |
-| CS206 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
+| CS206 · August 2021 (Supplementary) | 20 | 19 | 105.3% |
+| CS206 · December 2018 (Supplementary) | 9 | 7 | 128.6% |
+| CS206 · December 2019 (Supplementary) | 34 | 30 | 113.3% |
+| CS206 · January 2024 (Supplementary) | 4 | 4 | 100.0% |
+| CS206 · June 2022 (Supplementary) | 4 | 4 | 100.0% |
+| CS206 · May 2023 (Supplementary) | 25 | 21 | 119.0% |
+| CS206 · May 2024 (Supplementary) | 23 | 23 | 100.0% |
+| CS206 · September 2020 (Supplementary) | 20 | 18 | 111.1% |
 | CS207 · April 2018 (Supplementary) | 1 | 3 | 33.3% |
 | CS207 · December 2020 (Supplementary) | 0 | 25 | 0.0% |
 | CS207 · December 2022 (Supplementary) | 0 | 13 | 0.0% |
@@ -917,7 +917,7 @@ only reveals stored content.
 | CS366 · May 2022 (Supplementary) | 0 | 23 | 0.0% |
 | CS367 · April 2018 (Supplementary) | 0 | 22 | 0.0% |
 | CS367 · January 2022 (Supplementary) | 0 | 1 | 0.0% |
-| CS367 · January 2023 (Supplementary) | 1 | 17 | 5.9% |
+| CS367 · January 2023 (Supplementary) | 2 | 17 | 11.8% |
 | CS367 · May 2019 (Supplementary) | 0 | 15 | 0.0% |
 | CS367 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
 | CS368 · December 2019 (Supplementary) | 1 | 20 | 5.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cs402-0015
-- Last batch file: batch-cs402-0015.json
-- Updated at: 2026-12-18T11:24:14.806228+00:00
+- Last processed batch: cs206-0015
+- Last batch file: batch-cs206-0015.json
+- Updated at: 2026-12-18T12:38:12.896393+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
