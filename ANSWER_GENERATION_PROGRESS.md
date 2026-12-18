@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 12:40 UTC
+Updated: 2026-12-18 12:41 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 3101 |
-| Answer coverage | **12.3%** |
+| Questions with stored answers | 3224 |
+| Answer coverage | **12.8%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 22062 |
+| Remaining unanswered | 21939 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 1753 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 4641 | 19447 | 23.9% |
+| 2016 | 4768 | 19447 | 24.5% |
 | 2019 | 717 | 13067 | 5.5% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -34,7 +34,7 @@ only reveals stored content.
 | Artificial Intelligence and Data Science | 199 | 1713 | 11.6% |
 | CSE (Cyber Security) | 65 | 642 | 10.1% |
 | Civil Engineering | 501 | 4610 | 10.9% |
-| Computer Science and Engineering | 2136 | 5902 | 36.2% |
+| Computer Science and Engineering | 2263 | 5902 | 38.3% |
 | Electrical and Electronics Engineering | 969 | 5062 | 19.1% |
 | Electronics and Communication Engineering | 517 | 5004 | 10.3% |
 | Mechanical Engineering | 581 | 5150 | 11.3% |
@@ -135,7 +135,7 @@ only reveals stored content.
 | CS304 Compiler Design | 2 | 97 | 2.1% |
 | CS305 Microprocessors And Microcontrollers | 4 | 78 | 5.1% |
 | CS306 Computer Networks | 1 | 101 | 1.0% |
-| CS307 Data Communication | 1 | 123 | 0.8% |
+| CS307 Data Communication | 128 | 123 | 104.1% |
 | CS308 Software Engineering And Project Management | 1 | 100 | 1.0% |
 | CS309 Graph Theory And Combinatorics | 1 | 55 | 1.8% |
 | CS352 Comprehensive Exam | 0 | 28 | 0.0% |
@@ -879,13 +879,13 @@ only reveals stored content.
 | CS306 · May 2023 (Supplementary) | 1 | 13 | 7.7% |
 | CS306 · May 2024 (Supplementary) | 0 | 23 | 0.0% |
 | CS306 · September 2020 (Supplementary) | 0 | 12 | 0.0% |
-| CS307 · April 2018 (Supplementary) | 0 | 26 | 0.0% |
-| CS307 · December 2023 (Supplementary) | 0 | 21 | 0.0% |
-| CS307 · January 2022 (Supplementary) | 0 | 16 | 0.0% |
-| CS307 · January 2023 (Supplementary) | 0 | 11 | 0.0% |
-| CS307 · June 2024 (Supplementary) | 0 | 16 | 0.0% |
-| CS307 · May 2019 (Supplementary) | 0 | 16 | 0.0% |
-| CS307 · September 2020 (Supplementary) | 1 | 17 | 5.9% |
+| CS307 · April 2018 (Supplementary) | 27 | 26 | 103.8% |
+| CS307 · December 2023 (Supplementary) | 22 | 21 | 104.8% |
+| CS307 · January 2022 (Supplementary) | 17 | 16 | 106.2% |
+| CS307 · January 2023 (Supplementary) | 11 | 11 | 100.0% |
+| CS307 · June 2024 (Supplementary) | 16 | 16 | 100.0% |
+| CS307 · May 2019 (Supplementary) | 17 | 16 | 106.2% |
+| CS307 · September 2020 (Supplementary) | 18 | 17 | 105.9% |
 | CS308 · December 2019 (Supplementary) | 0 | 16 | 0.0% |
 | CS308 · January 2024 (Supplementary) | 1 | 21 | 4.8% |
 | CS308 · May 2022 (Supplementary) | 0 | 5 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cs407-0014
-- Last batch file: batch-cs407-0014.json
-- Updated at: 2026-12-18T12:40:31.087788+00:00
+- Last processed batch: cs307-0015
+- Last batch file: batch-cs307-0015.json
+- Updated at: 2026-12-18T12:41:21.290049+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
