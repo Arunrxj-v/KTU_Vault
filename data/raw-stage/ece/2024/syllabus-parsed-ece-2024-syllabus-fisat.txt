@@ -1,0 +1,3 @@
+Parsed with ingestion/syllabus_parser.py (CSE-specific parser) against ece-2024-syllabus-fisat.pdf.
+Result: 0 subjects parsed - the parser's index-row pattern and CSE footer do not match the
+ECE curriculum layout. Nothing was invented. The PDF is a 555-page full syllabus.

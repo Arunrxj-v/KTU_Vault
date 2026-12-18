@@ -1,112 +1,50 @@
-Parsed with ingestion/syllabus_parser.py (CSE-specific parser).
-Result: 0 subjects parsed - the parser's index-row pattern and CSE footer
-do not match the ECE curriculum layout. Honest output, nothing invented.
+Parsed with ingestion/syllabus_parser.py (CSE-specific parser) against ece-2016-s3-s8-curriculum-bji.pdf.
+Result: 0 subjects parsed - the parser's index-row pattern and CSE footer do not match the
+ECE curriculum layout. Nothing was invented.
 
-Fallback inventory - course codes found in the PDF text (107 unique):
-AE482
-AE484
-AO482
-AU486
-BM482
-BM484
-BT362
-BT461
-CE482
-CE484
-CE486
-CE488
-CE494
-CH482
-CH484
-CS482
-CS484
-CS488
-EC201
-EC202
-EC203
-EC204
-EC205
-EC206
-EC207
-EC208
-EC230
-EC231
-EC232
-EC233
-EC301
-EC302
-EC303
-EC304
-EC305
-EC306
-EC307
-EC308
-EC312
-EC332
-EC333
-EC334
-EC335
-EC341
-EC352
-EC360
-EC361
-EC362
-EC363
-EC365
-EC366
-EC368
-EC370
-EC401
-EC402
-EC403
-EC404
-EC405
-EC407
-EC409
-EC431
-EC451
-EC461
-EC462
-EC463
-EC464
-EC465
-EC466
-EC467
-EC468
-EC469
-EC472
-EC474
-EC492
-EE482
-EE486
-EE488
-EE494
-FS482
-FT482
-FT484
-FT486
-HS200
-HS210
-HS300
-HS482
-IC482
-IE482
-IE484
-IE486
-IE488
-IT482
-MA201
-MA204
-MA482
-MA484
-MA486
-MA488
-ME471
-ME482
-ME484
-MP469
-MP482
-MP484
-MR482
-MT482
-SB482
+Note: the 2016 document is an 8-page curriculum structure only (course lists, credits);
+it does not contain module-level syllabus detail.
+
+Fallback inventory (heuristic table extraction, 42 course code/name pairs):
+MA201 | Linear Algebra & Complex Analysis
+EC201 | Network Theory
+EC203 | Solid State Devices
+EC205 | Electronic Circuits
+EC207 | Logic Circuit Design
+HS210 | Business Economics/Life Skills
+EC231 | Electronic Devices & Circuits Lab
+EC233 | Electronic Design Automation Lab
+MA204 | Probability, Random Processes and Numerical Methods
+EC202 | Signals & Systems
+EC204 | Analog Integrated Circuits
+EC206 | Computer Organization
+EC208 | Analog Communication Engineering
+HS200 | Life Skills/Business Economics
+EC232 | Analog Integrated Circuits Lab
+EC230 | Logic Circuit Design Lab
+EC301 | Digital Signal Processing
+EC303 | Applied Electromagnetic Theory
+EC305 | Microprocessors & Microcontrollers
+EC307 | Power Electronics & Instrumentation
+HS300 | Principles of Management
+EC341 | Design Project
+EC333 | Digital Signal Processing Lab
+EC335 | Power Electronics & Instrumentation Lab
+EC302 | Digital Communication
+EC304 | VLSI
+EC306 | Antenna & Wave Propagation
+EC308 | Embedded System
+EC312 | Object Oriented Programming
+EC332 | Communication Engg Lab (Analog& Digital)
+EC334 | Microcontroller Lab
+EC352 | Comprehensive Exam
+EC401 | Information Theory & Coding
+EC403 | Microwave & Radar Engg
+EC405 | Optical Communication
+EC407 | Computer Communication
+EC409 | Control Systems
+EC451 | Seminar & Project Preliminary
+EC431 | Communication Systems Lab (Optical & Microwave)
+EC402 | Nano electronics
+EC404 | Advanced Communication Systems
+EC492 | Project S Mixed Signal Circuit Design Low Power VLSI Design Cyber Security

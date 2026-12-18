@@ -1,0 +1,96 @@
+Parsed with ingestion/syllabus_parser.py (CSE-specific parser) against ece-2024-curriculum-scheme-gecbh.pdf.
+Result: 0 subjects parsed - the parser's index-row pattern and CSE footer do not match the
+ECE curriculum layout. Nothing was invented.
+
+Fallback inventory (heuristic table extraction, 91 course code/name pairs):
+GBPHT121 | BSC GC Physics for Electrical Science
+GXCYT122 | Chemistry for Electrical Science
+GXEST203 | ESC GC Foundations of Computing: From Hardware Essentials to Web Design
+GBEST213 | Engineering Mechanics (EEE, CP, RA & RU)
+GXEST204 | ESC GC Programming in C
+PCECT205 | PC PC Network Theory
+UCEST206 | ESC UC Engineering Entrepreneurship & IPR
+UCHWT127 | HWP UC Health and Wellness
+UCHUT128 | HMC
+GXESL208 | ESC GC IT Workshop
+UCSEM129 | SEC UC Skill Enhancement Course:
+GMEST103 | ESC GC Engineering Graphics and Computer Aided
+GXEST104 | ESC GC Introduction to Electrical & Electronics Engineering
+UCEST105 | ESC UC Algorithmic Thinking with Python
+GXESL106 | ESC GC Basic Electrical and Electronics Engineering Workshop
+PCECT402 | PC PC Signals and Systems
+PCECT403 | PC PC Linear Integrated Circuits
+PBECT404 | PC- PBL PB Microcontrollers
+UCHUT346 | HMC UC Economics for Engineers
+UCHUT347 | Engineering Ethics and Sustainable Development
+PCECL407 | PCL PC Linear Integrated Circuits Lab
+PCECL408 | PCL PC Microcontroller Lab
+PCECT302 | PC PC Solid State Devices
+PCECT303 | PC PC Analog Circuits
+PBECT304 | PC- PBL PB Logic Circuit Design
+PCECL307 | PCL PC Analog Circuits Lab
+PCECL308 | PCL PC Logic Circuit Design Lab
+PEECT411 | Instrumentation
+PEECT412 | Power Electronics
+PEECT413 | Machine Learning
+PEECT414 | Object Oriented Programming
+PEECT416 | Digital System Design
+PEECT415 | Digital Systems and VLSI Design
+PCECT501 | PC PC Electromagnetics
+PCECT502 | PC PC Analog & Digital Communication
+PCECT503 | PC PC Control Systems
+PBECT504 | PC- PBL PB Digital Signal Processing
+PCECL507 | PCL PC DSP Lab
+PCECL508 | PCL PC Communication Lab I
+PEECT521 | Biomedical Engineering
+PEECT522 | Data Structures
+PEECT523 | Sensors and Actuators
+PEECT524 | ARM architecture and programming
+PEECT526 | High Speed Digital Design
+PEECT527 | Estimation and Detection
+PEECT525 | ARM architecture, programming and Interfacing
+PEECT631 | Computer Networks
+PEECT632 | Digital Image Processing
+PEECT633 | Secure Communication
+PEECT634 | Nano-Electronics
+PEECT636 | Optical Communication
+PEECT637 | Optimization Techniques
+PEECT635 | Image Processing Applications
+OEECT611 | Entertainment Electronics
+OEECT612 | Computer Networks
+OEECT613 | Biomedical Engineering
+UEHUT704 | /
+PCECS705 | PWS PC Seminar
+PCECP706 | /
+PCECI706 | PWS PC
+PEECT741 | Advanced Mobile Communication
+PEECT742 | Deep Learning
+PEECT743 | Robotics and Automation
+PEECT744 | Coding Theory
+PEECT746 | Advanced DSP
+PEECT747 | Cryptography
+PEECT745 | Deep Learning Techniques
+PEECT751 | Satellite and Radar Communication
+PEECT752 | Internet of Things
+PEECT753 | Real Time Operating System
+PEECT754 | Mixed Signal Circuits
+PEECT756 | Speech and Audio Processing
+PEECT757 | Microwave Devices and Circuits
+PEECT755 | Mixed Signal Circuit Design
+OEECT721 | Optical Communication
+OEECT722 | Digital Image Processing
+OEECT723 | Optimization Techniques
+UEHUT803 | /
+PCECP806 | /
+PCECI806 | /
+PEECT861 | Wireless Sensor Networks
+PEECT862 | RF Engineering
+PEECT863 | Renewable Energy Systems
+PEECT864 | Cyber-Security
+PEECT866 | Low Power VLSI
+PEECT867 | Blockchain
+PEECT868 | Antenna Theory & Wave Propagation
+PEECT865 | Antenna Theory & Design
+OEECT831 | Internet of Things
+OEECT832 | Satellite and Radar Communication
+OEECT833 | Robotics
