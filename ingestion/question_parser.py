@@ -17,8 +17,8 @@ import pymupdf
 
 MODULE_HEADING = re.compile(r"^\s*Module\s*[-–—]?\s*(\d|I{1,3}V?|IV|V)\s*$", re.I)
 QUESTION_START = re.compile(r"^\s*(\d{1,2})\s*[.)]?\s+")
-SUBQ_START = re.compile(r"^\s*(\d{1,2})\s*[.)]?\s*([a-d])\s*[).]\s+")
-SUBQ_ONLY = re.compile(r"^\s*([a-d])\s*[).]\s+")
+SUBQ_START = re.compile(r"^\s*(\d{1,2})\s*[.)]?\s*([a-d])\s*[).]\s*")
+SUBQ_ONLY = re.compile(r"^\s*([a-d])\s*[).]\s*")
 PART_HEADING = re.compile(r"^\s*PART\s*([AB8])\b", re.I)
 NOISE = re.compile(
     r"(Page\s*\d+\s*of\s*\d+|^\s*\d{0,4}[A-Z]{2,5}\d{6,}\s*$|APJ\s*ABDUL|Duration|"

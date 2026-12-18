@@ -1,46 +1,62 @@
 # AI Usage & Cost
 
-## Provider abstraction
+## Current architecture (authoritative)
 
-`ai-engine/answer_engine.py` supports:
+**AI is a content-preparation tool, never a runtime dependency.**
 
-| Provider | Configuration | Cost |
-|---|---|---|
-| Ollama (local) | `AI_PROVIDER=ollama`, `AI_MODEL`, `AI_BASE_URL` | $0 (electricity only) |
-| OpenAI-compatible | `AI_PROVIDER=openai_compatible`, `AI_API_KEY`, `AI_BASE_URL` | Provider pricing |
-| None | anything else | Generation refused; questions flagged |
+- Model answers are authored during content-preparation sessions by the OpenCode agent
+  (SubQ Savant 1.4) and stored permanently in PostgreSQL (`answers`, `answer_versions`,
+  `answer_references`).
+- The running application (FastAPI + Next.js) only **reads** stored answers. Clicking
+  "See Answer" performs a single indexed database read - no model call, no GPU use, no
+  token consumption, no model-loading delay.
+- Ollama / Qwen3 is **not** part of this application's runtime. The host's Ollama service
+  was left untouched (other applications may use it), but KTU SupplyPrep does not call it.
+- The background worker only handles dataset tasks (parsing, predictions). It refuses any
+  answer-generation task.
 
-No paid provider is used in this deployment. `AI_MONTHLY_BUDGET_USD=0` documents that
-no spending is authorised.
+## Authoring pipeline
 
-## Models evaluated on this hardware (GTX 1050 4 GB)
-
-| Model | Result |
+| Step | Tool |
 |---|---|
-| qwen3:4b | Best local quality; ~60-120 s per full answer; emits private reasoning, so the engine requires a tagged final answer |
-| qwen3:8b | Higher quality but slower (4 GB VRAM cannot hold it fully) |
-| qwen2.5:1.5b | ~5-60 s but produced factually wrong technical details; not used for stored answers |
-| gemma4:e4b | 60 s with empty output in the tested configuration; not used |
+| List unanswered questions | `scripts/list_questions.py` |
+| Author answers in batches | OpenCode agent (this model) → `data/generated-answers/batches/*.json` |
+| Validate + store | `scripts/load_authored_answers.py` (validation, versioning, reuse of exact duplicates) |
+| Link predicted questions | `scripts/link_predicted_answers.py` |
+| Coverage report | `scripts/answer_progress_report.py` → `ANSWER_GENERATION_PROGRESS.md` |
 
-## Cost-control design
+Each stored answer records provider, model, prompt version, quality status and review status.
+Answers are labelled as AI-assisted model answers, never as official KTU keys.
 
-- Answers are generated once and cached in `answers`; the UI reads from the database.
-- Batch generation is bounded (`--limit`) and runs in the background.
-- Every answer records provider, model, prompt version and latency.
-- Validation rejects too-short or malformed answers; rejected questions become review jobs.
-- Regeneration only happens through an explicit admin action.
+## Parallel execution
+
+Independent work is distributed across concurrent OpenCode subagents:
+
+- **Branch collection agents** (ECE, ME, ...) gather curriculum and question papers into
+  separate staging directories. Shared subjects are skipped via the central registry.
+- **Subject answer agents** (CST301, CST307) author answers for disjoint subjects and write
+  separate batch directories. Only the orchestrator loads them into the database, so there
+  are no concurrent schema or content writes.
+
+Concurrency starts at four agents and is raised only while the provider and server remain
+stable. See `documentation/MULTI_AGENT.md`.
+
+## Cost
+
+- No paid AI provider is used. `AI_MONTHLY_BUDGET_USD` is intentionally absent from the
+  runtime configuration because the runtime makes no AI calls.
+- If a paid provider is introduced for content preparation in the future, the operator must
+  approve spending first; the engine supports OpenAI-compatible endpoints behind an
+  explicit configuration.
 
 ## Quality labels
 
 `ai_generated` → `requires_review` (validation warnings) → `human_reviewed` (admin edit).
 Official KTU answer keys would be labelled separately; none are present in the dataset.
 
-## Estimated cost at scale
+## Historical note
 
-With a local model the marginal monetary cost is zero; the constraint is time
-(~1-2 minutes/question on this GPU). Using a paid API, estimate:
-
-`cost ≈ questions × average_tokens × provider_price_per_token`
-
-The platform does not include an answer for every question until an operator runs the
-generation worker - no content is fabricated to fill gaps.
+Earlier in the project, local Ollama models were evaluated for bulk generation (qwen3:4b,
+qwen2.5:1.5b, gemma4:e4b). The small models produced unreliable technical content and the
+larger ones were too slow on the 4 GB GPU, so that approach was abandoned. Answers produced
+in those experiments are marked `requires_review` and are being replaced by authored answers.

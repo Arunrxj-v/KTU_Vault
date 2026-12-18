@@ -18,6 +18,7 @@ import {
 import { QuestionsTab } from "@/components/workspace/questions-tab";
 import { MockTab } from "@/components/workspace/mock-tab";
 import { ImportantTab } from "@/components/workspace/important-tab";
+import { Markdown } from "@/components/markdown";
 
 interface SubjectDetail {
   id: number;
@@ -328,6 +329,7 @@ function PredictedView({ papers }: { papers: PredictedPaper[] }) {
   const [set, setSet] = useState(papers[0]?.set_label ?? "A");
   const paper = papers.find((p) => p.set_label === set) ?? papers[0];
   const [openEvidence, setOpenEvidence] = useState<number | null>(null);
+  const [openAnswer, setOpenAnswer] = useState<number | null>(null);
   return (
     <div>
       <Card className="border-amber-200 bg-amber-50/70 p-4 text-xs leading-5 text-amber-800 dark:border-amber-900 dark:bg-amber-950/30 dark:text-amber-200">
@@ -357,7 +359,11 @@ function PredictedView({ papers }: { papers: PredictedPaper[] }) {
               {q.importance_score != null && <Badge tone="green">evidence {Math.round(q.importance_score)}/100</Badge>}
             </div>
             <p className="mt-2 text-sm leading-6">{q.question_text}</p>
-            <div className="mt-2 flex items-center gap-3">
+            <div className="mt-2 flex flex-wrap items-center gap-3">
+              <button onClick={() => setOpenAnswer(openAnswer === q.id ? null : q.id)}
+                className="text-[11px] font-medium text-indigo-600 hover:underline">
+                {openAnswer === q.id ? "Hide Answer" : "See Answer"}
+              </button>
               <button onClick={() => setOpenEvidence(openEvidence === q.id ? null : q.id)}
                 className="text-[11px] font-medium text-indigo-600 hover:underline">
                 {openEvidence === q.id ? "Hide evidence" : "Why this question?"}
@@ -368,6 +374,18 @@ function PredictedView({ papers }: { papers: PredictedPaper[] }) {
                 </span>
               )}
             </div>
+            {openAnswer === q.id && (
+              <div className="mt-2 rounded-lg bg-slate-50 p-3 dark:bg-slate-950">
+                {q.answer ? (
+                  <>
+                    <Markdown>{q.answer.content_md}</Markdown>
+                    <p className="mt-2 text-[10px] text-slate-400">{q.answer.notice}</p>
+                  </>
+                ) : (
+                  <p className="text-xs text-slate-500">Answer is currently being prepared.</p>
+                )}
+              </div>
+            )}
             {openEvidence === q.id && (
               <div className="mt-2 rounded-lg bg-slate-50 p-3 text-[11px] leading-5 text-slate-600 dark:bg-slate-950 dark:text-slate-300">
                 {q.reason}

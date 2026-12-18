@@ -133,7 +133,7 @@ def list_jobs(admin: User = Depends(require_admin), db: Session = Depends(get_db
 
 
 class TriggerIngestion(BaseModel):
-    task: str  # download_source | parse_pending | generate_answers | generate_predictions
+    task: str  # download_source | parse_pending | generate_predictions
     subject_id: int | None = None
     source_url: str | None = None
     limit: int = 25
@@ -145,7 +145,7 @@ def trigger_ingestion(
     admin: User = Depends(require_admin),
     db: Session = Depends(get_db),
 ):
-    allowed = {"download_source", "parse_pending", "generate_answers", "generate_predictions"}
+    allowed = {"download_source", "parse_pending", "generate_predictions"}
     if payload.task not in allowed:
         raise HTTPException(422, f"task must be one of {sorted(allowed)}")
     job = IngestionJob(

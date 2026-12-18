@@ -53,7 +53,7 @@ function ImportantCard({ item }: { item: ImportantItem }) {
       )}
       <div className="mt-3 flex items-center gap-2">
         <Button size="sm" variant="secondary" onClick={() => void toggle()} loading={loading}>
-          {open ? "Hide Answer" : "View Answer"}
+          {open ? "Hide Answer" : "See Answer"}
         </Button>
         {item.topic && <span className="text-[11px] text-slate-400">{item.topic}</span>}
       </div>
@@ -62,7 +62,7 @@ function ImportantCard({ item }: { item: ImportantItem }) {
           {error ? (
             <p className="flex items-start gap-2 text-xs text-amber-700 dark:text-amber-300">
               <AlertTriangle className="mt-0.5 h-3.5 w-3.5" />
-              No verified answer yet for this question. It is queued for review rather than filled with invented content.
+              Answer is currently being prepared.
             </p>
           ) : loading ? <LoadingBlock label="Loading answer…" /> : answer ? (
             <>

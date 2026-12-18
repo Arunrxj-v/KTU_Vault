@@ -47,6 +47,19 @@ export interface User {
   preferred_semester?: number | null;
 }
 
+export interface InlineAnswer {
+  id: number;
+  content_md: string;
+  provider: string;
+  model?: string | null;
+  quality_status: string;
+  review_status: string;
+  references: { kind?: string; title?: string; url?: string }[];
+  generated_at: string;
+  is_official: boolean;
+  notice: string;
+}
+
 export interface QuestionItem {
   id: number;
   paper_id: number;
@@ -66,6 +79,7 @@ export interface QuestionItem {
   review_flags: string[];
   answer_available: boolean;
   answer_quality?: string | null;
+  answer?: InlineAnswer | null;
   user_progress?: string | null;
   bookmarked: boolean;
   revision?: { due_at: string; status: string; repetitions: number } | null;
@@ -187,6 +201,14 @@ export interface PredictedQuestion {
   reason?: string | null;
   related_question_ids: number[];
   answer_available: boolean;
+  answer?: {
+    id: number;
+    content_md: string;
+    provider: string;
+    model?: string | null;
+    quality_status: string;
+    notice: string;
+  } | null;
 }
 
 export interface PredictedPaper {

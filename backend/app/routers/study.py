@@ -157,6 +157,19 @@ def predicted_papers(subject_id: int, db: Session = Depends(get_db)):
                     "reason": pq.reason,
                     "related_question_ids": pq.related_question_ids or [],
                     "answer_available": pq.answer_id is not None,
+                    "answer": (
+                        {
+                            "id": answer.id,
+                            "content_md": answer.content_md,
+                            "provider": answer.provider,
+                            "model": answer.model,
+                            "quality_status": answer.quality_status,
+                            "notice": "AI-assisted model answer for study support. "
+                                      "Not an official KTU answer key.",
+                        }
+                        if (answer := db.get(Answer, pq.answer_id)) is not None
+                        else None
+                    ),
                 }
                 for pq in p.questions
             ],

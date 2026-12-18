@@ -25,7 +25,8 @@ router = APIRouter(tags=["questions"])
 VALID_STATUSES = {"not_started", "studying", "completed", "needs_revision", "confident"}
 
 
-def _serialize_question(db: Session, q: Question, user: User | None) -> dict:
+def _serialize_question(db: Session, q: Question, user: User | None,
+                        include_answers: bool = True) -> dict:
     paper = q.paper
     progress = None
     bookmarked = False
@@ -87,6 +88,18 @@ def _serialize_question(db: Session, q: Question, user: User | None) -> dict:
         "review_flags": q.review_flags or [],
         "answer_available": answer is not None,
         "answer_quality": answer.quality_status if answer else None,
+        "answer": {
+            "id": answer.id,
+            "content_md": answer.content_md,
+            "provider": answer.provider,
+            "model": answer.model,
+            "quality_status": answer.quality_status,
+            "review_status": answer.review_status,
+            "references": answer.references or [],
+            "generated_at": answer.generated_at,
+            "is_official": False,
+            "notice": "AI-assisted model answer for study support. Not an official KTU answer key.",
+        } if (answer is not None and include_answers) else None,
         "user_progress": progress,
         "bookmarked": bookmarked,
         "revision": revision,
@@ -109,6 +122,7 @@ def list_questions(
     bookmarked: bool | None = None,
     revision: bool | None = None,
     search: str | None = None,
+    include_answers: bool = True,
     limit: int = Query(25, ge=1, le=100),
     offset: int = Query(0, ge=0),
     db: Session = Depends(get_db),
@@ -175,7 +189,8 @@ def list_questions(
         "total": total,
         "limit": limit,
         "offset": offset,
-        "items": [_serialize_question(db, q, user) for q in questions],
+        "items": [_serialize_question(db, q, user, include_answers)
+                  for q in questions],
     }
 
 

@@ -7,7 +7,7 @@ import {
   Flag, History, RotateCcw, Sparkles,
 } from "lucide-react";
 import { api } from "@/lib/api";
-import type { AnswerPayload, QuestionItem } from "@/lib/types";
+import type { AnswerPayload, InlineAnswer, QuestionItem } from "@/lib/types";
 import { Badge, Button, Card, Spinner } from "@/components/ui";
 import { Markdown } from "@/components/markdown";
 import { useAuth } from "@/components/providers";
@@ -31,7 +31,7 @@ export function QuestionCard({
   const { user } = useAuth();
   const [item, setItem] = useState(question);
   const [open, setOpen] = useState(false);
-  const [answer, setAnswer] = useState<AnswerPayload | null>(null);
+  const [answer, setAnswer] = useState<AnswerPayload | InlineAnswer | null>(question.answer ?? null);
   const [answerError, setAnswerError] = useState<string | null>(null);
   const [loadingAnswer, setLoadingAnswer] = useState(false);
   const [busy, setBusy] = useState<string | null>(null);
@@ -60,7 +60,9 @@ export function QuestionCard({
       const payload = await api<AnswerPayload>(`/api/questions/${item.id}/answer`);
       setAnswer(payload);
     } catch (err) {
-      setAnswerError(err instanceof Error ? err.message : "Failed to load answer");
+      setAnswerError(err instanceof Error && err.message.includes("No answer")
+        ? "preparing"
+        : err instanceof Error ? err.message : "Failed to load answer");
     } finally {
       setLoadingAnswer(false);
     }
@@ -156,7 +158,7 @@ export function QuestionCard({
         <div className="mt-4 flex flex-wrap items-center gap-2">
           <Button size="sm" variant="secondary" onClick={() => void toggleAnswer()}>
             <Sparkles className="h-3.5 w-3.5" />
-            {open ? "Hide Answer" : "View Answer"}
+            {open ? "Hide Answer" : "See Answer"}
             {open ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
           </Button>
           {user ? (
@@ -204,8 +206,8 @@ export function QuestionCard({
             <div className="flex items-start gap-2 rounded-lg bg-amber-50 p-3 text-sm text-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
               <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
               <div>
-                {answerError.includes("No answer")
-                  ? "No verified answer has been generated for this question yet. It is queued for review rather than filled with invented content."
+                {answerError === "preparing"
+                  ? "Answer is currently being prepared."
                   : answerError}
               </div>
             </div>

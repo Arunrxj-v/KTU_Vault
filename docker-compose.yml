@@ -65,9 +65,6 @@ services:
     environment:
       DATABASE_URL: postgresql+psycopg://supplyprep:${POSTGRES_PASSWORD:-supplyprep}@db:5432/supplyprep
       REDIS_URL: redis://redis:6379/0
-      AI_BASE_URL: ${AI_BASE_URL_DOCKER:-http://host.docker.internal:11434}
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
     depends_on:
       db:
         condition: service_healthy

@@ -3,7 +3,9 @@
 Supported tasks:
   generate_predictions  rebuild predicted papers for all subjects with clusters
   parse_pending         re-parse papers that are not yet in the database
-  generate_answers      generate a bounded batch of answers with the configured AI
+
+Answer generation is intentionally NOT a worker task: answers are prepared
+offline and stored in the database (see documentation/AI_USAGE.md).
 
 The worker never invents content: unsupported tasks are marked failed with a reason.
 """
@@ -50,20 +52,10 @@ def run_task(task: str, stats: dict) -> dict:
         )
         return {"returncode": proc.returncode, "tail": proc.stdout[-1200:]}
     if task == "generate_answers":
-        import subprocess
-
-        limit = str(stats.get("limit") or 5)
-        args = [sys.executable, str(PROJECT_ROOT / "workers" / "generate_answers.py"),
-                "--limit", limit]
-        if stats.get("subject_id"):
-            from app.models import Subject
-
-            with SessionLocal() as db:
-                subject = db.get(Subject, stats["subject_id"])
-                if subject:
-                    args += ["--subject", subject.code]
-        proc = subprocess.run(args, capture_output=True, text=True, timeout=7200)
-        return {"returncode": proc.returncode, "tail": proc.stdout[-1200:]}
+        raise ValueError(
+            "generate_answers is not a runtime task: answers are pre-generated and stored "
+            "during content preparation (documentation/AI_USAGE.md)"
+        )
     raise ValueError(f"unsupported task: {task}")
 
 

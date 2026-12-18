@@ -39,8 +39,9 @@ mock exams and persistent progress tracking.
   31 CSE subjects with syllabi (2019 scheme) are loaded.
 - Only the 2019 CSE curriculum is verified. 2016 and 2024 scheme curricula are not yet ingested.
 - Many source papers are scans: OCR text is flagged when uncertain (`Needs review` badges).
-- Answer generation is deliberately bounded: only a subset of questions have generated answers;
-  the rest are marked as pending rather than filled with invented content.
+- Answer generation is deliberately bounded: only a subset of questions have authored answers;
+  the rest are marked as pending rather than filled with invented content. Coverage is in
+  `ANSWER_GENERATION_PROGRESS.md`.
 - No extracted diagrams: the scanned papers contain no separable embedded figures.
 - Predicted-paper accuracy is **not claimed** - no backtesting has been documented yet.
 
@@ -144,27 +145,21 @@ development sign-in (disabled automatically when `APP_ENV=production`).
 
 Secrets stay server-side; the browser only ever receives an HTTP-only session cookie.
 
-### AI engine
+### Answer preparation (offline, not runtime)
 
-Configurable via `.env`:
-
-```env
-AI_PROVIDER=ollama            # ollama | openai_compatible
-AI_MODEL=qwen3:4b
-AI_BASE_URL=http://localhost:11434
-AI_API_KEY=                  # only for OpenAI-compatible providers
-AI_MONTHLY_BUDGET_USD=0      # 0 = no paid spending allowed
-```
-
-Generate answers in bounded batches:
+Answers are authored during content preparation and stored in PostgreSQL. The running
+application never calls an AI model - "See Answer" only reveals stored content.
 
 ```bash
-.venv/bin/python workers/generate_answers.py --limit 5 --subject CST303
+# author batches into data/generated-answers/batches/*.json, then:
+.venv/bin/python scripts/load_authored_answers.py
+.venv/bin/python scripts/link_predicted_answers.py
+.venv/bin/python scripts/answer_progress_report.py   # ANSWER_GENERATION_PROGRESS.md
 ```
 
-Answers are cached in the database and reused; the worker never regenerates an existing answer.
-When the local model output is too short or malformed for the marks, the answer is rejected and
-a review job is created instead of storing invented content.
+No AI provider is configured at runtime. Ollama is not required by this application.
+See [`documentation/AI_USAGE.md`](documentation/AI_USAGE.md) and
+[`documentation/MULTI_AGENT.md`](documentation/MULTI_AGENT.md).
 
 ---
 

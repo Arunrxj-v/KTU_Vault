@@ -34,13 +34,9 @@ class Settings(BaseSettings):
     # Development-only email sign-in. Never enabled in production.
     dev_auth_enabled: bool = True
 
-    # AI engine
-    ai_provider: str = "ollama"  # ollama | openai_compatible | template
-    ai_model: str = "qwen3:4b"
-    ai_base_url: str = "http://localhost:11434"
-    ai_api_key: str = ""
-    ai_embedding_model: str = ""
-    ai_monthly_budget_usd: float = 0.0
+    # NOTE: there is deliberately no AI provider configuration here. Answer
+    # generation is an offline content-preparation activity; the running
+    # application only reads pre-generated answers from the database.
 
     data_dir: Path = PROJECT_ROOT / "data"
     admin_emails: str = ""
