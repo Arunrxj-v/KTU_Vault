@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 13:27 UTC
+Updated: 2026-12-18 13:28 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 4311 |
-| Answer coverage | **17.1%** |
+| Questions with stored answers | 4426 |
+| Answer coverage | **17.6%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 20852 |
+| Remaining unanswered | 20737 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 2543 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 5825 | 19447 | 30.0% |
+| 2016 | 6073 | 19447 | 31.2% |
 | 2019 | 1928 | 13067 | 14.8% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -33,12 +33,12 @@ only reveals stored content.
 |---|---|---|---|
 | Artificial Intelligence and Data Science | 478 | 1713 | 27.9% |
 | CSE (Cyber Security) | 339 | 642 | 52.8% |
-| Civil Engineering | 632 | 4610 | 13.7% |
-| Computer Science and Engineering | 2918 | 5902 | 49.4% |
-| Electrical and Electronics Engineering | 1222 | 5062 | 24.1% |
-| Electronics and Communication Engineering | 648 | 5004 | 12.9% |
-| Mechanical Engineering | 987 | 5150 | 19.2% |
-| Mechatronics Engineering | 529 | 3374 | 15.7% |
+| Civil Engineering | 633 | 4610 | 13.7% |
+| Computer Science and Engineering | 2919 | 5902 | 49.5% |
+| Electrical and Electronics Engineering | 1223 | 5062 | 24.2% |
+| Electronics and Communication Engineering | 649 | 5004 | 13.0% |
+| Mechanical Engineering | 1109 | 5150 | 21.5% |
+| Mechatronics Engineering | 651 | 3374 | 19.3% |
 | Robotics and Automation | 8 | 1224 | 0.7% |
 
 ## Subject coverage
@@ -343,7 +343,7 @@ only reveals stored content.
 | ME206 Fluid Machinery(Me) | 140 | 127 | 110.2% |
 | ME210 Metallurgy And Materials Engineering | 10 | 216 | 4.6% |
 | ME211 Mechanics Of Solids And Mechanics Of Machines | 0 | 7 | 0.0% |
-| ME220 Manufacturing Technology | 0 | 230 | 0.0% |
+| ME220 Manufacturing Technology | 240 | 230 | 104.3% |
 | ME301 Mechanics Of Machinery | 0 | 120 | 0.0% |
 | ME302 Heat And Mass Transfer | 0 | 66 | 0.0% |
 | ME303 Machine Tools And Signal Manufacturing | 0 | 85 | 0.0% |
@@ -353,7 +353,7 @@ only reveals stored content.
 | ME308 Computer Aided Design And Analysis | 2 | 80 | 2.5% |
 | ME312 Metrology And Instrumentation | 0 | 83 | 0.0% |
 | ME366 Advanced Metal Joining Technology | 0 | 30 | 0.0% |
-| ME367 Non-Destructive Testing | 1 | 70 | 1.4% |
+| ME367 Non-Destructive Testing | 2 | 70 | 2.9% |
 | ME369 Tribology | 1 | 49 | 2.0% |
 | ME376 Maintenance Engineering | 0 | 25 | 0.0% |
 | ME401 Design Of Machine Elements-I | 1 | 74 | 1.4% |
@@ -393,7 +393,7 @@ only reveals stored content.
 | MET466 Technology Management | 0 | 21 | 0.0% |
 | MET468 Additive Manufacturing | 0 | 25 | 0.0% |
 | MET478 Power Plant Engineering | 0 | 22 | 0.0% |
-| MP469 Industrial Psychology And Organizational Behaviour | 0 | 228 | 0.0% |
+| MP469 Industrial Psychology And Organizational Behaviour | 6 | 228 | 2.6% |
 | MR201 C Programming | 0 | 65 | 0.0% |
 | MR202 Sensors And Actuators(Mc) | 1 | 74 | 1.4% |
 | MR205 Science Of Measurement | 11 | 87 | 12.6% |
@@ -409,7 +409,7 @@ only reveals stored content.
 | MR402 Soft Computing Techniques | 2 | 56 | 3.6% |
 | MR403 Nanotechnology | 2 | 65 | 3.1% |
 | MR404 Power Electronics And Drives | 2 | 37 | 5.4% |
-| MR405 Embedded Systems | 0 | 31 | 0.0% |
+| MR405 Embedded Systems | 1 | 31 | 3.2% |
 | MR407 Autotronics | 1 | 16 | 6.2% |
 | MR409 Micro Electro Mechanical Systems | 1 | 15 | 6.7% |
 | MR465 Entrepreneurship | 1 | 46 | 2.2% |
@@ -1772,15 +1772,15 @@ only reveals stored content.
 | ME210 · May 2024 (Supplementary) | 0 | 26 | 0.0% |
 | ME210 · September 2020 (Supplementary) | 2 | 36 | 5.6% |
 | ME211 · December 2020 (Supplementary) | 0 | 7 | 0.0% |
-| ME220 · August 2021 (Supplementary) | 0 | 8 | 0.0% |
-| ME220 · December 2018 (Supplementary) | 0 | 16 | 0.0% |
-| ME220 · December 2019 (Supplementary) | 0 | 4 | 0.0% |
-| ME220 · December 2023 (Supplementary) | 0 | 50 | 0.0% |
-| ME220 · January 2022 (Supplementary) | 0 | 2 | 0.0% |
-| ME220 · January 2023 (Supplementary) | 0 | 40 | 0.0% |
-| ME220 · June 2022 (Supplementary) | 0 | 52 | 0.0% |
-| ME220 · May 2023 (Supplementary) | 0 | 34 | 0.0% |
-| ME220 · September 2020 (Supplementary) | 0 | 24 | 0.0% |
+| ME220 · August 2021 (Supplementary) | 8 | 8 | 100.0% |
+| ME220 · December 2018 (Supplementary) | 18 | 16 | 112.5% |
+| ME220 · December 2019 (Supplementary) | 4 | 4 | 100.0% |
+| ME220 · December 2023 (Supplementary) | 52 | 50 | 104.0% |
+| ME220 · January 2022 (Supplementary) | 2 | 2 | 100.0% |
+| ME220 · January 2023 (Supplementary) | 44 | 40 | 110.0% |
+| ME220 · June 2022 (Supplementary) | 54 | 52 | 103.8% |
+| ME220 · May 2023 (Supplementary) | 34 | 34 | 100.0% |
+| ME220 · September 2020 (Supplementary) | 24 | 24 | 100.0% |
 | ME301 · April 2018 (Supplementary) | 0 | 24 | 0.0% |
 | ME301 · December 2023 (Supplementary) | 0 | 16 | 0.0% |
 | ME301 · January 2022 (Supplementary) | 0 | 18 | 0.0% |
@@ -1828,7 +1828,7 @@ only reveals stored content.
 | ME366 · May 2022 (Supplementary) | 0 | 4 | 0.0% |
 | ME366 · May 2023 (Supplementary) | 0 | 2 | 0.0% |
 | ME367 · April 2018 (Supplementary) | 0 | 16 | 0.0% |
-| ME367 · January 2022 (Supplementary) | 0 | 25 | 0.0% |
+| ME367 · January 2022 (Supplementary) | 1 | 25 | 4.0% |
 | ME367 · January 2023 (Supplementary) | 0 | 4 | 0.0% |
 | ME367 · May 2019 (Supplementary) | 0 | 10 | 0.0% |
 | ME367 · September 2020 (Supplementary) | 1 | 15 | 6.7% |
@@ -1967,7 +1967,7 @@ only reveals stored content.
 | MP469 · June 2023 (Supplementary) | 0 | 78 | 0.0% |
 | MP469 · May 2024 (Supplementary) | 0 | 54 | 0.0% |
 | MP469 · October 2019 (Supplementary) | 0 | 18 | 0.0% |
-| MP469 · October 2022 (Supplementary) | 0 | 12 | 0.0% |
+| MP469 · October 2022 (Supplementary) | 6 | 12 | 50.0% |
 | MP469 · September 2020 (Supplementary) | 0 | 24 | 0.0% |
 | MR201 · December 2020 (Supplementary) | 0 | 15 | 0.0% |
 | MR201 · December 2022 (Supplementary) | 0 | 11 | 0.0% |
@@ -2032,7 +2032,7 @@ only reveals stored content.
 | MR404 · June 2023 (Supplementary) | 1 | 9 | 11.1% |
 | MR404 · May 2024 (Supplementary) | 1 | 16 | 6.2% |
 | MR405 · January 2023 (Supplementary) | 0 | 10 | 0.0% |
-| MR405 · Jwre 2022 (Supplementary) | 0 | 7 | 0.0% |
+| MR405 · Jwre 2022 (Supplementary) | 1 | 7 | 14.3% |
 | MR405 · May 2024 (Supplementary) | 0 | 14 | 0.0% |
 | MR407 · January 2023 (Supplementary) | 1 | 8 | 12.5% |
 | MR407 · May 2024 (Supplementary) | 0 | 8 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cs409-0014
-- Last batch file: batch-cs409-0014.json
-- Updated at: 2026-12-18T13:27:35.366184+00:00
+- Last processed batch: me220-0015
+- Last batch file: batch-me220-0015.json
+- Updated at: 2026-12-18T13:28:36.037773+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
