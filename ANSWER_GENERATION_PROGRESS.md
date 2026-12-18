@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 12:59 UTC
+Updated: 2026-12-18 13:02 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 3841 |
-| Answer coverage | **15.3%** |
+| Questions with stored answers | 3960 |
+| Answer coverage | **15.7%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 21322 |
+| Remaining unanswered | 21203 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 1755 |
 
@@ -24,17 +24,17 @@ only reveals stored content.
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
 | 2016 | 5445 | 19447 | 28.0% |
-| 2019 | 1635 | 13067 | 12.5% |
+| 2019 | 1926 | 13067 | 14.7% |
 | 2024 | 8 | 167 | 4.8% |
 
 ## Branch coverage
 
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
-| Artificial Intelligence and Data Science | 333 | 1713 | 19.4% |
-| CSE (Cyber Security) | 194 | 642 | 30.2% |
+| Artificial Intelligence and Data Science | 478 | 1713 | 27.9% |
+| CSE (Cyber Security) | 339 | 642 | 52.8% |
 | Civil Engineering | 632 | 4610 | 13.7% |
-| Computer Science and Engineering | 2538 | 5902 | 43.0% |
+| Computer Science and Engineering | 2539 | 5902 | 43.0% |
 | Electrical and Electronics Engineering | 1222 | 5062 | 24.1% |
 | Electronics and Communication Engineering | 647 | 5004 | 12.9% |
 | Mechanical Engineering | 986 | 5150 | 19.1% |
@@ -327,8 +327,8 @@ only reveals stored content.
 | MAT203 Discrete Mathematical Structures | 0 | 124 | 0.0% |
 | MAT204 Probability | 4 | 356 | 1.1% |
 | MAT206 Graph Theory | 232 | 312 | 74.4% |
-| MAT236 Mathematics For Artificial Intelligence | 2 | 57 | 3.5% |
-| MAT256 Probability And Statistical Modelling | 2 | 238 | 0.8% |
+| MAT236 Mathematics For Artificial Intelligence | 3 | 57 | 5.3% |
+| MAT256 Probability And Statistical Modelling | 292 | 238 | 122.7% |
 | MAT266 Mathematical Foundations For Security Systems | 0 | 3 | 0.0% |
 | MCN201 Sustainable Engineering | 0 | 276 | 0.0% |
 | MCN202 Constitution Of India | 3 | 192 | 1.6% |
@@ -1684,11 +1684,11 @@ only reveals stored content.
 | MAT206 · June 2023 (Supplementary) | 60 | 60 | 100.0% |
 | MAT206 · May 2026 (Supplementary) | 100 | 104 | 96.2% |
 | MAT236 · January 2024 (Supplementary) | 1 | 30 | 3.3% |
-| MAT236 · June 2023 (Supplementary) | 1 | 27 | 3.7% |
-| MAT256 · January 2024 (Supplementary) | 2 | 76 | 2.6% |
-| MAT256 · January 2026 (Supplementary) | 0 | 56 | 0.0% |
-| MAT256 · June 2023 (Supplementary) | 0 | 42 | 0.0% |
-| MAT256 · May 2026 (Supplementary) | 0 | 64 | 0.0% |
+| MAT236 · June 2023 (Supplementary) | 2 | 27 | 7.4% |
+| MAT256 · January 2024 (Supplementary) | 96 | 76 | 126.3% |
+| MAT256 · January 2026 (Supplementary) | 58 | 56 | 103.6% |
+| MAT256 · June 2023 (Supplementary) | 42 | 42 | 100.0% |
+| MAT256 · May 2026 (Supplementary) | 96 | 64 | 150.0% |
 | MAT266 · May 2026 (Supplementary) | 0 | 3 | 0.0% |
 | MCN201 · December 2023 (Supplementary) | 0 | 68 | 0.0% |
 | MCN201 · December 2025 (Supplementary) | 0 | 80 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cs472-0015
-- Last batch file: batch-cs472-0015.json
-- Updated at: 2026-12-18T12:59:04.683685+00:00
+- Last processed batch: mat256-0015
+- Last batch file: batch-mat256-0015.json
+- Updated at: 2026-12-18T13:01:57.215480+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
