@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 08:31 UTC
+Updated: 2026-12-18 08:46 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,35 +11,35 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 20784 |
-| Questions with stored answers | 440 |
-| Answer coverage | **2.1%** |
+| Questions with stored answers | 583 |
+| Answer coverage | **2.8%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 20344 |
-| Predicted questions answered | 486 / 921 (52.8%) |
+| Remaining unanswered | 20201 |
+| Predicted questions answered | 493 / 921 (53.5%) |
 | Open review jobs | 1462 |
 
 ## Scheme coverage
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 2 | 19057 | 0.0% |
-| 2019 | 617 | 7231 | 8.5% |
-| 2024 | 0 | 167 | 0.0% |
+| 2016 | 188 | 19057 | 1.0% |
+| 2019 | 689 | 7231 | 9.5% |
+| 2024 | 8 | 167 | 4.8% |
 
 ## Branch coverage
 
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
-| Artificial Intelligence and Data Science | 58 | 1078 | 5.4% |
-| CSE (Cyber Security) | 58 | 378 | 15.3% |
-| Civil Engineering | 0 | 3715 | 0.0% |
-| Computer Science and Engineering | 445 | 5429 | 8.2% |
-| Electrical and Electronics Engineering | 0 | 4182 | 0.0% |
-| Electronics and Communication Engineering | 0 | 4202 | 0.0% |
-| Mechanical Engineering | 58 | 4163 | 1.4% |
-| Mechatronics Engineering | 0 | 2731 | 0.0% |
-| Robotics and Automation | 0 | 577 | 0.0% |
+| Artificial Intelligence and Data Science | 64 | 1078 | 5.9% |
+| CSE (Cyber Security) | 64 | 378 | 16.9% |
+| Civil Engineering | 13 | 3715 | 0.3% |
+| Computer Science and Engineering | 630 | 5429 | 11.6% |
+| Electrical and Electronics Engineering | 20 | 4182 | 0.5% |
+| Electronics and Communication Engineering | 7 | 4202 | 0.2% |
+| Mechanical Engineering | 73 | 4163 | 1.8% |
+| Mechatronics Engineering | 10 | 2731 | 0.4% |
+| Robotics and Automation | 4 | 577 | 0.7% |
 
 ## Subject coverage
 
@@ -52,9 +52,9 @@ only reveals stored content.
 | AIT307 Introduction To Artificial Intelligence | 0 | 44 | 0.0% |
 | AIT322 Concepts In Computer Graphics And Image Processing | 0 | 24 | 0.0% |
 | AIT362 Programming In R | 0 | 24 | 0.0% |
-| AIT401 Foundations Of Deep Learning | 0 | 22 | 0.0% |
+| AIT401 Foundations Of Deep Learning | 1 | 22 | 4.5% |
 | BT362 Sustainable Energy Processes | 0 | 216 | 0.0% |
-| CCT307 Applied Cryptography | 0 | 16 | 0.0% |
+| CCT307 Applied Cryptography | 1 | 16 | 6.2% |
 | CE201 Mechanics Of Solids | 0 | 111 | 0.0% |
 | CE202 Structural Analysis-I | 0 | 66 | 0.0% |
 | CE203 Fluid Mechanics-I | 0 | 112 | 0.0% |
@@ -93,58 +93,58 @@ only reveals stored content.
 | CET202 Engineering Geology | 0 | 64 | 0.0% |
 | CET204 Geotechnical Engineering-1 | 0 | 29 | 0.0% |
 | CET206 Transportation Engineering | 0 | 48 | 0.0% |
-| CET301 Structural Analysis-I | 0 | 10 | 0.0% |
-| CET302 Structural Analysis-Ii | 0 | 19 | 0.0% |
-| CET303 Design Of Concrete Structures | 0 | 28 | 0.0% |
+| CET301 Structural Analysis-I | 1 | 10 | 10.0% |
+| CET302 Structural Analysis-Ii | 1 | 19 | 5.3% |
+| CET303 Design Of Concrete Structures | 1 | 28 | 3.6% |
 | CET304 Environmental Engineering | 0 | 37 | 0.0% |
 | CET306 Design Of Hydraulic Structures | 0 | 28 | 0.0% |
 | CET307 Hydrology & Water Resources Engineering | 0 | 36 | 0.0% |
 | CET309 Construction Technology And Management | 0 | 2 | 0.0% |
-| CET352 Advanced Concrete Technology | 0 | 22 | 0.0% |
-| CET362 Environmental Impact Assessment | 0 | 17 | 0.0% |
-| CET401 Design Of Steel Structures | 0 | 36 | 0.0% |
+| CET352 Advanced Concrete Technology | 1 | 22 | 4.5% |
+| CET362 Environmental Impact Assessment | 1 | 17 | 5.9% |
+| CET401 Design Of Steel Structures | 1 | 36 | 2.8% |
 | CET402 Quantity Surveying And Valuation | 0 | 37 | 0.0% |
-| CET415 Environmental Impact Assessment | 0 | 53 | 0.0% |
+| CET415 Environmental Impact Assessment | 1 | 53 | 1.9% |
 | CET423 Ground Improvement Techniques | 0 | 59 | 0.0% |
 | CET445 Natural Disasters And Mitigation | 0 | 33 | 0.0% |
 | CET456 Repair And Rehabilitation Of Buildings | 0 | 35 | 0.0% |
-| CET458 Sustainable Construction | 0 | 37 | 0.0% |
-| CET464 Air Quality Management | 0 | 26 | 0.0% |
+| CET458 Sustainable Construction | 1 | 37 | 2.7% |
+| CET464 Air Quality Management | 1 | 26 | 3.8% |
 | CET468 Climate Change And Sustainability | 0 | 17 | 0.0% |
 | CH307 Computer Programming In C++ | 0 | 12 | 0.0% |
-| CS201 Discrete Computational Structures | 0 | 171 | 0.0% |
+| CS201 Discrete Computational Structures | 1 | 171 | 0.6% |
 | CS202 Computer Organisation And Architecture(Cs | 0 | 85 | 0.0% |
-| CS203 Switching Theory And Logic Design | 0 | 105 | 0.0% |
+| CS203 Switching Theory And Logic Design | 2 | 105 | 1.9% |
 | CS204 Operating Systems(Cs) | 2 | 133 | 1.5% |
-| CS205 Data Structures | 0 | 143 | 0.0% |
-| CS206 Object Oriented Design And Programming(Cs) | 0 | 126 | 0.0% |
-| CS207 Electronic Devices And Circuits | 0 | 91 | 0.0% |
-| CS208 Principles Of Database Design(Cs | 0 | 157 | 0.0% |
-| CS301 Theory Of Computation | 0 | 58 | 0.0% |
+| CS205 Data Structures | 151 | 143 | 105.6% |
+| CS206 Object Oriented Design And Programming(Cs) | 3 | 126 | 2.4% |
+| CS207 Electronic Devices And Circuits | 2 | 91 | 2.2% |
+| CS208 Principles Of Database Design(Cs | 3 | 157 | 1.9% |
+| CS301 Theory Of Computation | 1 | 58 | 1.7% |
 | CS302 Design And Analysis Of Algorithms | 0 | 75 | 0.0% |
-| CS303 System Software | 0 | 82 | 0.0% |
-| CS304 Compiler Design | 0 | 97 | 0.0% |
-| CS305 Microprocessors And Microcontrollers | 0 | 78 | 0.0% |
-| CS306 Computer Networks | 0 | 101 | 0.0% |
+| CS303 System Software | 1 | 82 | 1.2% |
+| CS304 Compiler Design | 1 | 97 | 1.0% |
+| CS305 Microprocessors And Microcontrollers | 3 | 78 | 3.8% |
+| CS306 Computer Networks | 1 | 101 | 1.0% |
 | CS307 Data Communication | 0 | 107 | 0.0% |
 | CS308 Software Engineering And Project Management | 0 | 100 | 0.0% |
 | CS309 Graph Theory And Combinatorics | 0 | 48 | 0.0% |
 | CS352 Comprehensive Exam | 0 | 28 | 0.0% |
-| CS361 Soft Computing | 0 | 97 | 0.0% |
-| CS364 Mobile Computing | 0 | 48 | 0.0% |
-| CS365 Cs 365 Optimization Techniqes | 0 | 29 | 0.0% |
+| CS361 Soft Computing | 2 | 97 | 2.1% |
+| CS364 Mobile Computing | 1 | 48 | 2.1% |
+| CS365 Cs 365 Optimization Techniqes | 1 | 29 | 3.4% |
 | CS366 Natural Language Processing | 0 | 39 | 0.0% |
-| CS367 Logic For Computer Science | 0 | 73 | 0.0% |
-| CS368 Web Technologies | 0 | 94 | 0.0% |
+| CS367 Logic For Computer Science | 1 | 73 | 1.4% |
+| CS368 Web Technologies | 1 | 94 | 1.1% |
 | CS401 Computer Graphics | 0 | 120 | 0.0% |
 | CS402 Data Mining And Warehousing | 0 | 130 | 0.0% |
 | CS403 Programming Paradigms | 0 | 130 | 0.0% |
 | CS404 Embedded Systems | 0 | 135 | 0.0% |
-| CS405 Computer System Architecture | 0 | 136 | 0.0% |
+| CS405 Computer System Architecture | 1 | 136 | 0.7% |
 | CS407 Distributed Computing | 0 | 126 | 0.0% |
 | CS409 Cryptography And Network Security | 0 | 119 | 0.0% |
 | CS463 Digital Image Processing | 0 | 39 | 0.0% |
-| CS465 Bioinformatics | 0 | 107 | 0.0% |
+| CS465 Bioinformatics | 1 | 107 | 0.9% |
 | CS467 Machine Learning | 0 | 105 | 0.0% |
 | CS468 Cloud Computing | 0 | 57 | 0.0% |
 | CS472 Principles Of Information Security | 0 | 121 | 0.0% |
@@ -160,20 +160,20 @@ only reveals stored content.
 | CST304 Computer Graphics And Image Processing | 0 | 48 | 0.0% |
 | CST305 System Software | 11 | 11 | 100.0% |
 | CST306 Algorithm Analysis And Design | 0 | 30 | 0.0% |
-| CST307 Microprocessors And Microcontrollers | 34 | 51 | 66.7% |
+| CST307 Microprocessors And Microcontrollers | 35 | 51 | 68.6% |
 | CST309 M A N A G E M E N T O F Software Systems | 31 | 30 | 103.3% |
 | CST362 Programming In Python | 0 | 59 | 0.0% |
 | CST401 Artificial Intelligence | 0 | 52 | 0.0% |
 | CST402 Distributed Computing | 67 | 65 | 103.1% |
 | CST413 Machine Learning | 0 | 48 | 0.0% |
-| CST423 Cloud Computing | 0 | 52 | 0.0% |
+| CST423 Cloud Computing | 1 | 52 | 1.9% |
 | CST428 Blockchain Technologies | 0 | 10 | 0.0% |
-| CST433 Security In Computing | 0 | 35 | 0.0% |
-| CST438 Image Processing Technique | 0 | 44 | 0.0% |
+| CST433 Security In Computing | 1 | 35 | 2.9% |
+| CST438 Image Processing Technique | 1 | 44 | 2.3% |
 | CST444 Soft Computing | 0 | 20 | 0.0% |
 | CST454 Fuzzy Set Theory And Applications | 0 | 46 | 0.0% |
 | CST458 Software Testing | 0 | 38 | 0.0% |
-| CST463 Web Programming | 0 | 48 | 0.0% |
+| CST463 Web Programming | 1 | 48 | 2.1% |
 | CST464 Embedded Systems | 0 | 41 | 0.0% |
 | CST466 Data Mining | 0 | 12 | 0.0% |
 | CST473 Natural Language Processing | 0 | 21 | 0.0% |
@@ -186,7 +186,7 @@ only reveals stored content.
 | EC206 Computer Organisation | 0 | 87 | 0.0% |
 | EC207 Logic Circuit Design | 0 | 86 | 0.0% |
 | EC208 Analog Communication Engineering | 0 | 78 | 0.0% |
-| EC209 Analog Electronics(Mc) | 0 | 218 | 0.0% |
+| EC209 Analog Electronics(Mc) | 2 | 218 | 0.9% |
 | EC212 Linear Integrated Circuits And Digital Electronics(Mc) | 0 | 134 | 0.0% |
 | EC301 Digital Signal Processing | 0 | 66 | 0.0% |
 | EC302 Digital Communication | 0 | 77 | 0.0% |
@@ -217,7 +217,7 @@ only reveals stored content.
 | EC482 Biomedical Engineering | 0 | 30 | 0.0% |
 | ECT202 Analog Circuits | 0 | 56 | 0.0% |
 | ECT204 Signals And Systems | 0 | 43 | 0.0% |
-| ECT206 Computer Architecture And Microcontrollers | 0 | 59 | 0.0% |
+| ECT206 Computer Architecture And Microcontrollers | 1 | 59 | 1.7% |
 | ECT301 Linear Integrated Circuits | 0 | 27 | 0.0% |
 | ECT302 Electromagnetics | 0 | 53 | 0.0% |
 | ECT303 Digital Signal Processing | 0 | 30 | 0.0% |
@@ -226,25 +226,25 @@ only reveals stored content.
 | ECT307 Control Systems | 0 | 42 | 0.0% |
 | ECT312 Digital System Design | 0 | 13 | 0.0% |
 | ECT322 Power Electronics | 0 | 35 | 0.0% |
-| ECT352 Digital Image Processing | 0 | 40 | 0.0% |
+| ECT352 Digital Image Processing | 1 | 40 | 2.5% |
 | ECT401 Microwaves And Antennas | 0 | 50 | 0.0% |
-| ECT402 Wireless Communicaton | 0 | 42 | 0.0% |
-| ECT413 Optical Fiber Communication | 0 | 15 | 0.0% |
+| ECT402 Wireless Communicaton | 1 | 42 | 2.4% |
+| ECT413 Optical Fiber Communication | 1 | 15 | 6.7% |
 | ECT414 Biomedical Engineering | 0 | 21 | 0.0% |
-| ECT434 Secure Communication | 0 | 20 | 0.0% |
+| ECT434 Secure Communication | 1 | 20 | 5.0% |
 | ECT443 Instrumentation | 0 | 22 | 0.0% |
 | ECT456 Speech And Audio Processing | 0 | 21 | 0.0% |
 | ECT468 Renewable Energy Systems | 0 | 20 | 0.0% |
 | EE201 Circuits And Networks | 0 | 64 | 0.0% |
 | EE202 Synchronous And Induction Machines | 0 | 75 | 0.0% |
-| EE203 Analog Electronic Circuits | 0 | 129 | 0.0% |
+| EE203 Analog Electronic Circuits | 1 | 129 | 0.8% |
 | EE204 Digital Electronics And Logic Design | 0 | 76 | 0.0% |
 | EE205 Dc Machines And Transformers | 0 | 106 | 0.0% |
 | EE206 Material Science | 0 | 87 | 0.0% |
 | EE207 Computer Programming | 0 | 121 | 0.0% |
 | EE208 Measurements And Instrumentation | 0 | 62 | 0.0% |
 | EE209 Electrical Technology | 0 | 108 | 0.0% |
-| EE301 Power Generation | 0 | 85 | 0.0% |
+| EE301 Power Generation | 1 | 85 | 1.2% |
 | EE302 Electromagnetics | 0 | 97 | 0.0% |
 | EE303 Linear Control Systems | 0 | 62 | 0.0% |
 | EE304 Advanced Control Theory | 0 | 61 | 0.0% |
@@ -263,14 +263,14 @@ only reveals stored content.
 | EE402 Special Electrical Machines | 0 | 83 | 0.0% |
 | EE403 Distributed Generation And Smart Grids | 0 | 67 | 0.0% |
 | EE404 Industrial Instrumentation And Automation | 0 | 95 | 0.0% |
-| EE405 Electrical System Design | 0 | 83 | 0.0% |
+| EE405 Electrical System Design | 1 | 83 | 1.2% |
 | EE407 Digital Signal Processing | 0 | 77 | 0.0% |
 | EE409 Electrical Machine Design | 0 | 84 | 0.0% |
 | EE465 Power Quality | 0 | 87 | 0.0% |
 | EE469 Electric And Hybrid Vehicles | 0 | 67 | 0.0% |
 | EE474 Energy Management And Auditing | 0 | 59 | 0.0% |
 | EET202 Dc Machines And Transformers | 0 | 64 | 0.0% |
-| EET204 Electromagnetic Theory | 0 | 47 | 0.0% |
+| EET204 Electromagnetic Theory | 1 | 47 | 2.1% |
 | EET206 Digital Electronics | 0 | 63 | 0.0% |
 | EET301 Power Systems I | 0 | 20 | 0.0% |
 | EET302 Linear Control Systems | 0 | 44 | 0.0% |
@@ -278,47 +278,47 @@ only reveals stored content.
 | EET304 Power Systems Ii | 0 | 38 | 0.0% |
 | EET306 Power Electronics | 0 | 37 | 0.0% |
 | EET307 Synchronous And Induction Machine | 0 | 48 | 0.0% |
-| EET312 Biomedical Instrumentation | 0 | 20 | 0.0% |
-| EET401 Advanced Control Systems | 0 | 65 | 0.0% |
-| EET402 Electrical System Design And Estimation | 0 | 38 | 0.0% |
-| EET413 Electric Drives | 0 | 42 | 0.0% |
+| EET312 Biomedical Instrumentation | 1 | 20 | 5.0% |
+| EET401 Advanced Control Systems | 1 | 65 | 1.5% |
+| EET402 Electrical System Design And Estimation | 2 | 38 | 5.3% |
+| EET413 Electric Drives | 1 | 42 | 2.4% |
 | EET418 Electric And Hybrid Vehicles | 0 | 21 | 0.0% |
-| EET418042502 Electric And Hybrid Vehicles | 0 | 18 | 0.0% |
-| EET424 Energy Management | 0 | 43 | 0.0% |
-| EET425 Energy Management | 0 | 24 | 0.0% |
-| EET426 Special Electric Machines | 0 | 30 | 0.0% |
-| EET463 Illumination Technology | 0 | 64 | 0.0% |
+| EET418042502 Electric And Hybrid Vehicles | 1 | 18 | 5.6% |
+| EET424 Energy Management | 2 | 43 | 4.7% |
+| EET425 Energy Management | 1 | 24 | 4.2% |
+| EET426 Special Electric Machines | 2 | 30 | 6.7% |
+| EET463 Illumination Technology | 3 | 64 | 4.7% |
 | EST200 Design & Engineering | 0 | 210 | 0.0% |
-| GAEST305 Digital Electronics And Logic Design | 0 | 8 | 0.0% |
+| GAEST305 Digital Electronics And Logic Design | 1 | 8 | 12.5% |
 | GAMAT301 Mathematics For Information Science-3 | 0 | 9 | 0.0% |
-| GNEST305 Introduction To Artificial Intelligence And Data Science | 0 | 8 | 0.0% |
-| GYMAT301 Mathematics For Electrical Science And Physical Science-3 | 0 | 6 | 0.0% |
+| GNEST305 Introduction To Artificial Intelligence And Data Science | 1 | 8 | 12.5% |
+| GYMAT301 Mathematics For Electrical Science And Physical Science-3 | 1 | 6 | 16.7% |
 | HS200 Business Economics | 0 | 965 | 0.0% |
 | HS210 Life Skills | 0 | 96 | 0.0% |
 | HS300 Principles Of Management | 0 | 630 | 0.0% |
-| HUT200 Professional Ethics | 0 | 203 | 0.0% |
+| HUT200 Professional Ethics | 7 | 203 | 3.4% |
 | HUT300 Industrial Economics & Foreign Trade | 0 | 228 | 0.0% |
-| HUT310 Management For Engineers | 0 | 150 | 0.0% |
+| HUT310 Management For Engineers | 3 | 150 | 2.0% |
 | IE306 Supply Chain And Logistics Management | 0 | 47 | 0.0% |
 | MA201 Linear Algebra And Complex Analysis | 0 | 432 | 0.0% |
 | MA202 Probability Distributions | 0 | 889 | 0.0% |
 | MA204 Probability | 0 | 460 | 0.0% |
 | MA205 Probability | 0 | 13 | 0.0% |
 | MAT202 Probability | 0 | 162 | 0.0% |
-| MAT204 Probability | 0 | 272 | 0.0% |
+| MAT204 Probability | 4 | 272 | 1.5% |
 | MAT206 Graph Theory | 232 | 236 | 98.3% |
-| MAT236 Mathematics For Artificial Intelligence | 0 | 57 | 0.0% |
-| MAT256 Probability And Statistical Modelling | 0 | 182 | 0.0% |
+| MAT236 Mathematics For Artificial Intelligence | 2 | 57 | 3.5% |
+| MAT256 Probability And Statistical Modelling | 2 | 182 | 1.1% |
 | MAT266 Mathematical Foundations For Security Systems | 0 | 3 | 0.0% |
 | MCN201 Sustainable Engineering | 0 | 52 | 0.0% |
 | MCN202 Constitution Of India | 0 | 192 | 0.0% |
 | MCN301 Disaster Management | 0 | 48 | 0.0% |
 | MCN401 Industrial Safety Engineering | 0 | 53 | 0.0% |
 | ME200 Fluid Mechanics And Machinery | 0 | 248 | 0.0% |
-| ME201 Mechanics Of Solids(Me | 0 | 83 | 0.0% |
+| ME201 Mechanics Of Solids(Me | 1 | 83 | 1.2% |
 | ME202 Advanced Mechanics Of Solids | 0 | 82 | 0.0% |
 | ME203 Mechanics Of Fluids | 0 | 91 | 0.0% |
-| ME204 Thermal Engineering | 0 | 105 | 0.0% |
+| ME204 Thermal Engineering | 1 | 105 | 1.0% |
 | ME205 Thermodynamics | 0 | 77 | 0.0% |
 | ME206 Fluid Machinery(Me) | 0 | 127 | 0.0% |
 | ME210 Metallurgy And Materials Engineering | 0 | 216 | 0.0% |
@@ -328,7 +328,7 @@ only reveals stored content.
 | ME302 Heat And Mass Transfer | 0 | 66 | 0.0% |
 | ME303 Machine Tools And Signal Manufacturing | 0 | 73 | 0.0% |
 | ME304 Dynamics Of Machinery | 0 | 75 | 0.0% |
-| ME305 Computer Programming & Numerical Methods | 0 | 41 | 0.0% |
+| ME305 Computer Programming & Numerical Methods | 1 | 41 | 2.4% |
 | ME306 Advanced Manufacturing Technology | 0 | 32 | 0.0% |
 | ME308 Computer Aided Design And Analysis | 0 | 80 | 0.0% |
 | ME312 Metrology And Instrumentation | 0 | 83 | 0.0% |
@@ -346,23 +346,23 @@ only reveals stored content.
 | ME463 Automobile Engineering | 0 | 83 | 0.0% |
 | ME467 Cryogenic Engineering | 0 | 8 | 0.0% |
 | ME476 Material Handling & Facilities Planning | 0 | 72 | 0.0% |
-| MET202 Engineering Thermodynamics | 0 | 47 | 0.0% |
-| MET204 Manufacturing Process | 0 | 63 | 0.0% |
+| MET202 Engineering Thermodynamics | 1 | 47 | 2.1% |
+| MET204 Manufacturing Process | 1 | 63 | 1.6% |
 | MET206 Fluid Machinery | 0 | 42 | 0.0% |
 | MET301 Mechanics Of Machinery | 0 | 21 | 0.0% |
 | MET302 Heat And Mass Transfer | 0 | 34 | 0.0% |
 | MET303 Thermal Engineering | 0 | 29 | 0.0% |
-| MET304 Dynamics And Design Of Machinery | 0 | 38 | 0.0% |
+| MET304 Dynamics And Design Of Machinery | 1 | 38 | 2.6% |
 | MET306 Advanced Manufacturing Engineering | 0 | 29 | 0.0% |
-| MET307 Machine Tools And Metrology | 0 | 46 | 0.0% |
-| MET312 Non Destructive Testing | 0 | 36 | 0.0% |
+| MET307 Machine Tools And Metrology | 2 | 46 | 4.3% |
+| MET312 Non Destructive Testing | 1 | 36 | 2.8% |
 | MET352 Automobile Engineering | 0 | 23 | 0.0% |
-| MET372 Advanced Metal Joining Techniques | 0 | 44 | 0.0% |
-| MET401 Design Of Machine Elements | 0 | 38 | 0.0% |
+| MET372 Advanced Metal Joining Techniques | 1 | 44 | 2.3% |
+| MET401 Design Of Machine Elements | 1 | 38 | 2.6% |
 | MET402 Mechatronics | 0 | 53 | 0.0% |
 | MET413 Advanced Methods In Nondestructive Testing | 0 | 50 | 0.0% |
 | MET414 Quality Management | 0 | 21 | 0.0% |
-| MET445 Renewable Energy Engineering | 0 | 75 | 0.0% |
+| MET445 Renewable Energy Engineering | 2 | 75 | 2.7% |
 | MET463 Operations Management | 0 | 47 | 0.0% |
 | MET466 Technology Management | 0 | 21 | 0.0% |
 | MET468 Additive Manufacturing | 0 | 5 | 0.0% |
@@ -371,7 +371,7 @@ only reveals stored content.
 | MR201 C Programming | 0 | 65 | 0.0% |
 | MR202 Sensors And Actuators(Mc) | 0 | 72 | 0.0% |
 | MR205 Science Of Measurement | 0 | 62 | 0.0% |
-| MR301 Linear Control Systems | 0 | 50 | 0.0% |
+| MR301 Linear Control Systems | 1 | 50 | 2.0% |
 | MR303 Microprocessor And Microcontrollers | 0 | 40 | 0.0% |
 | MR304 Digital Image Processing And Machine Vision | 0 | 31 | 0.0% |
 | MR305 Plc And Data Acquisition Systems | 0 | 42 | 0.0% |
@@ -389,16 +389,16 @@ only reveals stored content.
 | MR465 Entrepreneurship | 0 | 46 | 0.0% |
 | MR468 Research Methodology | 0 | 23 | 0.0% |
 | MR469 Industrial Psychology And Organisational Behaviour | 0 | 14 | 0.0% |
-| MRT202 Thermodynamics | 0 | 58 | 0.0% |
+| MRT202 Thermodynamics | 1 | 58 | 1.7% |
 | MRT204 Sensors And Actuators | 0 | 54 | 0.0% |
-| MRT206 Microprocessor And Embedded Systems | 0 | 67 | 0.0% |
+| MRT206 Microprocessor And Embedded Systems | 2 | 67 | 3.0% |
 | MRT302 Robotics & Automation | 0 | 39 | 0.0% |
-| MRT303 Linear Control Systems | 0 | 22 | 0.0% |
+| MRT303 Linear Control Systems | 1 | 22 | 4.5% |
 | MRT304 Digital Image Processing & Machine Vision | 0 | 48 | 0.0% |
-| MRT306 Industrial Hydraulics & Pneumatics | 0 | 38 | 0.0% |
+| MRT306 Industrial Hydraulics & Pneumatics | 1 | 38 | 2.6% |
 | MRT307 Soft Computing Techniques | 0 | 23 | 0.0% |
 | MRT322 Biomedical Instrumentation | 0 | 2 | 0.0% |
-| MRT401 Advanced Automation Systems | 0 | 35 | 0.0% |
+| MRT401 Advanced Automation Systems | 1 | 35 | 2.9% |
 | MRT402 Autotronics | 0 | 27 | 0.0% |
 | MRT433 Renewable Energy | 0 | 17 | 0.0% |
 | MRT453 Entrepreneurship | 0 | 7 | 0.0% |
@@ -409,29 +409,29 @@ only reveals stored content.
 | PBECT304 Logic Circuit Design | 0 | 7 | 0.0% |
 | PBEET304 Analog Electronics | 0 | 7 | 0.0% |
 | PCAIT302 Foundations Of Artificial Intelligence | 0 | 8 | 0.0% |
-| PCCET302 Fluid Mechanics | 0 | 10 | 0.0% |
-| PCCET303 Structural Analysis-1 | 0 | 8 | 0.0% |
+| PCCET302 Fluid Mechanics | 1 | 10 | 10.0% |
+| PCCET303 Structural Analysis-1 | 1 | 8 | 12.5% |
 | PCCST302 Theory Of Computation | 0 | 8 | 0.0% |
 | PCCST303 Data Structures And Algorithms | 0 | 7 | 0.0% |
 | PCECT302 Solid State Devices | 0 | 7 | 0.0% |
-| PCECT303 Analog Circuits | 0 | 9 | 0.0% |
+| PCECT303 Analog Circuits | 1 | 9 | 11.1% |
 | PCEET302 Circuits & Networks | 0 | 11 | 0.0% |
-| PCEET303 Dc Machines & Transformers | 0 | 10 | 0.0% |
+| PCEET303 Dc Machines & Transformers | 1 | 10 | 10.0% |
 | RAT202 Kinematics And Dynamics Of Mechanisms | 0 | 37 | 0.0% |
 | RAT204 Manufacturing Processes | 0 | 14 | 0.0% |
 | RAT206 Microcontrollers And Embedded Systems | 0 | 64 | 0.0% |
 | RAT301 Introduction To Robotics | 0 | 31 | 0.0% |
 | RAT302 Design Of Machine Elements | 0 | 17 | 0.0% |
 | RAT303 Solid Mechanics | 0 | 30 | 0.0% |
-| RAT304 Electric Drives And Control | 0 | 23 | 0.0% |
+| RAT304 Electric Drives And Control | 1 | 23 | 4.3% |
 | RAT306 Signals And Systems | 0 | 16 | 0.0% |
 | RAT307 Control Systems | 0 | 33 | 0.0% |
-| RAT312 Sensors And Transducers | 0 | 21 | 0.0% |
+| RAT312 Sensors And Transducers | 1 | 21 | 4.8% |
 | RAT401 Algorithms And Data Structures | 0 | 27 | 0.0% |
 | RAT402 Ai And Machine Learning | 0 | 8 | 0.0% |
 | RAT418 Mechatronic System Design | 0 | 13 | 0.0% |
 | RAT423 Plc And Distributed Control Systems | 0 | 12 | 0.0% |
-| UCHUT346 Economics For Engineers | 0 | 6 | 0.0% |
+| UCHUT346 Economics For Engineers | 1 | 6 | 16.7% |
 | UCHUT347 Engineering Ethics And Sustainable Development | 0 | 7 | 0.0% |
 
 ## Paper coverage
@@ -446,13 +446,13 @@ only reveals stored content.
 | AIT307 · May 2025 (Supplementary) | 0 | 28 | 0.0% |
 | AIT322 · January 2024 (Supplementary) | 0 | 24 | 0.0% |
 | AIT362 · January 2024 (Supplementary) | 0 | 24 | 0.0% |
-| AIT401 · April 2025 (Supplementary) | 0 | 22 | 0.0% |
+| AIT401 · April 2025 (Supplementary) | 1 | 22 | 4.5% |
 | BT362 · June 2023 (Supplementary) | 0 | 12 | 0.0% |
 | BT362 · May 2023 (Supplementary) | 0 | 42 | 0.0% |
 | BT362 · May 2024 (Supplementary) | 0 | 60 | 0.0% |
 | BT362 · October 2019 (Supplementary) | 0 | 90 | 0.0% |
 | BT362 · October 2022 (Supplementary) | 0 | 12 | 0.0% |
-| CCT307 · June 2026 (Supplementary) | 0 | 16 | 0.0% |
+| CCT307 · June 2026 (Supplementary) | 1 | 16 | 6.2% |
 | CE201 · April 2018 (Supplementary) | 0 | 14 | 0.0% |
 | CE201 · December 2020 (Supplementary) | 0 | 12 | 0.0% |
 | CE201 · December 2022 (Supplementary) | 0 | 16 | 0.0% |
@@ -656,10 +656,10 @@ only reveals stored content.
 | CET206 · January 2024 (Supplementary) | 0 | 5 | 0.0% |
 | CET206 · June 2023 (Supplementary) | 0 | 27 | 0.0% |
 | CET206 · May 2026 (Supplementary) | 0 | 16 | 0.0% |
-| CET301 · May 2025 (Supplementary) | 0 | 10 | 0.0% |
-| CET302 · January 2024 (Supplementary) | 0 | 10 | 0.0% |
+| CET301 · May 2025 (Supplementary) | 1 | 10 | 10.0% |
+| CET302 · January 2024 (Supplementary) | 1 | 10 | 10.0% |
 | CET302 · May 2023 (Supplementary) | 0 | 9 | 0.0% |
-| CET303 · May 2025 (Supplementary) | 0 | 28 | 0.0% |
+| CET303 · May 2025 (Supplementary) | 1 | 28 | 3.6% |
 | CET304 · January 2024 (Supplementary) | 0 | 16 | 0.0% |
 | CET304 · May 2023 (Supplementary) | 0 | 21 | 0.0% |
 | CET306 · January 2024 (Supplementary) | 0 | 12 | 0.0% |
@@ -667,17 +667,17 @@ only reveals stored content.
 | CET307 · June 2026 (Supplementary) | 0 | 10 | 0.0% |
 | CET307 · May 2025 (Supplementary) | 0 | 26 | 0.0% |
 | CET309 · June 2026 (Supplementary) | 0 | 2 | 0.0% |
-| CET352 · May 2023 (Supplementary) | 0 | 22 | 0.0% |
-| CET362 · May 2023 (Supplementary) | 0 | 17 | 0.0% |
+| CET352 · May 2023 (Supplementary) | 1 | 22 | 4.5% |
+| CET362 · May 2023 (Supplementary) | 1 | 17 | 5.9% |
 | CET401 · April 2025 (Supplementary) | 0 | 12 | 0.0% |
 | CET401 · May 2023 (Supplementary) | 0 | 11 | 0.0% |
-| CET401 · May 2024 (Supplementary) | 0 | 13 | 0.0% |
+| CET401 · May 2024 (Supplementary) | 1 | 13 | 7.7% |
 | CET402 · August 2024 (Supplementary) | 0 | 14 | 0.0% |
 | CET402 · October 2023 (Supplementary) | 0 | 18 | 0.0% |
 | CET402 · September 2025 (Supplementary) | 0 | 5 | 0.0% |
 | CET415 · April 2025 (Supplementary) | 0 | 22 | 0.0% |
 | CET415 · May 2023 (Supplementary) | 0 | 11 | 0.0% |
-| CET415 · May 2024 (Supplementary) | 0 | 20 | 0.0% |
+| CET415 · May 2024 (Supplementary) | 1 | 20 | 5.0% |
 | CET423 · April 2025 (Supplementary) | 0 | 14 | 0.0% |
 | CET423 · May 2023 (Supplementary) | 0 | 18 | 0.0% |
 | CET423 · May 2024 (Supplementary) | 0 | 27 | 0.0% |
@@ -686,14 +686,14 @@ only reveals stored content.
 | CET445 · May 2024 (Supplementary) | 0 | 11 | 0.0% |
 | CET456 · October 2023 (Supplementary) | 0 | 23 | 0.0% |
 | CET456 · September 2025 (Supplementary) | 0 | 12 | 0.0% |
-| CET458 · October 2023 (Supplementary) | 0 | 22 | 0.0% |
+| CET458 · October 2023 (Supplementary) | 1 | 22 | 4.5% |
 | CET458 · September 2025 (Supplementary) | 0 | 15 | 0.0% |
 | CET464 · August 2024 (Supplementary) | 0 | 17 | 0.0% |
-| CET464 · October 2023 (Supplementary) | 0 | 9 | 0.0% |
+| CET464 · October 2023 (Supplementary) | 1 | 9 | 11.1% |
 | CET468 · August 2024 (Supplementary) | 0 | 17 | 0.0% |
 | CH307 · September 2020 (Supplementary) | 0 | 12 | 0.0% |
 | CS201 · April 2018 (Supplementary) | 0 | 31 | 0.0% |
-| CS201 · December 2020 (Supplementary) | 0 | 26 | 0.0% |
+| CS201 · December 2020 (Supplementary) | 1 | 26 | 3.8% |
 | CS201 · December 2023 (Supplementary) | 0 | 15 | 0.0% |
 | CS201 · Decembet 2022 (Supplementary) | 0 | 10 | 0.0% |
 | CS201 · January 2022 (Supplementary) | 0 | 27 | 0.0% |
@@ -712,9 +712,9 @@ only reveals stored content.
 | CS203 · December 2022 (Supplementary) | 0 | 9 | 0.0% |
 | CS203 · December 2023 (Supplementary) | 0 | 18 | 0.0% |
 | CS203 · Decembet 2020 (Supplementary) | 0 | 19 | 0.0% |
-| CS203 · January 2022 (Supplementary) | 0 | 4 | 0.0% |
+| CS203 · January 2022 (Supplementary) | 1 | 4 | 25.0% |
 | CS203 · June 2024 (Supplementary) | 0 | 11 | 0.0% |
-| CS203 · May 2019 (Supplementary) | 0 | 12 | 0.0% |
+| CS203 · May 2019 (Supplementary) | 1 | 12 | 8.3% |
 | CS203 · September 2020 (Supplementary) | 0 | 9 | 0.0% |
 | CS204 · August 2021 (Supplementary) | 0 | 15 | 0.0% |
 | CS204 · December 2018 (Supplementary) | 1 | 23 | 4.3% |
@@ -724,40 +724,40 @@ only reveals stored content.
 | CS204 · May 2023 (Supplementary) | 0 | 20 | 0.0% |
 | CS204 · May 2024 (Supplementary) | 0 | 9 | 0.0% |
 | CS204 · September 2020 (Supplementary) | 0 | 17 | 0.0% |
-| CS205 · April 2018 (Supplementary) | 0 | 18 | 0.0% |
-| CS205 · December 2020 (Supplementary) | 0 | 17 | 0.0% |
-| CS205 · December 2022 (Supplementary) | 0 | 13 | 0.0% |
-| CS205 · December 2023 (Supplementary) | 0 | 18 | 0.0% |
-| CS205 · January 2022 (Supplementary) | 0 | 16 | 0.0% |
-| CS205 · June 2024 (Supplementary) | 0 | 19 | 0.0% |
-| CS205 · May 2019 (Supplementary) | 0 | 17 | 0.0% |
-| CS205 · September 2020 (Supplementary) | 0 | 25 | 0.0% |
+| CS205 · April 2018 (Supplementary) | 18 | 18 | 100.0% |
+| CS205 · December 2020 (Supplementary) | 18 | 17 | 105.9% |
+| CS205 · December 2022 (Supplementary) | 14 | 13 | 107.7% |
+| CS205 · December 2023 (Supplementary) | 19 | 18 | 105.6% |
+| CS205 · January 2022 (Supplementary) | 18 | 16 | 112.5% |
+| CS205 · June 2024 (Supplementary) | 20 | 19 | 105.3% |
+| CS205 · May 2019 (Supplementary) | 18 | 17 | 105.9% |
+| CS205 · September 2020 (Supplementary) | 26 | 25 | 104.0% |
 | CS206 · August 2021 (Supplementary) | 0 | 19 | 0.0% |
-| CS206 · December 2018 (Supplementary) | 0 | 7 | 0.0% |
+| CS206 · December 2018 (Supplementary) | 1 | 7 | 14.3% |
 | CS206 · December 2019 (Supplementary) | 0 | 30 | 0.0% |
 | CS206 · January 2024 (Supplementary) | 0 | 4 | 0.0% |
 | CS206 · June 2022 (Supplementary) | 0 | 4 | 0.0% |
-| CS206 · May 2023 (Supplementary) | 0 | 21 | 0.0% |
+| CS206 · May 2023 (Supplementary) | 1 | 21 | 4.8% |
 | CS206 · May 2024 (Supplementary) | 0 | 23 | 0.0% |
-| CS206 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
+| CS206 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
 | CS207 · April 2018 (Supplementary) | 0 | 3 | 0.0% |
 | CS207 · December 2020 (Supplementary) | 0 | 25 | 0.0% |
 | CS207 · December 2022 (Supplementary) | 0 | 13 | 0.0% |
-| CS207 · December 2023 (Supplementary) | 0 | 13 | 0.0% |
+| CS207 · December 2023 (Supplementary) | 1 | 13 | 7.7% |
 | CS207 · May 2019 (Supplementary) | 0 | 19 | 0.0% |
-| CS207 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
+| CS207 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
 | CS208 · August 2021 (Supplementary) | 0 | 32 | 0.0% |
-| CS208 · December 2018 (Supplementary) | 0 | 26 | 0.0% |
+| CS208 · December 2018 (Supplementary) | 1 | 26 | 3.8% |
 | CS208 · December 2019 (Supplementary) | 0 | 12 | 0.0% |
-| CS208 · January 2024 (Supplementary) | 0 | 21 | 0.0% |
+| CS208 · January 2024 (Supplementary) | 1 | 21 | 4.8% |
 | CS208 · June 2022 (Supplementary) | 0 | 18 | 0.0% |
-| CS208 · May 2023 (Supplementary) | 0 | 26 | 0.0% |
+| CS208 · May 2023 (Supplementary) | 1 | 26 | 3.8% |
 | CS208 · May 2024 (Supplementary) | 0 | 7 | 0.0% |
 | CS208 · September 2020 (Supplementary) | 0 | 15 | 0.0% |
 | CS301 · April 2018 (Supplementary) | 0 | 14 | 0.0% |
 | CS301 · December 2023 (Supplementary) | 0 | 4 | 0.0% |
 | CS301 · January 2022 (Supplementary) | 0 | 3 | 0.0% |
-| CS301 · January 2023 (Supplementary) | 0 | 17 | 0.0% |
+| CS301 · January 2023 (Supplementary) | 1 | 17 | 5.9% |
 | CS301 · June 2024 (Supplementary) | 0 | 2 | 0.0% |
 | CS301 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
 | CS302 · December 2019 (Supplementary) | 0 | 13 | 0.0% |
@@ -768,7 +768,7 @@ only reveals stored content.
 | CS302 · September 2020 (Supplementary) | 0 | 2 | 0.0% |
 | CS303 · April 2018 (Supplementary) | 0 | 17 | 0.0% |
 | CS303 · December 2023 (Supplementary) | 0 | 18 | 0.0% |
-| CS303 · January 2023 (Supplementary) | 0 | 19 | 0.0% |
+| CS303 · January 2023 (Supplementary) | 1 | 19 | 5.3% |
 | CS303 · May 2019 (Supplementary) | 0 | 6 | 0.0% |
 | CS303 · September 2020 (Supplementary) | 0 | 22 | 0.0% |
 | CS304 · December 2019 (Supplementary) | 0 | 3 | 0.0% |
@@ -776,18 +776,18 @@ only reveals stored content.
 | CS304 · May 2022 (Supplementary) | 0 | 17 | 0.0% |
 | CS304 · May 2023 (Supplementary) | 0 | 22 | 0.0% |
 | CS304 · May 2024 (Supplementary) | 0 | 18 | 0.0% |
-| CS304 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
+| CS304 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
 | CS305 · April 2018 (Supplementary) | 0 | 10 | 0.0% |
 | CS305 · December 2023 (Supplementary) | 0 | 6 | 0.0% |
-| CS305 · January 2022 (Supplementary) | 0 | 12 | 0.0% |
-| CS305 · January 2023 (Supplementary) | 0 | 14 | 0.0% |
+| CS305 · January 2022 (Supplementary) | 1 | 12 | 8.3% |
+| CS305 · January 2023 (Supplementary) | 1 | 14 | 7.1% |
 | CS305 · June 2024 (Supplementary) | 0 | 4 | 0.0% |
-| CS305 · May 2019 (Supplementary) | 0 | 18 | 0.0% |
+| CS305 · May 2019 (Supplementary) | 1 | 18 | 5.6% |
 | CS305 · September 2020 (Supplementary) | 0 | 14 | 0.0% |
 | CS306 · December 2019 (Supplementary) | 0 | 15 | 0.0% |
 | CS306 · January 2024 (Supplementary) | 0 | 25 | 0.0% |
 | CS306 · May 2022 (Supplementary) | 0 | 13 | 0.0% |
-| CS306 · May 2023 (Supplementary) | 0 | 13 | 0.0% |
+| CS306 · May 2023 (Supplementary) | 1 | 13 | 7.7% |
 | CS306 · May 2024 (Supplementary) | 0 | 23 | 0.0% |
 | CS306 · September 2020 (Supplementary) | 0 | 12 | 0.0% |
 | CS307 · April 2018 (Supplementary) | 0 | 26 | 0.0% |
@@ -810,25 +810,25 @@ only reveals stored content.
 | CS352 · May 2022 (Supplementary) | 0 | 28 | 0.0% |
 | CS361 · April 2018 (Supplementary) | 0 | 15 | 0.0% |
 | CS361 · December 2023 (Supplementary) | 0 | 21 | 0.0% |
-| CS361 · January 2022 (Supplementary) | 0 | 11 | 0.0% |
+| CS361 · January 2022 (Supplementary) | 1 | 11 | 9.1% |
 | CS361 · January 2023 (Supplementary) | 0 | 17 | 0.0% |
 | CS361 · May 2019 (Supplementary) | 0 | 20 | 0.0% |
-| CS361 · September 2020 (Supplementary) | 0 | 13 | 0.0% |
+| CS361 · September 2020 (Supplementary) | 1 | 13 | 7.7% |
 | CS364 · December 2019 (Supplementary) | 0 | 9 | 0.0% |
 | CS364 · January 2024 (Supplementary) | 0 | 14 | 0.0% |
-| CS364 · May 2022 (Supplementary) | 0 | 6 | 0.0% |
+| CS364 · May 2022 (Supplementary) | 1 | 6 | 16.7% |
 | CS364 · May 2023 (Supplementary) | 0 | 5 | 0.0% |
 | CS364 · September 2020 (Supplementary) | 0 | 14 | 0.0% |
 | CS365 · January 2022 (Supplementary) | 0 | 13 | 0.0% |
-| CS365 · May 2019 (Supplementary) | 0 | 16 | 0.0% |
+| CS365 · May 2019 (Supplementary) | 1 | 16 | 6.2% |
 | CS366 · January 2024 (Supplementary) | 0 | 16 | 0.0% |
 | CS366 · May 2022 (Supplementary) | 0 | 23 | 0.0% |
 | CS367 · April 2018 (Supplementary) | 0 | 22 | 0.0% |
 | CS367 · January 2022 (Supplementary) | 0 | 1 | 0.0% |
-| CS367 · January 2023 (Supplementary) | 0 | 17 | 0.0% |
+| CS367 · January 2023 (Supplementary) | 1 | 17 | 5.9% |
 | CS367 · May 2019 (Supplementary) | 0 | 15 | 0.0% |
 | CS367 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
-| CS368 · December 2019 (Supplementary) | 0 | 20 | 0.0% |
+| CS368 · December 2019 (Supplementary) | 1 | 20 | 5.0% |
 | CS368 · January 2024 (Supplementary) | 0 | 11 | 0.0% |
 | CS368 · May 2022 (Supplementary) | 0 | 20 | 0.0% |
 | CS368 · May 2023 (Supplementary) | 0 | 22 | 0.0% |
@@ -862,7 +862,7 @@ only reveals stored content.
 | CS404 · October 2022 (Supplementary) | 0 | 24 | 0.0% |
 | CS404 · September 2020 (Supplementary) | 0 | 16 | 0.0% |
 | CS405 · August 2021 (Supplementary) | 0 | 27 | 0.0% |
-| CS405 · December 2023 (Supplementary) | 0 | 11 | 0.0% |
+| CS405 · December 2023 (Supplementary) | 1 | 11 | 9.1% |
 | CS405 · January 2023 (Supplementary) | 0 | 14 | 0.0% |
 | CS405 · June 2024 (Supplementary) | 0 | 26 | 0.0% |
 | CS405 · Lune 2022 (Supplementary) | 0 | 21 | 0.0% |
@@ -887,7 +887,7 @@ only reveals stored content.
 | CS465 · December 2023 (Supplementary) | 0 | 27 | 0.0% |
 | CS465 · January 2023 (Supplementary) | 0 | 10 | 0.0% |
 | CS465 · June 2022 (Supplementary) | 0 | 14 | 0.0% |
-| CS465 · May 2019 (Supplementary) | 0 | 19 | 0.0% |
+| CS465 · May 2019 (Supplementary) | 1 | 19 | 5.3% |
 | CS465 · May 2024 (Supplementary) | 0 | 19 | 0.0% |
 | CS465 · September 2020 (Supplementary) | 0 | 9 | 0.0% |
 | CS467 · December 2023 (Supplementary) | 0 | 18 | 0.0% |
@@ -941,7 +941,7 @@ only reveals stored content.
 | CST306 · January 2024 (Supplementary) | 0 | 10 | 0.0% |
 | CST306 · May 2023 (Supplementary) | 0 | 18 | 0.0% |
 | CST307 · June 2024 (Supplementary) | 4 | 11 | 36.4% |
-| CST307 · June 2026 (Supplementary) | 4 | 10 | 40.0% |
+| CST307 · June 2026 (Supplementary) | 5 | 10 | 50.0% |
 | CST307 · May 2025 (Supplementary) | 26 | 30 | 86.7% |
 | CST309 · June 2024 (Supplementary) | 8 | 8 | 100.0% |
 | CST309 · June 2026 (Supplementary) | 23 | 22 | 104.5% |
@@ -957,17 +957,17 @@ only reveals stored content.
 | CST413 · May 2023 (Supplementary) | 0 | 46 | 0.0% |
 | CST413 · May 2024 (Supplementary) | 0 | 2 | 0.0% |
 | CST423 · April 2025 (Supplementary) | 0 | 23 | 0.0% |
-| CST423 · May 2024 (Supplementary) | 0 | 29 | 0.0% |
+| CST423 · May 2024 (Supplementary) | 1 | 29 | 3.4% |
 | CST428 · September 2025 (Supplementary) | 0 | 10 | 0.0% |
 | CST433 · May 2023 (Supplementary) | 0 | 11 | 0.0% |
-| CST433 · May 2024 (Supplementary) | 0 | 24 | 0.0% |
-| CST438 · August 2024 (Supplementary) | 0 | 24 | 0.0% |
+| CST433 · May 2024 (Supplementary) | 1 | 24 | 4.2% |
+| CST438 · August 2024 (Supplementary) | 1 | 24 | 4.2% |
 | CST438 · October 2023 (Supplementary) | 0 | 20 | 0.0% |
 | CST444 · August 2024 (Supplementary) | 0 | 20 | 0.0% |
 | CST454 · August 2024 (Supplementary) | 0 | 46 | 0.0% |
 | CST458 · August 2024 (Supplementary) | 0 | 38 | 0.0% |
 | CST463 · April 2025 (Supplementary) | 0 | 24 | 0.0% |
-| CST463 · May 2024 (Supplementary) | 0 | 24 | 0.0% |
+| CST463 · May 2024 (Supplementary) | 1 | 24 | 4.2% |
 | CST464 · August 2024 (Supplementary) | 0 | 15 | 0.0% |
 | CST464 · October 2023 (Supplementary) | 0 | 26 | 0.0% |
 | CST466 · October 2023 (Supplementary) | 0 | 12 | 0.0% |
@@ -1036,7 +1036,7 @@ only reveals stored content.
 | EC209 · Decembet 2020 (Supplementary) | 0 | 30 | 0.0% |
 | EC209 · January 2022 (Supplementary) | 0 | 36 | 0.0% |
 | EC209 · June 2024 (Supplementary) | 0 | 34 | 0.0% |
-| EC209 · May 2019 (Supplementary) | 0 | 32 | 0.0% |
+| EC209 · May 2019 (Supplementary) | 2 | 32 | 6.2% |
 | EC209 · September 2020 (Supplementary) | 0 | 28 | 0.0% |
 | EC212 · August 2021 (Supplementary) | 0 | 12 | 0.0% |
 | EC212 · December 2019 (Supplementary) | 0 | 30 | 0.0% |
@@ -1189,7 +1189,7 @@ only reveals stored content.
 | ECT204 · May 2026 (Supplementary) | 0 | 9 | 0.0% |
 | ECT206 · January 2024 (Supplementary) | 0 | 9 | 0.0% |
 | ECT206 · June 2023 (Supplementary) | 0 | 21 | 0.0% |
-| ECT206 · May 2026 (Supplementary) | 0 | 29 | 0.0% |
+| ECT206 · May 2026 (Supplementary) | 1 | 29 | 3.4% |
 | ECT301 · May 2025 (Supplementary) | 0 | 27 | 0.0% |
 | ECT302 · January 2024 (Supplementary) | 0 | 26 | 0.0% |
 | ECT302 · May 2023 (Supplementary) | 0 | 27 | 0.0% |
@@ -1204,14 +1204,14 @@ only reveals stored content.
 | ECT322 · January 2024 (Supplementary) | 0 | 22 | 0.0% |
 | ECT322 · May 2023 (Supplementary) | 0 | 13 | 0.0% |
 | ECT352 · January 2024 (Supplementary) | 0 | 22 | 0.0% |
-| ECT352 · May 2023 (Supplementary) | 0 | 18 | 0.0% |
+| ECT352 · May 2023 (Supplementary) | 1 | 18 | 5.6% |
 | ECT401 · April 2025 (Supplementary) | 0 | 25 | 0.0% |
 | ECT401 · May 2024 (Supplementary) | 0 | 25 | 0.0% |
-| ECT402 · August 2024 (Supplementary) | 0 | 25 | 0.0% |
+| ECT402 · August 2024 (Supplementary) | 1 | 25 | 4.0% |
 | ECT402 · October 2023 (Supplementary) | 0 | 17 | 0.0% |
-| ECT413 · May 2024 (Supplementary) | 0 | 15 | 0.0% |
+| ECT413 · May 2024 (Supplementary) | 1 | 15 | 6.7% |
 | ECT414 · August 2024 (Supplementary) | 0 | 21 | 0.0% |
-| ECT434 · October 2023 (Supplementary) | 0 | 20 | 0.0% |
+| ECT434 · October 2023 (Supplementary) | 1 | 20 | 5.0% |
 | ECT443 · April 2025 (Supplementary) | 0 | 22 | 0.0% |
 | ECT456 · October 2023 (Supplementary) | 0 | 21 | 0.0% |
 | ECT468 · August 2024 (Supplementary) | 0 | 20 | 0.0% |
@@ -1231,7 +1231,7 @@ only reveals stored content.
 | EE203 · December 2022 (Supplementary) | 0 | 18 | 0.0% |
 | EE203 · December 2023 (Supplementary) | 0 | 15 | 0.0% |
 | EE203 · January 2022 (Supplementary) | 0 | 27 | 0.0% |
-| EE203 · May 2019 (Supplementary) | 0 | 23 | 0.0% |
+| EE203 · May 2019 (Supplementary) | 1 | 23 | 4.3% |
 | EE203 · September 2020 (Supplementary) | 0 | 23 | 0.0% |
 | EE204 · August 2021 (Supplementary) | 0 | 16 | 0.0% |
 | EE204 · December 2018 (Supplementary) | 0 | 16 | 0.0% |
@@ -1266,7 +1266,7 @@ only reveals stored content.
 | EE209 · December 2023 (Supplementary) | 0 | 26 | 0.0% |
 | EE209 · June 2024 (Supplementary) | 0 | 20 | 0.0% |
 | EE209 · September 2020 (Supplementary) | 0 | 28 | 0.0% |
-| EE301 · April 2018 (Supplementary) | 0 | 28 | 0.0% |
+| EE301 · April 2018 (Supplementary) | 1 | 28 | 3.6% |
 | EE301 · January 2022 (Supplementary) | 0 | 19 | 0.0% |
 | EE301 · January 2023 (Supplementary) | 0 | 25 | 0.0% |
 | EE301 · September 2020 (Supplementary) | 0 | 13 | 0.0% |
@@ -1363,7 +1363,7 @@ only reveals stored content.
 | EE405 · August 2021 (Supplementary) | 0 | 13 | 0.0% |
 | EE405 · January 2023 (Supplementary) | 0 | 8 | 0.0% |
 | EE405 · June 2022 (Supplementary) | 0 | 22 | 0.0% |
-| EE405 · May 2019 (Supplementary) | 0 | 26 | 0.0% |
+| EE405 · May 2019 (Supplementary) | 1 | 26 | 3.8% |
 | EE405 · September 2020 (Supplementary) | 0 | 14 | 0.0% |
 | EE407 · August 2021 (Supplementary) | 0 | 14 | 0.0% |
 | EE407 · December 2023 (Supplementary) | 0 | 7 | 0.0% |
@@ -1396,7 +1396,7 @@ only reveals stored content.
 | EET202 · January 2024 (Supplementary) | 0 | 18 | 0.0% |
 | EET202 · June 2023 (Supplementary) | 0 | 20 | 0.0% |
 | EET202 · May 2026 (Supplementary) | 0 | 26 | 0.0% |
-| EET204 · January 2024 (Supplementary) | 0 | 27 | 0.0% |
+| EET204 · January 2024 (Supplementary) | 1 | 27 | 3.7% |
 | EET204 · June 2023 (Supplementary) | 0 | 20 | 0.0% |
 | EET206 · January 2024 (Supplementary) | 0 | 22 | 0.0% |
 | EET206 · June 2023 (Supplementary) | 0 | 19 | 0.0% |
@@ -1411,30 +1411,30 @@ only reveals stored content.
 | EET306 · May 2023 (Supplementary) | 0 | 18 | 0.0% |
 | EET307 · June 2026 (Supplementary) | 0 | 22 | 0.0% |
 | EET307 · May 2025 (Supplementary) | 0 | 26 | 0.0% |
-| EET312 · May 2023 (Supplementary) | 0 | 20 | 0.0% |
-| EET401 · April 2025 (Supplementary) | 0 | 20 | 0.0% |
+| EET312 · May 2023 (Supplementary) | 1 | 20 | 5.0% |
+| EET401 · April 2025 (Supplementary) | 1 | 20 | 5.0% |
 | EET401 · May 2023 (Supplementary) | 0 | 27 | 0.0% |
 | EET401 · May 2024 (Supplementary) | 0 | 18 | 0.0% |
-| EET402 · September 2025 (Supplementary) | 0 | 18 | 0.0% |
-| EET402 · September 2026 (Supplementary) | 0 | 20 | 0.0% |
-| EET413 · May 2023 (Supplementary) | 0 | 14 | 0.0% |
+| EET402 · September 2025 (Supplementary) | 1 | 18 | 5.6% |
+| EET402 · September 2026 (Supplementary) | 1 | 20 | 5.0% |
+| EET413 · May 2023 (Supplementary) | 1 | 14 | 7.1% |
 | EET413 · May 2024 (Supplementary) | 0 | 28 | 0.0% |
 | EET418 · August 2024 (Supplementary) | 0 | 21 | 0.0% |
-| EET418042502 · September 2026 (Supplementary) | 0 | 18 | 0.0% |
-| EET424 · October 2023 (Supplementary) | 0 | 24 | 0.0% |
-| EET424 · September 2026 (Supplementary) | 0 | 19 | 0.0% |
-| EET425 · September 2025 (Supplementary) | 0 | 24 | 0.0% |
-| EET426 · September 2025 (Supplementary) | 0 | 19 | 0.0% |
-| EET426 · September 2026 (Supplementary) | 0 | 11 | 0.0% |
-| EET463 · April 2025 (Supplementary) | 0 | 24 | 0.0% |
-| EET463 · May 2024 (Supplementary) | 0 | 26 | 0.0% |
-| EET463 · May 2026 (Supplementary) | 0 | 14 | 0.0% |
+| EET418042502 · September 2026 (Supplementary) | 1 | 18 | 5.6% |
+| EET424 · October 2023 (Supplementary) | 1 | 24 | 4.2% |
+| EET424 · September 2026 (Supplementary) | 1 | 19 | 5.3% |
+| EET425 · September 2025 (Supplementary) | 1 | 24 | 4.2% |
+| EET426 · September 2025 (Supplementary) | 1 | 19 | 5.3% |
+| EET426 · September 2026 (Supplementary) | 1 | 11 | 9.1% |
+| EET463 · April 2025 (Supplementary) | 1 | 24 | 4.2% |
+| EET463 · May 2024 (Supplementary) | 1 | 26 | 3.8% |
+| EET463 · May 2026 (Supplementary) | 1 | 14 | 7.1% |
 | EST200 · January 2024 (Supplementary) | 0 | 119 | 0.0% |
 | EST200 · June 2023 (Supplementary) | 0 | 91 | 0.0% |
-| GAEST305 · May 2026 (Supplementary) | 0 | 8 | 0.0% |
+| GAEST305 · May 2026 (Supplementary) | 1 | 8 | 12.5% |
 | GAMAT301 · May 2026 (Supplementary) | 0 | 9 | 0.0% |
-| GNEST305 · May 2026 (Supplementary) | 0 | 8 | 0.0% |
-| GYMAT301 · May 2026 (Supplementary) | 0 | 6 | 0.0% |
+| GNEST305 · May 2026 (Supplementary) | 1 | 8 | 12.5% |
+| GYMAT301 · May 2026 (Supplementary) | 1 | 6 | 16.7% |
 | HS200 · August 2021 (Supplementary) | 0 | 20 | 0.0% |
 | HS200 · December 2019 (Supplementary) | 0 | 95 | 0.0% |
 | HS200 · December 2020 (Supplementary) | 0 | 110 | 0.0% |
@@ -1463,14 +1463,14 @@ only reveals stored content.
 | HS300 · May 2024 (Supplementary) | 0 | 12 | 0.0% |
 | HS300 · September 2020 (Supplementary) | 0 | 30 | 0.0% |
 | HUT200 · January 2024 (Supplementary) | 0 | 63 | 0.0% |
-| HUT200 · June 2023 (Supplementary) | 0 | 63 | 0.0% |
+| HUT200 · June 2023 (Supplementary) | 7 | 63 | 11.1% |
 | HUT200 · May 2025 (Supplementary) | 0 | 77 | 0.0% |
 | HUT300 · January 2024 (Supplementary) | 0 | 84 | 0.0% |
 | HUT300 · June 2026 (Supplementary) | 0 | 60 | 0.0% |
 | HUT300 · May 2023 (Supplementary) | 0 | 84 | 0.0% |
 | HUT310 · January 2024 (Supplementary) | 0 | 33 | 0.0% |
 | HUT310 · June 2026 (Supplementary) | 0 | 51 | 0.0% |
-| HUT310 · May 2023 (Supplementary) | 0 | 66 | 0.0% |
+| HUT310 · May 2023 (Supplementary) | 3 | 66 | 4.5% |
 | IE306 · December 2019 (Supplementary) | 0 | 21 | 0.0% |
 | IE306 · December 2021 (Supplementary) | 0 | 2 | 0.0% |
 | IE306 · May 2019 (Supplementary) | 0 | 6 | 0.0% |
@@ -1502,15 +1502,15 @@ only reveals stored content.
 | MAT202 · January 2024 (Supplementary) | 0 | 36 | 0.0% |
 | MAT202 · June 2023 (Supplementary) | 0 | 90 | 0.0% |
 | MAT202 · May 2026 (Supplementary) | 0 | 36 | 0.0% |
-| MAT204 · January 2024 (Supplementary) | 0 | 104 | 0.0% |
+| MAT204 · January 2024 (Supplementary) | 4 | 104 | 3.8% |
 | MAT204 · June 2023 (Supplementary) | 0 | 52 | 0.0% |
 | MAT204 · May 2026 (Supplementary) | 0 | 116 | 0.0% |
 | MAT206 · January 2024 (Supplementary) | 72 | 72 | 100.0% |
 | MAT206 · June 2023 (Supplementary) | 60 | 60 | 100.0% |
 | MAT206 · May 2026 (Supplementary) | 100 | 104 | 96.2% |
-| MAT236 · January 2024 (Supplementary) | 0 | 30 | 0.0% |
-| MAT236 · June 2023 (Supplementary) | 0 | 27 | 0.0% |
-| MAT256 · January 2024 (Supplementary) | 0 | 76 | 0.0% |
+| MAT236 · January 2024 (Supplementary) | 1 | 30 | 3.3% |
+| MAT236 · June 2023 (Supplementary) | 1 | 27 | 3.7% |
+| MAT256 · January 2024 (Supplementary) | 2 | 76 | 2.6% |
 | MAT256 · June 2023 (Supplementary) | 0 | 42 | 0.0% |
 | MAT256 · May 2026 (Supplementary) | 0 | 64 | 0.0% |
 | MAT266 · May 2026 (Supplementary) | 0 | 3 | 0.0% |
@@ -1535,7 +1535,7 @@ only reveals stored content.
 | ME200 · September 2020 (Supplementary) | 0 | 12 | 0.0% |
 | ME201 · April 2018 (Supplementary) | 0 | 13 | 0.0% |
 | ME201 · December 2020 (Supplementary) | 0 | 11 | 0.0% |
-| ME201 · December 2022 (Supplementary) | 0 | 8 | 0.0% |
+| ME201 · December 2022 (Supplementary) | 1 | 8 | 12.5% |
 | ME201 · December 2023 (Supplementary) | 0 | 5 | 0.0% |
 | ME201 · Jannary 2022 (Supplementary) | 0 | 13 | 0.0% |
 | ME201 · June 2024 (Supplementary) | 0 | 9 | 0.0% |
@@ -1559,7 +1559,7 @@ only reveals stored content.
 | ME203 · September 2020 (Supplementary) | 0 | 16 | 0.0% |
 | ME204 · August 2021 (Supplementary) | 0 | 2 | 0.0% |
 | ME204 · December 2018 (Supplementary) | 0 | 18 | 0.0% |
-| ME204 · December 2019 (Supplementary) | 0 | 12 | 0.0% |
+| ME204 · December 2019 (Supplementary) | 1 | 12 | 8.3% |
 | ME204 · January 2024 (Supplementary) | 0 | 12 | 0.0% |
 | ME204 · June 2022 (Supplementary) | 0 | 13 | 0.0% |
 | ME204 · May 2023 (Supplementary) | 0 | 19 | 0.0% |
@@ -1627,7 +1627,7 @@ only reveals stored content.
 | ME305 · December 2023 (Supplementary) | 0 | 3 | 0.0% |
 | ME305 · January 2022 (Supplementary) | 0 | 5 | 0.0% |
 | ME305 · January 2023 (Supplementary) | 0 | 6 | 0.0% |
-| ME305 · May 2019 (Supplementary) | 0 | 9 | 0.0% |
+| ME305 · May 2019 (Supplementary) | 1 | 9 | 11.1% |
 | ME305 · September 2020 (Supplementary) | 0 | 8 | 0.0% |
 | ME306 · December 2019 (Supplementary) | 0 | 6 | 0.0% |
 | ME306 · May 2022 (Supplementary) | 0 | 13 | 0.0% |
@@ -1709,11 +1709,11 @@ only reveals stored content.
 | ME476 · October 2022 (Supplementary) | 0 | 15 | 0.0% |
 | ME476 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
 | MET202 · January 2024 (Supplementary) | 0 | 20 | 0.0% |
-| MET202 · June 2023 (Supplementary) | 0 | 21 | 0.0% |
+| MET202 · June 2023 (Supplementary) | 1 | 21 | 4.8% |
 | MET202 · May 2026 (Supplementary) | 0 | 6 | 0.0% |
 | MET204 · January 2024 (Supplementary) | 0 | 13 | 0.0% |
 | MET204 · June 2023 (Supplementary) | 0 | 22 | 0.0% |
-| MET204 · May 2026 (Supplementary) | 0 | 28 | 0.0% |
+| MET204 · May 2026 (Supplementary) | 1 | 28 | 3.6% |
 | MET206 · January 2024 (Supplementary) | 0 | 10 | 0.0% |
 | MET206 · June 2023 (Supplementary) | 0 | 26 | 0.0% |
 | MET206 · May 2026 (Supplementary) | 0 | 6 | 0.0% |
@@ -1721,19 +1721,19 @@ only reveals stored content.
 | MET302 · January 2024 (Supplementary) | 0 | 19 | 0.0% |
 | MET302 · May 2023 (Supplementary) | 0 | 15 | 0.0% |
 | MET303 · May 2025 (Supplementary) | 0 | 29 | 0.0% |
-| MET304 · January 2024 (Supplementary) | 0 | 19 | 0.0% |
+| MET304 · January 2024 (Supplementary) | 1 | 19 | 5.3% |
 | MET304 · May 2023 (Supplementary) | 0 | 19 | 0.0% |
 | MET306 · January 2024 (Supplementary) | 0 | 9 | 0.0% |
 | MET306 · May 2023 (Supplementary) | 0 | 20 | 0.0% |
-| MET307 · June 2026 (Supplementary) | 0 | 17 | 0.0% |
-| MET307 · May 2025 (Supplementary) | 0 | 29 | 0.0% |
+| MET307 · June 2026 (Supplementary) | 1 | 17 | 5.9% |
+| MET307 · May 2025 (Supplementary) | 1 | 29 | 3.4% |
 | MET312 · January 2024 (Supplementary) | 0 | 10 | 0.0% |
-| MET312 · May 2023 (Supplementary) | 0 | 26 | 0.0% |
+| MET312 · May 2023 (Supplementary) | 1 | 26 | 3.8% |
 | MET352 · January 2024 (Supplementary) | 0 | 23 | 0.0% |
 | MET372 · January 2024 (Supplementary) | 0 | 20 | 0.0% |
-| MET372 · May 2023 (Supplementary) | 0 | 24 | 0.0% |
+| MET372 · May 2023 (Supplementary) | 1 | 24 | 4.2% |
 | MET401 · April 2025 (Supplementary) | 0 | 11 | 0.0% |
-| MET401 · May 2023 (Supplementary) | 0 | 12 | 0.0% |
+| MET401 · May 2023 (Supplementary) | 1 | 12 | 8.3% |
 | MET401 · May 2024 (Supplementary) | 0 | 15 | 0.0% |
 | MET402 · August 2024 (Supplementary) | 0 | 12 | 0.0% |
 | MET402 · October 2023 (Supplementary) | 0 | 14 | 0.0% |
@@ -1741,8 +1741,8 @@ only reveals stored content.
 | MET413 · May 2023 (Supplementary) | 0 | 25 | 0.0% |
 | MET413 · May 2024 (Supplementary) | 0 | 25 | 0.0% |
 | MET414 · August 2024 (Supplementary) | 0 | 21 | 0.0% |
-| MET445 · April 2025 (Supplementary) | 0 | 22 | 0.0% |
-| MET445 · May 2023 (Supplementary) | 0 | 25 | 0.0% |
+| MET445 · April 2025 (Supplementary) | 1 | 22 | 4.5% |
+| MET445 · May 2023 (Supplementary) | 1 | 25 | 4.0% |
 | MET445 · May 2024 (Supplementary) | 0 | 28 | 0.0% |
 | MET463 · April 2025 (Supplementary) | 0 | 19 | 0.0% |
 | MET463 · May 2023 (Supplementary) | 0 | 15 | 0.0% |
@@ -1774,7 +1774,7 @@ only reveals stored content.
 | MR205 · May 2019 (Supplementary) | 0 | 7 | 0.0% |
 | MR205 · September 2020 (Supplementary) | 0 | 8 | 0.0% |
 | MR301 · December 2023 (Supplementary) | 0 | 9 | 0.0% |
-| MR301 · January 2022 (Supplementary) | 0 | 13 | 0.0% |
+| MR301 · January 2022 (Supplementary) | 1 | 13 | 7.7% |
 | MR301 · January 2023 (Supplementary) | 0 | 12 | 0.0% |
 | MR301 · June 2024 (Supplementary) | 0 | 3 | 0.0% |
 | MR301 · September 2020 (Supplementary) | 0 | 13 | 0.0% |
@@ -1832,25 +1832,25 @@ only reveals stored content.
 | MR469 · January 2023 (Supplementary) | 0 | 14 | 0.0% |
 | MRT202 · January 2024 (Supplementary) | 0 | 11 | 0.0% |
 | MRT202 · June 2023 (Supplementary) | 0 | 17 | 0.0% |
-| MRT202 · May 2026 (Supplementary) | 0 | 30 | 0.0% |
+| MRT202 · May 2026 (Supplementary) | 1 | 30 | 3.3% |
 | MRT204 · January 2024 (Supplementary) | 0 | 9 | 0.0% |
 | MRT204 · June 2023 (Supplementary) | 0 | 20 | 0.0% |
 | MRT204 · May 2026 (Supplementary) | 0 | 25 | 0.0% |
 | MRT206 · January 2024 (Supplementary) | 0 | 16 | 0.0% |
-| MRT206 · June 2023 (Supplementary) | 0 | 25 | 0.0% |
-| MRT206 · May 2026 (Supplementary) | 0 | 26 | 0.0% |
+| MRT206 · June 2023 (Supplementary) | 1 | 25 | 4.0% |
+| MRT206 · May 2026 (Supplementary) | 1 | 26 | 3.8% |
 | MRT302 · January 2024 (Supplementary) | 0 | 19 | 0.0% |
 | MRT302 · May 2023 (Supplementary) | 0 | 20 | 0.0% |
-| MRT303 · May 2025 (Supplementary) | 0 | 22 | 0.0% |
+| MRT303 · May 2025 (Supplementary) | 1 | 22 | 4.5% |
 | MRT304 · January 2024 (Supplementary) | 0 | 23 | 0.0% |
 | MRT304 · May 2023 (Supplementary) | 0 | 25 | 0.0% |
-| MRT306 · January 2024 (Supplementary) | 0 | 20 | 0.0% |
+| MRT306 · January 2024 (Supplementary) | 1 | 20 | 5.0% |
 | MRT306 · May 2023 (Supplementary) | 0 | 18 | 0.0% |
 | MRT307 · June 2026 (Supplementary) | 0 | 5 | 0.0% |
 | MRT307 · May 2025 (Supplementary) | 0 | 18 | 0.0% |
 | MRT322 · January 2024 (Supplementary) | 0 | 2 | 0.0% |
 | MRT401 · April 2025 (Supplementary) | 0 | 20 | 0.0% |
-| MRT401 · May 2024 (Supplementary) | 0 | 15 | 0.0% |
+| MRT401 · May 2024 (Supplementary) | 1 | 15 | 6.7% |
 | MRT402 · September 2025 (Supplementary) | 0 | 27 | 0.0% |
 | MRT433 · April 2025 (Supplementary) | 0 | 10 | 0.0% |
 | MRT433 · May 2023 (Supplementary) | 0 | 7 | 0.0% |
@@ -1862,14 +1862,14 @@ only reveals stored content.
 | PBECT304 · May 2026 (Supplementary) | 0 | 7 | 0.0% |
 | PBEET304 · May 2026 (Supplementary) | 0 | 7 | 0.0% |
 | PCAIT302 · May 2026 (Supplementary) | 0 | 8 | 0.0% |
-| PCCET302 · May 2026 (Supplementary) | 0 | 10 | 0.0% |
-| PCCET303 · May 2026 (Supplementary) | 0 | 8 | 0.0% |
+| PCCET302 · May 2026 (Supplementary) | 1 | 10 | 10.0% |
+| PCCET303 · May 2026 (Supplementary) | 1 | 8 | 12.5% |
 | PCCST302 · May 2026 (Supplementary) | 0 | 8 | 0.0% |
 | PCCST303 · May 2026 (Supplementary) | 0 | 7 | 0.0% |
 | PCECT302 · May 2026 (Supplementary) | 0 | 7 | 0.0% |
-| PCECT303 · May 2026 (Supplementary) | 0 | 9 | 0.0% |
+| PCECT303 · May 2026 (Supplementary) | 1 | 9 | 11.1% |
 | PCEET302 · May 2026 (Supplementary) | 0 | 11 | 0.0% |
-| PCEET303 · May 2026 (Supplementary) | 0 | 10 | 0.0% |
+| PCEET303 · May 2026 (Supplementary) | 1 | 10 | 10.0% |
 | RAT202 · January 2024 (Supplementary) | 0 | 10 | 0.0% |
 | RAT202 · June 2023 (Supplementary) | 0 | 14 | 0.0% |
 | RAT202 · May 2026 (Supplementary) | 0 | 13 | 0.0% |
@@ -1880,23 +1880,23 @@ only reveals stored content.
 | RAT301 · May 2025 (Supplementary) | 0 | 31 | 0.0% |
 | RAT302 · January 2024 (Supplementary) | 0 | 17 | 0.0% |
 | RAT303 · May 2025 (Supplementary) | 0 | 30 | 0.0% |
-| RAT304 · January 2024 (Supplementary) | 0 | 23 | 0.0% |
+| RAT304 · January 2024 (Supplementary) | 1 | 23 | 4.3% |
 | RAT306 · January 2024 (Supplementary) | 0 | 16 | 0.0% |
 | RAT307 · June 2026 (Supplementary) | 0 | 16 | 0.0% |
 | RAT307 · May 2025 (Supplementary) | 0 | 17 | 0.0% |
-| RAT312 · January 2024 (Supplementary) | 0 | 21 | 0.0% |
+| RAT312 · January 2024 (Supplementary) | 1 | 21 | 4.8% |
 | RAT401 · May 2024 (Supplementary) | 0 | 27 | 0.0% |
 | RAT402 · August 2024 (Supplementary) | 0 | 8 | 0.0% |
 | RAT418 · August 2024 (Supplementary) | 0 | 13 | 0.0% |
 | RAT423 · May 2024 (Supplementary) | 0 | 12 | 0.0% |
-| UCHUT346 · May 2026 (Supplementary) | 0 | 6 | 0.0% |
+| UCHUT346 · May 2026 (Supplementary) | 1 | 6 | 16.7% |
 | UCHUT347 · May 2026 (Supplementary) | 0 | 7 | 0.0% |
 
 ## Checkpoint
 
-- Last processed batch: 13
-- Last batch file: batch-0013.json
-- Updated at: 2026-12-18T08:30:13.208893+00:00
+- Last processed batch: cs205-0017
+- Last batch file: batch-cs205-0017.json
+- Updated at: 2026-12-18T08:46:51.395758+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
