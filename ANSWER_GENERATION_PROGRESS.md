@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 12:38 UTC
+Updated: 2026-12-18 12:39 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 2848 |
-| Answer coverage | **11.3%** |
+| Questions with stored answers | 2975 |
+| Answer coverage | **11.8%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 22315 |
+| Remaining unanswered | 22188 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 1753 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 3573 | 19447 | 18.4% |
+| 2016 | 4504 | 19447 | 23.2% |
 | 2019 | 717 | 13067 | 5.5% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -31,14 +31,14 @@ only reveals stored content.
 
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
-| Artificial Intelligence and Data Science | 66 | 1713 | 3.9% |
+| Artificial Intelligence and Data Science | 199 | 1713 | 11.6% |
 | CSE (Cyber Security) | 65 | 642 | 10.1% |
-| Civil Engineering | 368 | 4610 | 8.0% |
-| Computer Science and Engineering | 1866 | 5902 | 31.6% |
-| Electrical and Electronics Engineering | 836 | 5062 | 16.5% |
-| Electronics and Communication Engineering | 384 | 5004 | 7.7% |
-| Mechanical Engineering | 448 | 5150 | 8.7% |
-| Mechatronics Engineering | 258 | 3374 | 7.6% |
+| Civil Engineering | 501 | 4610 | 10.9% |
+| Computer Science and Engineering | 1999 | 5902 | 33.9% |
+| Electrical and Electronics Engineering | 969 | 5062 | 19.1% |
+| Electronics and Communication Engineering | 517 | 5004 | 10.3% |
+| Mechanical Engineering | 581 | 5150 | 11.3% |
+| Mechatronics Engineering | 391 | 3374 | 11.6% |
 | Robotics and Automation | 7 | 1224 | 0.6% |
 
 ## Subject coverage
@@ -319,7 +319,7 @@ only reveals stored content.
 | HUT310 Management For Engineers | 6 | 204 | 2.9% |
 | IE306 Supply Chain And Logistics Management | 0 | 47 | 0.0% |
 | MA201 Linear Algebra And Complex Analysis | 0 | 432 | 0.0% |
-| MA202 Probability Distributions | 0 | 889 | 0.0% |
+| MA202 Probability Distributions | 931 | 889 | 104.7% |
 | MA204 Probability | 0 | 460 | 0.0% |
 | MA205 Probability | 0 | 13 | 0.0% |
 | MAT201 Partial Differential Equations And Complex Analysis | 0 | 112 | 0.0% |
@@ -1651,14 +1651,14 @@ only reveals stored content.
 | MA201 · June 2024 (Supplementary) | 0 | 54 | 0.0% |
 | MA201 · May 2019 (Supplementary) | 0 | 48 | 0.0% |
 | MA201 · September 2020 (Supplementary) | 0 | 54 | 0.0% |
-| MA202 · August 2021 (Supplementary) | 0 | 119 | 0.0% |
-| MA202 · December 2018 (Supplementary) | 0 | 140 | 0.0% |
-| MA202 · December 2019 (Supplementary) | 0 | 168 | 0.0% |
-| MA202 · January 2024 (Supplementary) | 0 | 28 | 0.0% |
-| MA202 · June 2022 (Supplementary) | 0 | 140 | 0.0% |
-| MA202 · May 2023 (Supplementary) | 0 | 49 | 0.0% |
-| MA202 · May 2024 (Supplementary) | 0 | 126 | 0.0% |
-| MA202 · September 2020 (Supplementary) | 0 | 119 | 0.0% |
+| MA202 · August 2021 (Supplementary) | 119 | 119 | 100.0% |
+| MA202 · December 2018 (Supplementary) | 147 | 140 | 105.0% |
+| MA202 · December 2019 (Supplementary) | 168 | 168 | 100.0% |
+| MA202 · January 2024 (Supplementary) | 35 | 28 | 125.0% |
+| MA202 · June 2022 (Supplementary) | 147 | 140 | 105.0% |
+| MA202 · May 2023 (Supplementary) | 49 | 49 | 100.0% |
+| MA202 · May 2024 (Supplementary) | 140 | 126 | 111.1% |
+| MA202 · September 2020 (Supplementary) | 126 | 119 | 105.9% |
 | MA204 · December 2018 (Supplementary) | 0 | 84 | 0.0% |
 | MA204 · December 2019 (Supplementary) | 0 | 64 | 0.0% |
 | MA204 · January 2024 (Supplementary) | 0 | 56 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cs206-0015
-- Last batch file: batch-cs206-0015.json
-- Updated at: 2026-12-18T12:38:12.896393+00:00
+- Last processed batch: ma202-0015
+- Last batch file: batch-ma202-0015.json
+- Updated at: 2026-12-18T12:38:57.667704+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
