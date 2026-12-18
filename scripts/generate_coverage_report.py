@@ -84,7 +84,8 @@ def main() -> None:
         docs_total = db.scalar(select(func.count(SourceDocument.id))) or 0
         docs_verified = db.scalar(
             select(func.count(SourceDocument.id)).where(
-                SourceDocument.verification_status.in_(["parsed", "verified", "verified_mirror"]))
+                SourceDocument.verification_status.in_(
+                    ["parsed", "parsed_archive", "verified", "verified_mirror"]))
         ) or 0
         storage = db.scalar(select(func.sum(SourceDocument.size_bytes))) or 0
 
