@@ -122,7 +122,7 @@ export default function SubjectWorkspacePage() {
               {subject.credits && <Badge>{subject.credits} credits</Badge>}
             </div>
             <h1 className="mt-2 text-xl font-bold tracking-tight sm:text-2xl">{subject.name}</h1>
-            <p className="mt-0.5 text-sm font-medium text-indigo-600 dark:text-indigo-400">{subject.code}</p>
+            <p className="mt-0.5 text-sm font-medium text-brand dark:text-brand">{subject.code}</p>
           </div>
           {progress && <ProgressRing value={progress.percentage} size={84} label="prepared" />}
         </div>
@@ -134,7 +134,7 @@ export default function SubjectWorkspacePage() {
             { label: "Syllabus", value: subject.syllabus_available ? "Official" : "Unavailable", icon: BookOpen },
           ].map((s) => (
             <div key={s.label} className="rounded-lg border border-slate-100 p-3 dark:border-slate-800">
-              <s.icon className="h-4 w-4 text-indigo-500" />
+              <s.icon className="h-4 w-4 text-brand" />
               <p className="mt-1.5 text-lg font-semibold leading-none">{s.value}</p>
               <p className="mt-1 text-[11px] text-slate-500">{s.label}</p>
             </div>
@@ -150,7 +150,7 @@ export default function SubjectWorkspacePage() {
               className={cn(
                 "flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-medium transition-colors sm:text-sm",
                 tab === t.key
-                  ? "bg-indigo-600 text-white shadow-sm"
+                  ? "bg-brand text-white shadow-sm"
                   : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
               )}>
               <t.icon className="h-3.5 w-3.5" /> {t.label}
@@ -178,7 +178,7 @@ export default function SubjectWorkspacePage() {
                   {papers.map((p) => (
                     <Card key={p.id} className="flex flex-wrap items-center justify-between gap-2 p-3.5">
                       <div className="flex items-center gap-3">
-                        <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600 dark:bg-indigo-950 dark:text-indigo-300">
+                        <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-info text-brand dark:bg-brand-info dark:text-brand">
                           <FileText className="h-4 w-4" />
                         </span>
                         <div>
@@ -246,7 +246,7 @@ export default function SubjectWorkspacePage() {
                           onClick={() => setOpenModules((cur) => open ? cur.filter((id) => id !== m.id) : [...cur, m.id])}
                           className="flex w-full items-center justify-between gap-3 p-4 text-left">
                           <div className="flex items-center gap-3">
-                            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-50 text-xs font-bold text-indigo-600 dark:bg-indigo-950 dark:text-indigo-300">
+                            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-info text-xs font-bold text-brand dark:bg-brand-info dark:text-brand">
                               M{m.number}
                             </span>
                             <div>
@@ -285,7 +285,7 @@ export default function SubjectWorkspacePage() {
                     </dl>
                     {syllabus.official_url && (
                       <a href={syllabus.official_url} target="_blank" rel="noreferrer"
-                        className="mt-3 inline-block text-xs font-medium text-indigo-600 hover:underline">
+                        className="mt-3 inline-block text-xs font-medium text-brand hover:underline">
                         Original syllabus document ↗
                       </a>
                     )}
@@ -340,7 +340,7 @@ function PredictedView({ papers }: { papers: PredictedPaper[] }) {
           <button key={p.id} onClick={() => setSet(p.set_label)}
             className={cn("rounded-lg px-4 py-2 text-sm font-medium",
               set === p.set_label
-                ? "bg-indigo-600 text-white"
+                ? "bg-brand text-white"
                 : "border border-slate-200 bg-white text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300")}>
             Paper {p.set_label}
           </button>
@@ -361,11 +361,11 @@ function PredictedView({ papers }: { papers: PredictedPaper[] }) {
             <p className="mt-2 text-sm leading-6">{q.question_text}</p>
             <div className="mt-2 flex flex-wrap items-center gap-3">
               <button onClick={() => setOpenAnswer(openAnswer === q.id ? null : q.id)}
-                className="text-[11px] font-medium text-indigo-600 hover:underline">
+                className="text-[11px] font-medium text-brand hover:underline">
                 {openAnswer === q.id ? "Hide Answer" : "See Answer"}
               </button>
               <button onClick={() => setOpenEvidence(openEvidence === q.id ? null : q.id)}
-                className="text-[11px] font-medium text-indigo-600 hover:underline">
+                className="text-[11px] font-medium text-brand hover:underline">
                 {openEvidence === q.id ? "Hide evidence" : "Why this question?"}
               </button>
               {q.related_question_ids.length > 0 && (

@@ -83,7 +83,7 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
                   value={search}
                   onChange={(e) => { setSearch(e.target.value); setOffset(0); setItems([]); }}
                   placeholder="Search question text…"
-                  className="h-8 w-full rounded-lg border border-slate-200 bg-white pl-8 pr-2 text-xs outline-none focus:ring-2 focus:ring-indigo-500 dark:border-slate-700 dark:bg-slate-900"
+                  className="h-8 w-full rounded-lg border border-slate-200 bg-white pl-8 pr-2 text-xs outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900"
                 />
               </div>
               <select value={paperId} onChange={(e) => { setPaperId(e.target.value); setOffset(0); setItems([]); }}
@@ -113,7 +113,7 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
               <button onClick={() => { setBookmarked((v) => !v); setOffset(0); setItems([]); }}
                 className={cn("flex h-8 items-center gap-1 rounded-lg border px-2 text-xs",
                   bookmarked
-                    ? "border-indigo-500 bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
+                    ? "border-brand bg-brand-info text-brand-hover dark:bg-brand-info dark:text-brand"
                     : "border-slate-200 dark:border-slate-700")}>
                 <Filter className="h-3 w-3" /> Bookmarked
               </button>
@@ -156,7 +156,7 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
                 className={cn(
                   "flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-left text-xs transition-colors",
                   paperId === String(p.id)
-                    ? "bg-indigo-50 font-medium text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
+                    ? "bg-brand-info font-medium text-brand-hover dark:bg-brand-info dark:text-brand"
                     : "text-slate-600 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-800"
                 )}>
                 <span>{p.exam_month} {p.exam_year}</span>

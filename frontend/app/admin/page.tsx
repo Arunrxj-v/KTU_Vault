@@ -57,7 +57,7 @@ export default function AdminPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
       <div className="flex items-center gap-2">
-        <ShieldCheck className="h-6 w-6 text-indigo-600" />
+        <ShieldCheck className="h-6 w-6 text-brand" />
         <h1 className="text-2xl font-bold tracking-tight">Administration</h1>
       </div>
       <p className="mt-1 text-sm text-slate-500">Dataset coverage, review queue and background jobs.</p>
@@ -73,7 +73,7 @@ export default function AdminPage() {
         <SectionTitle title="Dataset coverage matrix" subtitle="Per subject: syllabus, papers, questions, answers and missing resources"
           action={
             <input value={filter} onChange={(e) => setFilter(e.target.value)} placeholder="Filter by code, name, scheme…"
-              className="h-9 w-64 rounded-lg border border-slate-200 bg-white px-3 text-xs outline-none focus:ring-2 focus:ring-indigo-500 dark:border-slate-700 dark:bg-slate-900" />
+              className="h-9 w-64 rounded-lg border border-slate-200 bg-white px-3 text-xs outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900" />
           } />
         <Card className="overflow-x-auto">
           {coverage === null ? <div className="p-4"><LoadingBlock /></div> : (

@@ -29,6 +29,9 @@ export interface SubjectSummary {
   category?: string | null;
   semester?: number | null;
   branch_id?: number | null;
+  latest_exam?: string | null;
+  latest_paper_id?: number | null;
+  recent_sessions?: string[];
   paper_count: number;
   supplementary_paper_count: number;
   question_count: number;
@@ -142,6 +145,20 @@ export interface PaperSummary {
   question_count: number;
   verification_status: string;
   source_document_id: number;
+}
+
+export interface RecentPaper {
+  paper_id: number;
+  subject_id: number;
+  subject_code: string;
+  subject_name: string;
+  exam_year?: number | null;
+  exam_month?: string | null;
+  exam_type: string;
+  max_marks?: number | null;
+  duration_minutes?: number | null;
+  question_count: number;
+  verification_status: string;
 }
 
 export interface ModuleItem {

@@ -2,125 +2,122 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
-  BookOpen, GraduationCap, LayoutDashboard, LogOut, Menu, Moon, ShieldCheck, Sun, X,
+  ChevronDown, GraduationCap, LayoutDashboard, LogOut, Moon, ShieldCheck, Sun,
 } from "lucide-react";
+import { api } from "@/lib/api";
 import { useAuth, useTheme } from "@/components/providers";
-import { Button } from "@/components/ui";
-
-const navLinks = [
-  { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/subjects", label: "Subjects", icon: BookOpen },
-];
+import type { Scheme } from "@/lib/types";
+import { cn } from "@/components/ui";
 
 export function Navbar() {
   const { user, logout } = useAuth();
   const { theme, toggle } = useTheme();
   const pathname = usePathname();
-  const [open, setOpen] = useState(false);
+  const [schemes, setSchemes] = useState<Scheme[]>([]);
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    api<Scheme[]>("/api/catalog/schemes").then(setSchemes).catch(() => {});
+  }, []);
+
+  const scheme = schemes.find((s) => s.id === (user?.preferred_scheme_id ?? 2));
+  const context = [
+    scheme ? `${scheme.code} Scheme` : "2019 Scheme",
+    user?.preferred_semester ? `S${user.preferred_semester}` : null,
+  ].filter(Boolean).join(" · ");
+
+  const links = [
+    { href: "/subjects", label: "Subjects" },
+    { href: "/subjects#recent-papers", label: "Papers" },
+    { href: "/saved", label: "Saved" },
+  ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/80 backdrop-blur dark:border-slate-800 dark:bg-slate-950/80">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
-        <Link href="/" className="flex items-center gap-2.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white">
-            <GraduationCap className="h-5 w-5" />
+    <header className="sticky top-0 z-40 border-b border-line bg-white">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
+        {/* Brand */}
+        <Link href="/subjects" className="flex shrink-0 items-center gap-2.5">
+          <span className="flex h-8 w-8 items-center justify-center rounded-md bg-brand text-white">
+            <GraduationCap className="h-4 w-4" />
           </span>
-          <span className="text-[15px] font-semibold tracking-tight">
-            KTU <span className="text-indigo-600 dark:text-indigo-400">SupplyPrep</span>
+          <span className="text-[15px] font-semibold tracking-tight text-ink">
+            KTU SupplyPrep
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 md:flex">
-          {user && navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className={`flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                pathname.startsWith(link.href)
-                  ? "bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
-                  : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
-              }`}
-            >
-              <link.icon className="h-4 w-4" /> {link.label}
-            </Link>
-          ))}
-          {user?.role === "admin" && (
-            <Link
-              href="/admin"
-              className={`flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                pathname.startsWith("/admin")
-                  ? "bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
-                  : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
-              }`}
-            >
-              <ShieldCheck className="h-4 w-4" /> Admin
-            </Link>
-          )}
+        {/* Segmented navigation */}
+        <nav aria-label="Primary" className="hidden items-center rounded-full bg-surface p-0.5 sm:flex">
+          {links.map((link) => {
+            const active = link.href === "/subjects"
+              ? pathname === "/subjects"
+              : pathname.startsWith(link.href.split("#")[0]) && link.href !== "/subjects";
+            return (
+              <Link key={link.href} href={link.href}
+                className={cn(
+                  "rounded-full px-3.5 py-1.5 text-[13px] font-medium transition-colors duration-150",
+                  active
+                    ? "bg-brand text-white shadow-sm"
+                    : "text-ink-secondary hover:text-ink"
+                )}>
+                {link.label}
+              </Link>
+            );
+          })}
         </nav>
 
+        {/* Context + account */}
         <div className="flex items-center gap-2">
-          <button
-            onClick={toggle}
-            aria-label="Toggle dark mode"
-            className="flex h-9 w-9 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-white"
-          >
+          <Link href="/onboarding"
+            className="hidden items-center rounded-full border border-line bg-white px-3 py-1.5 text-[11px] font-medium text-ink-secondary transition-colors hover:border-line-strong hover:text-ink md:flex">
+            {context}
+          </Link>
+          <button onClick={toggle} aria-label="Toggle theme"
+            className="hidden h-8 w-8 items-center justify-center rounded-md text-ink-muted transition-colors hover:bg-surface hover:text-ink sm:flex">
             {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
           {user ? (
-            <div className="hidden items-center gap-2 sm:flex">
-              <span className="max-w-[140px] truncate text-sm text-slate-600 dark:text-slate-300">
-                {user.name}
-              </span>
-              <Button variant="ghost" size="sm" onClick={() => void logout()} aria-label="Sign out">
-                <LogOut className="h-4 w-4" />
-              </Button>
+            <div className="relative">
+              <button onClick={() => setMenuOpen((v) => !v)}
+                aria-expanded={menuOpen} aria-haspopup="menu"
+                className="flex items-center gap-1.5 rounded-md px-1.5 py-1 text-[13px] text-ink-secondary transition-colors hover:bg-surface hover:text-ink">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-brand-info text-[11px] font-semibold text-brand">
+                  {user.name.slice(0, 1).toUpperCase()}
+                </span>
+                <span className="hidden max-w-[110px] truncate lg:block">{user.name}</span>
+                <ChevronDown className="h-3.5 w-3.5" />
+              </button>
+              {menuOpen && (
+                <div role="menu"
+                  className="absolute right-0 mt-2 w-52 overflow-hidden rounded-card border border-line bg-white py-1 shadow-lg">
+                  <p className="truncate px-3 py-1.5 text-[11px] text-ink-muted">{user.email}</p>
+                  <Link href="/dashboard" onClick={() => setMenuOpen(false)}
+                    className="flex items-center gap-2 px-3 py-2 text-[13px] text-ink-body hover:bg-surface">
+                    <LayoutDashboard className="h-3.5 w-3.5" /> Dashboard
+                  </Link>
+                  {user.role === "admin" && (
+                    <Link href="/admin" onClick={() => setMenuOpen(false)}
+                      className="flex items-center gap-2 px-3 py-2 text-[13px] text-ink-body hover:bg-surface">
+                      <ShieldCheck className="h-3.5 w-3.5" /> Administration
+                    </Link>
+                  )}
+                  <button onClick={() => void logout()}
+                    className="flex w-full items-center gap-2 px-3 py-2 text-left text-[13px] text-bad-text hover:bg-bad-bg">
+                    <LogOut className="h-3.5 w-3.5" /> Sign out
+                  </button>
+                </div>
+              )}
             </div>
           ) : (
             <Link href="/login">
-              <Button size="sm">Sign in</Button>
+              <span className="inline-flex h-8 items-center rounded-md bg-brand px-3 text-xs font-medium text-white transition-colors hover:bg-brand-hover">
+                Sign in
+              </span>
             </Link>
           )}
-          <button
-            className="flex h-9 w-9 items-center justify-center rounded-lg text-slate-500 md:hidden"
-            onClick={() => setOpen((v) => !v)}
-            aria-label="Toggle menu"
-          >
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
         </div>
       </div>
-      {open && (
-        <div className="border-t border-slate-200 px-4 py-3 md:hidden dark:border-slate-800">
-          <div className="flex flex-col gap-1">
-            {user && navLinks.map((link) => (
-              <Link key={link.href} href={link.href} onClick={() => setOpen(false)}
-                className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-800">
-                <link.icon className="h-4 w-4" /> {link.label}
-              </Link>
-            ))}
-            {user?.role === "admin" && (
-              <Link href="/admin" onClick={() => setOpen(false)}
-                className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-800">
-                <ShieldCheck className="h-4 w-4" /> Admin
-              </Link>
-            )}
-            {user && (
-              <button onClick={() => void logout()}
-                className="flex items-center gap-2 rounded-lg px-3 py-2 text-left text-sm text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950">
-                <LogOut className="h-4 w-4" /> Sign out
-              </button>
-            )}
-            {!user && (
-              <Link href="/login" onClick={() => setOpen(false)}
-                className="rounded-lg px-3 py-2 text-sm font-medium text-indigo-600">
-                Sign in
-              </Link>
-            )}
-          </div>
-        </div>
-      )}
     </header>
   );
 }

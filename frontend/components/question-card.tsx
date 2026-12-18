@@ -188,7 +188,7 @@ export function QuestionCard({
               </Button>
             </>
           ) : (
-            <Link href="/login" className="text-xs font-medium text-indigo-600 hover:underline">
+            <Link href="/login" className="text-xs font-medium text-brand hover:underline">
               Sign in to track progress
             </Link>
           )}

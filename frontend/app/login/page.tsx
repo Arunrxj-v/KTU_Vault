@@ -64,7 +64,7 @@ export default function LoginPage() {
   return (
     <div className="mx-auto flex max-w-5xl flex-col items-center gap-10 px-4 py-16 sm:px-6 md:flex-row md:items-stretch md:py-24">
       <div className="flex flex-1 flex-col justify-center">
-        <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-600 text-white">
+        <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand text-white">
           <GraduationCap className="h-6 w-6" />
         </span>
         <h1 className="mt-5 text-3xl font-bold tracking-tight sm:text-4xl">Welcome back</h1>
@@ -117,12 +117,12 @@ export default function LoginPage() {
               <input
                 type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@example.com"
-                className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-indigo-500 dark:border-slate-700 dark:bg-slate-900"
+                className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900"
               />
               <input
                 value={name} onChange={(e) => setName(e.target.value)}
                 placeholder="Display name (optional)"
-                className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-indigo-500 dark:border-slate-700 dark:bg-slate-900"
+                className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900"
               />
               <Button type="submit" variant="outline" className="w-full" loading={busy}>
                 Continue with email (dev)

@@ -8,46 +8,74 @@
   color-scheme: light;
 }
 
-.dark {
-  color-scheme: dark;
-}
-
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+  @apply bg-canvas text-ink-body antialiased;
+  font-feature-settings: "cv11", "ss01";
+}
+
+h1, h2, h3, h4 {
+  @apply text-ink;
+  letter-spacing: -0.025em;
 }
 
 ::selection {
-  @apply bg-indigo-200 text-indigo-900;
+  @apply bg-brand-selected text-brand;
 }
 
+/* ---------- Academic answer typography ---------- */
 .prose-exam {
-  @apply text-[15px] leading-7;
+  @apply text-[15px] leading-[1.7] text-ink-body;
 }
 .prose-exam h1,
 .prose-exam h2,
 .prose-exam h3,
 .prose-exam h4 {
-  @apply mt-4 mb-2 font-semibold text-slate-900 dark:text-slate-100;
+  @apply mb-2 mt-5 font-semibold text-ink;
 }
 .prose-exam h1 { @apply text-xl; }
 .prose-exam h2 { @apply text-lg; }
-.prose-exam h3 { @apply text-base; }
+.prose-exam h3 { @apply text-[15px]; }
 .prose-exam p { @apply my-2; }
 .prose-exam ul { @apply my-2 list-disc pl-6; }
 .prose-exam ol { @apply my-2 list-decimal pl-6; }
 .prose-exam li { @apply my-1; }
-.prose-exam code { @apply rounded bg-slate-100 px-1.5 py-0.5 text-[13px] text-indigo-700 dark:bg-slate-800 dark:text-indigo-300; }
-.prose-exam pre { @apply my-3 overflow-x-auto rounded-lg bg-slate-900 p-4 text-[13px] text-slate-100; }
+.prose-exam strong { @apply font-semibold text-ink; }
+.prose-exam code {
+  @apply rounded bg-code px-1.5 py-0.5 font-mono text-[13px] text-brand;
+}
+.prose-exam pre {
+  @apply my-3 overflow-x-auto rounded-md border border-line bg-code p-4 font-mono text-[13px] text-ink;
+}
 .prose-exam pre code { @apply bg-transparent p-0 text-inherit; }
-.prose-exam blockquote { @apply my-3 border-l-4 border-indigo-300 pl-4 italic text-slate-600 dark:text-slate-400; }
+.prose-exam blockquote {
+  @apply my-3 border-l-2 border-brand/40 pl-4 italic text-ink-secondary;
+}
 .prose-exam table { @apply my-3 w-full border-collapse text-sm; }
-.prose-exam th, .prose-exam td { @apply border border-slate-200 px-2 py-1 text-left dark:border-slate-700; }
-.prose-exam th { @apply bg-slate-100 font-medium dark:bg-slate-800; }
-.prose-exam .katex-display { @apply my-3 overflow-x-auto; }
+.prose-exam th, .prose-exam td {
+  @apply border border-line px-2.5 py-1.5 text-left align-top;
+}
+.prose-exam th { @apply bg-tablehead font-medium text-ink; }
+.prose-exam a { @apply text-link underline underline-offset-2; }
+.prose-exam .katex-display { @apply my-3 overflow-x-auto overflow-y-hidden py-1; }
+.prose-exam hr { @apply my-5 border-line-subtle; }
 
+/* ---------- Utilities ---------- */
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

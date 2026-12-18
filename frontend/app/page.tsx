@@ -82,7 +82,7 @@ export default function LandingPage() {
             </Badge>
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
               Clear Your Backlogs.
-              <span className="block bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent">
+              <span className="block text-brand">
                 Move Forward.
               </span>
             </h1>
@@ -109,7 +109,7 @@ export default function LandingPage() {
           <div className="mx-auto mt-14 grid max-w-4xl gap-3 sm:grid-cols-3">
             {schemes.map((s) => (
               <Card key={s.code} className="flex items-center gap-3 p-4">
-                <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-50 text-sm font-bold text-indigo-600 dark:bg-indigo-950 dark:text-indigo-300">
+                <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-brand-info text-sm font-bold text-brand dark:bg-brand-info dark:text-brand">
                   {s.code}
                 </span>
                 <div>
@@ -134,7 +134,7 @@ export default function LandingPage() {
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((f) => (
             <Card key={f.title} className="p-6 transition-shadow hover:shadow-lg">
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600 dark:bg-indigo-950 dark:text-indigo-300">
+              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-info text-brand dark:bg-brand-info dark:text-brand">
                 <f.icon className="h-5 w-5" />
               </span>
               <h3 className="mt-4 font-semibold">{f.title}</h3>
@@ -156,7 +156,7 @@ export default function LandingPage() {
           <div className="mx-auto mt-12 grid max-w-5xl gap-6 md:grid-cols-3">
             {steps.map((step, i) => (
               <div key={step.title} className="relative rounded-xl border border-slate-200 p-6 dark:border-slate-800">
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-indigo-600 text-sm font-semibold text-white">
+                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand text-sm font-semibold text-white">
                   {i + 1}
                 </span>
                 <h3 className="mt-4 font-semibold">{step.title}</h3>
@@ -193,7 +193,7 @@ export default function LandingPage() {
           </div>
           <Card className="p-6">
             <div className="flex items-center gap-2 text-sm font-medium text-slate-500">
-              <Sparkles className="h-4 w-4 text-indigo-500" /> Answer depth adapts to marks
+              <Sparkles className="h-4 w-4 text-brand" /> Answer depth adapts to marks
             </div>
             <div className="mt-4 space-y-3">
               {[
@@ -203,7 +203,7 @@ export default function LandingPage() {
                 { m: "14 marks", d: "Full exam answer · algorithm · diagram · limitations" },
               ].map((row) => (
                 <div key={row.m} className="flex items-start gap-3 rounded-lg border border-slate-100 p-3 dark:border-slate-800">
-                  <span className="min-w-[64px] rounded-md bg-indigo-50 px-2 py-0.5 text-center text-xs font-semibold text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+                  <span className="min-w-[64px] rounded-md bg-brand-info px-2 py-0.5 text-center text-xs font-semibold text-brand-hover dark:bg-brand-info dark:text-brand">
                     {row.m}
                   </span>
                   <span className="text-sm text-slate-600 dark:text-slate-300">{row.d}</span>
@@ -236,15 +236,15 @@ export default function LandingPage() {
 
       {/* CTA */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
-        <Card className="relative overflow-hidden bg-indigo-600 p-10 text-center text-white dark:bg-indigo-700">
+        <Card className="relative overflow-hidden bg-brand p-10 text-center text-white dark:bg-brand-hover">
           <div className="absolute inset-0 -z-0 bg-[radial-gradient(50%_80%_at_50%_0%,rgba(255,255,255,0.15),transparent)]" />
           <div className="relative">
             <h2 className="text-3xl font-bold tracking-tight">Start preparing today</h2>
-            <p className="mx-auto mt-3 max-w-xl text-indigo-100">
+            <p className="mx-auto mt-3 max-w-xl text-brand-selected">
               Sign in with Google, pick your backlog subjects and get straight to the questions that matter.
             </p>
             <Link href="/login" className="mt-6 inline-block">
-              <Button size="lg" className="bg-white text-indigo-700 hover:bg-indigo-50">
+              <Button size="lg" className="bg-white text-brand-hover hover:bg-brand-info">
                 <BookOpen className="h-4 w-4" /> Continue with Google
               </Button>
             </Link>

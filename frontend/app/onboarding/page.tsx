@@ -114,7 +114,7 @@ export default function OnboardingPage() {
                 onClick={() => i <= stepIndex && setStep(s.key)}
                 className={cn(
                   "flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-medium transition-colors",
-                  active && "bg-indigo-600 text-white",
+                  active && "bg-brand text-white",
                   done && "bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300",
                   !active && !done && "text-slate-400"
                 )}
@@ -136,12 +136,12 @@ export default function OnboardingPage() {
                 className={cn(
                   "rounded-xl border p-5 text-left transition-all hover:shadow-md",
                   scheme?.id === s.id
-                    ? "border-indigo-500 bg-indigo-50/60 ring-2 ring-indigo-500/20 dark:bg-indigo-950/40"
+                    ? "border-brand bg-brand-info/60 ring-2 ring-brand/20 dark:bg-brand-info/40"
                     : "border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900"
                 )}>
                 <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold text-indigo-600 dark:text-indigo-400">{s.code}</span>
-                  {scheme?.id === s.id && <CheckCircle2 className="h-5 w-5 text-indigo-600" />}
+                  <span className="text-2xl font-bold text-brand dark:text-brand">{s.code}</span>
+                  {scheme?.id === s.id && <CheckCircle2 className="h-5 w-5 text-brand" />}
                 </div>
                 <p className="mt-2 font-semibold">{s.name}</p>
                 <p className="mt-1 line-clamp-3 text-xs leading-5 text-slate-500">{s.description}</p>
@@ -159,14 +159,14 @@ export default function OnboardingPage() {
                 className={cn(
                   "flex items-center justify-between rounded-xl border p-4 text-left transition-all",
                   branch?.id === b.id
-                    ? "border-indigo-500 bg-indigo-50/60 ring-2 ring-indigo-500/20 dark:bg-indigo-950/40"
+                    ? "border-brand bg-brand-info/60 ring-2 ring-brand/20 dark:bg-brand-info/40"
                     : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900"
                 )}>
                 <div>
                   <p className="font-medium">{b.name}</p>
                   <p className="text-xs uppercase text-slate-400">{b.code}</p>
                 </div>
-                {branch?.id === b.id && <CheckCircle2 className="h-5 w-5 text-indigo-600" />}
+                {branch?.id === b.id && <CheckCircle2 className="h-5 w-5 text-brand" />}
               </button>
             ))}
             {branches.length === 0 && (
@@ -186,7 +186,7 @@ export default function OnboardingPage() {
                   className={cn(
                     "rounded-xl border py-4 text-center font-semibold transition-all",
                     semester === n
-                      ? "border-indigo-500 bg-indigo-50 text-indigo-700 ring-2 ring-indigo-500/20 dark:bg-indigo-950 dark:text-indigo-300"
+                      ? "border-brand bg-brand-info text-brand-hover ring-2 ring-brand/20 dark:bg-brand-info dark:text-brand"
                       : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900"
                   )}>
                   S{n}
@@ -196,7 +196,7 @@ export default function OnboardingPage() {
                 className={cn(
                   "col-span-4 rounded-xl border py-4 text-center text-sm font-medium sm:col-span-1",
                   semester === null
-                    ? "border-indigo-500 bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
+                    ? "border-brand bg-brand-info text-brand-hover dark:bg-brand-info dark:text-brand"
                     : "border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900"
                 )}>
                 All
@@ -225,7 +225,7 @@ export default function OnboardingPage() {
                     className={cn(
                       "rounded-xl border p-4 text-left transition-all",
                       isSelected
-                        ? "border-indigo-500 bg-indigo-50/60 ring-2 ring-indigo-500/20 dark:bg-indigo-950/40"
+                        ? "border-brand bg-brand-info/60 ring-2 ring-brand/20 dark:bg-brand-info/40"
                         : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900"
                     )}>
                     <div className="flex items-start justify-between gap-2">
@@ -235,7 +235,7 @@ export default function OnboardingPage() {
                       </div>
                       <span className={cn(
                         "flex h-5 w-5 shrink-0 items-center justify-center rounded-full border",
-                        isSelected ? "border-indigo-600 bg-indigo-600 text-white" : "border-slate-300 dark:border-slate-600"
+                        isSelected ? "border-brand bg-brand text-white" : "border-slate-300 dark:border-slate-600"
                       )}>
                         {isSelected && <Check className="h-3 w-3" />}
                       </span>

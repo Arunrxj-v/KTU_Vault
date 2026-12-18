@@ -87,7 +87,7 @@ export default function DashboardPage() {
         <div className="lg:col-span-2">
           <SectionTitle title="My Backlog Subjects"
             subtitle="Each card opens its preparation workspace"
-            action={<Link href="/subjects" className="text-xs font-medium text-indigo-600 hover:underline">View all</Link>} />
+            action={<Link href="/subjects" className="text-xs font-medium text-brand hover:underline">View all</Link>} />
           {data.subjects.length === 0 ? (
             <EmptyState icon={<BookOpen className="h-8 w-8" />} title="No subjects selected"
               description="Pick your backlog subjects to start preparing."
@@ -98,7 +98,7 @@ export default function DashboardPage() {
                 <Card key={s.id} className="group p-5 transition-shadow hover:shadow-lg">
                   <div className="flex items-start justify-between gap-2">
                     <div>
-                      <p className="text-xs font-medium uppercase tracking-wide text-indigo-600 dark:text-indigo-400">{s.code}</p>
+                      <p className="text-xs font-medium uppercase tracking-wide text-brand dark:text-brand">{s.code}</p>
                       <h3 className="mt-1 font-semibold leading-snug">{s.name}</h3>
                     </div>
                     <ProgressRing value={s.progress.percentage} size={56} stroke={5} />
@@ -161,15 +161,15 @@ export default function DashboardPage() {
             </Card>
           </div>
 
-          <Card className="bg-indigo-50/70 p-5 dark:bg-indigo-950/30">
-            <div className="flex items-center gap-2 text-sm font-semibold text-indigo-800 dark:text-indigo-200">
+          <Card className="bg-brand-info/70 p-5 dark:bg-brand-info/30">
+            <div className="flex items-center gap-2 text-sm font-semibold text-brand-hover dark:text-brand-selected">
               <Target className="h-4 w-4" /> Daily focus
             </div>
-            <p className="mt-2 text-sm leading-6 text-indigo-900/80 dark:text-indigo-100/80">
+            <p className="mt-2 text-sm leading-6 text-brand-selected/80 dark:text-brand-selected/80">
               Work through one paper, then revise its repeated concepts. Consistency beats
               marathon sessions.
             </p>
-            <div className="mt-3 flex items-center gap-3 text-[11px] text-indigo-700/70 dark:text-indigo-300/70">
+            <div className="mt-3 flex items-center gap-3 text-[11px] text-brand-hover/70 dark:text-brand/70">
               <span className="flex items-center gap-1"><Flame className="h-3.5 w-3.5" /> keep the streak</span>
               <span className="flex items-center gap-1"><Clock3 className="h-3.5 w-3.5" /> 25 min blocks</span>
             </div>

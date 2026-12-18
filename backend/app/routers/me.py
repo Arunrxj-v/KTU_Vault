@@ -255,13 +255,20 @@ def revision_workspace(
 @router.get("/me/bookmarks")
 def my_bookmarks(db: Session = Depends(get_db), user: User = Depends(get_current_user)):
     rows = db.execute(
-        select(Bookmark, Question)
+        select(Bookmark, Question, ExaminationPaper, Subject)
         .join(Question, Question.id == Bookmark.question_id)
+        .join(ExaminationPaper, ExaminationPaper.id == Question.paper_id)
+        .join(Subject, Subject.id == ExaminationPaper.subject_id)
         .where(Bookmark.user_id == user.id)
         .order_by(Bookmark.created_at.desc())
     ).all()
     return [
         {"question_id": q.id, "question_text": q.question_text, "marks": q.marks,
-         "module": q.module_number, "bookmarked_at": b.created_at}
-        for b, q in rows
+         "module": q.module_number, "bookmarked_at": b.created_at,
+         "subject_id": paper.subject_id, "subject_code": subject.code,
+         "subject_name": subject.name, "paper_id": paper.id,
+         "exam_year": paper.exam_year, "exam_month": paper.exam_month,
+         "exam_type": paper.exam_type, "section": q.section,
+         "question_number": q.question_number, "subquestion": q.subquestion}
+        for b, q, paper, subject in rows
     ]

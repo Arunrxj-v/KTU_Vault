@@ -180,7 +180,7 @@ export function MockTab({ subjectId }: { subjectId: number }) {
               <button key={p.id} onClick={() => setSelectedSet(p.set_label)}
                 className={cn("rounded-lg border px-4 py-2 text-sm font-medium",
                   selectedSet === p.set_label
-                    ? "border-indigo-500 bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
+                    ? "border-brand bg-brand-info text-brand-hover dark:bg-brand-info dark:text-brand"
                     : "border-slate-200 dark:border-slate-700")}>
                 Paper {p.set_label}
               </button>
@@ -208,9 +208,9 @@ export function MockTab({ subjectId }: { subjectId: number }) {
           <h2 className="mt-3 text-xl font-bold">Exam submitted</h2>
           <p className="mt-1 text-sm text-slate-500">{result.notice}</p>
           <div className="mx-auto mt-5 grid max-w-md grid-cols-2 gap-3">
-            <div className="rounded-xl bg-indigo-50 p-4 dark:bg-indigo-950">
-              <p className="text-3xl font-bold text-indigo-700 dark:text-indigo-300">{result.estimated_marks}</p>
-              <p className="text-xs text-indigo-600/70 dark:text-indigo-300/70">estimated marks</p>
+            <div className="rounded-xl bg-brand-info p-4 dark:bg-brand-info">
+              <p className="text-3xl font-bold text-brand-hover dark:text-brand">{result.estimated_marks}</p>
+              <p className="text-xs text-brand/70 dark:text-brand/70">estimated marks</p>
             </div>
             <div className="rounded-xl bg-slate-100 p-4 dark:bg-slate-800">
               <p className="text-3xl font-bold">{result.max_marks}</p>
@@ -282,7 +282,7 @@ export function MockTab({ subjectId }: { subjectId: number }) {
       <div>
         <Card className="flex flex-wrap items-center justify-between gap-3 p-3">
           <div className="flex items-center gap-2 text-sm font-medium">
-            <ClipboardCheck className="h-4 w-4 text-indigo-500" /> Paper {mock.set_label} · Mock exam
+            <ClipboardCheck className="h-4 w-4 text-brand" /> Paper {mock.set_label} · Mock exam
           </div>
           <div className="flex items-center gap-3">
             <span className={cn("flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-sm font-semibold tabular-nums",
@@ -314,7 +314,7 @@ export function MockTab({ subjectId }: { subjectId: number }) {
               onBlur={() => void saveAttempt(attempt.id, drafts[attempt.id] ?? "", reviewFlags[attempt.id] ?? false)}
               rows={10}
               placeholder="Write your answer here. Drafts save automatically."
-              className="mt-4 w-full rounded-lg border border-slate-200 bg-white p-3 text-sm outline-none focus:ring-2 focus:ring-indigo-500 dark:border-slate-700 dark:bg-slate-950"
+              className="mt-4 w-full rounded-lg border border-slate-200 bg-white p-3 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-950"
             />
             <div className="mt-2 flex items-center justify-between text-[11px] text-slate-400">
               <span>{savedAt[attempt.id] ? `Saved at ${savedAt[attempt.id]}` : "Not saved yet"}</span>
@@ -344,7 +344,7 @@ export function MockTab({ subjectId }: { subjectId: number }) {
               return (
                 <button key={a.id} onClick={() => setActive(i)}
                   className={cn("flex h-8 items-center justify-center rounded-md text-[11px] font-medium transition-colors",
-                    i === active && "ring-2 ring-indigo-500 ring-offset-1 dark:ring-offset-slate-900",
+                    i === active && "ring-2 ring-brand ring-offset-1 dark:ring-offset-slate-900",
                     flagged ? "bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300"
                       : has ? "bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"
                         : "bg-slate-100 text-slate-500 dark:bg-slate-800")}>

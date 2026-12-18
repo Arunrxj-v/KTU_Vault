@@ -684,6 +684,7 @@ def main() -> None:
         "validate": cmd_validate,
         "load": cmd_load,
         "load-ready": cmd_load_ready,
+        "release": cmd_release,
         "checkpoint": cmd_checkpoint,
         "status": cmd_status,
     }[args.command](args)
