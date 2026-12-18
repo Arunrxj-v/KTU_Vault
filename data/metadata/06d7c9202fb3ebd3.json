@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s4/mat206/2023-june-1322.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s4/mat206/2023-june-1322.pdf",
+  "checksum_sha256": "06d7c9202fb3ebd3e63b4239e3525e812a47edbb2e5d82bbfe3f63b03171a6b9",
+  "size_bytes": 1298624,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:57:39.176350+00:00",
+  "scheme": "2019",
+  "subject_code": "MAT206",
+  "subject_name": "Graph Theory",
+  "exam_year": 2023,
+  "exam_month": "June",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s4/mat206"
+}

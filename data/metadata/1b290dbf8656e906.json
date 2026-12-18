@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s7/cst401/2026-may-4486.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s7/cst401/2026-may-4486.pdf",
+  "checksum_sha256": "1b290dbf8656e906ffc53f9c45f023a1cafe5f604ac30cfa6b10869934ea64dd",
+  "size_bytes": 287416,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:57:07.754757+00:00",
+  "scheme": "2019",
+  "subject_code": "CST401",
+  "subject_name": "Artificial Intelligence",
+  "exam_year": 2026,
+  "exam_month": "May",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s7/cst401"
+}

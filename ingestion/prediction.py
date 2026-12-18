@@ -105,6 +105,8 @@ def _answer_id_for(db: Session, question_id: int) -> int | None:
 
 
 def generate_for_subject(db: Session, subject_id: int, sets: tuple[str, ...] = ("A", "B", "C")) -> dict:
+    from ingestion.analysis import similarity
+
     subject = db.get(Subject, subject_id)
     if subject is None:
         return {"error": "subject not found"}
@@ -112,6 +114,18 @@ def generate_for_subject(db: Session, subject_id: int, sets: tuple[str, ...] = (
     ranked = _ranked_clusters(db, subject_id)
     if not ranked:
         return {"subject": subject.code, "generated": 0, "reason": "no clusters"}
+    basis = "historical_evidence" if structure["derived_from_papers"] >= 3 else "syllabus_based_practice"
+    structure = {
+        **structure,
+        "basis": basis,
+        "basis_note": (
+            "Assembled from verified historical supplementary papers; evidence scores are "
+            "historical frequencies, not calibrated probabilities."
+            if basis == "historical_evidence" else
+            "Too few verified historical papers for reliable prediction: treat this as a "
+            "syllabus-based practice paper, not a prediction."
+        ),
+    }
 
     by_module: dict[int, list] = {}
     for cluster, stat in ranked:
@@ -146,6 +160,7 @@ def generate_for_subject(db: Session, subject_id: int, sets: tuple[str, ...] = (
         db.flush()
 
         used_clusters: set[int] = set()
+        selected_texts: list[str] = []
         number = 1
 
         def add_slot(section: str, marks: int | None, module: int | None,
@@ -159,25 +174,21 @@ def generate_for_subject(db: Session, subject_id: int, sets: tuple[str, ...] = (
                 cluster, stat, representative = pool[idx]
                 if cluster.id in used:
                     continue
-                chosen = (cluster, stat, representative, False)
+                if len(representative.question_text) < 15:
+                    continue  # OCR fragment, not a usable practice question
+                if any(similarity(representative.question_text, t) >= 0.6
+                       for t in selected_texts):
+                    continue  # semantic duplicate within this paper
+                chosen = (cluster, stat, representative)
                 break
-            if chosen is None and pool:
-                # small archive: reuse the top-ranked concept, explicitly flagged
-                cluster, stat, representative = pool[set_index % len(pool)]
-                chosen = (cluster, stat, representative, True)
             if chosen is None:
                 return False
-            cluster, stat, representative, reused = chosen
+            cluster, stat, representative = chosen
             used.add(cluster.id)
+            selected_texts.append(representative.question_text)
             evidence = dict(stat.evidence or {})
             evidence["cluster_id"] = cluster.id
             evidence["historical_question_ids"] = _cluster_questions(db, cluster.id)
-            if reused:
-                evidence["pool_exhausted"] = True
-                evidence["reuse_note"] = (
-                    "The verified archive for this subject is small; this concept was "
-                    "reused to keep the paper structure complete."
-                )
             db.add(PredictedQuestion(
                 predicted_paper_id=paper.id,
                 question_text=representative.question_text,
@@ -198,14 +209,13 @@ def generate_for_subject(db: Session, subject_id: int, sets: tuple[str, ...] = (
         # Part B first: each module has two alternative full questions (OR),
         # each with two sub-questions worth half the full marks.
         all_pool = [row for rows in by_module.values() for row in rows]
-        part_b_used: set[int] = set()
         number = 11
         for module in structure["modules"]:
             pool = by_module.get(module) or all_pool
             half = structure["part_b_full_marks"] // 2
             for _ in range(structure["part_b_questions_per_module"]):
-                add_slot("Part B", half, module, pool, str(number), "a", used=part_b_used)
-                add_slot("Part B", half, module, pool, str(number), "b", used=part_b_used)
+                add_slot("Part B", half, module, pool, str(number), "a")
+                add_slot("Part B", half, module, pool, str(number), "b")
                 number += 1
 
         # Part A: two questions per module. Concepts may repeat across parts

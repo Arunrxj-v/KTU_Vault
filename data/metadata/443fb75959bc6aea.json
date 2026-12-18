@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s4/cst206/2023-june-1315.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s4/cst206/2023-june-1315.pdf",
+  "checksum_sha256": "443fb75959bc6aea53ffc01517087cab4e8bfbe77e8891cfb4fcb32cbe846692",
+  "size_bytes": 1585888,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:57:02.360293+00:00",
+  "scheme": "2019",
+  "subject_code": "CST206",
+  "subject_name": "Operating Systems",
+  "exam_year": 2023,
+  "exam_month": "June",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s4/cst206"
+}

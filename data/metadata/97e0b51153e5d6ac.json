@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s6/cst306/2025-december-1423.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s6/cst306/2025-december-1423.pdf",
+  "checksum_sha256": "97e0b51153e5d6ac723f8f2e9df6edcae71efe977e82cab9caedf74fc17d9107",
+  "size_bytes": 2381661,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:54:21.603571+00:00",
+  "scheme": "2019",
+  "subject_code": "CST306",
+  "subject_name": "Algorithm Analysis And Design",
+  "exam_year": 2025,
+  "exam_month": "December",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s6/cst306"
+}

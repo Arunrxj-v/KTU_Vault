@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s4/mat206/2024-january-1321.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s4/mat206/2024-january-1321.pdf",
+  "checksum_sha256": "a4450e4a7e01ed398a7e43b1b366c2d5e5b97d023d01af19c66347c74d10b893",
+  "size_bytes": 1717007,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:57:37.642862+00:00",
+  "scheme": "2019",
+  "subject_code": "MAT206",
+  "subject_name": "Graph Theory",
+  "exam_year": 2024,
+  "exam_month": "January",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s4/mat206"
+}

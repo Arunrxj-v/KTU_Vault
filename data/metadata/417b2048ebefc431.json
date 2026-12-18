@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s8/cst426/2025-september-1512.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s8/cst426/2025-september-1512.pdf",
+  "checksum_sha256": "417b2048ebefc4312c2617a555ab62ea040b96cdafd440d6d22f18a911163d40",
+  "size_bytes": 2588670,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:57:29.060240+00:00",
+  "scheme": "2019",
+  "subject_code": "CST426",
+  "subject_name": "Clientserver Architecture",
+  "exam_year": 2025,
+  "exam_month": "September",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s8/cst426"
+}

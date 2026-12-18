@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s4/cst202/2026-january-1308.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s4/cst202/2026-january-1308.pdf",
+  "checksum_sha256": "dc3403cf92ebb8f62a373f808d1d5fdf436f878e9d5d87a9a662c429ebdd9819",
+  "size_bytes": 1930819,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:56:34.113013+00:00",
+  "scheme": "2019",
+  "subject_code": "CST202",
+  "subject_name": "Computerorganis Ation And Architecture",
+  "exam_year": 2026,
+  "exam_month": "January",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s4/cst202"
+}

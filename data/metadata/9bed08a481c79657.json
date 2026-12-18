@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s3/cst205/2023-december-1269.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s3/cst205/2023-december-1269.pdf",
+  "checksum_sha256": "9bed08a481c79657944c0e5247604f6d11ab2215cc0233bce753d2461b1863f4",
+  "size_bytes": 391885,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:56:53.596327+00:00",
+  "scheme": "2019",
+  "subject_code": "CST205",
+  "subject_name": "Objectoriented Programming Using Java",
+  "exam_year": 2023,
+  "exam_month": "December",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s3/cst205"
+}

@@ -13,7 +13,8 @@ Phase 8 - testing & deployment (vertical slice operational; full academic expans
 - [x] Dedicated project directory, git repository, documented directory structure.
 - [x] Source registry and legal/access notes.
 - [x] Downloader with SHA-256 deduplication and dataset manifest.
-- [x] 13 real KTU supplementary papers + 1 official CSE curriculum document downloaded.
+- [x] Real KTU supplementary papers + official CSE curriculum documents.
+- [x] Full CSE S1-S8 curriculum registered (73 subjects, 84 mappings, 2019 scheme).
 - [x] OCR fallback (RapidOCR) for scanned papers, with confidence flags.
 - [x] Question parser: parts, modules, sub-questions, OR groups, marks, review flags.
 - [x] Official syllabus parser: 31 CSE subjects, 130 modules (2019 scheme).
@@ -21,33 +22,33 @@ Phase 8 - testing & deployment (vertical slice operational; full academic expans
 - [x] Alembic initial migration.
 - [x] FastAPI API: catalog, questions, search/filter, answers, progress, bookmarks,
       revision, dashboard, important questions, predicted papers, mock exams, admin.
-- [x] Session auth + Google OAuth integration + development-only email sign-in.
+- [x] Session auth + Google OAuth integration (credentials configured, provider live).
 - [x] Semantic clustering and explainable importance scoring.
 - [x] Predicted paper generation (A/B/C) with evidence per question.
-- [x] AI answer engine (Ollama / OpenAI-compatible) with validation and caching.
+- [x] Pre-generated, permanently stored answers (100% of the first 180 eligible questions);
+      the runtime never calls an AI model.
 - [x] Next.js frontend: landing, login, onboarding, dashboard, subject workspace
       (8 tabs), admin dashboard, privacy and terms.
-- [x] Background worker + admin-triggered jobs.
+- [x] Background worker + admin-triggered jobs (no AI tasks).
 - [x] Docker Compose packaging and local deployment.
-- [x] 20 automated tests passing.
+- [x] 22 automated tests passing.
 
 ## Pending
 
-- [ ] Google OAuth credentials (cannot be created without the account owner).
-- [ ] Bulk answer generation for all 183 questions (bounded by local model speed).
+- [ ] Answer generation for the questions in the newly expanded paper archive.
 - [ ] Human review of flagged OCR extractions.
-- [ ] 2016 and 2024 scheme curriculum ingestion.
-- [ ] More branches (ECE, EEE, ME, CE, IT, AI&DS, AI&ML ...) and semesters.
+- [ ] 2016 and 2024 scheme curriculum registration (ECE/ME documents staged; CSE pending).
+- [ ] More branches (ECE, ME, IT, AI&DS, AI&ML ...) registered from staged documents.
 - [ ] Figure cropping workflow for scanned diagrams.
 - [ ] Prediction backtesting harness against held-out historical papers.
 - [ ] Rate limiting middleware and admin document-upload endpoint.
 - [ ] Scheduled update cron installation (script ready, crontab intentionally untouched).
-- [ ] pgvector-based embedding search (Python similarity used for the current scale).
+- [ ] pgvector-based embedding search (Python similarity used at current scale).
 
 ## Blocked
 
 - Public HTTPS deployment and domain configuration require owner approval and credentials.
-- Google sign-in requires OAuth client credentials from the account owner.
+- Google OAuth is configured for localhost; a production redirect URI is needed for public deployment.
 
 ## Technical decisions
 

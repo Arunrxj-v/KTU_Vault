@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s6/cst304/2025-december-1420.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s6/cst304/2025-december-1420.pdf",
+  "checksum_sha256": "d478c1d8dfd9ec381407c2e5ec68c579e9d9cd89669af80c0509f1c2aa5347cc",
+  "size_bytes": 1873167,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:54:15.850615+00:00",
+  "scheme": "2019",
+  "subject_code": "CST304",
+  "subject_name": "Computer Graphics And Image Processing",
+  "exam_year": 2025,
+  "exam_month": "December",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s6/cst304"
+}

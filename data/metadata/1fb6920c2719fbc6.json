@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s3/cst201/2025-may-1267.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s3/cst201/2025-may-1267.pdf",
+  "checksum_sha256": "1fb6920c2719fbc60f0223e2d41bff9442ffcf80a72aa1a696f5862ed19fd594",
+  "size_bytes": 1148106,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:56:29.338589+00:00",
+  "scheme": "2019",
+  "subject_code": "CST201",
+  "subject_name": "Data Structures",
+  "exam_year": 2025,
+  "exam_month": "May",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s3/cst201"
+}

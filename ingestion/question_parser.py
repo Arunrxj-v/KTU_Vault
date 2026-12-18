@@ -30,6 +30,22 @@ INSTRUCTION = re.compile(
     r"^\s*\(?\s*(Answer|Each question|Students should|All questions|"
     r"Maximum|No\.? of questions|Time)", re.I
 )
+CONTINUATION_END = re.compile(
+    r"(,|;|:|-|–|and|or|of|the|with|for|in|to|from|by|is|are|as|using|"
+    r"following|below|above|respectively|\()\s*$", re.I
+)
+SUBPART_ONLY = re.compile(r"^\s*(\(?[ivx]+\)|\(?[a-d]\))\s", re.I)
+QUESTION_BOUNDARY = re.compile(
+    r"(?<=[?.!])\s+(?=(?:Draw|Explain|What|Define|Discuss|Compare|Differentiate|List|"
+    r"Mention|State|Write|Describe|Illustrate|Identify|Name|Classify|How|Why|Give|Show|"
+    r"Derive|Prove|Calculate|Find|Determine|Design|Construct|Justify|Analyse|Analyze|"
+    r"Consider|If)\b)"
+)
+STARTS_WITH_STARTER = re.compile(
+    r"^(Draw|Explain|What|Define|Discuss|Compare|Differentiate|List|Mention|State|Write|"
+    r"Describe|Illustrate|Identify|Name|Classify|How|Why|Give|Show|Derive|Prove|Calculate|"
+    r"Find|Determine|Design|Construct|Justify|Analyse|Analyze|Consider)\b", re.I
+)
 
 ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
 
@@ -88,20 +104,25 @@ def _quality_score(text: str) -> str:
 
 
 def _extract_text(path: Path, doc: pymupdf.Document, *,
-                  use_ocr: bool = True) -> tuple[list[str], str, list[str]]:
+                  use_ocr: bool = True,
+                  force_ocr: bool = False) -> tuple[list[str], str, list[str]]:
     """Return (page texts, overall quality, review flags).
 
     Native text is preferred. OCR is applied page-by-page only when a page has no
-    usable text layer, and the result is flagged as machine transcription.
+    usable text layer (or when a retry is forced because the structure was
+    incomplete), and the result is flagged as machine transcription.
     """
     pages = [p.get_text() for p in doc]
     flags: list[str] = []
     ocr_used = False
     if use_ocr:
-        needs_ocr = [
-            i + 1 for i, text in enumerate(pages)
-            if len(re.findall(r"[A-Za-z]{2,}", text)) < 15
-        ]
+        needs_ocr = (
+            list(range(1, len(pages) + 1)) if force_ocr
+            else [
+                i + 1 for i, text in enumerate(pages)
+                if len(re.findall(r"[A-Za-z]{2,}", text)) < 15
+            ]
+        )
         if needs_ocr:
             try:
                 from ingestion.ocr import ocr_pdf
@@ -202,15 +223,35 @@ def _iter_lines(pages: list[str]) -> list[tuple[int, str]]:
             stripped = line.strip()
             if not stripped or NOISE.search(stripped) or INSTRUCTION.match(stripped):
                 continue
-            if re.fullmatch(r"[-–—•.\d\s]+", stripped):
+            letters = len(re.findall(r"[A-Za-z]", stripped))
+            if re.fullmatch(r"[-–—•.\s]+", stripped):
                 continue
+            if letters < 3 and not re.fullmatch(r"\d{1,2}", stripped):
+                continue  # OCR junk or marks line handled separately
             out.append((page_no, stripped))
     return out
 
 
 def parse_paper_pdf(path: Path, *, use_ocr: bool = True) -> ParsedPaper:
+    """Parse a paper, retrying with full-page OCR when the structure is incomplete."""
+    result = _parse_once(path, use_ocr=use_ocr, force_ocr=False)
+    part_a = sum(1 for q in result.questions if q.section == "Part A")
+    part_b = sum(1 for q in result.questions if q.section == "Part B")
+    if use_ocr and (part_a < 8 or part_b < 10):
+        retry = _parse_once(path, use_ocr=True, force_ocr=True)
+        retry_a = sum(1 for q in retry.questions if q.section == "Part A")
+        retry_b = sum(1 for q in retry.questions if q.section == "Part B")
+        if (retry_a + retry_b) > (part_a + part_b):
+            retry.review_flags.append("ocr_retry_used")
+            return retry
+    return result
+
+
+def _parse_once(path: Path, *, use_ocr: bool, force_ocr: bool) -> ParsedPaper:
     doc = pymupdf.open(path)
-    pages, quality, ocr_flags = _extract_text(path, doc, use_ocr=use_ocr)
+    pages, quality, ocr_flags = _extract_text(
+        path, doc, use_ocr=use_ocr, force_ocr=force_ocr
+    )
     header = _header(pages)
     checksum = hashlib.sha256(path.read_bytes()).hexdigest()
     lines = _iter_lines(pages)
@@ -284,15 +325,47 @@ def parse_paper_pdf(path: Path, *, use_ocr: bool = True) -> ParsedPaper:
         number_match = QUESTION_START.match(line)
 
         if section == "Part A":
+            segments = QUESTION_BOUNDARY.split(line)
+            if len(segments) > 1 and current is not None:
+                first = segments[0]
+                current.text += " " + first
+                current.text, marks, _ = _extract_marks(current.text, allow_midline=False)
+                if marks is not None:
+                    current.marks = current.marks or marks
+                for segment in segments[1:]:
+                    if not segment.strip():
+                        continue
+                    start(section, str(part_a_counter + 1), None, segment, page_no, None)
+                    part_a_counter += 1
+                    current.review_flags.append("question_number_inferred")
+                    current.review_flags.append("split_from_merged_ocr_line")
+                continue
+            if re.fullmatch(r"\d{1,2}", line) and current is not None and current.marks is None:
+                current.marks = int(line)
+                continue
             explicit = bool(number_match) and not subq_match
             previous_complete = bool(re.search(r"(?:^|\s)\d{1,2}\s*$", current.text)) if current else True
-            sentence_end = bool(current and re.search(r"[.?!]\s*$", current.text))
-            starts_new = (
-                current is None
-                or explicit
-                or previous_complete
-                or (sentence_end and line[:1].isupper() and len(current.text) > 30)
+            starter = bool(STARTS_WITH_STARTER.match(line))
+            continues = (
+                current is not None
+                and not explicit
+                and not starter
+                and (
+                    bool(CONTINUATION_END.search(current.text))
+                    or bool(SUBPART_ONLY.match(line))
+                    or line[:1].islower()
+                )
             )
+            if current is None or explicit:
+                starts_new = True
+            elif continues:
+                starts_new = False
+            elif starter:
+                starts_new = True
+            else:
+                starts_new = previous_complete or current.marks is not None or (
+                    line[:1].isupper() and len(current.text) > 25
+                )
             if starts_new:
                 number = number_match.group(1) if explicit else str(part_a_counter + 1)
                 body = line[number_match.end():] if explicit else line

@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s6/cst302/2023-may-1419.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s6/cst302/2023-may-1419.pdf",
+  "checksum_sha256": "df5afd5399c8dea261293cead1148706c0d58db3f4ae174842452bd9d96818cf",
+  "size_bytes": 1227124,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:54:13.738231+00:00",
+  "scheme": "2019",
+  "subject_code": "CST302",
+  "subject_name": "Compiler Design",
+  "exam_year": 2023,
+  "exam_month": "May",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s6/cst302"
+}

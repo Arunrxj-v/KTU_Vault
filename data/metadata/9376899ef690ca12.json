@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s7/cst413/2024-may-supplementary-f26839c8-8348-430d-aca2-b300be60de96.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s7/cst413/2024-may-supplementary-f26839c8-8348-430d-aca2-b300be60de96.pdf",
+  "checksum_sha256": "9376899ef690ca12808ab108daa93026f265a8f2d39c57c4982ac54ec98b3de6",
+  "size_bytes": 815524,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:57:18.851843+00:00",
+  "scheme": "2019",
+  "subject_code": "CST413",
+  "subject_name": "Machine Learning",
+  "exam_year": 2024,
+  "exam_month": "May",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s7/cst413"
+}

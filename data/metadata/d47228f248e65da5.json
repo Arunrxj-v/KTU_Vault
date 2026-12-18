@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s4/cst206/2026-january-1314.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s4/cst206/2026-january-1314.pdf",
+  "checksum_sha256": "d47228f248e65da5ec2b49ce43772d67b2622656951eaa9ae48c9278e3af0851",
+  "size_bytes": 1921570,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:56:58.707167+00:00",
+  "scheme": "2019",
+  "subject_code": "CST206",
+  "subject_name": "Operating Systems",
+  "exam_year": 2026,
+  "exam_month": "January",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s4/cst206"
+}

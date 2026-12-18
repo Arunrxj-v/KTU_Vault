@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s3/cst201/2023-december-1265.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s3/cst201/2023-december-1265.pdf",
+  "checksum_sha256": "6a1dbc4e2a99e676ded6cc0fcf9ae8d858a43e5a386b67c05e7c67b25f3a8f3b",
+  "size_bytes": 381668,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:56:30.263648+00:00",
+  "scheme": "2019",
+  "subject_code": "CST201",
+  "subject_name": "Data Structures",
+  "exam_year": 2023,
+  "exam_month": "December",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s3/cst201"
+}

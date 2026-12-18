@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s6/cst302/2025-december-1417.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s6/cst302/2025-december-1417.pdf",
+  "checksum_sha256": "9f81b5da056346155b906835f81f817f8476c3df5fcf734f845293ac2485fe86",
+  "size_bytes": 1994826,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:54:11.090949+00:00",
+  "scheme": "2019",
+  "subject_code": "CST302",
+  "subject_name": "Compiler Design",
+  "exam_year": 2025,
+  "exam_month": "December",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s6/cst302"
+}

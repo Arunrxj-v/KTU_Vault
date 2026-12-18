@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s8/cst402/2026-september-4489.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s8/cst402/2026-september-4489.pdf",
+  "checksum_sha256": "2d5229532b5a3d824e37099fc16fe4dbfac91d549bb2f0ad9378f1ff00bd6b8b",
+  "size_bytes": 270391,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:57:13.124919+00:00",
+  "scheme": "2019",
+  "subject_code": "CST402",
+  "subject_name": "Distributed Computing",
+  "exam_year": 2026,
+  "exam_month": "September",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s8/cst402"
+}

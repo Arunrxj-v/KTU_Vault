@@ -132,8 +132,11 @@ def predicted_papers(subject_id: int, db: Session = Depends(get_db)):
         select(PredictedPaper).where(PredictedPaper.subject_id == subject_id)
         .order_by(PredictedPaper.set_label, PredictedPaper.generation.desc())
     ).all()
+    latest: dict[str, PredictedPaper] = {}
+    for paper in papers:
+        latest.setdefault(paper.set_label, paper)
     out = []
-    for p in papers:
+    for p in latest.values():
         out.append({
             "id": p.id,
             "set_label": p.set_label,

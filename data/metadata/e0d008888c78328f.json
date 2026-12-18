@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s3/cst205/2026-june-4473.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s3/cst205/2026-june-4473.pdf",
+  "checksum_sha256": "e0d008888c78328f73b8a0e8350292d14994ff191fe11ed975a2919c1cf7ae35",
+  "size_bytes": 429188,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:56:51.108540+00:00",
+  "scheme": "2019",
+  "subject_code": "CST205",
+  "subject_name": "Objectoriented Programming Using Java",
+  "exam_year": 2026,
+  "exam_month": "June",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s3/cst205"
+}

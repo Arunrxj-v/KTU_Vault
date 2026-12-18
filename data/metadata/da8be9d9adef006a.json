@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s8/cst402/2023-october-1510.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s8/cst402/2023-october-1510.pdf",
+  "checksum_sha256": "da8be9d9adef006a8e5d356079c013d9fe4b0780b73bee856254c28274774df1",
+  "size_bytes": 882203,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:57:17.072069+00:00",
+  "scheme": "2019",
+  "subject_code": "CST402",
+  "subject_name": "Distributed Computing",
+  "exam_year": 2023,
+  "exam_month": "October",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s8/cst402"
+}

@@ -21,8 +21,18 @@ def main() -> None:
     manifest = load_manifest()
     docs = [d for d in manifest["documents"] if d["document_type"] == "question_paper"]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    force = "--force" in sys.argv
+    done = set()
+    if not force:
+        for f in OUT_DIR.glob("*.json"):
+            try:
+                done.add(json.loads(f.read_text()).get("source_checksum"))
+            except Exception:
+                continue
     summary = []
     for doc in docs:
+        if doc["checksum_sha256"] in done:
+            continue
         path = Path(doc["file_path"])
         if not path.exists():
             print(f"MISSING FILE {path}")

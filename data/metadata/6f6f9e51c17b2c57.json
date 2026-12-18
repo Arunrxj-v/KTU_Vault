@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s4/cst202/2023-june-1309.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s4/cst202/2023-june-1309.pdf",
+  "checksum_sha256": "6f6f9e51c17b2c570903c8ae31e09e1b67f60d8c99cb24b762323dadbe131a71",
+  "size_bytes": 1098704,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:56:38.203677+00:00",
+  "scheme": "2019",
+  "subject_code": "CST202",
+  "subject_name": "Computerorganis Ation And Architecture",
+  "exam_year": 2023,
+  "exam_month": "June",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s4/cst202"
+}

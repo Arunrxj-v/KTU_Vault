@@ -4,6 +4,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import text
+from starlette.middleware.sessions import SessionMiddleware
 
 from app.config import get_settings
 from app.db import engine
@@ -22,6 +23,16 @@ app = FastAPI(
     version="0.1.0",
     description="Supplementary examination preparation platform for KTU B.Tech students.",
     lifespan=lifespan,
+)
+
+# Authlib stores the OAuth state/nonce in request.session during the Google
+# redirect flow, so Starlette's signed-cookie session middleware is required.
+app.add_middleware(
+    SessionMiddleware,
+    secret_key=settings.session_secret,
+    session_cookie="supplyprep_oauth_state",
+    same_site="lax",
+    https_only=settings.is_production,
 )
 
 app.add_middleware(

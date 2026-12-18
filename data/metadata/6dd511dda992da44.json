@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s7/cst401/2023-may-supplementary-3d22db92-2fbd-42d7-a8c5-9dff3fd5e16c.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s7/cst401/2023-may-supplementary-3d22db92-2fbd-42d7-a8c5-9dff3fd5e16c.pdf",
+  "checksum_sha256": "6dd511dda992da44621b7cb67db947eae795bb7fdba97e4d2386747521f33256",
+  "size_bytes": 187012,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:57:10.286854+00:00",
+  "scheme": "2019",
+  "subject_code": "CST401",
+  "subject_name": "Artificial Intelligence",
+  "exam_year": 2023,
+  "exam_month": "May",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s7/cst401"
+}

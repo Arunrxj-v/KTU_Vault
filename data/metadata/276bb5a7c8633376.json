@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s4/cst204/2026-may-4478.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s4/cst204/2026-may-4478.pdf",
+  "checksum_sha256": "276bb5a7c8633376194bf9f02bfda104c5c04e9597915fe6cff3874580e6efd6",
+  "size_bytes": 564810,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T06:56:43.097619+00:00",
+  "scheme": "2019",
+  "subject_code": "CST204",
+  "subject_name": "Database Management Systems",
+  "exam_year": 2026,
+  "exam_month": "May",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s4/cst204"
+}
