@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 13:34 UTC
+Updated: 2026-12-18 13:35 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 4885 |
-| Answer coverage | **19.4%** |
+| Questions with stored answers | 4997 |
+| Answer coverage | **19.9%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 20278 |
+| Remaining unanswered | 20166 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 2543 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 6955 | 19447 | 35.8% |
+| 2016 | 7070 | 19447 | 36.4% |
 | 2019 | 1928 | 13067 | 14.8% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -33,7 +33,7 @@ only reveals stored content.
 |---|---|---|---|
 | Artificial Intelligence and Data Science | 597 | 1713 | 34.9% |
 | CSE (Cyber Security) | 339 | 642 | 52.8% |
-| Civil Engineering | 774 | 4610 | 16.8% |
+| Civil Engineering | 889 | 4610 | 19.3% |
 | Computer Science and Engineering | 3040 | 5902 | 51.5% |
 | Electrical and Electronics Engineering | 1226 | 5062 | 24.2% |
 | Electronics and Communication Engineering | 1021 | 5004 | 20.4% |
@@ -61,7 +61,7 @@ only reveals stored content.
 | CCT307 Applied Cryptography | 1 | 16 | 6.2% |
 | CE201 Mechanics Of Solids | 0 | 111 | 0.0% |
 | CE202 Structural Analysis-I | 0 | 66 | 0.0% |
-| CE203 Fluid Mechanics-I | 0 | 112 | 0.0% |
+| CE203 Fluid Mechanics-I | 115 | 112 | 102.7% |
 | CE204 Construction Technology | 0 | 42 | 0.0% |
 | CE205 Engineering Geology | 2 | 71 | 2.8% |
 | CE206 Fluid Mechanics Ii | 139 | 134 | 103.7% |
@@ -517,14 +517,14 @@ only reveals stored content.
 | CE202 · June 2022 (Supplementary) | 0 | 13 | 0.0% |
 | CE202 · May 2023 (Supplementary) | 0 | 8 | 0.0% |
 | CE202 · September 2020 (Supplementary) | 0 | 8 | 0.0% |
-| CE203 · April 2018 (Supplementary) | 0 | 12 | 0.0% |
-| CE203 · December 2020 (Supplementary) | 0 | 19 | 0.0% |
-| CE203 · December 2022 (Supplementary) | 0 | 8 | 0.0% |
-| CE203 · December 2023 (Supplementary) | 0 | 13 | 0.0% |
-| CE203 · January 2022 (Supplementary) | 0 | 15 | 0.0% |
-| CE203 · June 2024 (Supplementary) | 0 | 13 | 0.0% |
-| CE203 · May 2019 (Supplementary) | 0 | 23 | 0.0% |
-| CE203 · September 2020 (Supplementary) | 0 | 9 | 0.0% |
+| CE203 · April 2018 (Supplementary) | 13 | 12 | 108.3% |
+| CE203 · December 2020 (Supplementary) | 19 | 19 | 100.0% |
+| CE203 · December 2022 (Supplementary) | 8 | 8 | 100.0% |
+| CE203 · December 2023 (Supplementary) | 13 | 13 | 100.0% |
+| CE203 · January 2022 (Supplementary) | 15 | 15 | 100.0% |
+| CE203 · June 2024 (Supplementary) | 13 | 13 | 100.0% |
+| CE203 · May 2019 (Supplementary) | 25 | 23 | 108.7% |
+| CE203 · September 2020 (Supplementary) | 9 | 9 | 100.0% |
 | CE204 · August 2021 (Supplementary) | 0 | 7 | 0.0% |
 | CE204 · December 2018 (Supplementary) | 0 | 10 | 0.0% |
 | CE204 · December 2019 (Supplementary) | 0 | 11 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: ec202-0014
-- Last batch file: batch-ec202-0014.json
-- Updated at: 2026-12-18T13:34:19.817368+00:00
+- Last processed batch: ce203-0013
+- Last batch file: batch-ce203-0013.json
+- Updated at: 2026-12-18T13:35:19.252734+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
