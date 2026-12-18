@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 11:22 UTC
+Updated: 2026-12-18 11:23 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 2463 |
-| Answer coverage | **9.8%** |
+| Questions with stored answers | 2592 |
+| Answer coverage | **10.3%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 22700 |
+| Remaining unanswered | 22571 |
 | Predicted questions answered | 496 / 921 (53.9%) |
 | Open review jobs | 1753 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 3154 | 19447 | 16.2% |
+| 2016 | 3284 | 19447 | 16.9% |
 | 2019 | 717 | 13067 | 5.5% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -35,7 +35,7 @@ only reveals stored content.
 | CSE (Cyber Security) | 65 | 642 | 10.1% |
 | Civil Engineering | 367 | 4610 | 8.0% |
 | Computer Science and Engineering | 1585 | 5902 | 26.9% |
-| Electrical and Electronics Engineering | 704 | 5062 | 13.9% |
+| Electrical and Electronics Engineering | 834 | 5062 | 16.5% |
 | Electronics and Communication Engineering | 382 | 5004 | 7.6% |
 | Mechanical Engineering | 447 | 5150 | 8.7% |
 | Mechatronics Engineering | 256 | 3374 | 7.6% |
@@ -250,7 +250,7 @@ only reveals stored content.
 | ECT468 Renewable Energy Systems | 0 | 41 | 0.0% |
 | EE201 Circuits And Networks | 3 | 64 | 4.7% |
 | EE202 Synchronous And Induction Machines | 0 | 75 | 0.0% |
-| EE203 Analog Electronic Circuits | 3 | 129 | 2.3% |
+| EE203 Analog Electronic Circuits | 133 | 129 | 103.1% |
 | EE204 Digital Electronics And Logic Design | 0 | 76 | 0.0% |
 | EE205 Dc Machines And Transformers | 3 | 106 | 2.8% |
 | EE206 Material Science | 0 | 87 | 0.0% |
@@ -1358,13 +1358,13 @@ only reveals stored content.
 | EE202 · December 2018 (Supplementary) | 0 | 21 | 0.0% |
 | EE202 · December 2019 (Supplementary) | 0 | 19 | 0.0% |
 | EE202 · September 2020 (Supplementary) | 0 | 14 | 0.0% |
-| EE203 · April 2018 (Supplementary) | 0 | 5 | 0.0% |
-| EE203 · December 2020 (Supplementary) | 0 | 18 | 0.0% |
-| EE203 · December 2022 (Supplementary) | 1 | 18 | 5.6% |
-| EE203 · December 2023 (Supplementary) | 1 | 15 | 6.7% |
-| EE203 · January 2022 (Supplementary) | 0 | 27 | 0.0% |
-| EE203 · May 2019 (Supplementary) | 1 | 23 | 4.3% |
-| EE203 · September 2020 (Supplementary) | 0 | 23 | 0.0% |
+| EE203 · April 2018 (Supplementary) | 5 | 5 | 100.0% |
+| EE203 · December 2020 (Supplementary) | 18 | 18 | 100.0% |
+| EE203 · December 2022 (Supplementary) | 19 | 18 | 105.6% |
+| EE203 · December 2023 (Supplementary) | 16 | 15 | 106.7% |
+| EE203 · January 2022 (Supplementary) | 27 | 27 | 100.0% |
+| EE203 · May 2019 (Supplementary) | 24 | 23 | 104.3% |
+| EE203 · September 2020 (Supplementary) | 24 | 23 | 104.3% |
 | EE204 · August 2021 (Supplementary) | 0 | 16 | 0.0% |
 | EE204 · December 2018 (Supplementary) | 0 | 16 | 0.0% |
 | EE204 · December 2019 (Supplementary) | 0 | 20 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cs403-0015
-- Last batch file: batch-cs403-0015.json
-- Updated at: 2026-12-18T11:22:16.001935+00:00
+- Last processed batch: ee203-0014
+- Last batch file: batch-ee203-0014.json
+- Updated at: 2026-12-18T11:23:32.992015+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
