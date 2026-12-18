@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s5/cst305/2024-june-1375.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s5/cst305/2024-june-1375.pdf",
+  "checksum_sha256": "601944533f2784b95bb5071957d85c399c99b19597b7bf94e48b7b8d3a83d9cb",
+  "size_bytes": 430465,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T05:10:21.935718+00:00",
+  "scheme": "2019",
+  "subject_code": "CST305",
+  "subject_name": "System Software",
+  "exam_year": 2024,
+  "exam_month": "June",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s5/cst305"
+}

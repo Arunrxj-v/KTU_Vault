@@ -1,0 +1,330 @@
+"""Administration APIs (role-protected) and user error reporting."""
+
+from datetime import UTC, datetime
+
+from fastapi import APIRouter, Depends, HTTPException
+from pydantic import BaseModel
+from sqlalchemy import func, select
+from sqlalchemy.orm import Session
+
+from app.db import get_db
+from app.models import (
+    AdminAuditLog,
+    Answer,
+    AnswerVersion,
+    Branch,
+    ContentReviewJob,
+    CurriculumMapping,
+    ErrorReport,
+    ExaminationPaper,
+    IngestionJob,
+    PredictedPaper,
+    Question,
+    Scheme,
+    Semester,
+    SourceDocument,
+    Subject,
+    Syllabus,
+    User,
+)
+from app.security import get_current_user, require_admin
+
+router = APIRouter(tags=["admin"])
+
+
+def _audit(db: Session, admin: User, action: str, entity_type: str | None = None,
+           entity_id: int | None = None, details: dict | None = None) -> None:
+    db.add(AdminAuditLog(admin_user_id=admin.id, action=action,
+                         entity_type=entity_type, entity_id=entity_id, details=details))
+
+
+@router.get("/admin/coverage")
+def coverage_matrix(admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    rows = db.execute(
+        select(Subject, CurriculumMapping, Branch, Semester, Scheme)
+        .join(Scheme, Scheme.id == Subject.scheme_id)
+        .outerjoin(CurriculumMapping, CurriculumMapping.subject_id == Subject.id)
+        .outerjoin(Branch, Branch.id == CurriculumMapping.branch_id)
+        .outerjoin(Semester, Semester.id == CurriculumMapping.semester_id)
+        .order_by(Scheme.code, Branch.name, Semester.number, Subject.code)
+    ).all()
+    out = []
+    for subject, mapping, branch, semester, scheme in rows:
+        paper_count = db.scalar(
+            select(func.count(ExaminationPaper.id)).where(
+                ExaminationPaper.subject_id == subject.id
+            )
+        ) or 0
+        supp_count = db.scalar(
+            select(func.count(ExaminationPaper.id)).where(
+                ExaminationPaper.subject_id == subject.id,
+                ExaminationPaper.exam_type == "Supplementary",
+            )
+        ) or 0
+        question_count = db.scalar(
+            select(func.count(Question.id))
+            .join(ExaminationPaper, Question.paper_id == ExaminationPaper.id)
+            .where(ExaminationPaper.subject_id == subject.id)
+        ) or 0
+        answer_count = db.scalar(
+            select(func.count(Answer.id))
+            .join(Question, Answer.question_id == Question.id)
+            .join(ExaminationPaper, Question.paper_id == ExaminationPaper.id)
+            .where(ExaminationPaper.subject_id == subject.id)
+        ) or 0
+        reviewed = db.scalar(
+            select(func.count(Answer.id))
+            .join(Question, Answer.question_id == Question.id)
+            .join(ExaminationPaper, Question.paper_id == ExaminationPaper.id)
+            .where(ExaminationPaper.subject_id == subject.id,
+                   Answer.review_status == "approved")
+        ) or 0
+        syllabus = db.scalar(
+            select(func.count(Syllabus.id)).where(Syllabus.subject_id == subject.id)
+        ) or 0
+        missing = []
+        if not syllabus:
+            missing.append("syllabus")
+        if not supp_count:
+            missing.append("supplementary_papers")
+        if question_count and answer_count < question_count:
+            missing.append("answers")
+        out.append({
+            "scheme": scheme.code,
+            "branch": branch.name if branch else None,
+            "semester": semester.number if semester else None,
+            "subject_code": subject.code,
+            "subject_name": subject.name,
+            "subject_id": subject.id,
+            "syllabus": bool(syllabus),
+            "papers": paper_count,
+            "supplementary_papers": supp_count,
+            "questions": question_count,
+            "answers": answer_count,
+            "reviewed_answers": reviewed,
+            "missing": missing,
+        })
+    return out
+
+
+@router.get("/admin/documents")
+def list_documents(admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    docs = db.scalars(select(SourceDocument).order_by(SourceDocument.id.desc()).limit(500)).all()
+    return [
+        {"id": d.id, "url": d.url, "organization": d.source_organization,
+         "document_type": d.document_type, "exam_year": d.exam_year,
+         "exam_month": d.exam_month, "exam_type": d.exam_type,
+         "checksum": d.checksum_sha256, "file_path": d.file_path,
+         "downloaded_at": d.downloaded_at, "verification_status": d.verification_status,
+         "redistribution_status": d.redistribution_status,
+         "subject_id": d.subject_id}
+        for d in docs
+    ]
+
+
+@router.get("/admin/jobs")
+def list_jobs(admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    jobs = db.scalars(select(IngestionJob).order_by(IngestionJob.id.desc()).limit(100)).all()
+    return [
+        {"id": j.id, "source": j.source, "status": j.status, "started_at": j.started_at,
+         "finished_at": j.finished_at, "stats": j.stats, "error": j.error}
+        for j in jobs
+    ]
+
+
+class TriggerIngestion(BaseModel):
+    task: str  # download_source | parse_pending | generate_answers | generate_predictions
+    subject_id: int | None = None
+    source_url: str | None = None
+    limit: int = 25
+
+
+@router.post("/admin/ingestion/trigger")
+def trigger_ingestion(
+    payload: TriggerIngestion,
+    admin: User = Depends(require_admin),
+    db: Session = Depends(get_db),
+):
+    allowed = {"download_source", "parse_pending", "generate_answers", "generate_predictions"}
+    if payload.task not in allowed:
+        raise HTTPException(422, f"task must be one of {sorted(allowed)}")
+    job = IngestionJob(
+        source=f"{payload.task}" + (f":subject={payload.subject_id}" if payload.subject_id else "")
+        + (f":{payload.source_url}" if payload.source_url else ""),
+        status="queued",
+        stats={"task": payload.task, "subject_id": payload.subject_id,
+               "source_url": payload.source_url, "limit": payload.limit},
+    )
+    db.add(job)
+    _audit(db, admin, "ingestion.trigger", "ingestion_job", details=job.stats)
+    db.commit()
+    return {"job_id": job.id, "status": "queued"}
+
+
+@router.get("/admin/review-queue")
+def review_queue(admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    jobs = db.scalars(
+        select(ContentReviewJob).where(ContentReviewJob.status == "open")
+        .order_by(ContentReviewJob.id.desc()).limit(200)
+    ).all()
+    return [
+        {"id": j.id, "entity_type": j.entity_type, "entity_id": j.entity_id,
+         "reason": j.reason, "created_at": j.created_at, "status": j.status}
+        for j in jobs
+    ]
+
+
+class QuestionEdit(BaseModel):
+    question_text: str | None = None
+    marks: int | None = None
+    module_number: int | None = None
+    topic: str | None = None
+    verification_status: str | None = None
+
+
+@router.patch("/admin/questions/{question_id}")
+def edit_question(
+    question_id: int,
+    payload: QuestionEdit,
+    admin: User = Depends(require_admin),
+    db: Session = Depends(get_db),
+):
+    q = db.get(Question, question_id)
+    if q is None:
+        raise HTTPException(404, "Question not found")
+    changes = payload.model_dump(exclude_unset=True)
+    for key, value in changes.items():
+        setattr(q, key, value)
+    _audit(db, admin, "question.update", "question", q.id, changes)
+    db.commit()
+    return {"ok": True, "question_id": q.id, "updated": changes}
+
+
+class AnswerEdit(BaseModel):
+    content_md: str
+    change_note: str = ""
+
+
+@router.patch("/admin/answers/{answer_id}")
+def edit_answer(
+    answer_id: int,
+    payload: AnswerEdit,
+    admin: User = Depends(require_admin),
+    db: Session = Depends(get_db),
+):
+    answer = db.get(Answer, answer_id)
+    if answer is None:
+        raise HTTPException(404, "Answer not found")
+    version = db.scalar(
+        select(func.count(AnswerVersion.id)).where(AnswerVersion.answer_id == answer.id)
+    ) or 0
+    db.add(AnswerVersion(answer_id=answer.id, version=version + 1,
+                         content_md=answer.content_md, change_note=payload.change_note))
+    answer.content_md = payload.content_md
+    answer.review_status = "approved"
+    answer.quality_status = "human_reviewed"
+    answer.reviewed_by = admin.id
+    _audit(db, admin, "answer.update", "answer", answer.id)
+    db.commit()
+    return {"ok": True, "answer_id": answer.id, "version": version + 1}
+
+
+@router.post("/admin/predicted-papers/{subject_id}/generate")
+def queue_prediction(
+    subject_id: int,
+    admin: User = Depends(require_admin),
+    db: Session = Depends(get_db),
+):
+    job = IngestionJob(source=f"generate_predictions:subject={subject_id}", status="queued",
+                       stats={"task": "generate_predictions", "subject_id": subject_id})
+    db.add(job)
+    _audit(db, admin, "prediction.queue", "subject", subject_id)
+    db.commit()
+    return {"job_id": job.id}
+
+
+@router.get("/admin/stats")
+def admin_stats(admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    def count(model):
+        return db.scalar(select(func.count()).select_from(model)) or 0
+
+    total_size = db.scalar(select(func.sum(SourceDocument.size_bytes))) or 0
+    return {
+        "users": count(User),
+        "schemes": count(Scheme),
+        "branches": count(Branch),
+        "subjects": count(Subject),
+        "source_documents": count(SourceDocument),
+        "examination_papers": count(ExaminationPaper),
+        "questions": count(Question),
+        "answers": count(Answer),
+        "predicted_papers": count(PredictedPaper),
+        "open_review_jobs": db.scalar(
+            select(func.count(ContentReviewJob.id)).where(ContentReviewJob.status == "open")
+        ) or 0,
+        "storage_bytes": total_size,
+        "storage_mb": round(total_size / (1024 * 1024), 2),
+    }
+
+
+class ErrorReportCreate(BaseModel):
+    question_id: int | None = None
+    answer_id: int | None = None
+    description: str
+
+
+@router.post("/error-reports")
+def report_error(
+    payload: ErrorReportCreate,
+    db: Session = Depends(get_db),
+    user: User = Depends(get_current_user),
+):
+    report = ErrorReport(user_id=user.id, question_id=payload.question_id,
+                         answer_id=payload.answer_id, description=payload.description)
+    db.add(report)
+    db.commit()
+    return {"id": report.id, "status": "open"}
+
+
+@router.get("/admin/error-reports")
+def list_error_reports(admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    rows = db.scalars(select(ErrorReport).order_by(ErrorReport.id.desc()).limit(200)).all()
+    return [
+        {"id": r.id, "question_id": r.question_id, "answer_id": r.answer_id,
+         "description": r.description, "status": r.status, "created_at": r.created_at}
+        for r in rows
+    ]
+
+
+class ErrorReportUpdate(BaseModel):
+    status: str
+    admin_note: str | None = None
+
+
+@router.patch("/admin/error-reports/{report_id}")
+def update_error_report(
+    report_id: int,
+    payload: ErrorReportUpdate,
+    admin: User = Depends(require_admin),
+    db: Session = Depends(get_db),
+):
+    report = db.get(ErrorReport, report_id)
+    if report is None:
+        raise HTTPException(404, "Report not found")
+    report.status = payload.status
+    report.admin_note = payload.admin_note
+    _audit(db, admin, "error_report.update", "error_report", report.id,
+           {"status": payload.status})
+    db.commit()
+    return {"ok": True}
+
+
+@router.get("/admin/audit-logs")
+def audit_logs(admin: User = Depends(require_admin), db: Session = Depends(get_db)):
+    logs = db.scalars(select(AdminAuditLog).order_by(AdminAuditLog.id.desc()).limit(200)).all()
+    return [
+        {"id": l.id, "admin_user_id": l.admin_user_id, "action": l.action,
+         "entity_type": l.entity_type, "entity_id": l.entity_id, "details": l.details,
+         "created_at": l.created_at}
+        for l in logs
+    ]

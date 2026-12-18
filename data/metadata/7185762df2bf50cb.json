@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s5/cst303/2024-june-1373.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s5/cst303/2024-june-1373.pdf",
+  "checksum_sha256": "7185762df2bf50cb1d4091d0c2163ec505251bafeb7150ef66cfeaa9f52083a2",
+  "size_bytes": 356481,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T05:10:20.220250+00:00",
+  "scheme": "2019",
+  "subject_code": "CST303",
+  "subject_name": "Computer Networks",
+  "exam_year": 2024,
+  "exam_month": "June",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s5/cst303"
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://www.riet.net.in/2024/S5S6%20KTU%202019%20SCHEME.pdf",
+  "source_organization": "Rajiv Gandhi Institute of Technology (KTU-affiliated mirror)",
+  "file_path": "data/syllabi/2019/cse-s5-s6-syllabus.pdf",
+  "checksum_sha256": "bfea48acd74fa62e912190988f09b1af19dbe370bd7e07656c879113b6c08b08",
+  "size_bytes": 4269748,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T05:13:18.185497+00:00",
+  "scheme": "2019",
+  "subject_code": null,
+  "subject_name": null,
+  "exam_year": null,
+  "exam_month": null,
+  "exam_type": null,
+  "document_type": "syllabus",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Official KTU 2019 CSE S5/S6 curriculum, mirrored by an affiliated college."
+}

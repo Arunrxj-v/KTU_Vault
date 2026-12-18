@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s5/cst301/2025-may-1372.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s5/cst301/2025-may-1372.pdf",
+  "checksum_sha256": "2510d2fb759e6058355ee91dd3b0a7a5a9a3757d6b25a747d09d3b9c07517273",
+  "size_bytes": 2315001,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T05:10:15.992706+00:00",
+  "scheme": "2019",
+  "subject_code": "CST301",
+  "subject_name": "Formal Languages and Automata Theory",
+  "exam_year": 2025,
+  "exam_month": "May",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s5/cst301"
+}

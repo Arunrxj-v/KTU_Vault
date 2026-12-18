@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s5/cst307/2026-june-4484.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s5/cst307/2026-june-4484.pdf",
+  "checksum_sha256": "0df5d85127b182a3e973143780ff323bd5d4a4a2247c7266002fcaee21d10efa",
+  "size_bytes": 1414291,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T05:10:24.681984+00:00",
+  "scheme": "2019",
+  "subject_code": "CST307",
+  "subject_name": "Microprocessors and Microcontrollers",
+  "exam_year": 2026,
+  "exam_month": "June",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s5/cst307"
+}

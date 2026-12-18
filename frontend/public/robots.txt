@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Academic documents are served for study purposes with source attribution.

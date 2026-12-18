@@ -1,0 +1,23 @@
+{
+  "url": "https://files.prepktu.in/papers/computer-science-and-engineering/s5/cst309/2024-june-1378.pdf",
+  "source_organization": "PrepKTU (community archive)",
+  "file_path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/2019/cse/s5/cst309/2024-june-1378.pdf",
+  "checksum_sha256": "fbfac829a20b4a3da3aca1e18747ad8569697af0ae9da5d62029de1dd31876fc",
+  "size_bytes": 353281,
+  "mime_type": "application/pdf",
+  "downloaded_at": "2026-12-18T05:10:28.015638+00:00",
+  "scheme": "2019",
+  "subject_code": "CST309",
+  "subject_name": "Management of Software Systems",
+  "exam_year": 2024,
+  "exam_month": "June",
+  "exam_type": "Supplementary",
+  "document_type": "question_paper",
+  "branch_applicability": [
+    "cse"
+  ],
+  "redistribution_status": "unknown",
+  "verification_status": "pending",
+  "duplicate_of": null,
+  "notes": "Discovered on https://prepktu.in/papers/cse/s5/cst309"
+}

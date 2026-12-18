@@ -1,0 +1,52 @@
+from app.models.catalog import (
+    Branch,
+    CurriculumMapping,
+    Module,
+    Scheme,
+    SchemeBranch,
+    Semester,
+    Subject,
+    Syllabus,
+    Topic,
+)
+from app.models.content import (
+    Answer,
+    AnswerReference,
+    AnswerVersion,
+    ExaminationPaper,
+    HistoricalQuestionStat,
+    PredictedPaper,
+    PredictedQuestion,
+    Question,
+    QuestionFigure,
+    QuestionTopic,
+    SemanticCluster,
+    SourceDocument,
+)
+from app.models.users import (
+    AdminAuditLog,
+    Bookmark,
+    ContentReviewJob,
+    ErrorReport,
+    IngestionJob,
+    MockAttempt,
+    MockExam,
+    MockResult,
+    RevisionSchedule,
+    User,
+    UserModuleProgress,
+    UserProfile,
+    UserQuestionProgress,
+    UserSubject,
+)
+
+__all__ = [
+    "Scheme", "Branch", "SchemeBranch", "Semester", "Subject", "CurriculumMapping",
+    "Syllabus", "Module", "Topic",
+    "SourceDocument", "ExaminationPaper", "Question", "QuestionFigure", "QuestionTopic",
+    "SemanticCluster", "Answer", "AnswerVersion", "AnswerReference",
+    "HistoricalQuestionStat", "PredictedPaper", "PredictedQuestion",
+    "User", "UserProfile", "UserSubject", "UserQuestionProgress", "UserModuleProgress",
+    "Bookmark", "RevisionSchedule", "MockExam", "MockAttempt", "MockResult",
+    "IngestionJob", "ContentReviewJob", "ErrorReport", "AdminAuditLog",
+]

@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "katex/dist/katex.min.css";
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+}
+
+::selection {
+  @apply bg-indigo-200 text-indigo-900;
+}
+
+.prose-exam {
+  @apply text-[15px] leading-7;
+}
+.prose-exam h1,
+.prose-exam h2,
+.prose-exam h3,
+.prose-exam h4 {
+  @apply mt-4 mb-2 font-semibold text-slate-900 dark:text-slate-100;
+}
+.prose-exam h1 { @apply text-xl; }
+.prose-exam h2 { @apply text-lg; }
+.prose-exam h3 { @apply text-base; }
+.prose-exam p { @apply my-2; }
+.prose-exam ul { @apply my-2 list-disc pl-6; }
+.prose-exam ol { @apply my-2 list-decimal pl-6; }
+.prose-exam li { @apply my-1; }
+.prose-exam code { @apply rounded bg-slate-100 px-1.5 py-0.5 text-[13px] text-indigo-700 dark:bg-slate-800 dark:text-indigo-300; }
+.prose-exam pre { @apply my-3 overflow-x-auto rounded-lg bg-slate-900 p-4 text-[13px] text-slate-100; }
+.prose-exam pre code { @apply bg-transparent p-0 text-inherit; }
+.prose-exam blockquote { @apply my-3 border-l-4 border-indigo-300 pl-4 italic text-slate-600 dark:text-slate-400; }
+.prose-exam table { @apply my-3 w-full border-collapse text-sm; }
+.prose-exam th, .prose-exam td { @apply border border-slate-200 px-2 py-1 text-left dark:border-slate-700; }
+.prose-exam th { @apply bg-slate-100 font-medium dark:bg-slate-800; }
+.prose-exam .katex-display { @apply my-3 overflow-x-auto; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
