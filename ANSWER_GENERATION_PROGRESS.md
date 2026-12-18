@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 09:00 UTC
+Updated: 2026-12-18 09:01 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 20784 |
-| Questions with stored answers | 1197 |
-| Answer coverage | **5.8%** |
+| Questions with stored answers | 1222 |
+| Answer coverage | **5.9%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 19587 |
+| Remaining unanswered | 19562 |
 | Predicted questions answered | 496 / 921 (53.9%) |
 | Open review jobs | 1530 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 1727 | 19057 | 9.1% |
+| 2016 | 1753 | 19057 | 9.2% |
 | 2019 | 709 | 7231 | 9.8% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -34,7 +34,7 @@ only reveals stored content.
 | Artificial Intelligence and Data Science | 65 | 1078 | 6.0% |
 | CSE (Cyber Security) | 65 | 378 | 17.2% |
 | Civil Engineering | 228 | 3715 | 6.1% |
-| Computer Science and Engineering | 960 | 5429 | 17.7% |
+| Computer Science and Engineering | 986 | 5429 | 18.2% |
 | Electrical and Electronics Engineering | 250 | 4182 | 6.0% |
 | Electronics and Communication Engineering | 351 | 4202 | 8.4% |
 | Mechanical Engineering | 292 | 4163 | 7.0% |
@@ -112,7 +112,7 @@ only reveals stored content.
 | CET464 Air Quality Management | 1 | 26 | 3.8% |
 | CET468 Climate Change And Sustainability | 0 | 17 | 0.0% |
 | CH307 Computer Programming In C++ | 0 | 12 | 0.0% |
-| CS201 Discrete Computational Structures | 150 | 171 | 87.7% |
+| CS201 Discrete Computational Structures | 176 | 171 | 102.9% |
 | CS202 Computer Organisation And Architecture(Cs | 0 | 85 | 0.0% |
 | CS203 Switching Theory And Logic Design | 2 | 105 | 1.9% |
 | CS204 Operating Systems(Cs) | 2 | 133 | 1.5% |
@@ -692,14 +692,14 @@ only reveals stored content.
 | CET464 · October 2023 (Supplementary) | 1 | 9 | 11.1% |
 | CET468 · August 2024 (Supplementary) | 0 | 17 | 0.0% |
 | CH307 · September 2020 (Supplementary) | 0 | 12 | 0.0% |
-| CS201 · April 2018 (Supplementary) | 28 | 31 | 90.3% |
-| CS201 · December 2020 (Supplementary) | 25 | 26 | 96.2% |
-| CS201 · December 2023 (Supplementary) | 16 | 15 | 106.7% |
-| CS201 · Decembet 2022 (Supplementary) | 11 | 10 | 110.0% |
-| CS201 · January 2022 (Supplementary) | 20 | 27 | 74.1% |
-| CS201 · May 2019 (Supplementary) | 18 | 19 | 94.7% |
-| CS201 · May 2024 (Supplementary) | 13 | 23 | 56.5% |
-| CS201 · September 2020 (Supplementary) | 19 | 20 | 95.0% |
+| CS201 · April 2018 (Supplementary) | 31 | 31 | 100.0% |
+| CS201 · December 2020 (Supplementary) | 27 | 26 | 103.8% |
+| CS201 · December 2023 (Supplementary) | 17 | 15 | 113.3% |
+| CS201 · Decembet 2022 (Supplementary) | 12 | 10 | 120.0% |
+| CS201 · January 2022 (Supplementary) | 27 | 27 | 100.0% |
+| CS201 · May 2019 (Supplementary) | 19 | 19 | 100.0% |
+| CS201 · May 2024 (Supplementary) | 23 | 23 | 100.0% |
+| CS201 · September 2020 (Supplementary) | 20 | 20 | 100.0% |
 | CS202 · August 2021 (Supplementary) | 0 | 11 | 0.0% |
 | CS202 · December 2018 (Supplementary) | 0 | 4 | 0.0% |
 | CS202 · December 2019 (Supplementary) | 0 | 4 | 0.0% |
@@ -1894,9 +1894,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: hs200-0024
-- Last batch file: batch-hs200-0024.json
-- Updated at: 2026-12-18T08:59:59.171321+00:00
+- Last processed batch: cs201-0019
+- Last batch file: batch-cs201-0019.json
+- Updated at: 2026-12-18T09:01:31.651694+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
