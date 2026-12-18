@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 13:28 UTC
+Updated: 2026-12-18 13:31 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 4426 |
-| Answer coverage | **17.6%** |
+| Questions with stored answers | 4540 |
+| Answer coverage | **18.0%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 20737 |
+| Remaining unanswered | 20623 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 2543 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 6073 | 19447 | 31.2% |
+| 2016 | 6201 | 19447 | 31.9% |
 | 2019 | 1928 | 13067 | 14.8% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -33,12 +33,12 @@ only reveals stored content.
 |---|---|---|---|
 | Artificial Intelligence and Data Science | 478 | 1713 | 27.9% |
 | CSE (Cyber Security) | 339 | 642 | 52.8% |
-| Civil Engineering | 633 | 4610 | 13.7% |
+| Civil Engineering | 757 | 4610 | 16.4% |
 | Computer Science and Engineering | 2919 | 5902 | 49.5% |
-| Electrical and Electronics Engineering | 1223 | 5062 | 24.2% |
-| Electronics and Communication Engineering | 649 | 5004 | 13.0% |
-| Mechanical Engineering | 1109 | 5150 | 21.5% |
-| Mechatronics Engineering | 651 | 3374 | 19.3% |
+| Electrical and Electronics Engineering | 1224 | 5062 | 24.2% |
+| Electronics and Communication Engineering | 650 | 5004 | 13.0% |
+| Mechanical Engineering | 1110 | 5150 | 21.6% |
+| Mechatronics Engineering | 652 | 3374 | 19.3% |
 | Robotics and Automation | 8 | 1224 | 0.7% |
 
 ## Subject coverage
@@ -66,7 +66,7 @@ only reveals stored content.
 | CE205 Engineering Geology | 0 | 71 | 0.0% |
 | CE206 Fluid Mechanics Ii | 139 | 134 | 103.7% |
 | CE207 Surveying | 0 | 101 | 0.0% |
-| CE208 Geotechnical Engineering I | 1 | 114 | 0.9% |
+| CE208 Geotechnical Engineering I | 124 | 114 | 108.8% |
 | CE301 Design Of Concrete Structures I | 0 | 79 | 0.0% |
 | CE302 Design Of Hydraulic Structures | 0 | 86 | 0.0% |
 | CE303 Structural Analysis -Ii | 0 | 45 | 0.0% |
@@ -311,7 +311,7 @@ only reveals stored content.
 | GAMAT301 Mathematics For Information Science-3 | 0 | 9 | 0.0% |
 | GNEST305 Introduction To Artificial Intelligence And Data Science | 1 | 8 | 12.5% |
 | GYMAT301 Mathematics For Electrical Science And Physical Science-3 | 1 | 6 | 16.7% |
-| HS200 Business Economics | 1035 | 1050 | 98.6% |
+| HS200 Business Economics | 1040 | 1050 | 99.0% |
 | HS210 Life Skills | 0 | 96 | 0.0% |
 | HS300 Principles Of Management | 12 | 630 | 1.9% |
 | HUT200 Professional Ethics | 7 | 602 | 1.2% |
@@ -553,13 +553,13 @@ only reveals stored content.
 | CE207 · June 2024 (Supplementary) | 0 | 12 | 0.0% |
 | CE207 · May 2019 (Supplementary) | 0 | 9 | 0.0% |
 | CE207 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
-| CE208 · August 2021 (Supplementary) | 0 | 12 | 0.0% |
-| CE208 · December 2018 (Supplementary) | 0 | 13 | 0.0% |
-| CE208 · December 2019 (Supplementary) | 0 | 8 | 0.0% |
-| CE208 · January 2024 (Supplementary) | 0 | 9 | 0.0% |
-| CE208 · Lune 2022 (Supplementary) | 0 | 14 | 0.0% |
-| CE208 · May 2023 (Supplementary) | 0 | 23 | 0.0% |
-| CE208 · September 2020 (Supplementary) | 1 | 35 | 2.9% |
+| CE208 · August 2021 (Supplementary) | 12 | 12 | 100.0% |
+| CE208 · December 2018 (Supplementary) | 13 | 13 | 100.0% |
+| CE208 · December 2019 (Supplementary) | 11 | 8 | 137.5% |
+| CE208 · January 2024 (Supplementary) | 9 | 9 | 100.0% |
+| CE208 · Lune 2022 (Supplementary) | 14 | 14 | 100.0% |
+| CE208 · May 2023 (Supplementary) | 26 | 23 | 113.0% |
+| CE208 · September 2020 (Supplementary) | 39 | 35 | 111.4% |
 | CE301 · April 2018 (Supplementary) | 0 | 12 | 0.0% |
 | CE301 · December 2023 (Supplementary) | 0 | 17 | 0.0% |
 | CE301 · January 2022 (Supplementary) | 0 | 17 | 0.0% |
@@ -1608,7 +1608,7 @@ only reveals stored content.
 | HS200 · June 2024 (Supplementary) | 0 | 85 | 0.0% |
 | HS200 · May 2019 (Supplementary) | 120 | 110 | 109.1% |
 | HS200 · May 2023 (Supplementary) | 105 | 95 | 110.5% |
-| HS200 · May 2024 (Supplementary) | 125 | 120 | 104.2% |
+| HS200 · May 2024 (Supplementary) | 130 | 120 | 108.3% |
 | HS200 · September 2020 (Supplementary) | 65 | 55 | 118.2% |
 | HS210 · December 2019 (Supplementary) | 0 | 12 | 0.0% |
 | HS210 · December 2023 (Supplementary) | 0 | 6 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: me220-0015
-- Last batch file: batch-me220-0015.json
-- Updated at: 2026-12-18T13:28:36.037773+00:00
+- Last processed batch: ce208-0014
+- Last batch file: batch-ce208-0014.json
+- Updated at: 2026-12-18T13:31:18.161016+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
