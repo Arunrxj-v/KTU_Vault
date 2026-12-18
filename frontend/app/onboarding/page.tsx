@@ -3,22 +3,20 @@
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
-  ArrowLeft, ArrowRight, BookOpen, Check, CheckCircle2, GraduationCap, Layers,
-  School, UserRound,
+  ArrowLeft, ArrowRight, Check, CheckCircle2, GraduationCap, Layers, Search, UserRound,
 } from "lucide-react";
 import { api } from "@/lib/api";
 import { useAuth } from "@/components/providers";
-import { Badge, Button, Card, EmptyState, LoadingBlock, cn } from "@/components/ui";
-import type { Branch, Scheme, Semester, SubjectSummary } from "@/lib/types";
+import { Badge, Button, EmptyState, LoadingBlock, cn } from "@/components/ui";
+import type { Branch, Scheme, SubjectSummary } from "@/lib/types";
 
-const steps = [
+const STEPS = [
   { key: "scheme", label: "Scheme", icon: Layers },
-  { key: "branch", label: "Branch", icon: School },
-  { key: "semester", label: "Semester", icon: GraduationCap },
-  { key: "subjects", label: "Subjects", icon: BookOpen },
+  { key: "branch", label: "Branch", icon: GraduationCap },
+  { key: "subjects", label: "Backlog subjects", icon: UserRound },
 ] as const;
 
-type StepKey = (typeof steps)[number]["key"];
+type StepKey = (typeof STEPS)[number]["key"];
 
 export default function OnboardingPage() {
   const router = useRouter();
@@ -29,8 +27,10 @@ export default function OnboardingPage() {
   const [subjects, setSubjects] = useState<SubjectSummary[]>([]);
   const [scheme, setScheme] = useState<Scheme | null>(null);
   const [branch, setBranch] = useState<Branch | null>(null);
-  const [semester, setSemester] = useState<number | null>(null);
   const [selected, setSelected] = useState<number[]>([]);
+  const [semesterFilter, setSemesterFilter] = useState<number | null>(null);
+  const [search, setSearch] = useState("");
+  const [subjectsLoading, setSubjectsLoading] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -43,48 +43,66 @@ export default function OnboardingPage() {
   }, [user, router]);
 
   useEffect(() => {
-    api<Scheme[]>("/api/catalog/schemes").then(setSchemes).catch(() => setError("Failed to load schemes"));
+    api<Scheme[]>("/api/catalog/schemes").then(setSchemes)
+      .catch((e) => setError(e.message || "Could not load schemes"));
   }, []);
 
   useEffect(() => {
-    if (!scheme) return;
-    setBranches([]);
+    if (!scheme) { setBranches([]); return; }
     api<Branch[]>(`/api/catalog/branches?scheme_id=${scheme.id}`)
       .then(setBranches)
-      .catch(() => setError("Failed to load branches"));
+      .catch((e) => setError(e.message || "Could not load branches"));
   }, [scheme]);
 
   useEffect(() => {
     if (!scheme || !branch) return;
-    const qs = new URLSearchParams({ scheme_id: String(scheme.id), branch_id: String(branch.id) });
-    if (semester) qs.set("semester", String(semester));
-    setSubjects([]);
-    api<SubjectSummary[]>(`/api/catalog/subjects?${qs}`)
+    setSubjectsLoading(true);
+    api<SubjectSummary[]>(`/api/catalog/subjects?scheme_id=${scheme.id}&branch_id=${branch.id}`)
       .then(setSubjects)
-      .catch(() => setError("Failed to load subjects"));
-  }, [scheme, branch, semester]);
+      .catch((e) => setError(e.message || "Could not load subjects"))
+      .finally(() => setSubjectsLoading(false));
+  }, [scheme, branch]);
 
-  const stepIndex = steps.findIndex((s) => s.key === step);
-  const canContinue = useMemo(() => {
-    if (step === "scheme") return !!scheme;
-    if (step === "branch") return !!branch;
-    if (step === "semester") return true;
-    return selected.length > 0;
-  }, [step, scheme, branch, selected]);
+  const chooseScheme = (s: Scheme) => {
+    setScheme(s);
+    setBranch(null);          // cascade reset
+    setSubjects([]);
+    setSelected([]);
+    setSemesterFilter(null);
+  };
+  const chooseBranch = (b: Branch) => {
+    setBranch(b);
+    setSelected([]);
+    setSemesterFilter(null);
+  };
+
+  const stepIndex = STEPS.findIndex((s) => s.key === step);
+  const canContinue = step === "scheme" ? !!scheme : step === "branch" ? !!branch : selected.length > 0;
+
+  const semesters = useMemo(
+    () => Array.from(new Set(subjects.map((s) => s.semester).filter((n): n is number => n != null))).sort((a, b) => a - b),
+    [subjects]
+  );
+  const visibleSubjects = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    return subjects.filter((s) => {
+      if (semesterFilter && s.semester !== semesterFilter) return false;
+      if (q && !`${s.code} ${s.name}`.toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }, [subjects, semesterFilter, search]);
 
   const finish = async () => {
     if (!scheme || !branch) return;
     setBusy(true);
     setError(null);
     try {
-      await api(`/api/me/onboarding?scheme_id=${scheme.id}&branch_id=${branch.id}${semester ? `&semester=${semester}` : ""}`, {
-        method: "PUT",
-      });
+      await api(`/api/me/onboarding?scheme_id=${scheme.id}&branch_id=${branch.id}`, { method: "PUT" });
       await api("/api/me/subjects", { method: "PUT", json: { subject_ids: selected } });
       await refresh();
       router.push("/dashboard");
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Failed to save onboarding");
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Could not complete setup");
     } finally {
       setBusy(false);
     }
@@ -93,194 +111,196 @@ export default function OnboardingPage() {
   if (loading) return <div className="mx-auto max-w-4xl px-4 py-16"><LoadingBlock /></div>;
 
   return (
-    <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
-      <div className="flex items-center gap-2 text-sm text-slate-500">
-        <UserRound className="h-4 w-4" /> Set up your preparation profile
+    <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
+      <div className="flex items-center gap-3">
+        <span className="flex h-9 w-9 items-center justify-center rounded-md bg-brand text-white">
+          <GraduationCap className="h-4 w-4" />
+        </span>
+        <div>
+          <p className="text-[12px] text-ink-muted">Welcome{user ? `, ${user.name}` : ""}</p>
+          <h1 className="text-xl font-bold tracking-heading text-ink sm:text-2xl">
+            Set up your backlog preparation
+          </h1>
+        </div>
       </div>
-      <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">
-        Let&apos;s find your backlog subjects
-      </h1>
-      <p className="mt-1 text-slate-500">
-        Choose your KTU scheme, branch and semester. You can change these later.
-      </p>
 
-      <div className="mt-8 flex items-center gap-1 overflow-x-auto no-scrollbar">
-        {steps.map((s, i) => {
+      {/* Progress */}
+      <div className="mt-6 flex items-center gap-1">
+        {STEPS.map((s, i) => {
           const done = i < stepIndex;
           const active = i === stepIndex;
           return (
             <div key={s.key} className="flex items-center">
-              <button
-                onClick={() => i <= stepIndex && setStep(s.key)}
-                className={cn(
-                  "flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-medium transition-colors",
-                  active && "bg-brand text-white",
-                  done && "bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300",
-                  !active && !done && "text-slate-400"
-                )}
-              >
-                {done ? <Check className="h-3.5 w-3.5" /> : <s.icon className="h-3.5 w-3.5" />}
-                {s.label}
-              </button>
-              {i < steps.length - 1 && <div className="mx-1 h-px w-6 bg-slate-200 dark:bg-slate-700" />}
+              <span className={cn(
+                "flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-medium",
+                active && "bg-brand text-white",
+                done && "bg-okay-bg text-okay-text",
+                !active && !done && "text-ink-muted"
+              )}>
+                {done ? <Check className="h-3 w-3" /> : <s.icon className="h-3 w-3" />} {s.label}
+              </span>
+              {i < STEPS.length - 1 && <span className="mx-1 h-px w-5 bg-line" />}
             </div>
           );
         })}
       </div>
 
-      <div className="mt-6">
+      <div className="mt-5 rounded-card border border-line bg-white p-5 sm:p-6">
         {step === "scheme" && (
-          <div className="grid gap-4 sm:grid-cols-3">
-            {schemes.map((s) => (
-              <button key={s.id} onClick={() => { setScheme(s); setBranch(null); setSemester(null); }}
-                className={cn(
-                  "rounded-xl border p-5 text-left transition-all hover:shadow-md",
-                  scheme?.id === s.id
-                    ? "border-brand bg-brand-info/60 ring-2 ring-brand/20 dark:bg-brand-info/40"
-                    : "border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900"
-                )}>
-                <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold text-brand dark:text-brand">{s.code}</span>
-                  {scheme?.id === s.id && <CheckCircle2 className="h-5 w-5 text-brand" />}
-                </div>
-                <p className="mt-2 font-semibold">{s.name}</p>
-                <p className="mt-1 line-clamp-3 text-xs leading-5 text-slate-500">{s.description}</p>
-                <p className="mt-3 text-[11px] text-slate-400">{s.subject_count} subjects indexed</p>
-              </button>
-            ))}
-            {schemes.length === 0 && <div className="sm:col-span-3"><LoadingBlock /></div>}
-          </div>
+          <>
+            <h2 className="text-[17px] font-semibold text-ink">Which academic scheme are you studying under?</h2>
+            <p className="mt-1 text-[12px] text-ink-secondary">
+              Select your KTU curriculum scheme to find the correct subjects and supplementary
+              examination resources.
+            </p>
+            <div className="mt-4 grid gap-3 sm:grid-cols-3">
+              {schemes.map((s) => (
+                <button key={s.id} onClick={() => chooseScheme(s)} aria-pressed={scheme?.id === s.id}
+                  className={cn(
+                    "rounded-card border p-4 text-left transition-colors",
+                    scheme?.id === s.id
+                      ? "border-brand bg-brand-info ring-2 ring-brand/20"
+                      : "border-line bg-white hover:border-line-strong"
+                  )}>
+                  <div className="flex items-center justify-between">
+                    <span className="text-xl font-bold text-brand">{s.code}</span>
+                    {scheme?.id === s.id && <CheckCircle2 className="h-4 w-4 text-brand" />}
+                  </div>
+                  <p className="mt-1 text-[13px] font-semibold text-ink">{s.name}</p>
+                  <p className="mt-1 text-[11px] leading-5 text-ink-muted">{s.subject_count} subjects indexed</p>
+                </button>
+              ))}
+              {schemes.length === 0 && <div className="sm:col-span-3"><LoadingBlock /></div>}
+            </div>
+          </>
         )}
 
         {step === "branch" && (
-          <div className="grid gap-3 sm:grid-cols-2">
-            {branches.map((b) => (
-              <button key={b.id} onClick={() => { setBranch(b); setSemester(null); }}
-                className={cn(
-                  "flex items-center justify-between rounded-xl border p-4 text-left transition-all",
-                  branch?.id === b.id
-                    ? "border-brand bg-brand-info/60 ring-2 ring-brand/20 dark:bg-brand-info/40"
-                    : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900"
-                )}>
-                <div>
-                  <p className="font-medium">{b.name}</p>
-                  <p className="text-xs uppercase text-slate-400">{b.code}</p>
-                </div>
-                {branch?.id === b.id && <CheckCircle2 className="h-5 w-5 text-brand" />}
-              </button>
-            ))}
-            {branches.length === 0 && (
-              <div className="sm:col-span-2">
-                <EmptyState title="No branches verified for this scheme yet"
-                  description="Curriculum data is added from verified KTU documents. Try the 2019 scheme, which has the CSE curriculum loaded." />
-              </div>
-            )}
-          </div>
-        )}
-
-        {step === "semester" && (
-          <div>
-            <div className="grid grid-cols-4 gap-3 sm:grid-cols-9">
-              {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
-                <button key={n} onClick={() => setSemester(n)}
+          <>
+            <h2 className="text-[17px] font-semibold text-ink">Select your engineering branch</h2>
+            <p className="mt-1 text-[12px] text-ink-secondary">
+              We will use your branch to find the subjects belonging to your curriculum.
+            </p>
+            <div className="mt-4 grid gap-2 sm:grid-cols-2">
+              {branches.map((b) => (
+                <button key={b.id} onClick={() => chooseBranch(b)} aria-pressed={branch?.id === b.id}
                   className={cn(
-                    "rounded-xl border py-4 text-center font-semibold transition-all",
-                    semester === n
-                      ? "border-brand bg-brand-info text-brand-hover ring-2 ring-brand/20 dark:bg-brand-info dark:text-brand"
-                      : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900"
+                    "flex items-center justify-between rounded-card border px-4 py-3 text-left transition-colors",
+                    branch?.id === b.id
+                      ? "border-brand bg-brand-info ring-2 ring-brand/20"
+                      : "border-line bg-white hover:border-line-strong"
                   )}>
-                  S{n}
+                  <span>
+                    <span className="block text-[13px] font-medium text-ink">{b.name}</span>
+                    <span className="text-[11px] uppercase text-ink-muted">{b.code}</span>
+                  </span>
+                  {branch?.id === b.id && <CheckCircle2 className="h-4 w-4 text-brand" />}
                 </button>
               ))}
-              <button onClick={() => setSemester(null)}
-                className={cn(
-                  "col-span-4 rounded-xl border py-4 text-center text-sm font-medium sm:col-span-1",
-                  semester === null
-                    ? "border-brand bg-brand-info text-brand-hover dark:bg-brand-info dark:text-brand"
-                    : "border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900"
-                )}>
-                All
-              </button>
+              {branches.length === 0 && (
+                <div className="sm:col-span-2">
+                  <EmptyState title="No branches verified for this scheme yet"
+                    description="Choose a scheme with curriculum data loaded." />
+                </div>
+              )}
             </div>
-            <p className="mt-3 text-xs text-slate-500">
-              Choose the semester your backlog subject belongs to, or view all subjects.
-            </p>
-          </div>
+          </>
         )}
 
         {step === "subjects" && (
-          <div>
-            <div className="mb-3 flex flex-wrap items-center gap-2 text-xs text-slate-500">
-              <Badge tone="indigo">{scheme?.name}</Badge>
-              <Badge>{branch?.name}</Badge>
-              {semester && <Badge>S{semester}</Badge>}
-              <span className="ml-auto">{selected.length} selected</span>
+          <>
+            <h2 className="text-[17px] font-semibold text-ink">Select your backlog subjects</h2>
+            <p className="mt-1 text-[12px] text-ink-secondary">
+              Choose the subjects you need to clear. You can select subjects from multiple
+              semesters and update your selection anytime.
+            </p>
+
+            <div className="mt-3 flex flex-col gap-2 sm:flex-row sm:items-center">
+              <div className="relative flex-1">
+                <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted" />
+                <input value={search} onChange={(e) => setSearch(e.target.value)}
+                  placeholder="Search subject name or code…"
+                  aria-label="Search subjects"
+                  className="h-8 w-full rounded-md border border-line bg-surface pl-8 pr-2.5 text-[12px] focus:border-brand focus:bg-white focus:outline-none" />
+              </div>
+              <div className="flex items-center gap-1 overflow-x-auto no-scrollbar" role="group" aria-label="Semester filter">
+                <button onClick={() => setSemesterFilter(null)}
+                  className={cn("rounded-full px-2.5 py-1 text-[11px] font-medium",
+                    semesterFilter === null ? "bg-brand text-white" : "bg-surface text-ink-secondary")}>
+                  All
+                </button>
+                {semesters.map((n) => (
+                  <button key={n} onClick={() => setSemesterFilter(n)}
+                    className={cn("rounded-full px-2.5 py-1 text-[11px] font-medium",
+                      semesterFilter === n ? "bg-brand text-white" : "bg-surface text-ink-secondary")}>
+                    S{n}
+                  </button>
+                ))}
+              </div>
             </div>
-            <div className="grid gap-3 sm:grid-cols-2">
-              {subjects.map((s) => {
-                const isSelected = selected.includes(s.id);
-                return (
-                  <button key={s.id}
-                    onClick={() => setSelected((cur) => isSelected ? cur.filter((id) => id !== s.id) : [...cur, s.id])}
-                    className={cn(
-                      "rounded-xl border p-4 text-left transition-all",
-                      isSelected
-                        ? "border-brand bg-brand-info/60 ring-2 ring-brand/20 dark:bg-brand-info/40"
-                        : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900"
-                    )}>
-                    <div className="flex items-start justify-between gap-2">
-                      <div>
-                        <p className="text-sm font-semibold">{s.name}</p>
-                        <p className="mt-0.5 text-xs text-slate-500">{s.code}{s.semester ? ` · S${s.semester}` : ""}</p>
-                      </div>
+
+            {subjectsLoading ? <div className="mt-4"><LoadingBlock /></div> : (
+              <div className="mt-3 max-h-[420px] space-y-1.5 overflow-y-auto pr-1">
+                {visibleSubjects.map((s) => {
+                  const isSelected = selected.includes(s.id);
+                  return (
+                    <button key={s.id}
+                      onClick={() => setSelected((cur) => isSelected ? cur.filter((id) => id !== s.id) : [...cur, s.id])}
+                      aria-pressed={isSelected}
+                      className={cn(
+                        "flex w-full items-center justify-between gap-3 rounded-md border px-3 py-2 text-left transition-colors",
+                        isSelected ? "border-brand bg-brand-info" : "border-line bg-white hover:border-line-strong"
+                      )}>
+                      <span className="min-w-0">
+                        <span className="flex flex-wrap items-center gap-1.5">
+                          <span className="text-[12px] font-semibold text-ink">{s.code}</span>
+                          <span className="truncate text-[12px] text-ink-body">{s.name}</span>
+                          {s.semester && <Badge>S{s.semester}</Badge>}
+                        </span>
+                        <span className="mt-0.5 block text-[10px] text-ink-muted">
+                          {s.supplementary_paper_count} supplementary papers · {s.question_count} questions
+                          {s.supplementary_paper_count === 0 && " · papers not collected yet"}
+                        </span>
+                      </span>
                       <span className={cn(
-                        "flex h-5 w-5 shrink-0 items-center justify-center rounded-full border",
-                        isSelected ? "border-brand bg-brand text-white" : "border-slate-300 dark:border-slate-600"
+                        "flex h-5 w-5 shrink-0 items-center justify-center rounded border",
+                        isSelected ? "border-brand bg-brand text-white" : "border-line-strong"
                       )}>
                         {isSelected && <Check className="h-3 w-3" />}
                       </span>
-                    </div>
-                    <div className="mt-2 flex flex-wrap gap-1.5 text-[10px]">
-                      <span className="rounded-full bg-slate-100 px-2 py-0.5 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                        {s.supplementary_paper_count} supplementary papers
-                      </span>
-                      <span className="rounded-full bg-slate-100 px-2 py-0.5 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                        {s.question_count} questions
-                      </span>
-                      {s.syllabus_available && (
-                        <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">
-                          syllabus
-                        </span>
-                      )}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-            {subjects.length === 0 && (
-              <EmptyState title="No subjects found"
-                description="No verified curriculum mapping exists for this combination yet. Try a different semester or the 2019 scheme." />
+                    </button>
+                  );
+                })}
+                {visibleSubjects.length === 0 && (
+                  <EmptyState title="No subjects match" description="Try a different semester filter or search." />
+                )}
+              </div>
+            )}
+          </>
+        )}
+
+        {error && <p className="mt-3 text-[12px] text-bad-text">{error}</p>}
+
+        <div className="mt-5 flex items-center justify-between border-t border-line-subtle pt-4">
+          <Button variant="ghost" disabled={stepIndex === 0}
+            onClick={() => setStep(STEPS[Math.max(0, stepIndex - 1)].key)}>
+            <ArrowLeft className="h-4 w-4" /> Back
+          </Button>
+          <div className="flex items-center gap-3">
+            {step === "subjects" && (
+              <span className="text-[11px] text-ink-muted">{selected.length} selected</span>
+            )}
+            {step !== "subjects" ? (
+              <Button disabled={!canContinue} onClick={() => setStep(STEPS[stepIndex + 1].key)}>
+                Continue <ArrowRight className="h-4 w-4" />
+              </Button>
+            ) : (
+              <Button disabled={!canContinue} loading={busy} onClick={() => void finish()}>
+                Complete setup <ArrowRight className="h-4 w-4" />
+              </Button>
             )}
           </div>
-        )}
-      </div>
-
-      {error && <p className="mt-4 text-sm text-rose-600">{error}</p>}
-
-      <div className="mt-8 flex items-center justify-between border-t border-slate-200 pt-5 dark:border-slate-800">
-        <Button variant="ghost" disabled={stepIndex === 0}
-          onClick={() => setStep(steps[Math.max(0, stepIndex - 1)].key)}>
-          <ArrowLeft className="h-4 w-4" /> Back
-        </Button>
-        {step !== "subjects" ? (
-          <Button disabled={!canContinue} onClick={() => setStep(steps[stepIndex + 1].key)}>
-            Continue <ArrowRight className="h-4 w-4" />
-          </Button>
-        ) : (
-          <Button disabled={!canContinue} loading={busy} onClick={() => void finish()}>
-            Save & go to dashboard <ArrowRight className="h-4 w-4" />
-          </Button>
-        )}
+        </div>
       </div>
     </div>
   );

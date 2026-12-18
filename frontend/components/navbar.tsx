@@ -17,20 +17,32 @@ export function Navbar() {
   const pathname = usePathname();
   const [schemes, setSchemes] = useState<Scheme[]>([]);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [liveContext, setLiveContext] = useState<string | null>(null);
 
   useEffect(() => {
     api<Scheme[]>("/api/catalog/schemes").then(setSchemes).catch(() => {});
   }, []);
 
+  useEffect(() => {
+    const handler = (event: Event) => {
+      const detail = (event as CustomEvent<{ schemeCode?: string; semester?: number }>).detail;
+      if (detail?.schemeCode && detail?.semester) {
+        setLiveContext(`${detail.schemeCode} Scheme · S${detail.semester}`);
+      }
+    };
+    window.addEventListener("supplyprep-context", handler);
+    return () => window.removeEventListener("supplyprep-context", handler);
+  }, []);
+
   const scheme = schemes.find((s) => s.id === (user?.preferred_scheme_id ?? 2));
-  const context = [
+  const context = liveContext || [
     scheme ? `${scheme.code} Scheme` : "2019 Scheme",
     user?.preferred_semester ? `S${user.preferred_semester}` : null,
   ].filter(Boolean).join(" · ");
 
   const links = [
     { href: "/subjects", label: "Subjects" },
-    { href: "/subjects#recent-papers", label: "Papers" },
+    { href: "/papers", label: "Papers" },
     { href: "/saved", label: "Saved" },
   ];
 
@@ -51,8 +63,8 @@ export function Navbar() {
         <nav aria-label="Primary" className="hidden items-center rounded-full bg-surface p-0.5 sm:flex">
           {links.map((link) => {
             const active = link.href === "/subjects"
-              ? pathname === "/subjects"
-              : pathname.startsWith(link.href.split("#")[0]) && link.href !== "/subjects";
+              ? pathname.startsWith("/subjects")
+              : pathname.startsWith(link.href);
             return (
               <Link key={link.href} href={link.href}
                 className={cn(
