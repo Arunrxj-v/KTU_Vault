@@ -102,7 +102,14 @@ def _strip_trailing_commas(raw: str) -> str:
     return "".join(out)
 
 
+def _sanitize(text: str) -> str:
+    """Remove characters PostgreSQL text cannot store (NUL) and stray controls."""
+    text = (text or "").replace("\x00", "")
+    return "".join(ch for ch in text if ch in "\n\t" or ord(ch) >= 32)
+
+
 def validate(answer_md: str, marks: int | None) -> list[str]:
+    answer_md = _sanitize(answer_md)
     issues = []
     text = (answer_md or "").strip()
     words = len(text.split())
@@ -169,11 +176,15 @@ def load_batch(path: Path) -> dict:
                 db.commit()
                 stats["flagged"] += 1
                 continue
+            answer_md = _sanitize(entry["answer_md"])
             existing = db.scalar(
                 select(Answer).where(Answer.question_id == question.id)
                 .order_by(Answer.id.desc())
             )
             if existing is not None:
+                if existing.content_md == answer_md:
+                    stats["unchanged"] = stats.get("unchanged", 0) + 1
+                    continue
                 version = (db.query(AnswerVersion)
                            .filter(AnswerVersion.answer_id == existing.id).count())
                 db.add(AnswerVersion(
@@ -181,7 +192,7 @@ def load_batch(path: Path) -> dict:
                     content_md=existing.content_md,
                     change_note="replaced by authored answer",
                 ))
-                existing.content_md = entry["answer_md"]
+                existing.content_md = answer_md
                 existing.provider = "opencode"
                 existing.model = MODEL
                 existing.prompt_version = "authored-v1"
@@ -192,7 +203,7 @@ def load_batch(path: Path) -> dict:
             else:
                 db.add(Answer(
                     question_id=question.id,
-                    content_md=entry["answer_md"],
+                    content_md=answer_md,
                     provider="opencode",
                     model=MODEL,
                     prompt_version="authored-v1",

@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 11:17 UTC
+Updated: 2026-12-18 11:18 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 2060 |
+| Questions with stored answers | 2070 |
 | Answer coverage | **8.2%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 23103 |
+| Remaining unanswered | 23093 |
 | Predicted questions answered | 496 / 921 (53.9%) |
 | Open review jobs | 1753 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 2697 | 19447 | 13.9% |
+| 2016 | 2707 | 19447 | 13.9% |
 | 2019 | 716 | 13067 | 5.5% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -35,10 +35,10 @@ only reveals stored content.
 | CSE (Cyber Security) | 65 | 642 | 10.1% |
 | Civil Engineering | 367 | 4610 | 8.0% |
 | Computer Science and Engineering | 1306 | 5902 | 22.1% |
-| Electrical and Electronics Engineering | 540 | 5062 | 10.7% |
+| Electrical and Electronics Engineering | 548 | 5062 | 10.8% |
 | Electronics and Communication Engineering | 379 | 5004 | 7.6% |
 | Mechanical Engineering | 446 | 5150 | 8.7% |
-| Mechatronics Engineering | 245 | 3374 | 7.3% |
+| Mechatronics Engineering | 247 | 3374 | 7.3% |
 | Robotics and Automation | 7 | 1224 | 0.6% |
 
 ## Subject coverage
@@ -254,7 +254,7 @@ only reveals stored content.
 | EE204 Digital Electronics And Logic Design | 0 | 76 | 0.0% |
 | EE205 Dc Machines And Transformers | 3 | 106 | 2.8% |
 | EE206 Material Science | 0 | 87 | 0.0% |
-| EE207 Computer Programming | 138 | 135 | 102.2% |
+| EE207 Computer Programming | 146 | 135 | 108.1% |
 | EE208 Measurements And Instrumentation | 1 | 62 | 1.6% |
 | EE209 Electrical Technology | 0 | 108 | 0.0% |
 | EE301 Power Generation | 2 | 85 | 2.4% |
@@ -396,7 +396,7 @@ only reveals stored content.
 | MP469 Industrial Psychology And Organizational Behaviour | 0 | 228 | 0.0% |
 | MR201 C Programming | 0 | 65 | 0.0% |
 | MR202 Sensors And Actuators(Mc) | 1 | 74 | 1.4% |
-| MR205 Science Of Measurement | 7 | 87 | 8.0% |
+| MR205 Science Of Measurement | 9 | 87 | 10.3% |
 | MR301 Linear Control Systems | 2 | 50 | 4.0% |
 | MR303 Microprocessor And Microcontrollers | 2 | 54 | 3.7% |
 | MR304 Digital Image Processing And Machine Vision | 1 | 31 | 3.2% |
@@ -1382,12 +1382,12 @@ only reveals stored content.
 | EE206 · December 2019 (Supplementary) | 0 | 16 | 0.0% |
 | EE206 · June 2022 (Supplementary) | 0 | 15 | 0.0% |
 | EE206 · September 2020 (Supplementary) | 0 | 19 | 0.0% |
-| EE207 · April 2018 (Supplementary) | 20 | 21 | 95.2% |
+| EE207 · April 2018 (Supplementary) | 21 | 21 | 100.0% |
 | EE207 · December 2020 (Supplementary) | 20 | 18 | 111.1% |
 | EE207 · December 2022 (Supplementary) | 20 | 18 | 111.1% |
 | EE207 · December 2023 (Supplementary) | 20 | 20 | 100.0% |
 | EE207 · January 2022 (Supplementary) | 14 | 12 | 116.7% |
-| EE207 · June 2024 (Supplementary) | 7 | 14 | 50.0% |
+| EE207 · June 2024 (Supplementary) | 14 | 14 | 100.0% |
 | EE207 · May 2019 (Supplementary) | 23 | 19 | 121.1% |
 | EE207 · September 2020 (Supplementary) | 14 | 13 | 107.7% |
 | EE208 · August 2021 (Supplementary) | 0 | 13 | 0.0% |
@@ -1985,7 +1985,7 @@ only reveals stored content.
 | MR205 · December 2022 (Supplementary) | 0 | 13 | 0.0% |
 | MR205 · December 2023 (Supplementary) | 0 | 11 | 0.0% |
 | MR205 · January 2022 (Supplementary) | 0 | 12 | 0.0% |
-| MR205 · June 2024 (Supplementary) | 7 | 25 | 28.0% |
+| MR205 · June 2024 (Supplementary) | 9 | 25 | 36.0% |
 | MR205 · May 2019 (Supplementary) | 0 | 7 | 0.0% |
 | MR205 · September 2020 (Supplementary) | 0 | 8 | 0.0% |
 | MR301 · December 2023 (Supplementary) | 1 | 9 | 11.1% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: ee207-0014
-- Last batch file: batch-ee207-0014.json
-- Updated at: 2026-12-18T11:17:23.302713+00:00
+- Last processed batch: ee207-0015
+- Last batch file: batch-ee207-0015.json
+- Updated at: 2026-12-18T11:18:21.271527+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
