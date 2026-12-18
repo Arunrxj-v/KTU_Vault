@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 12:57 UTC
+Updated: 2026-12-18 12:59 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 3720 |
-| Answer coverage | **14.8%** |
+| Questions with stored answers | 3841 |
+| Answer coverage | **15.3%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 21443 |
+| Remaining unanswered | 21322 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 1755 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 5302 | 19447 | 27.3% |
+| 2016 | 5445 | 19447 | 28.0% |
 | 2019 | 1635 | 13067 | 12.5% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -34,7 +34,7 @@ only reveals stored content.
 | Artificial Intelligence and Data Science | 333 | 1713 | 19.4% |
 | CSE (Cyber Security) | 194 | 642 | 30.2% |
 | Civil Engineering | 632 | 4610 | 13.7% |
-| Computer Science and Engineering | 2395 | 5902 | 40.6% |
+| Computer Science and Engineering | 2538 | 5902 | 43.0% |
 | Electrical and Electronics Engineering | 1222 | 5062 | 24.1% |
 | Electronics and Communication Engineering | 647 | 5004 | 12.9% |
 | Mechanical Engineering | 986 | 5150 | 19.1% |
@@ -156,7 +156,7 @@ only reveals stored content.
 | CS465 Bioinformatics | 3 | 107 | 2.8% |
 | CS467 Machine Learning | 2 | 105 | 1.9% |
 | CS468 Cloud Computing | 1 | 57 | 1.8% |
-| CS472 Principles Of Information Security | 0 | 121 | 0.0% |
+| CS472 Principles Of Information Security | 143 | 121 | 118.2% |
 | CST201 Data Structures | 0 | 90 | 0.0% |
 | CST202 Computerorganis Ation And Architecture | 71 | 71 | 100.0% |
 | CST203 Logic System Design | 0 | 17 | 0.0% |
@@ -991,12 +991,12 @@ only reveals stored content.
 | CS468 · August 2021 (Supplementary) | 1 | 19 | 5.3% |
 | CS468 · October 2019 (Supplementary) | 0 | 20 | 0.0% |
 | CS468 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
-| CS472 · January 2024 (Supplementary) | 0 | 17 | 0.0% |
-| CS472 · June 2023 (Supplementary) | 0 | 21 | 0.0% |
-| CS472 · May 2024 (Supplementary) | 0 | 13 | 0.0% |
-| CS472 · October 2019 (Supplementary) | 0 | 21 | 0.0% |
-| CS472 · October 2022 (Supplementary) | 0 | 26 | 0.0% |
-| CS472 · September 2020 (Supplementary) | 0 | 23 | 0.0% |
+| CS472 · January 2024 (Supplementary) | 20 | 17 | 117.6% |
+| CS472 · June 2023 (Supplementary) | 23 | 21 | 109.5% |
+| CS472 · May 2024 (Supplementary) | 18 | 13 | 138.5% |
+| CS472 · October 2019 (Supplementary) | 25 | 21 | 119.0% |
+| CS472 · October 2022 (Supplementary) | 29 | 26 | 111.5% |
+| CS472 · September 2020 (Supplementary) | 28 | 23 | 121.7% |
 | CST201 · December 2023 (Supplementary) | 0 | 4 | 0.0% |
 | CST201 · December 2025 (Supplementary) | 0 | 24 | 0.0% |
 | CST201 · June 2026 (Supplementary) | 0 | 26 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: me206-0015
-- Last batch file: batch-me206-0015.json
-- Updated at: 2026-12-18T12:57:52.863156+00:00
+- Last processed batch: cs472-0015
+- Last batch file: batch-cs472-0015.json
+- Updated at: 2026-12-18T12:59:04.683685+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
