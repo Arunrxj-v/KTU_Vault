@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 11:23 UTC
+Updated: 2026-12-18 11:24 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 2592 |
-| Answer coverage | **10.3%** |
+| Questions with stored answers | 2722 |
+| Answer coverage | **10.8%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 22571 |
+| Remaining unanswered | 22441 |
 | Predicted questions answered | 496 / 921 (53.9%) |
 | Open review jobs | 1753 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 3284 | 19447 | 16.9% |
+| 2016 | 3437 | 19447 | 17.7% |
 | 2019 | 717 | 13067 | 5.5% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -33,12 +33,12 @@ only reveals stored content.
 |---|---|---|---|
 | Artificial Intelligence and Data Science | 66 | 1713 | 3.9% |
 | CSE (Cyber Security) | 65 | 642 | 10.1% |
-| Civil Engineering | 367 | 4610 | 8.0% |
-| Computer Science and Engineering | 1585 | 5902 | 26.9% |
-| Electrical and Electronics Engineering | 834 | 5062 | 16.5% |
-| Electronics and Communication Engineering | 382 | 5004 | 7.6% |
-| Mechanical Engineering | 447 | 5150 | 8.7% |
-| Mechatronics Engineering | 256 | 3374 | 7.6% |
+| Civil Engineering | 368 | 4610 | 8.0% |
+| Computer Science and Engineering | 1730 | 5902 | 29.3% |
+| Electrical and Electronics Engineering | 836 | 5062 | 16.5% |
+| Electronics and Communication Engineering | 384 | 5004 | 7.7% |
+| Mechanical Engineering | 448 | 5150 | 8.7% |
+| Mechatronics Engineering | 258 | 3374 | 7.6% |
 | Robotics and Automation | 7 | 1224 | 0.6% |
 
 ## Subject coverage
@@ -146,7 +146,7 @@ only reveals stored content.
 | CS367 Logic For Computer Science | 1 | 73 | 1.4% |
 | CS368 Web Technologies | 1 | 94 | 1.1% |
 | CS401 Computer Graphics | 3 | 120 | 2.5% |
-| CS402 Data Mining And Warehousing | 2 | 130 | 1.5% |
+| CS402 Data Mining And Warehousing | 146 | 130 | 112.3% |
 | CS403 Programming Paradigms | 144 | 130 | 110.8% |
 | CS404 Embedded Systems | 148 | 135 | 109.6% |
 | CS405 Computer System Architecture | 148 | 136 | 108.8% |
@@ -217,7 +217,7 @@ only reveals stored content.
 | EC403 Microwave & Radar Engineering | 0 | 97 | 0.0% |
 | EC404 Advanced Communication Systems | 0 | 62 | 0.0% |
 | EC405 Optical Communication | 1 | 90 | 1.1% |
-| EC407 Computer Communication | 2 | 49 | 4.1% |
+| EC407 Computer Communication | 3 | 49 | 6.1% |
 | EC409 Control Systems | 0 | 61 | 0.0% |
 | EC461 Microwave Devices And Circuits | 0 | 30 | 0.0% |
 | EC462 Mixed Signal Circuit Design | 0 | 22 | 0.0% |
@@ -261,7 +261,7 @@ only reveals stored content.
 | EE302 Electromagnetics | 0 | 97 | 0.0% |
 | EE303 Linear Control Systems | 2 | 62 | 3.2% |
 | EE304 Advanced Control Theory | 2 | 61 | 3.3% |
-| EE305 Power Electronics | 143 | 138 | 103.6% |
+| EE305 Power Electronics | 144 | 138 | 104.3% |
 | EE306 Power System Analysis | 2 | 83 | 2.4% |
 | EE307 Signal And Systems | 1 | 88 | 1.1% |
 | EE308 Electric Drives | 1 | 122 | 0.8% |
@@ -313,7 +313,7 @@ only reveals stored content.
 | GYMAT301 Mathematics For Electrical Science And Physical Science-3 | 1 | 6 | 16.7% |
 | HS200 Business Economics | 1035 | 1050 | 98.6% |
 | HS210 Life Skills | 0 | 96 | 0.0% |
-| HS300 Principles Of Management | 6 | 630 | 1.0% |
+| HS300 Principles Of Management | 12 | 630 | 1.9% |
 | HUT200 Professional Ethics | 7 | 602 | 1.2% |
 | HUT300 Industrial Economics & Foreign Trade | 4 | 324 | 1.2% |
 | HUT310 Management For Engineers | 6 | 204 | 2.9% |
@@ -406,7 +406,7 @@ only reveals stored content.
 | MR308 Digital Manufacturing | 0 | 5 | 0.0% |
 | MR363 Object Oriented Programming | 0 | 68 | 0.0% |
 | MR401 Advanced Automation Systems | 1 | 44 | 2.3% |
-| MR402 Soft Computing Techniques | 1 | 56 | 1.8% |
+| MR402 Soft Computing Techniques | 2 | 56 | 3.6% |
 | MR403 Nanotechnology | 2 | 65 | 3.1% |
 | MR404 Power Electronics And Drives | 2 | 37 | 5.4% |
 | MR405 Embedded Systems | 0 | 31 | 0.0% |
@@ -932,13 +932,13 @@ only reveals stored content.
 | CS401 · May 2019 (Supplementary) | 1 | 27 | 3.7% |
 | CS401 · May 2024 (Supplementary) | 0 | 20 | 0.0% |
 | CS401 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
-| CS402 · August 2021 (Supplementary) | 0 | 15 | 0.0% |
-| CS402 · January 2024 (Supplementary) | 0 | 23 | 0.0% |
-| CS402 · June 2023 (Supplementary) | 0 | 24 | 0.0% |
-| CS402 · May 2024 (Supplementary) | 1 | 23 | 4.3% |
-| CS402 · October 2019 (Supplementary) | 0 | 9 | 0.0% |
-| CS402 · October 2022 (Supplementary) | 0 | 11 | 0.0% |
-| CS402 · September 2020 (Supplementary) | 1 | 25 | 4.0% |
+| CS402 · August 2021 (Supplementary) | 17 | 15 | 113.3% |
+| CS402 · January 2024 (Supplementary) | 25 | 23 | 108.7% |
+| CS402 · June 2023 (Supplementary) | 24 | 24 | 100.0% |
+| CS402 · May 2024 (Supplementary) | 25 | 23 | 108.7% |
+| CS402 · October 2019 (Supplementary) | 11 | 9 | 122.2% |
+| CS402 · October 2022 (Supplementary) | 12 | 11 | 109.1% |
+| CS402 · September 2020 (Supplementary) | 32 | 25 | 128.0% |
 | CS403 · August 2021 (Supplementary) | 11 | 10 | 110.0% |
 | CS403 · December 2023 (Supplementary) | 15 | 15 | 100.0% |
 | CS403 · January 2023 (Supplementary) | 27 | 26 | 103.8% |
@@ -1259,7 +1259,7 @@ only reveals stored content.
 | EC405 · September 2020 (Supplementary) | 0 | 3 | 0.0% |
 | EC407 · August 2021 (Supplementary) | 0 | 14 | 0.0% |
 | EC407 · December 2023 (Supplementary) | 0 | 7 | 0.0% |
-| EC407 · January 2023 (Supplementary) | 0 | 8 | 0.0% |
+| EC407 · January 2023 (Supplementary) | 1 | 8 | 12.5% |
 | EC407 · June 2022 (Supplementary) | 1 | 1 | 100.0% |
 | EC407 · May 2019 (Supplementary) | 0 | 11 | 0.0% |
 | EC407 · May 2024 (Supplementary) | 0 | 7 | 0.0% |
@@ -1422,7 +1422,7 @@ only reveals stored content.
 | EE305 · April 2018 (Supplementary) | 26 | 25 | 104.0% |
 | EE305 · December 2023 (Supplementary) | 17 | 15 | 113.3% |
 | EE305 · January 2022 (Supplementary) | 14 | 14 | 100.0% |
-| EE305 · January 2023 (Supplementary) | 22 | 22 | 100.0% |
+| EE305 · January 2023 (Supplementary) | 23 | 22 | 104.5% |
 | EE305 · June 2024 (Supplementary) | 23 | 22 | 104.5% |
 | EE305 · May 2019 (Supplementary) | 26 | 26 | 100.0% |
 | EE305 · September 2020 (Supplementary) | 15 | 14 | 107.1% |
@@ -1620,7 +1620,7 @@ only reveals stored content.
 | HS300 · January 2022 (Supplementary) | 0 | 120 | 0.0% |
 | HS300 · January 2023 (Supplementary) | 0 | 96 | 0.0% |
 | HS300 · January 2024 (Supplementary) | 0 | 198 | 0.0% |
-| HS300 · May 2019 (Supplementary) | 0 | 90 | 0.0% |
+| HS300 · May 2019 (Supplementary) | 6 | 90 | 6.7% |
 | HS300 · May 2022 (Supplementary) | 6 | 24 | 25.0% |
 | HS300 · May 2023 (Supplementary) | 0 | 12 | 0.0% |
 | HS300 · May 2024 (Supplementary) | 0 | 12 | 0.0% |
@@ -2020,7 +2020,7 @@ only reveals stored content.
 | MR401 · January 2023 (Supplementary) | 1 | 18 | 5.6% |
 | MR401 · June 2022 (Supplementary) | 0 | 16 | 0.0% |
 | MR401 · May 2024 (Supplementary) | 0 | 10 | 0.0% |
-| MR402 · August 2021 (Supplementary) | 0 | 13 | 0.0% |
+| MR402 · August 2021 (Supplementary) | 1 | 13 | 7.7% |
 | MR402 · June 2023 (Supplementary) | 0 | 10 | 0.0% |
 | MR402 · May 2024 (Supplementary) | 0 | 20 | 0.0% |
 | MR402 · October 2022 (Supplementary) | 1 | 13 | 7.7% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: ee203-0014
-- Last batch file: batch-ee203-0014.json
-- Updated at: 2026-12-18T11:23:32.992015+00:00
+- Last processed batch: cs402-0015
+- Last batch file: batch-cs402-0015.json
+- Updated at: 2026-12-18T11:24:14.806228+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
