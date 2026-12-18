@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 3960 |
-| Answer coverage | **15.7%** |
+| Questions with stored answers | 4080 |
+| Answer coverage | **16.2%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 21203 |
+| Remaining unanswered | 21083 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 1755 |
 
@@ -23,8 +23,8 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 5445 | 19447 | 28.0% |
-| 2019 | 1926 | 13067 | 14.7% |
+| 2016 | 5578 | 19447 | 28.7% |
+| 2019 | 1928 | 13067 | 14.8% |
 | 2024 | 8 | 167 | 4.8% |
 
 ## Branch coverage
@@ -34,11 +34,11 @@ only reveals stored content.
 | Artificial Intelligence and Data Science | 478 | 1713 | 27.9% |
 | CSE (Cyber Security) | 339 | 642 | 52.8% |
 | Civil Engineering | 632 | 4610 | 13.7% |
-| Computer Science and Engineering | 2539 | 5902 | 43.0% |
+| Computer Science and Engineering | 2671 | 5902 | 45.3% |
 | Electrical and Electronics Engineering | 1222 | 5062 | 24.1% |
-| Electronics and Communication Engineering | 647 | 5004 | 12.9% |
-| Mechanical Engineering | 986 | 5150 | 19.1% |
-| Mechatronics Engineering | 528 | 3374 | 15.6% |
+| Electronics and Communication Engineering | 648 | 5004 | 12.9% |
+| Mechanical Engineering | 987 | 5150 | 19.2% |
+| Mechatronics Engineering | 529 | 3374 | 15.7% |
 | Robotics and Automation | 8 | 1224 | 0.7% |
 
 ## Subject coverage
@@ -145,7 +145,7 @@ only reveals stored content.
 | CS366 Natural Language Processing | 1 | 39 | 2.6% |
 | CS367 Logic For Computer Science | 2 | 73 | 2.7% |
 | CS368 Web Technologies | 1 | 94 | 1.1% |
-| CS401 Computer Graphics | 3 | 120 | 2.5% |
+| CS401 Computer Graphics | 135 | 120 | 112.5% |
 | CS402 Data Mining And Warehousing | 146 | 130 | 112.3% |
 | CS403 Programming Paradigms | 144 | 130 | 110.8% |
 | CS404 Embedded Systems | 148 | 135 | 109.6% |
@@ -225,7 +225,7 @@ only reveals stored content.
 | EC469 Opto Electronic Devices | 0 | 69 | 0.0% |
 | EC482 Biomedical Engineering | 0 | 30 | 0.0% |
 | ECT201 Solid State Devices | 0 | 96 | 0.0% |
-| ECT202 Analog Circuits | 0 | 78 | 0.0% |
+| ECT202 Analog Circuits | 1 | 78 | 1.3% |
 | ECT203 Logic Circuit Design | 0 | 102 | 0.0% |
 | ECT204 Signals And Systems | 0 | 69 | 0.0% |
 | ECT205 Network Theory | 0 | 96 | 0.0% |
@@ -377,7 +377,7 @@ only reveals stored content.
 | MET303 Thermal Engineering | 0 | 78 | 0.0% |
 | MET304 Dynamics And Design Of Machinery | 1 | 62 | 1.6% |
 | MET305 Industrial & Systems Engineering | 0 | 22 | 0.0% |
-| MET306 Advanced Manufacturing Engineering | 1 | 48 | 2.1% |
+| MET306 Advanced Manufacturing Engineering | 2 | 48 | 4.2% |
 | MET307 Machine Tools And Metrology | 3 | 46 | 6.5% |
 | MET312 Non Destructive Testing | 1 | 57 | 1.8% |
 | MET352 Automobile Engineering | 0 | 23 | 0.0% |
@@ -396,7 +396,7 @@ only reveals stored content.
 | MP469 Industrial Psychology And Organizational Behaviour | 0 | 228 | 0.0% |
 | MR201 C Programming | 0 | 65 | 0.0% |
 | MR202 Sensors And Actuators(Mc) | 1 | 74 | 1.4% |
-| MR205 Science Of Measurement | 10 | 87 | 11.5% |
+| MR205 Science Of Measurement | 11 | 87 | 12.6% |
 | MR301 Linear Control Systems | 3 | 50 | 6.0% |
 | MR303 Microprocessor And Microcontrollers | 2 | 54 | 3.7% |
 | MR304 Digital Image Processing And Machine Vision | 1 | 31 | 3.2% |
@@ -926,12 +926,12 @@ only reveals stored content.
 | CS368 · May 2023 (Supplementary) | 0 | 22 | 0.0% |
 | CS368 · May 2024 (Supplementary) | 0 | 3 | 0.0% |
 | CS368 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
-| CS401 · December 2023 (Supplementary) | 0 | 16 | 0.0% |
-| CS401 · January 2023 (Supplementary) | 0 | 21 | 0.0% |
-| CS401 · June 2022 (Supplementary) | 1 | 18 | 5.6% |
-| CS401 · May 2019 (Supplementary) | 1 | 27 | 3.7% |
-| CS401 · May 2024 (Supplementary) | 0 | 20 | 0.0% |
-| CS401 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
+| CS401 · December 2023 (Supplementary) | 19 | 16 | 118.8% |
+| CS401 · January 2023 (Supplementary) | 25 | 21 | 119.0% |
+| CS401 · June 2022 (Supplementary) | 22 | 18 | 122.2% |
+| CS401 · May 2019 (Supplementary) | 29 | 27 | 107.4% |
+| CS401 · May 2024 (Supplementary) | 20 | 20 | 100.0% |
+| CS401 · September 2020 (Supplementary) | 20 | 18 | 111.1% |
 | CS402 · August 2021 (Supplementary) | 17 | 15 | 113.3% |
 | CS402 · January 2024 (Supplementary) | 25 | 23 | 108.7% |
 | CS402 · June 2023 (Supplementary) | 24 | 24 | 100.0% |
@@ -1289,7 +1289,7 @@ only reveals stored content.
 | ECT201 · December 2023 (Supplementary) | 0 | 28 | 0.0% |
 | ECT201 · December 2025 (Supplementary) | 0 | 40 | 0.0% |
 | ECT201 · June 2026 (Supplementary) | 0 | 28 | 0.0% |
-| ECT202 · January 2024 (Supplementary) | 0 | 19 | 0.0% |
+| ECT202 · January 2024 (Supplementary) | 1 | 19 | 5.3% |
 | ECT202 · January 2026 (Supplementary) | 0 | 22 | 0.0% |
 | ECT202 · June 2023 (Supplementary) | 0 | 8 | 0.0% |
 | ECT202 · May 2026 (Supplementary) | 0 | 29 | 0.0% |
@@ -1924,7 +1924,7 @@ only reveals stored content.
 | MET304 · May 2023 (Supplementary) | 0 | 19 | 0.0% |
 | MET305 · June 2026 (Supplementary) | 0 | 22 | 0.0% |
 | MET306 · December 2025 (Supplementary) | 0 | 19 | 0.0% |
-| MET306 · January 2024 (Supplementary) | 0 | 9 | 0.0% |
+| MET306 · January 2024 (Supplementary) | 1 | 9 | 11.1% |
 | MET306 · May 2023 (Supplementary) | 1 | 20 | 5.0% |
 | MET307 · June 2026 (Supplementary) | 1 | 17 | 5.9% |
 | MET307 · May 2025 (Supplementary) | 2 | 29 | 6.9% |
@@ -1984,7 +1984,7 @@ only reveals stored content.
 | MR205 · December 2020 (Supplementary) | 0 | 11 | 0.0% |
 | MR205 · December 2022 (Supplementary) | 0 | 13 | 0.0% |
 | MR205 · December 2023 (Supplementary) | 0 | 11 | 0.0% |
-| MR205 · January 2022 (Supplementary) | 0 | 12 | 0.0% |
+| MR205 · January 2022 (Supplementary) | 1 | 12 | 8.3% |
 | MR205 · June 2024 (Supplementary) | 10 | 25 | 40.0% |
 | MR205 · May 2019 (Supplementary) | 0 | 7 | 0.0% |
 | MR205 · September 2020 (Supplementary) | 0 | 8 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: mat256-0015
-- Last batch file: batch-mat256-0015.json
-- Updated at: 2026-12-18T13:01:57.215480+00:00
+- Last processed batch: cs401-0014
+- Last batch file: batch-cs401-0014.json
+- Updated at: 2026-12-18T13:02:51.242772+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
