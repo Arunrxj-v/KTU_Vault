@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 07:18 UTC
+Updated: 2026-12-18 07:19 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,25 +11,25 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 776 |
-| Questions with stored answers | 243 |
-| Answer coverage | **31.3%** |
+| Questions with stored answers | 308 |
+| Answer coverage | **39.7%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 533 |
-| Predicted questions answered | 305 / 921 (33.1%) |
+| Remaining unanswered | 468 |
+| Predicted questions answered | 347 / 921 (37.7%) |
 | Open review jobs | 57 |
 
 ## Scheme coverage
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2019 | 246 | 776 | 31.7% |
+| 2019 | 313 | 776 | 40.3% |
 
 ## Branch coverage
 
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
-| Computer Science and Engineering | 246 | 776 | 31.7% |
+| Computer Science and Engineering | 313 | 776 | 40.3% |
 
 ## Subject coverage
 
@@ -50,7 +50,7 @@ only reveals stored content.
 | CST307 Microprocessors And Microcontrollers | 34 | 51 | 66.7% |
 | CST309 M A N A G E M E N T O F Software Systems | 31 | 30 | 103.3% |
 | CST401 Artificial Intelligence | 0 | 52 | 0.0% |
-| CST402 Distributed Computing | 0 | 65 | 0.0% |
+| CST402 Distributed Computing | 67 | 65 | 103.1% |
 | CST413 Machine Learning | 0 | 24 | 0.0% |
 | MAT206 Graph Theory | 0 | 59 | 0.0% |
 
@@ -101,10 +101,10 @@ only reveals stored content.
 | CST401 · May 2023 (Supplementary) | 0 | 22 | 0.0% |
 | CST401 · May 2024 (Supplementary) | 0 | 17 | 0.0% |
 | CST401 · May 2026 (Supplementary) | 0 | 13 | 0.0% |
-| CST402 · August 2024 (Supplementary) | 0 | 17 | 0.0% |
-| CST402 · October 2023 (Supplementary) | 0 | 12 | 0.0% |
-| CST402 · September 2025 (Supplementary) | 0 | 28 | 0.0% |
-| CST402 · September 2026 (Supplementary) | 0 | 8 | 0.0% |
+| CST402 · August 2024 (Supplementary) | 18 | 17 | 105.9% |
+| CST402 · October 2023 (Supplementary) | 12 | 12 | 100.0% |
+| CST402 · September 2025 (Supplementary) | 29 | 28 | 103.6% |
+| CST402 · September 2026 (Supplementary) | 8 | 8 | 100.0% |
 | CST413 · May 2023 (Supplementary) | 0 | 23 | 0.0% |
 | CST413 · May 2024 (Supplementary) | 0 | 1 | 0.0% |
 | MAT206 · January 2024 (Supplementary) | 0 | 18 | 0.0% |
@@ -113,9 +113,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cst202-0008
-- Last batch file: batch-cst202-0008.json
-- Updated at: 2026-12-18T07:17:56.737112+00:00
+- Last processed batch: cst402-0008
+- Last batch file: batch-cst402-0008.json
+- Updated at: 2026-12-18T07:19:10.899319+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
