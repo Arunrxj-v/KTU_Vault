@@ -1,0 +1,41 @@
+Parsed with ingestion/syllabus_parser.py (CSE-specific parser).
+Result: 0 subjects parsed - the parser's index-row pattern and CSE footer
+do not match the ECE curriculum layout. Honest output, nothing invented.
+
+Fallback inventory - course codes found in the PDF text (36 unique):
+ECD451
+ECD452
+ECD476
+ECT251
+ECT252
+ECT253
+ECT254
+ECT255
+ECT256
+ECT272
+ECT274
+ECT276
+ECT351
+ECT352
+ECT353
+ECT354
+ECT355
+ECT356
+ECT373
+ECT374
+ECT375
+ECT376
+ECT377
+ECT378
+ECT475
+ECT477
+ECT479
+EST200
+HUT200
+HUT300
+HUT310
+MAT201
+MCN201
+MCN202
+MCN301
+MCN401

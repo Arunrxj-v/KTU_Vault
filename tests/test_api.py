@@ -96,6 +96,25 @@ def test_admin_can_read_stats(admin_cookie, seed):
     assert response.json()["questions"] == 6
 
 
+def test_runtime_config_has_no_ai_provider():
+    """Answers are pre-generated; the running app must not carry AI provider settings."""
+    from app.config import Settings
+
+    fields = set(Settings.model_fields)
+    assert not {f for f in fields if f.startswith("ai_") or f == "ai_provider"}
+
+
+def test_answer_retrieval_needs_no_ai_service(client, seed, db_session):
+    """Stored answers are served from the database alone (no AI endpoint configured)."""
+    question = db_session.query(Question).first()
+    db_session.add(Answer(question_id=question.id, content_md="# Stored answer\n\nFrom DB only.",
+                          provider="opencode", quality_status="ai_generated"))
+    db_session.commit()
+    response = client.get(f"/api/questions/{question.id}/answer")
+    assert response.status_code == 200
+    assert "From DB only" in response.json()["content_md"]
+
+
 def test_onboarding_saves_profile(user_cookie, seed):
     response = user_cookie.put(
         f"/api/me/onboarding?scheme_id={seed['scheme'].id}&branch_id={seed['branch'].id}&semester=5"

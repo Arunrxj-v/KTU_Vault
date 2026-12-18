@@ -71,6 +71,8 @@ Phase 8 - testing & deployment (vertical slice operational; full academic expans
 
 - 13 supplementary papers, 183 questions, 156 semantic clusters, 5 subjects with papers.
 - 31 subjects with syllabus, 1 branch (CSE), 1 scheme fully loaded (2019).
+- ME curricula/syllabi for 2016, 2019 and 2024 collected and checksum-verified in
+  `data/raw-stage/me/` (12 PDFs, 56.2 MB) - subject registration pending a ME-aware parser.
 - See `DATASET_COVERAGE.md` for the per-subject matrix.
 
 ## Known issues
