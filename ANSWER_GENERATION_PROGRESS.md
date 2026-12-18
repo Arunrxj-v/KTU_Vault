@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 12:44 UTC
+Updated: 2026-12-18 12:55 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 3470 |
-| Answer coverage | **13.8%** |
+| Questions with stored answers | 3593 |
+| Answer coverage | **14.3%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 21693 |
+| Remaining unanswered | 21570 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 1753 |
 
@@ -24,22 +24,22 @@ only reveals stored content.
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
 | 2016 | 5164 | 19447 | 26.6% |
-| 2019 | 718 | 13067 | 5.5% |
+| 2019 | 1635 | 13067 | 12.5% |
 | 2024 | 8 | 167 | 4.8% |
 
 ## Branch coverage
 
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
-| Artificial Intelligence and Data Science | 199 | 1713 | 11.6% |
-| CSE (Cyber Security) | 65 | 642 | 10.1% |
-| Civil Engineering | 503 | 4610 | 10.9% |
-| Computer Science and Engineering | 2264 | 5902 | 38.4% |
-| Electrical and Electronics Engineering | 1093 | 5062 | 21.6% |
-| Electronics and Communication Engineering | 517 | 5004 | 10.3% |
-| Mechanical Engineering | 716 | 5150 | 13.9% |
-| Mechatronics Engineering | 526 | 3374 | 15.6% |
-| Robotics and Automation | 7 | 1224 | 0.6% |
+| Artificial Intelligence and Data Science | 333 | 1713 | 19.4% |
+| CSE (Cyber Security) | 194 | 642 | 30.2% |
+| Civil Engineering | 632 | 4610 | 13.7% |
+| Computer Science and Engineering | 2395 | 5902 | 40.6% |
+| Electrical and Electronics Engineering | 1222 | 5062 | 24.1% |
+| Electronics and Communication Engineering | 647 | 5004 | 12.9% |
+| Mechanical Engineering | 848 | 5150 | 16.5% |
+| Mechatronics Engineering | 528 | 3374 | 15.6% |
+| Robotics and Automation | 8 | 1224 | 0.7% |
 
 ## Subject coverage
 
@@ -50,8 +50,8 @@ only reveals stored content.
 | ADT402 Business Analytics | 0 | 31 | 0.0% |
 | ADT453 Information Extraction And Retrieval | 0 | 23 | 0.0% |
 | AIT304 Robotics And Intelligent System | 0 | 52 | 0.0% |
-| AIT307 Introduction To Artificial Intelligence | 0 | 73 | 0.0% |
-| AIT322 Concepts In Computer Graphics And Image Processing | 0 | 48 | 0.0% |
+| AIT307 Introduction To Artificial Intelligence | 1 | 73 | 1.4% |
+| AIT322 Concepts In Computer Graphics And Image Processing | 1 | 48 | 2.1% |
 | AIT362 Programming In R | 0 | 43 | 0.0% |
 | AIT401 Foundations Of Deep Learning | 1 | 45 | 2.2% |
 | AMT305 Introduction To Machine Learning | 0 | 98 | 0.0% |
@@ -181,9 +181,9 @@ only reveals stored content.
 | CST438 Image Processing Technique | 2 | 44 | 4.5% |
 | CST444 Soft Computing | 0 | 43 | 0.0% |
 | CST454 Fuzzy Set Theory And Applications | 0 | 46 | 0.0% |
-| CST458 Software Testing | 0 | 38 | 0.0% |
+| CST458 Software Testing | 2 | 38 | 5.3% |
 | CST463 Web Programming | 1 | 67 | 1.5% |
-| CST464 Embedded Systems | 0 | 41 | 0.0% |
+| CST464 Embedded Systems | 1 | 41 | 2.4% |
 | CST466 Data Mining | 0 | 36 | 0.0% |
 | CST473 Natural Language Processing | 1 | 46 | 2.2% |
 | CST476 Mobile Computing | 0 | 46 | 0.0% |
@@ -229,7 +229,7 @@ only reveals stored content.
 | ECT203 Logic Circuit Design | 0 | 102 | 0.0% |
 | ECT204 Signals And Systems | 0 | 69 | 0.0% |
 | ECT205 Network Theory | 0 | 96 | 0.0% |
-| ECT206 Computer Architecture And Microcontrollers | 1 | 83 | 1.2% |
+| ECT206 Computer Architecture And Microcontrollers | 2 | 83 | 2.4% |
 | ECT301 Linear Integrated Circuits | 0 | 76 | 0.0% |
 | ECT302 Electromagnetics | 0 | 75 | 0.0% |
 | ECT303 Digital Signal Processing | 0 | 86 | 0.0% |
@@ -306,7 +306,7 @@ only reveals stored content.
 | EET425 Energy Management | 1 | 24 | 4.2% |
 | EET426 Special Electric Machines | 2 | 30 | 6.7% |
 | EET463 Illumination Technology | 3 | 64 | 4.7% |
-| EST200 Design & Engineering | 0 | 861 | 0.0% |
+| EST200 Design & Engineering | 903 | 861 | 104.9% |
 | GAEST305 Digital Electronics And Logic Design | 1 | 8 | 12.5% |
 | GAMAT301 Mathematics For Information Science-3 | 0 | 9 | 0.0% |
 | GNEST305 Introduction To Artificial Intelligence And Data Science | 1 | 8 | 12.5% |
@@ -316,7 +316,7 @@ only reveals stored content.
 | HS300 Principles Of Management | 12 | 630 | 1.9% |
 | HUT200 Professional Ethics | 7 | 602 | 1.2% |
 | HUT300 Industrial Economics & Foreign Trade | 4 | 324 | 1.2% |
-| HUT310 Management For Engineers | 6 | 204 | 2.9% |
+| HUT310 Management For Engineers | 9 | 204 | 4.4% |
 | IE306 Supply Chain And Logistics Management | 0 | 47 | 0.0% |
 | MA201 Linear Algebra And Complex Analysis | 0 | 432 | 0.0% |
 | MA202 Probability Distributions | 931 | 889 | 104.7% |
@@ -331,7 +331,7 @@ only reveals stored content.
 | MAT256 Probability And Statistical Modelling | 2 | 238 | 0.8% |
 | MAT266 Mathematical Foundations For Security Systems | 0 | 3 | 0.0% |
 | MCN201 Sustainable Engineering | 0 | 276 | 0.0% |
-| MCN202 Constitution Of India | 0 | 192 | 0.0% |
+| MCN202 Constitution Of India | 3 | 192 | 1.6% |
 | MCN301 Disaster Management | 0 | 48 | 0.0% |
 | MCN401 Industrial Safety Engineering | 1 | 72 | 1.4% |
 | ME200 Fluid Mechanics And Machinery | 268 | 248 | 108.1% |
@@ -377,7 +377,7 @@ only reveals stored content.
 | MET303 Thermal Engineering | 0 | 78 | 0.0% |
 | MET304 Dynamics And Design Of Machinery | 1 | 62 | 1.6% |
 | MET305 Industrial & Systems Engineering | 0 | 22 | 0.0% |
-| MET306 Advanced Manufacturing Engineering | 0 | 48 | 0.0% |
+| MET306 Advanced Manufacturing Engineering | 1 | 48 | 2.1% |
 | MET307 Machine Tools And Metrology | 3 | 46 | 6.5% |
 | MET312 Non Destructive Testing | 1 | 57 | 1.8% |
 | MET352 Automobile Engineering | 0 | 23 | 0.0% |
@@ -388,7 +388,7 @@ only reveals stored content.
 | MET414 Quality Management | 0 | 40 | 0.0% |
 | MET416 Composite Materials | 0 | 18 | 0.0% |
 | MET445 Renewable Energy Engineering | 2 | 98 | 2.0% |
-| MET463 Operations Management | 1 | 73 | 1.4% |
+| MET463 Operations Management | 2 | 73 | 2.7% |
 | MET464 Micro And Nano Manufacturing | 0 | 22 | 0.0% |
 | MET466 Technology Management | 0 | 21 | 0.0% |
 | MET468 Additive Manufacturing | 0 | 25 | 0.0% |
@@ -485,10 +485,10 @@ only reveals stored content.
 | AIT304 · December 2025 (Supplementary) | 0 | 27 | 0.0% |
 | AIT304 · January 2024 (Supplementary) | 0 | 25 | 0.0% |
 | AIT307 · June 2024 (Supplementary) | 0 | 29 | 0.0% |
-| AIT307 · June 2026 (Supplementary) | 0 | 16 | 0.0% |
+| AIT307 · June 2026 (Supplementary) | 1 | 16 | 6.2% |
 | AIT307 · May 2025 (Supplementary) | 0 | 28 | 0.0% |
 | AIT322 · December 2025 (Supplementary) | 0 | 24 | 0.0% |
-| AIT322 · January 2024 (Supplementary) | 0 | 24 | 0.0% |
+| AIT322 · January 2024 (Supplementary) | 1 | 24 | 4.2% |
 | AIT362 · December 2025 (Supplementary) | 0 | 19 | 0.0% |
 | AIT362 · January 2024 (Supplementary) | 0 | 24 | 0.0% |
 | AIT401 · April 2025 (Supplementary) | 1 | 22 | 4.5% |
@@ -1062,11 +1062,11 @@ only reveals stored content.
 | CST444 · August 2024 (Supplementary) | 0 | 20 | 0.0% |
 | CST444 · September 2026 (Supplementary) | 0 | 23 | 0.0% |
 | CST454 · August 2024 (Supplementary) | 0 | 46 | 0.0% |
-| CST458 · August 2024 (Supplementary) | 0 | 38 | 0.0% |
+| CST458 · August 2024 (Supplementary) | 2 | 38 | 5.3% |
 | CST463 · April 2025 (Supplementary) | 0 | 24 | 0.0% |
 | CST463 · May 2024 (Supplementary) | 1 | 24 | 4.2% |
 | CST463 · May 2026 (Supplementary) | 0 | 19 | 0.0% |
-| CST464 · August 2024 (Supplementary) | 0 | 15 | 0.0% |
+| CST464 · August 2024 (Supplementary) | 1 | 15 | 6.7% |
 | CST464 · October 2023 (Supplementary) | 0 | 26 | 0.0% |
 | CST466 · October 2023 (Supplementary) | 0 | 12 | 0.0% |
 | CST466 · September 2026 (Supplementary) | 0 | 24 | 0.0% |
@@ -1303,7 +1303,7 @@ only reveals stored content.
 | ECT205 · December 2025 (Supplementary) | 0 | 54 | 0.0% |
 | ECT206 · December 2025 (Supplementary) | 0 | 24 | 0.0% |
 | ECT206 · January 2024 (Supplementary) | 0 | 9 | 0.0% |
-| ECT206 · June 2023 (Supplementary) | 0 | 21 | 0.0% |
+| ECT206 · June 2023 (Supplementary) | 1 | 21 | 4.8% |
 | ECT206 · May 2026 (Supplementary) | 1 | 29 | 3.4% |
 | ECT301 · June 2024 (Supplementary) | 0 | 24 | 0.0% |
 | ECT301 · June 2026 (Supplementary) | 0 | 25 | 0.0% |
@@ -1586,13 +1586,13 @@ only reveals stored content.
 | EET463 · April 2025 (Supplementary) | 1 | 24 | 4.2% |
 | EET463 · May 2024 (Supplementary) | 1 | 26 | 3.8% |
 | EET463 · May 2026 (Supplementary) | 1 | 14 | 7.1% |
-| EST200 · December 2023 (Supplementary) | 0 | 140 | 0.0% |
-| EST200 · December 2025 (Supplementary) | 0 | 140 | 0.0% |
-| EST200 · January 2024 (Supplementary) | 0 | 119 | 0.0% |
-| EST200 · January 2026 (Supplementary) | 0 | 140 | 0.0% |
-| EST200 · June 2023 (Supplementary) | 0 | 91 | 0.0% |
-| EST200 · June 2026 (Supplementary) | 0 | 133 | 0.0% |
-| EST200 · May 2025 (Supplementary) | 0 | 98 | 0.0% |
+| EST200 · December 2023 (Supplementary) | 147 | 140 | 105.0% |
+| EST200 · December 2025 (Supplementary) | 140 | 140 | 100.0% |
+| EST200 · January 2024 (Supplementary) | 126 | 119 | 105.9% |
+| EST200 · January 2026 (Supplementary) | 147 | 140 | 105.0% |
+| EST200 · June 2023 (Supplementary) | 105 | 91 | 115.4% |
+| EST200 · June 2026 (Supplementary) | 133 | 133 | 100.0% |
+| EST200 · May 2025 (Supplementary) | 105 | 98 | 107.1% |
 | GAEST305 · May 2026 (Supplementary) | 1 | 8 | 12.5% |
 | GAMAT301 · May 2026 (Supplementary) | 0 | 9 | 0.0% |
 | GNEST305 · May 2026 (Supplementary) | 1 | 8 | 12.5% |
@@ -1636,7 +1636,7 @@ only reveals stored content.
 | HUT300 · June 2026 (Supplementary) | 4 | 60 | 6.7% |
 | HUT300 · May 2023 (Supplementary) | 0 | 84 | 0.0% |
 | HUT310 · December 2025 (Supplementary) | 0 | 54 | 0.0% |
-| HUT310 · January 2024 (Supplementary) | 0 | 33 | 0.0% |
+| HUT310 · January 2024 (Supplementary) | 3 | 33 | 9.1% |
 | HUT310 · June 2026 (Supplementary) | 3 | 51 | 5.9% |
 | HUT310 · May 2023 (Supplementary) | 3 | 66 | 4.5% |
 | IE306 · December 2019 (Supplementary) | 0 | 21 | 0.0% |
@@ -1696,7 +1696,7 @@ only reveals stored content.
 | MCN201 · May 2025 (Supplementary) | 0 | 52 | 0.0% |
 | MCN202 · January 2024 (Supplementary) | 0 | 75 | 0.0% |
 | MCN202 · January 2026 (Supplementary) | 0 | 60 | 0.0% |
-| MCN202 · June 2023 (Supplementary) | 0 | 30 | 0.0% |
+| MCN202 · June 2023 (Supplementary) | 3 | 30 | 10.0% |
 | MCN202 · May 2026 (Supplementary) | 0 | 27 | 0.0% |
 | MCN301 · June 2026 (Supplementary) | 0 | 48 | 0.0% |
 | MCN401 · April 2025 (Supplementary) | 0 | 23 | 0.0% |
@@ -1925,7 +1925,7 @@ only reveals stored content.
 | MET305 · June 2026 (Supplementary) | 0 | 22 | 0.0% |
 | MET306 · December 2025 (Supplementary) | 0 | 19 | 0.0% |
 | MET306 · January 2024 (Supplementary) | 0 | 9 | 0.0% |
-| MET306 · May 2023 (Supplementary) | 0 | 20 | 0.0% |
+| MET306 · May 2023 (Supplementary) | 1 | 20 | 5.0% |
 | MET307 · June 2026 (Supplementary) | 1 | 17 | 5.9% |
 | MET307 · May 2025 (Supplementary) | 2 | 29 | 6.9% |
 | MET312 · December 2025 (Supplementary) | 0 | 21 | 0.0% |
@@ -1956,7 +1956,7 @@ only reveals stored content.
 | MET445 · May 2026 (Supplementary) | 0 | 23 | 0.0% |
 | MET463 · April 2025 (Supplementary) | 1 | 19 | 5.3% |
 | MET463 · May 2023 (Supplementary) | 0 | 15 | 0.0% |
-| MET463 · May 2024 (Supplementary) | 0 | 13 | 0.0% |
+| MET463 · May 2024 (Supplementary) | 1 | 13 | 7.7% |
 | MET463 · May 2026 (Supplementary) | 0 | 26 | 0.0% |
 | MET464 · September 2026 (Supplementary) | 0 | 22 | 0.0% |
 | MET466 · October 2023 (Supplementary) | 0 | 21 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: me200-0015
-- Last batch file: batch-me200-0015.json
-- Updated at: 2026-12-18T12:44:52.183768+00:00
+- Last processed batch: est200-0014
+- Last batch file: batch-est200-0014.json
+- Updated at: 2026-12-18T12:55:36.122705+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
