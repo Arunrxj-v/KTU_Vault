@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 13:31 UTC
+Updated: 2026-12-18 13:32 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 25163 |
-| Questions with stored answers | 4540 |
-| Answer coverage | **18.0%** |
+| Questions with stored answers | 4655 |
+| Answer coverage | **18.5%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 20623 |
+| Remaining unanswered | 20508 |
 | Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 2543 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 6201 | 19447 | 31.9% |
+| 2016 | 6677 | 19447 | 34.3% |
 | 2019 | 1928 | 13067 | 14.8% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -31,13 +31,13 @@ only reveals stored content.
 
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
-| Artificial Intelligence and Data Science | 478 | 1713 | 27.9% |
+| Artificial Intelligence and Data Science | 597 | 1713 | 34.9% |
 | CSE (Cyber Security) | 339 | 642 | 52.8% |
 | Civil Engineering | 757 | 4610 | 16.4% |
-| Computer Science and Engineering | 2919 | 5902 | 49.5% |
+| Computer Science and Engineering | 3038 | 5902 | 51.5% |
 | Electrical and Electronics Engineering | 1224 | 5062 | 24.2% |
-| Electronics and Communication Engineering | 650 | 5004 | 13.0% |
-| Mechanical Engineering | 1110 | 5150 | 21.6% |
+| Electronics and Communication Engineering | 769 | 5004 | 15.4% |
+| Mechanical Engineering | 1229 | 5150 | 23.9% |
 | Mechatronics Engineering | 652 | 3374 | 19.3% |
 | Robotics and Automation | 8 | 1224 | 0.7% |
 
@@ -320,7 +320,7 @@ only reveals stored content.
 | IE306 Supply Chain And Logistics Management | 0 | 47 | 0.0% |
 | MA201 Linear Algebra And Complex Analysis | 0 | 432 | 0.0% |
 | MA202 Probability Distributions | 931 | 889 | 104.7% |
-| MA204 Probability | 0 | 460 | 0.0% |
+| MA204 Probability | 476 | 460 | 103.5% |
 | MA205 Probability | 0 | 13 | 0.0% |
 | MAT201 Partial Differential Equations And Complex Analysis | 0 | 112 | 0.0% |
 | MAT202 Probability | 3 | 234 | 1.3% |
@@ -1659,13 +1659,13 @@ only reveals stored content.
 | MA202 · May 2023 (Supplementary) | 49 | 49 | 100.0% |
 | MA202 · May 2024 (Supplementary) | 140 | 126 | 111.1% |
 | MA202 · September 2020 (Supplementary) | 126 | 119 | 105.9% |
-| MA204 · December 2018 (Supplementary) | 0 | 84 | 0.0% |
-| MA204 · December 2019 (Supplementary) | 0 | 64 | 0.0% |
-| MA204 · January 2024 (Supplementary) | 0 | 56 | 0.0% |
-| MA204 · June 2022 (Supplementary) | 0 | 76 | 0.0% |
-| MA204 · May 2023 (Supplementary) | 0 | 68 | 0.0% |
-| MA204 · May 2024 (Supplementary) | 0 | 44 | 0.0% |
-| MA204 · September 2020 (Supplementary) | 0 | 68 | 0.0% |
+| MA204 · December 2018 (Supplementary) | 100 | 84 | 119.0% |
+| MA204 · December 2019 (Supplementary) | 64 | 64 | 100.0% |
+| MA204 · January 2024 (Supplementary) | 56 | 56 | 100.0% |
+| MA204 · June 2022 (Supplementary) | 76 | 76 | 100.0% |
+| MA204 · May 2023 (Supplementary) | 68 | 68 | 100.0% |
+| MA204 · May 2024 (Supplementary) | 44 | 44 | 100.0% |
+| MA204 · September 2020 (Supplementary) | 68 | 68 | 100.0% |
 | MA205 · August 2021 (Supplementary) | 0 | 13 | 0.0% |
 | MAT201 · December 2025 (Supplementary) | 0 | 56 | 0.0% |
 | MAT201 · June 2026 (Supplementary) | 0 | 56 | 0.0% |
@@ -2149,9 +2149,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: ce208-0014
-- Last batch file: batch-ce208-0014.json
-- Updated at: 2026-12-18T13:31:18.161016+00:00
+- Last processed batch: ma204-0014
+- Last batch file: batch-ma204-0014.json
+- Updated at: 2026-12-18T13:32:19.544717+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
