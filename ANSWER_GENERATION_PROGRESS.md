@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 09:01 UTC
+Updated: 2026-12-18 09:03 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 20784 |
-| Questions with stored answers | 1222 |
-| Answer coverage | **5.9%** |
+| Questions with stored answers | 1360 |
+| Answer coverage | **6.5%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 19562 |
+| Remaining unanswered | 19424 |
 | Predicted questions answered | 496 / 921 (53.9%) |
 | Open review jobs | 1530 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 1753 | 19057 | 9.2% |
+| 2016 | 1892 | 19057 | 9.9% |
 | 2019 | 709 | 7231 | 9.8% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -35,7 +35,7 @@ only reveals stored content.
 | CSE (Cyber Security) | 65 | 378 | 17.2% |
 | Civil Engineering | 228 | 3715 | 6.1% |
 | Computer Science and Engineering | 986 | 5429 | 18.2% |
-| Electrical and Electronics Engineering | 250 | 4182 | 6.0% |
+| Electrical and Electronics Engineering | 389 | 4182 | 9.3% |
 | Electronics and Communication Engineering | 351 | 4202 | 8.4% |
 | Mechanical Engineering | 292 | 4163 | 7.0% |
 | Mechatronics Engineering | 227 | 2731 | 8.3% |
@@ -248,7 +248,7 @@ only reveals stored content.
 | EE302 Electromagnetics | 0 | 97 | 0.0% |
 | EE303 Linear Control Systems | 2 | 62 | 3.2% |
 | EE304 Advanced Control Theory | 1 | 61 | 1.6% |
-| EE305 Power Electronics | 1 | 138 | 0.7% |
+| EE305 Power Electronics | 140 | 138 | 101.4% |
 | EE306 Power System Analysis | 0 | 83 | 0.0% |
 | EE307 Signal And Systems | 1 | 76 | 1.3% |
 | EE308 Electric Drives | 1 | 122 | 0.8% |
@@ -1286,13 +1286,13 @@ only reveals stored content.
 | EE304 · May 2023 (Supplementary) | 0 | 13 | 0.0% |
 | EE304 · May 2024 (Supplementary) | 0 | 16 | 0.0% |
 | EE304 · September 2020 (Supplementary) | 1 | 8 | 12.5% |
-| EE305 · April 2018 (Supplementary) | 0 | 25 | 0.0% |
-| EE305 · December 2023 (Supplementary) | 1 | 15 | 6.7% |
-| EE305 · January 2022 (Supplementary) | 0 | 14 | 0.0% |
-| EE305 · January 2023 (Supplementary) | 0 | 22 | 0.0% |
-| EE305 · June 2024 (Supplementary) | 0 | 22 | 0.0% |
-| EE305 · May 2019 (Supplementary) | 0 | 26 | 0.0% |
-| EE305 · September 2020 (Supplementary) | 0 | 14 | 0.0% |
+| EE305 · April 2018 (Supplementary) | 25 | 25 | 100.0% |
+| EE305 · December 2023 (Supplementary) | 17 | 15 | 113.3% |
+| EE305 · January 2022 (Supplementary) | 14 | 14 | 100.0% |
+| EE305 · January 2023 (Supplementary) | 22 | 22 | 100.0% |
+| EE305 · June 2024 (Supplementary) | 22 | 22 | 100.0% |
+| EE305 · May 2019 (Supplementary) | 26 | 26 | 100.0% |
+| EE305 · September 2020 (Supplementary) | 14 | 14 | 100.0% |
 | EE306 · December 2019 (Supplementary) | 0 | 12 | 0.0% |
 | EE306 · January 2024 (Supplementary) | 0 | 18 | 0.0% |
 | EE306 · May 2022 (Supplementary) | 0 | 16 | 0.0% |
@@ -1894,9 +1894,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cs201-0019
-- Last batch file: batch-cs201-0019.json
-- Updated at: 2026-12-18T09:01:31.651694+00:00
+- Last processed batch: ee305-0017
+- Last batch file: batch-ee305-0017.json
+- Updated at: 2026-12-18T09:03:13.533834+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
