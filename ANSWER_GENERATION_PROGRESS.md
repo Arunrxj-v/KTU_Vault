@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 09:03 UTC
+Updated: 2026-12-18 09:10 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 20784 |
-| Questions with stored answers | 1360 |
-| Answer coverage | **6.5%** |
+| Questions with stored answers | 1386 |
+| Answer coverage | **6.7%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 19424 |
+| Remaining unanswered | 19398 |
 | Predicted questions answered | 496 / 921 (53.9%) |
 | Open review jobs | 1530 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 1892 | 19057 | 9.9% |
+| 2016 | 1919 | 19057 | 10.1% |
 | 2019 | 709 | 7231 | 9.8% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -36,7 +36,7 @@ only reveals stored content.
 | Civil Engineering | 228 | 3715 | 6.1% |
 | Computer Science and Engineering | 986 | 5429 | 18.2% |
 | Electrical and Electronics Engineering | 389 | 4182 | 9.3% |
-| Electronics and Communication Engineering | 351 | 4202 | 8.4% |
+| Electronics and Communication Engineering | 378 | 4202 | 9.0% |
 | Mechanical Engineering | 292 | 4163 | 7.0% |
 | Mechatronics Engineering | 227 | 2731 | 8.3% |
 | Robotics and Automation | 6 | 577 | 1.0% |
@@ -203,7 +203,7 @@ only reveals stored content.
 | EC365 Biomedical Engineering | 0 | 60 | 0.0% |
 | EC368 Robotics | 0 | 40 | 0.0% |
 | EC370 Digital Image Processing | 1 | 108 | 0.9% |
-| EC401 Information Theory & Coding | 127 | 148 | 85.8% |
+| EC401 Information Theory & Coding | 154 | 148 | 104.1% |
 | EC402 Nanoelectronics | 0 | 50 | 0.0% |
 | EC403 Microwave & Radar Engineering | 0 | 97 | 0.0% |
 | EC404 Advanced Communication Systems | 0 | 62 | 0.0% |
@@ -1121,12 +1121,12 @@ only reveals stored content.
 | EC370 · May 2024 (Supplementary) | 0 | 14 | 0.0% |
 | EC370 · September 2020 (Supplementary) | 0 | 19 | 0.0% |
 | EC401 · August 2021 (Supplementary) | 20 | 17 | 117.6% |
-| EC401 · December 2023 (Supplementary) | 10 | 19 | 52.6% |
-| EC401 · January 2022 (Supplementary) | 19 | 25 | 76.0% |
+| EC401 · December 2023 (Supplementary) | 19 | 19 | 100.0% |
+| EC401 · January 2022 (Supplementary) | 25 | 25 | 100.0% |
 | EC401 · June 2022 (Supplementary) | 24 | 24 | 100.0% |
-| EC401 · May 2019 (Supplementary) | 18 | 25 | 72.0% |
-| EC401 · May 2024 (Supplementary) | 13 | 15 | 86.7% |
-| EC401 · Sept 2020 (Supplementary) | 23 | 23 | 100.0% |
+| EC401 · May 2019 (Supplementary) | 25 | 25 | 100.0% |
+| EC401 · May 2024 (Supplementary) | 17 | 15 | 113.3% |
+| EC401 · Sept 2020 (Supplementary) | 24 | 23 | 104.3% |
 | EC402 · August 2021 (Supplementary) | 0 | 4 | 0.0% |
 | EC402 · January 2024 (Supplementary) | 0 | 11 | 0.0% |
 | EC402 · June 2023 (Supplementary) | 0 | 6 | 0.0% |
@@ -1894,9 +1894,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: ee305-0017
-- Last batch file: batch-ee305-0017.json
-- Updated at: 2026-12-18T09:03:13.533834+00:00
+- Last processed batch: ec401-0018
+- Last batch file: batch-ec401-0018.json
+- Updated at: 2026-12-18T09:10:25.288127+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
