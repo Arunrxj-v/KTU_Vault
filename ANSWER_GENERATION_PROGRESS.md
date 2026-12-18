@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 09:21 UTC
+Updated: 2026-12-18 09:22 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 20784 |
-| Questions with stored answers | 1521 |
-| Answer coverage | **7.3%** |
+| Questions with stored answers | 1657 |
+| Answer coverage | **8.0%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 19263 |
+| Remaining unanswered | 19127 |
 | Predicted questions answered | 496 / 921 (53.9%) |
 | Open review jobs | 1530 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 2080 | 19057 | 10.9% |
+| 2016 | 2243 | 19057 | 11.8% |
 | 2019 | 713 | 7231 | 9.9% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -34,7 +34,7 @@ only reveals stored content.
 | Artificial Intelligence and Data Science | 65 | 1078 | 6.0% |
 | CSE (Cyber Security) | 65 | 378 | 17.2% |
 | Civil Engineering | 228 | 3715 | 6.1% |
-| Computer Science and Engineering | 1142 | 5429 | 21.0% |
+| Computer Science and Engineering | 1305 | 5429 | 24.0% |
 | Electrical and Electronics Engineering | 393 | 4182 | 9.4% |
 | Electronics and Communication Engineering | 379 | 4202 | 9.0% |
 | Mechanical Engineering | 293 | 4163 | 7.0% |
@@ -118,33 +118,33 @@ only reveals stored content.
 | CS204 Operating Systems(Cs) | 2 | 133 | 1.5% |
 | CS205 Data Structures | 151 | 143 | 105.6% |
 | CS206 Object Oriented Design And Programming(Cs) | 4 | 126 | 3.2% |
-| CS207 Electronic Devices And Circuits | 2 | 91 | 2.2% |
-| CS208 Principles Of Database Design(Cs | 172 | 157 | 109.6% |
-| CS301 Theory Of Computation | 2 | 58 | 3.4% |
-| CS302 Design And Analysis Of Algorithms | 0 | 75 | 0.0% |
-| CS303 System Software | 1 | 82 | 1.2% |
-| CS304 Compiler Design | 1 | 97 | 1.0% |
+| CS207 Electronic Devices And Circuits | 3 | 91 | 3.3% |
+| CS208 Principles Of Database Design(Cs | 174 | 157 | 110.8% |
+| CS301 Theory Of Computation | 3 | 58 | 5.2% |
+| CS302 Design And Analysis Of Algorithms | 1 | 75 | 1.3% |
+| CS303 System Software | 2 | 82 | 2.4% |
+| CS304 Compiler Design | 2 | 97 | 2.1% |
 | CS305 Microprocessors And Microcontrollers | 4 | 78 | 5.1% |
 | CS306 Computer Networks | 1 | 101 | 1.0% |
 | CS307 Data Communication | 1 | 107 | 0.9% |
-| CS308 Software Engineering And Project Management | 0 | 100 | 0.0% |
+| CS308 Software Engineering And Project Management | 1 | 100 | 1.0% |
 | CS309 Graph Theory And Combinatorics | 1 | 48 | 2.1% |
 | CS352 Comprehensive Exam | 0 | 28 | 0.0% |
 | CS361 Soft Computing | 2 | 97 | 2.1% |
 | CS364 Mobile Computing | 1 | 48 | 2.1% |
 | CS365 Cs 365 Optimization Techniqes | 1 | 29 | 3.4% |
-| CS366 Natural Language Processing | 0 | 39 | 0.0% |
+| CS366 Natural Language Processing | 1 | 39 | 2.6% |
 | CS367 Logic For Computer Science | 1 | 73 | 1.4% |
 | CS368 Web Technologies | 1 | 94 | 1.1% |
-| CS401 Computer Graphics | 1 | 120 | 0.8% |
-| CS402 Data Mining And Warehousing | 1 | 130 | 0.8% |
-| CS403 Programming Paradigms | 2 | 130 | 1.5% |
+| CS401 Computer Graphics | 3 | 120 | 2.5% |
+| CS402 Data Mining And Warehousing | 2 | 130 | 1.5% |
+| CS403 Programming Paradigms | 3 | 130 | 2.3% |
 | CS404 Embedded Systems | 148 | 135 | 109.6% |
-| CS405 Computer System Architecture | 2 | 136 | 1.5% |
-| CS407 Distributed Computing | 3 | 126 | 2.4% |
+| CS405 Computer System Architecture | 148 | 136 | 108.8% |
+| CS407 Distributed Computing | 5 | 126 | 4.0% |
 | CS409 Cryptography And Network Security | 0 | 119 | 0.0% |
 | CS463 Digital Image Processing | 0 | 39 | 0.0% |
-| CS465 Bioinformatics | 1 | 107 | 0.9% |
+| CS465 Bioinformatics | 3 | 107 | 2.8% |
 | CS467 Machine Learning | 2 | 105 | 1.9% |
 | CS468 Cloud Computing | 1 | 57 | 1.8% |
 | CS472 Principles Of Information Security | 0 | 121 | 0.0% |
@@ -740,7 +740,7 @@ only reveals stored content.
 | CS206 · May 2023 (Supplementary) | 2 | 21 | 9.5% |
 | CS206 · May 2024 (Supplementary) | 0 | 23 | 0.0% |
 | CS206 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
-| CS207 · April 2018 (Supplementary) | 0 | 3 | 0.0% |
+| CS207 · April 2018 (Supplementary) | 1 | 3 | 33.3% |
 | CS207 · December 2020 (Supplementary) | 0 | 25 | 0.0% |
 | CS207 · December 2022 (Supplementary) | 0 | 13 | 0.0% |
 | CS207 · December 2023 (Supplementary) | 1 | 13 | 7.7% |
@@ -748,9 +748,9 @@ only reveals stored content.
 | CS207 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
 | CS208 · August 2021 (Supplementary) | 32 | 32 | 100.0% |
 | CS208 · December 2018 (Supplementary) | 27 | 26 | 103.8% |
-| CS208 · December 2019 (Supplementary) | 14 | 12 | 116.7% |
+| CS208 · December 2019 (Supplementary) | 15 | 12 | 125.0% |
 | CS208 · January 2024 (Supplementary) | 23 | 21 | 109.5% |
-| CS208 · June 2022 (Supplementary) | 18 | 18 | 100.0% |
+| CS208 · June 2022 (Supplementary) | 19 | 18 | 105.6% |
 | CS208 · May 2023 (Supplementary) | 32 | 26 | 123.1% |
 | CS208 · May 2024 (Supplementary) | 9 | 7 | 128.6% |
 | CS208 · September 2020 (Supplementary) | 17 | 15 | 113.3% |
@@ -758,22 +758,22 @@ only reveals stored content.
 | CS301 · December 2023 (Supplementary) | 0 | 4 | 0.0% |
 | CS301 · January 2022 (Supplementary) | 0 | 3 | 0.0% |
 | CS301 · January 2023 (Supplementary) | 2 | 17 | 11.8% |
-| CS301 · June 2024 (Supplementary) | 0 | 2 | 0.0% |
+| CS301 · June 2024 (Supplementary) | 1 | 2 | 50.0% |
 | CS301 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
 | CS302 · December 2019 (Supplementary) | 0 | 13 | 0.0% |
 | CS302 · January 2024 (Supplementary) | 0 | 24 | 0.0% |
 | CS302 · May 2022 (Supplementary) | 0 | 17 | 0.0% |
 | CS302 · May 2023 (Supplementary) | 0 | 14 | 0.0% |
 | CS302 · May 2024 (Supplementary) | 0 | 5 | 0.0% |
-| CS302 · September 2020 (Supplementary) | 0 | 2 | 0.0% |
+| CS302 · September 2020 (Supplementary) | 1 | 2 | 50.0% |
 | CS303 · April 2018 (Supplementary) | 0 | 17 | 0.0% |
 | CS303 · December 2023 (Supplementary) | 0 | 18 | 0.0% |
 | CS303 · January 2023 (Supplementary) | 1 | 19 | 5.3% |
-| CS303 · May 2019 (Supplementary) | 0 | 6 | 0.0% |
+| CS303 · May 2019 (Supplementary) | 1 | 6 | 16.7% |
 | CS303 · September 2020 (Supplementary) | 0 | 22 | 0.0% |
 | CS304 · December 2019 (Supplementary) | 0 | 3 | 0.0% |
 | CS304 · January 2024 (Supplementary) | 0 | 19 | 0.0% |
-| CS304 · May 2022 (Supplementary) | 0 | 17 | 0.0% |
+| CS304 · May 2022 (Supplementary) | 1 | 17 | 5.9% |
 | CS304 · May 2023 (Supplementary) | 0 | 22 | 0.0% |
 | CS304 · May 2024 (Supplementary) | 0 | 18 | 0.0% |
 | CS304 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
@@ -797,7 +797,7 @@ only reveals stored content.
 | CS307 · May 2019 (Supplementary) | 0 | 16 | 0.0% |
 | CS307 · September 2020 (Supplementary) | 1 | 17 | 5.9% |
 | CS308 · December 2019 (Supplementary) | 0 | 16 | 0.0% |
-| CS308 · January 2024 (Supplementary) | 0 | 21 | 0.0% |
+| CS308 · January 2024 (Supplementary) | 1 | 21 | 4.8% |
 | CS308 · May 2022 (Supplementary) | 0 | 5 | 0.0% |
 | CS308 · May 2023 (Supplementary) | 0 | 15 | 0.0% |
 | CS308 · May 2024 (Supplementary) | 0 | 14 | 0.0% |
@@ -821,7 +821,7 @@ only reveals stored content.
 | CS364 · September 2020 (Supplementary) | 0 | 14 | 0.0% |
 | CS365 · January 2022 (Supplementary) | 0 | 13 | 0.0% |
 | CS365 · May 2019 (Supplementary) | 1 | 16 | 6.2% |
-| CS366 · January 2024 (Supplementary) | 0 | 16 | 0.0% |
+| CS366 · January 2024 (Supplementary) | 1 | 16 | 6.2% |
 | CS366 · May 2022 (Supplementary) | 0 | 23 | 0.0% |
 | CS367 · April 2018 (Supplementary) | 0 | 22 | 0.0% |
 | CS367 · January 2022 (Supplementary) | 0 | 1 | 0.0% |
@@ -836,18 +836,18 @@ only reveals stored content.
 | CS368 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
 | CS401 · December 2023 (Supplementary) | 0 | 16 | 0.0% |
 | CS401 · January 2023 (Supplementary) | 0 | 21 | 0.0% |
-| CS401 · June 2022 (Supplementary) | 0 | 18 | 0.0% |
+| CS401 · June 2022 (Supplementary) | 1 | 18 | 5.6% |
 | CS401 · May 2019 (Supplementary) | 1 | 27 | 3.7% |
 | CS401 · May 2024 (Supplementary) | 0 | 20 | 0.0% |
-| CS401 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
+| CS401 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
 | CS402 · August 2021 (Supplementary) | 0 | 15 | 0.0% |
 | CS402 · January 2024 (Supplementary) | 0 | 23 | 0.0% |
 | CS402 · June 2023 (Supplementary) | 0 | 24 | 0.0% |
 | CS402 · May 2024 (Supplementary) | 1 | 23 | 4.3% |
 | CS402 · October 2019 (Supplementary) | 0 | 9 | 0.0% |
 | CS402 · October 2022 (Supplementary) | 0 | 11 | 0.0% |
-| CS402 · September 2020 (Supplementary) | 0 | 25 | 0.0% |
-| CS403 · August 2021 (Supplementary) | 0 | 10 | 0.0% |
+| CS402 · September 2020 (Supplementary) | 1 | 25 | 4.0% |
+| CS403 · August 2021 (Supplementary) | 1 | 10 | 10.0% |
 | CS403 · December 2023 (Supplementary) | 0 | 15 | 0.0% |
 | CS403 · January 2023 (Supplementary) | 0 | 26 | 0.0% |
 | CS403 · June 2022 (Supplementary) | 1 | 16 | 6.2% |
@@ -861,17 +861,17 @@ only reveals stored content.
 | CS404 · October 2019 (Supplementary) | 23 | 20 | 115.0% |
 | CS404 · October 2022 (Supplementary) | 28 | 24 | 116.7% |
 | CS404 · September 2020 (Supplementary) | 18 | 16 | 112.5% |
-| CS405 · August 2021 (Supplementary) | 0 | 27 | 0.0% |
-| CS405 · December 2023 (Supplementary) | 1 | 11 | 9.1% |
-| CS405 · January 2023 (Supplementary) | 0 | 14 | 0.0% |
-| CS405 · June 2024 (Supplementary) | 1 | 26 | 3.8% |
-| CS405 · Lune 2022 (Supplementary) | 0 | 21 | 0.0% |
-| CS405 · May 2019 (Supplementary) | 0 | 21 | 0.0% |
-| CS405 · September 2020 (Supplementary) | 0 | 16 | 0.0% |
-| CS407 · August 2021 (Supplementary) | 0 | 20 | 0.0% |
+| CS405 · August 2021 (Supplementary) | 28 | 27 | 103.7% |
+| CS405 · December 2023 (Supplementary) | 13 | 11 | 118.2% |
+| CS405 · January 2023 (Supplementary) | 16 | 14 | 114.3% |
+| CS405 · June 2024 (Supplementary) | 28 | 26 | 107.7% |
+| CS405 · Lune 2022 (Supplementary) | 23 | 21 | 109.5% |
+| CS405 · May 2019 (Supplementary) | 22 | 21 | 104.8% |
+| CS405 · September 2020 (Supplementary) | 18 | 16 | 112.5% |
+| CS407 · August 2021 (Supplementary) | 1 | 20 | 5.0% |
 | CS407 · December 2023 (Supplementary) | 1 | 13 | 7.7% |
 | CS407 · January 2023 (Supplementary) | 1 | 25 | 4.0% |
-| CS407 · June 2022 (Supplementary) | 0 | 10 | 0.0% |
+| CS407 · June 2022 (Supplementary) | 1 | 10 | 10.0% |
 | CS407 · May 2019 (Supplementary) | 0 | 10 | 0.0% |
 | CS407 · May 2024 (Supplementary) | 1 | 23 | 4.3% |
 | CS407 · September 2020 (Supplementary) | 0 | 25 | 0.0% |
@@ -884,9 +884,9 @@ only reveals stored content.
 | CS463 · August 2021 (Supplementary) | 0 | 19 | 0.0% |
 | CS463 · September 2020 (Supplementary) | 0 | 20 | 0.0% |
 | CS465 · August 2021 (Supplementary) | 0 | 9 | 0.0% |
-| CS465 · December 2023 (Supplementary) | 0 | 27 | 0.0% |
+| CS465 · December 2023 (Supplementary) | 1 | 27 | 3.7% |
 | CS465 · January 2023 (Supplementary) | 0 | 10 | 0.0% |
-| CS465 · June 2022 (Supplementary) | 0 | 14 | 0.0% |
+| CS465 · June 2022 (Supplementary) | 1 | 14 | 7.1% |
 | CS465 · May 2019 (Supplementary) | 1 | 19 | 5.3% |
 | CS465 · May 2024 (Supplementary) | 0 | 19 | 0.0% |
 | CS465 · September 2020 (Supplementary) | 0 | 9 | 0.0% |
@@ -1894,9 +1894,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cs404-0015
-- Last batch file: batch-cs404-0015.json
-- Updated at: 2026-12-18T09:21:11.652327+00:00
+- Last processed batch: cs405-0015
+- Last batch file: batch-cs405-0015.json
+- Updated at: 2026-12-18T09:22:03.474261+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
