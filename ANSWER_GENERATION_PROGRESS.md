@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 08:53 UTC
+Updated: 2026-12-18 08:55 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,20 +11,20 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 20784 |
-| Questions with stored answers | 915 |
-| Answer coverage | **4.4%** |
+| Questions with stored answers | 1072 |
+| Answer coverage | **5.2%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 19869 |
-| Predicted questions answered | 493 / 921 (53.5%) |
-| Open review jobs | 1496 |
+| Remaining unanswered | 19712 |
+| Predicted questions answered | 496 / 921 (53.9%) |
+| Open review jobs | 1502 |
 
 ## Scheme coverage
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 1327 | 19057 | 7.0% |
-| 2019 | 689 | 7231 | 9.5% |
+| 2016 | 1501 | 19057 | 7.9% |
+| 2019 | 691 | 7231 | 9.6% |
 | 2024 | 8 | 167 | 4.8% |
 
 ## Branch coverage
@@ -33,11 +33,11 @@ only reveals stored content.
 |---|---|---|---|
 | Artificial Intelligence and Data Science | 64 | 1078 | 5.9% |
 | CSE (Cyber Security) | 64 | 378 | 16.9% |
-| Civil Engineering | 211 | 3715 | 5.7% |
-| Computer Science and Engineering | 779 | 5429 | 14.3% |
+| Civil Engineering | 212 | 3715 | 5.7% |
+| Computer Science and Engineering | 952 | 5429 | 17.5% |
 | Electrical and Electronics Engineering | 218 | 4182 | 5.2% |
 | Electronics and Communication Engineering | 205 | 4202 | 4.9% |
-| Mechanical Engineering | 271 | 4163 | 6.5% |
+| Mechanical Engineering | 273 | 4163 | 6.6% |
 | Mechatronics Engineering | 208 | 2731 | 7.6% |
 | Robotics and Automation | 4 | 577 | 0.7% |
 
@@ -69,7 +69,7 @@ only reveals stored content.
 | CE304 Design Of Concrete Structures-Ii | 0 | 35 | 0.0% |
 | CE305 Geotechnical Engineering-Ii | 0 | 111 | 0.0% |
 | CE306 Computer Programming And Computational Techniques | 0 | 71 | 0.0% |
-| CE307 Geomatics | 0 | 55 | 0.0% |
+| CE307 Geomatics | 1 | 55 | 1.8% |
 | CE308 Transportation Engineering-1 | 0 | 74 | 0.0% |
 | CE309 Water Resources Engineering | 0 | 82 | 0.0% |
 | CE361 Advanced Concrete Technology | 0 | 11 | 0.0% |
@@ -117,10 +117,10 @@ only reveals stored content.
 | CS203 Switching Theory And Logic Design | 2 | 105 | 1.9% |
 | CS204 Operating Systems(Cs) | 2 | 133 | 1.5% |
 | CS205 Data Structures | 151 | 143 | 105.6% |
-| CS206 Object Oriented Design And Programming(Cs) | 3 | 126 | 2.4% |
+| CS206 Object Oriented Design And Programming(Cs) | 4 | 126 | 3.2% |
 | CS207 Electronic Devices And Circuits | 2 | 91 | 2.2% |
-| CS208 Principles Of Database Design(Cs | 3 | 157 | 1.9% |
-| CS301 Theory Of Computation | 1 | 58 | 1.7% |
+| CS208 Principles Of Database Design(Cs | 172 | 157 | 109.6% |
+| CS301 Theory Of Computation | 2 | 58 | 3.4% |
 | CS302 Design And Analysis Of Algorithms | 0 | 75 | 0.0% |
 | CS303 System Software | 1 | 82 | 1.2% |
 | CS304 Compiler Design | 1 | 97 | 1.0% |
@@ -139,14 +139,14 @@ only reveals stored content.
 | CS401 Computer Graphics | 0 | 120 | 0.0% |
 | CS402 Data Mining And Warehousing | 0 | 130 | 0.0% |
 | CS403 Programming Paradigms | 0 | 130 | 0.0% |
-| CS404 Embedded Systems | 0 | 135 | 0.0% |
+| CS404 Embedded Systems | 1 | 135 | 0.7% |
 | CS405 Computer System Architecture | 1 | 136 | 0.7% |
 | CS407 Distributed Computing | 0 | 126 | 0.0% |
 | CS409 Cryptography And Network Security | 0 | 119 | 0.0% |
 | CS463 Digital Image Processing | 0 | 39 | 0.0% |
 | CS465 Bioinformatics | 1 | 107 | 0.9% |
 | CS467 Machine Learning | 0 | 105 | 0.0% |
-| CS468 Cloud Computing | 0 | 57 | 0.0% |
+| CS468 Cloud Computing | 1 | 57 | 1.8% |
 | CS472 Principles Of Information Security | 0 | 121 | 0.0% |
 | CST201 Data Structures | 0 | 90 | 0.0% |
 | CST202 Computerorganis Ation And Architecture | 71 | 71 | 100.0% |
@@ -354,7 +354,7 @@ only reveals stored content.
 | MET303 Thermal Engineering | 0 | 29 | 0.0% |
 | MET304 Dynamics And Design Of Machinery | 1 | 38 | 2.6% |
 | MET306 Advanced Manufacturing Engineering | 0 | 29 | 0.0% |
-| MET307 Machine Tools And Metrology | 2 | 46 | 4.3% |
+| MET307 Machine Tools And Metrology | 3 | 46 | 6.5% |
 | MET312 Non Destructive Testing | 1 | 36 | 2.8% |
 | MET352 Automobile Engineering | 0 | 23 | 0.0% |
 | MET372 Advanced Metal Joining Techniques | 1 | 44 | 2.3% |
@@ -363,7 +363,7 @@ only reveals stored content.
 | MET413 Advanced Methods In Nondestructive Testing | 0 | 50 | 0.0% |
 | MET414 Quality Management | 0 | 21 | 0.0% |
 | MET445 Renewable Energy Engineering | 2 | 75 | 2.7% |
-| MET463 Operations Management | 0 | 47 | 0.0% |
+| MET463 Operations Management | 1 | 47 | 2.1% |
 | MET466 Technology Management | 0 | 21 | 0.0% |
 | MET468 Additive Manufacturing | 0 | 5 | 0.0% |
 | MET478 Power Plant Engineering | 0 | 22 | 0.0% |
@@ -542,7 +542,7 @@ only reveals stored content.
 | CE306 · May 2023 (Supplementary) | 0 | 12 | 0.0% |
 | CE306 · May 2024 (Supplementary) | 0 | 14 | 0.0% |
 | CE306 · September 2020 (Supplementary) | 0 | 13 | 0.0% |
-| CE307 · April 2018 (Supplementary) | 0 | 11 | 0.0% |
+| CE307 · April 2018 (Supplementary) | 1 | 11 | 9.1% |
 | CE307 · December 2023 (Supplementary) | 0 | 6 | 0.0% |
 | CE307 · January 2022 (Supplementary) | 0 | 7 | 0.0% |
 | CE307 · January 2023 (Supplementary) | 0 | 14 | 0.0% |
@@ -737,7 +737,7 @@ only reveals stored content.
 | CS206 · December 2019 (Supplementary) | 0 | 30 | 0.0% |
 | CS206 · January 2024 (Supplementary) | 0 | 4 | 0.0% |
 | CS206 · June 2022 (Supplementary) | 0 | 4 | 0.0% |
-| CS206 · May 2023 (Supplementary) | 1 | 21 | 4.8% |
+| CS206 · May 2023 (Supplementary) | 2 | 21 | 9.5% |
 | CS206 · May 2024 (Supplementary) | 0 | 23 | 0.0% |
 | CS206 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
 | CS207 · April 2018 (Supplementary) | 0 | 3 | 0.0% |
@@ -746,18 +746,18 @@ only reveals stored content.
 | CS207 · December 2023 (Supplementary) | 1 | 13 | 7.7% |
 | CS207 · May 2019 (Supplementary) | 0 | 19 | 0.0% |
 | CS207 · September 2020 (Supplementary) | 1 | 18 | 5.6% |
-| CS208 · August 2021 (Supplementary) | 0 | 32 | 0.0% |
-| CS208 · December 2018 (Supplementary) | 1 | 26 | 3.8% |
-| CS208 · December 2019 (Supplementary) | 0 | 12 | 0.0% |
-| CS208 · January 2024 (Supplementary) | 1 | 21 | 4.8% |
-| CS208 · June 2022 (Supplementary) | 0 | 18 | 0.0% |
-| CS208 · May 2023 (Supplementary) | 1 | 26 | 3.8% |
-| CS208 · May 2024 (Supplementary) | 0 | 7 | 0.0% |
-| CS208 · September 2020 (Supplementary) | 0 | 15 | 0.0% |
+| CS208 · August 2021 (Supplementary) | 32 | 32 | 100.0% |
+| CS208 · December 2018 (Supplementary) | 27 | 26 | 103.8% |
+| CS208 · December 2019 (Supplementary) | 14 | 12 | 116.7% |
+| CS208 · January 2024 (Supplementary) | 23 | 21 | 109.5% |
+| CS208 · June 2022 (Supplementary) | 18 | 18 | 100.0% |
+| CS208 · May 2023 (Supplementary) | 32 | 26 | 123.1% |
+| CS208 · May 2024 (Supplementary) | 9 | 7 | 128.6% |
+| CS208 · September 2020 (Supplementary) | 17 | 15 | 113.3% |
 | CS301 · April 2018 (Supplementary) | 0 | 14 | 0.0% |
 | CS301 · December 2023 (Supplementary) | 0 | 4 | 0.0% |
 | CS301 · January 2022 (Supplementary) | 0 | 3 | 0.0% |
-| CS301 · January 2023 (Supplementary) | 1 | 17 | 5.9% |
+| CS301 · January 2023 (Supplementary) | 2 | 17 | 11.8% |
 | CS301 · June 2024 (Supplementary) | 0 | 2 | 0.0% |
 | CS301 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
 | CS302 · December 2019 (Supplementary) | 0 | 13 | 0.0% |
@@ -859,7 +859,7 @@ only reveals stored content.
 | CS404 · June 2023 (Supplementary) | 0 | 16 | 0.0% |
 | CS404 · May 2024 (Supplementary) | 0 | 24 | 0.0% |
 | CS404 · October 2019 (Supplementary) | 0 | 20 | 0.0% |
-| CS404 · October 2022 (Supplementary) | 0 | 24 | 0.0% |
+| CS404 · October 2022 (Supplementary) | 1 | 24 | 4.2% |
 | CS404 · September 2020 (Supplementary) | 0 | 16 | 0.0% |
 | CS405 · August 2021 (Supplementary) | 0 | 27 | 0.0% |
 | CS405 · December 2023 (Supplementary) | 1 | 11 | 9.1% |
@@ -896,7 +896,7 @@ only reveals stored content.
 | CS467 · May 2019 (Supplementary) | 0 | 28 | 0.0% |
 | CS467 · May 2024 (Supplementary) | 0 | 18 | 0.0% |
 | CS467 · September 2020 (Supplementary) | 0 | 20 | 0.0% |
-| CS468 · August 2021 (Supplementary) | 0 | 19 | 0.0% |
+| CS468 · August 2021 (Supplementary) | 1 | 19 | 5.3% |
 | CS468 · October 2019 (Supplementary) | 0 | 20 | 0.0% |
 | CS468 · September 2020 (Supplementary) | 0 | 18 | 0.0% |
 | CS472 · January 2024 (Supplementary) | 0 | 17 | 0.0% |
@@ -1726,7 +1726,7 @@ only reveals stored content.
 | MET306 · January 2024 (Supplementary) | 0 | 9 | 0.0% |
 | MET306 · May 2023 (Supplementary) | 0 | 20 | 0.0% |
 | MET307 · June 2026 (Supplementary) | 1 | 17 | 5.9% |
-| MET307 · May 2025 (Supplementary) | 1 | 29 | 3.4% |
+| MET307 · May 2025 (Supplementary) | 2 | 29 | 6.9% |
 | MET312 · January 2024 (Supplementary) | 0 | 10 | 0.0% |
 | MET312 · May 2023 (Supplementary) | 1 | 26 | 3.8% |
 | MET352 · January 2024 (Supplementary) | 0 | 23 | 0.0% |
@@ -1744,7 +1744,7 @@ only reveals stored content.
 | MET445 · April 2025 (Supplementary) | 1 | 22 | 4.5% |
 | MET445 · May 2023 (Supplementary) | 1 | 25 | 4.0% |
 | MET445 · May 2024 (Supplementary) | 0 | 28 | 0.0% |
-| MET463 · April 2025 (Supplementary) | 0 | 19 | 0.0% |
+| MET463 · April 2025 (Supplementary) | 1 | 19 | 5.3% |
 | MET463 · May 2023 (Supplementary) | 0 | 15 | 0.0% |
 | MET463 · May 2024 (Supplementary) | 0 | 13 | 0.0% |
 | MET466 · October 2023 (Supplementary) | 0 | 21 | 0.0% |
@@ -1894,9 +1894,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: cs201-0018
-- Last batch file: batch-cs201-0018.json
-- Updated at: 2026-12-18T08:53:19.469917+00:00
+- Last processed batch: cs208-0020
+- Last batch file: batch-cs208-0020.json
+- Updated at: 2026-12-18T08:55:52.268459+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
