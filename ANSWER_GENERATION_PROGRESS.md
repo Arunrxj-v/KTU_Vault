@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 11:24 UTC
+Updated: 2026-12-18 11:32 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -16,7 +16,7 @@ only reveals stored content.
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
 | Remaining unanswered | 22441 |
-| Predicted questions answered | 496 / 921 (53.9%) |
+| Predicted questions answered | 288 / 921 (31.3%) |
 | Open review jobs | 1753 |
 
 ## Scheme coverage
