@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-18 08:56 UTC
+Updated: 2026-12-18 09:00 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 20784 |
-| Questions with stored answers | 1193 |
-| Answer coverage | **5.7%** |
+| Questions with stored answers | 1197 |
+| Answer coverage | **5.8%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 19591 |
+| Remaining unanswered | 19587 |
 | Predicted questions answered | 496 / 921 (53.9%) |
 | Open review jobs | 1530 |
 
@@ -23,7 +23,7 @@ only reveals stored content.
 
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
-| 2016 | 1692 | 19057 | 8.9% |
+| 2016 | 1727 | 19057 | 9.1% |
 | 2019 | 709 | 7231 | 9.8% |
 | 2024 | 8 | 167 | 4.8% |
 
@@ -33,12 +33,12 @@ only reveals stored content.
 |---|---|---|---|
 | Artificial Intelligence and Data Science | 65 | 1078 | 6.0% |
 | CSE (Cyber Security) | 65 | 378 | 17.2% |
-| Civil Engineering | 221 | 3715 | 5.9% |
+| Civil Engineering | 228 | 3715 | 6.1% |
 | Computer Science and Engineering | 960 | 5429 | 17.7% |
-| Electrical and Electronics Engineering | 243 | 4182 | 5.8% |
-| Electronics and Communication Engineering | 344 | 4202 | 8.2% |
-| Mechanical Engineering | 285 | 4163 | 6.8% |
-| Mechatronics Engineering | 220 | 2731 | 8.1% |
+| Electrical and Electronics Engineering | 250 | 4182 | 6.0% |
+| Electronics and Communication Engineering | 351 | 4202 | 8.4% |
+| Mechanical Engineering | 292 | 4163 | 7.0% |
+| Mechatronics Engineering | 227 | 2731 | 8.3% |
 | Robotics and Automation | 6 | 577 | 1.0% |
 
 ## Subject coverage
@@ -293,7 +293,7 @@ only reveals stored content.
 | GAMAT301 Mathematics For Information Science-3 | 0 | 9 | 0.0% |
 | GNEST305 Introduction To Artificial Intelligence And Data Science | 1 | 8 | 12.5% |
 | GYMAT301 Mathematics For Electrical Science And Physical Science-3 | 1 | 6 | 16.7% |
-| HS200 Business Economics | 1000 | 965 | 103.6% |
+| HS200 Business Economics | 1035 | 965 | 107.3% |
 | HS210 Life Skills | 0 | 96 | 0.0% |
 | HS300 Principles Of Management | 6 | 630 | 1.0% |
 | HUT200 Professional Ethics | 7 | 203 | 3.4% |
@@ -1442,11 +1442,11 @@ only reveals stored content.
 | HS200 · December 2023 (Supplementary) | 75 | 60 | 125.0% |
 | HS200 · January 2022 (Supplementary) | 65 | 70 | 92.9% |
 | HS200 · January 2024 (Supplementary) | 80 | 70 | 114.3% |
-| HS200 · June 2022 (Supplementary) | 55 | 70 | 78.6% |
+| HS200 · June 2022 (Supplementary) | 60 | 70 | 85.7% |
 | HS200 · May 2019 (Supplementary) | 120 | 110 | 109.1% |
-| HS200 · May 2023 (Supplementary) | 90 | 95 | 94.7% |
-| HS200 · May 2024 (Supplementary) | 120 | 120 | 100.0% |
-| HS200 · September 2020 (Supplementary) | 55 | 55 | 100.0% |
+| HS200 · May 2023 (Supplementary) | 105 | 95 | 110.5% |
+| HS200 · May 2024 (Supplementary) | 125 | 120 | 104.2% |
+| HS200 · September 2020 (Supplementary) | 65 | 55 | 118.2% |
 | HS210 · December 2019 (Supplementary) | 0 | 12 | 0.0% |
 | HS210 · December 2023 (Supplementary) | 0 | 6 | 0.0% |
 | HS210 · June 2022 (Supplementary) | 0 | 6 | 0.0% |
@@ -1894,9 +1894,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: ec401-0017
-- Last batch file: batch-ec401-0017.json
-- Updated at: 2026-12-18T08:56:40.439572+00:00
+- Last processed batch: hs200-0024
+- Last batch file: batch-hs200-0024.json
+- Updated at: 2026-12-18T08:59:59.171321+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
