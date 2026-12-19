@@ -105,19 +105,22 @@ def load_queue() -> dict:
 # --------------------------------------------------------------------------- audit
 
 
-def _unanswered_by_subject(db) -> list[tuple[int, str, str, list[int]]]:
-    rows = db.execute(
-        select(Subject.id, Subject.code, Subject.name, Question.id)
+def _unanswered_by_subject(db, include_short: bool = False) -> list[tuple[int, str, str, list[int]]]:
+    stmt = (
+        select(Subject.id, Subject.code, Subject.name, Question.id, Question.question_text)
         .join(ExaminationPaper, ExaminationPaper.subject_id == Subject.id)
         .join(Question, Question.paper_id == ExaminationPaper.id)
-        .where(
-            func.length(Question.question_text) > 30,
-            ~select(Answer.id).where(Answer.question_id == Question.id).exists(),
-        )
+        .where(~select(Answer.id).where(Answer.question_id == Question.id).exists())
         .order_by(Subject.id, Question.id)
-    ).all()
+    )
+    if not include_short:
+        stmt = stmt.where(func.length(Question.question_text) > 30)
     grouped: dict[int, tuple[str, str, list[int]]] = {}
-    for sid, code, name, qid in rows:
+    for sid, code, name, qid, text in db.execute(stmt).all():
+        if not include_short and len(text or "") <= 30:
+            continue
+        if include_short and len(text or "") <= 30 and _classify_short(text) != "usable":
+            continue
         if sid not in grouped:
             grouped[sid] = (code, name, [])
         grouped[sid][2].append(qid)
@@ -193,7 +196,7 @@ def cmd_audit(_args) -> None:
 def cmd_rebuild(args) -> None:
     with queue_lock():
         with SessionLocal() as db:
-            subjects = _unanswered_by_subject(db)
+            subjects = _unanswered_by_subject(db, include_short=getattr(args, "include_short", False))
         unanswered = {qid for _, _, _, ids in subjects for qid in ids}
         queue = load_queue()
         items = queue.get("items", [])
@@ -658,6 +661,7 @@ def main() -> None:
     sub.add_parser("audit")
     rebuild = sub.add_parser("rebuild")
     rebuild.add_argument("--reset-active", action="store_true")
+    rebuild.add_argument("--include-short", action="store_true")
     sub.add_parser("document-unreadable")
     claim = sub.add_parser("claim")
     claim.add_argument("--worker", required=True)

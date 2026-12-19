@@ -145,7 +145,7 @@ export default function OnboardingPage() {
         })}
       </div>
 
-      <div className="mt-5 rounded-card border border-line bg-white p-5 sm:p-6">
+      <div className="mt-5 rounded-card border border-line bg-paper p-5 sm:p-6">
         {step === "scheme" && (
           <>
             <h2 className="text-[17px] font-semibold text-ink">Which academic scheme are you studying under?</h2>
@@ -160,7 +160,7 @@ export default function OnboardingPage() {
                     "rounded-card border p-4 text-left transition-colors",
                     scheme?.id === s.id
                       ? "border-brand bg-brand-info ring-2 ring-brand/20"
-                      : "border-line bg-white hover:border-line-strong"
+                      : "border-line bg-paper hover:border-line-strong"
                   )}>
                   <div className="flex items-center justify-between">
                     <span className="text-xl font-bold text-brand">{s.code}</span>
@@ -188,7 +188,7 @@ export default function OnboardingPage() {
                     "flex items-center justify-between rounded-card border px-4 py-3 text-left transition-colors",
                     branch?.id === b.id
                       ? "border-brand bg-brand-info ring-2 ring-brand/20"
-                      : "border-line bg-white hover:border-line-strong"
+                      : "border-line bg-paper hover:border-line-strong"
                   )}>
                   <span>
                     <span className="block text-[13px] font-medium text-ink">{b.name}</span>
@@ -221,7 +221,7 @@ export default function OnboardingPage() {
                 <input value={search} onChange={(e) => setSearch(e.target.value)}
                   placeholder="Search subject name or code…"
                   aria-label="Search subjects"
-                  className="h-8 w-full rounded-md border border-line bg-surface pl-8 pr-2.5 text-[12px] focus:border-brand focus:bg-white focus:outline-none" />
+                  className="h-8 w-full rounded-md border border-line bg-surface pl-8 pr-2.5 text-[12px] focus:border-brand focus:bg-paper focus:outline-none" />
               </div>
               <div className="flex items-center gap-1 overflow-x-auto no-scrollbar" role="group" aria-label="Semester filter">
                 <button onClick={() => setSemesterFilter(null)}
@@ -249,7 +249,7 @@ export default function OnboardingPage() {
                       aria-pressed={isSelected}
                       className={cn(
                         "flex w-full items-center justify-between gap-3 rounded-md border px-3 py-2 text-left transition-colors",
-                        isSelected ? "border-brand bg-brand-info" : "border-line bg-white hover:border-line-strong"
+                        isSelected ? "border-brand bg-brand-info" : "border-line bg-paper hover:border-line-strong"
                       )}>
                       <span className="min-w-0">
                         <span className="flex flex-wrap items-center gap-1.5">

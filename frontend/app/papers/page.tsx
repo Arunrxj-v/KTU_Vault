@@ -40,7 +40,7 @@ export default function PapersPage() {
           <input value={query} onChange={(e) => setQuery(e.target.value)}
             placeholder="Search by code, subject or session…"
             aria-label="Search papers"
-            className="h-9 w-full rounded-md border border-line bg-white pl-8 pr-3 text-[12px] text-ink placeholder:text-ink-muted focus:border-brand focus:outline-none" />
+            className="h-9 w-full rounded-md border border-line bg-paper pl-8 pr-3 text-[12px] text-ink placeholder:text-ink-muted focus:border-brand focus:outline-none" />
         </div>
       </div>
 
@@ -53,7 +53,7 @@ export default function PapersPage() {
         </div>
       )}
 
-      <div className="mt-4 overflow-x-auto rounded-card border border-line bg-white">
+      <div className="mt-4 overflow-x-auto rounded-card border border-line bg-paper">
         <table className="w-full min-w-[760px] text-left text-[13px]">
           <thead className="bg-tablehead text-[11px] uppercase tracking-wide text-ink-muted">
             <tr>

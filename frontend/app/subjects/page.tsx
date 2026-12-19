@@ -242,7 +242,7 @@ export default function SubjectFinderPage() {
 
       {/* Subject grid */}
       {!complete ? (
-        <div className="mt-4 rounded-card border border-dashed border-line bg-white px-6 py-12 text-center">
+        <div className="mt-4 rounded-card border border-dashed border-line bg-paper px-6 py-12 text-center">
           <p className="text-sm text-ink-secondary">
             Select your scheme, branch and semester to explore your subjects and
             supplementary examination papers.
@@ -254,7 +254,7 @@ export default function SubjectFinderPage() {
       ) : subjectsLoading ? (
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {Array.from({ length: 6 }).map((_, i) => (
-            <div key={i} className="h-[176px] animate-pulse rounded-card border border-line bg-white" />
+            <div key={i} className="h-[176px] animate-pulse rounded-card border border-line bg-paper" />
           ))}
         </div>
       ) : subjectsError ? (
@@ -263,7 +263,7 @@ export default function SubjectFinderPage() {
           <button onClick={() => setSemester((s) => s)} className="font-medium hover:underline">Retry</button>
         </div>
       ) : filteredSubjects.length === 0 ? (
-        <div className="mt-4 rounded-card border border-dashed border-line bg-white p-10 text-center text-sm text-ink-secondary">
+        <div className="mt-4 rounded-card border border-dashed border-line bg-paper p-10 text-center text-sm text-ink-secondary">
           No subjects are available for this exact curriculum combination.
           Try another semester or branch.
         </div>
@@ -275,7 +275,7 @@ export default function SubjectFinderPage() {
               : `/subjects/${s.id}`;
             return (
               <Link key={s.id} href={href}
-                className="group flex min-h-[176px] flex-col rounded-card border border-line bg-white p-5 no-underline transition-colors duration-150 hover:border-brand/50 hover:bg-brand-info/40">
+                className="group flex min-h-[176px] flex-col rounded-card border border-line bg-paper p-5 no-underline transition-colors duration-150 hover:border-brand/50 hover:bg-brand-info/40">
                 <div className="flex items-center justify-between gap-2">
                   <span className="rounded bg-brand-info px-1.5 py-0.5 text-[11px] font-semibold text-brand">
                     {s.code}
@@ -312,7 +312,7 @@ export default function SubjectFinderPage() {
           <h2 className="text-lg font-semibold tracking-heading text-ink">Recent supplementary papers</h2>
           <span className="text-[12px] text-ink-muted">Direct jump to question list</span>
         </div>
-        <div className="mt-3 overflow-x-auto rounded-card border border-line bg-white">
+        <div className="mt-3 overflow-x-auto rounded-card border border-line bg-paper">
           {recentError ? (
             <div className="flex items-center justify-between gap-3 px-4 py-6 text-[13px] text-bad-text">
               <span className="flex items-center gap-2"><AlertCircle className="h-4 w-4" /> Could not load recent papers: {recentError}</span>

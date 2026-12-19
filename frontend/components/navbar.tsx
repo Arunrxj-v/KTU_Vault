@@ -47,7 +47,7 @@ export function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-white">
+    <header className="sticky top-0 z-40 border-b border-line bg-paper">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
         {/* Brand */}
         <Link href="/subjects" className="flex shrink-0 items-center gap-2.5">
@@ -82,7 +82,7 @@ export function Navbar() {
         {/* Context + account */}
         <div className="flex items-center gap-2">
           <Link href="/onboarding"
-            className="hidden items-center rounded-full border border-line bg-white px-3 py-1.5 text-[11px] font-medium text-ink-secondary transition-colors hover:border-line-strong hover:text-ink md:flex">
+            className="hidden items-center rounded-full border border-line bg-paper px-3 py-1.5 text-[11px] font-medium text-ink-secondary transition-colors hover:border-line-strong hover:text-ink md:flex">
             {context}
           </Link>
           <button onClick={toggle} aria-label="Toggle theme"
@@ -102,7 +102,7 @@ export function Navbar() {
               </button>
               {menuOpen && (
                 <div role="menu"
-                  className="absolute right-0 mt-2 w-52 overflow-hidden rounded-card border border-line bg-white py-1 shadow-lg">
+                  className="absolute right-0 mt-2 w-52 overflow-hidden rounded-card border border-line bg-paper py-1 shadow-lg">
                   <p className="truncate px-3 py-1.5 text-[11px] text-ink-muted">{user.email}</p>
                   <Link href="/dashboard" onClick={() => setMenuOpen(false)}
                     className="flex items-center gap-2 px-3 py-2 text-[13px] text-ink-body hover:bg-surface">

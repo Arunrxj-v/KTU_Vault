@@ -117,12 +117,12 @@ export default function LoginPage() {
               <input
                 type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@example.com"
-                className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900"
+                className="w-full rounded-lg border border-slate-200 bg-paper px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900"
               />
               <input
                 value={name} onChange={(e) => setName(e.target.value)}
                 placeholder="Display name (optional)"
-                className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900"
+                className="w-full rounded-lg border border-slate-200 bg-paper px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900"
               />
               <Button type="submit" variant="outline" className="w-full" loading={busy}>
                 Continue with email (dev)

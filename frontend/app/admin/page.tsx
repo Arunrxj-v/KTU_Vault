@@ -73,7 +73,7 @@ export default function AdminPage() {
         <SectionTitle title="Dataset coverage matrix" subtitle="Per subject: syllabus, papers, questions, answers and missing resources"
           action={
             <input value={filter} onChange={(e) => setFilter(e.target.value)} placeholder="Filter by code, name, scheme…"
-              className="h-9 w-64 rounded-lg border border-slate-200 bg-white px-3 text-xs outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900" />
+              className="h-9 w-64 rounded-lg border border-slate-200 bg-paper px-3 text-xs outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900" />
           } />
         <Card className="overflow-x-auto">
           {coverage === null ? <div className="p-4"><LoadingBlock /></div> : (

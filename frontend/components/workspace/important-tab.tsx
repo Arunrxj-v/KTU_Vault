@@ -80,7 +80,7 @@ export function ImportantTab({ subjectId, data }: { subjectId: number; data: Imp
   if (!data) return <LoadingBlock label="Ranking important questions…" />;
   return (
     <div className="space-y-8">
-      <p className="rounded-lg border border-slate-200 bg-white p-3 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900">
+      <p className="rounded-lg border border-slate-200 bg-paper p-3 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900">
         {data.note}
       </p>
       {GROUPS.map((group) => {

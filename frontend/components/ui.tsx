@@ -14,7 +14,7 @@ const variants: Record<ButtonVariant, string> = {
   primary: "bg-brand text-white hover:bg-brand-hover active:bg-brand-active disabled:bg-brand/40",
   secondary: "bg-brand-info text-brand hover:bg-brand-selected",
   ghost: "text-ink-secondary hover:bg-surface hover:text-ink",
-  outline: "border border-line-strong bg-white text-ink-body hover:bg-surface",
+  outline: "border border-line-strong bg-paper text-ink-body hover:bg-surface",
   danger: "bg-bad text-white hover:opacity-90",
   success: "bg-okay text-white hover:opacity-90",
 };
@@ -47,7 +47,7 @@ export function Button({
 
 export function Card({ className, children, ...props }: HTMLAttributes<HTMLDivElement>) {
   return (
-    <div className={cn("rounded-card border border-line bg-white shadow-card", className)} {...props}>
+    <div className={cn("rounded-card border border-line bg-paper shadow-card", className)} {...props}>
       {children}
     </div>
   );
@@ -125,7 +125,7 @@ export function EmptyState({ icon, title, description, action }: {
   icon?: ReactNode; title: string; description?: string; action?: ReactNode;
 }) {
   return (
-    <div className="flex flex-col items-center justify-center rounded-card border border-dashed border-line bg-white px-6 py-12 text-center">
+    <div className="flex flex-col items-center justify-center rounded-card border border-dashed border-line bg-paper px-6 py-12 text-center">
       {icon && <div className="mb-3 text-ink-muted">{icon}</div>}
       <h3 className="text-sm font-semibold text-ink">{title}</h3>
       {description && <p className="mt-1 max-w-md text-sm text-ink-secondary">{description}</p>}

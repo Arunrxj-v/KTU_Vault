@@ -6,6 +6,40 @@
 
 :root {
   color-scheme: light;
+  --canvas: #F6F7FC;
+  --paper: #FFFFFF;
+  --surface: #F1F3FA;
+  --code: #EDF0FA;
+  --tablehead: #EFF2FA;
+  --ink: #172033;
+  --ink-body: #303849;
+  --ink-secondary: #626C80;
+  --ink-muted: #7A8497;
+  --line: #DFE3EC;
+  --line-subtle: #E8EBF2;
+  --line-strong: #D5DAE6;
+  --link: #2453A5;
+  --brand-selected: #E5EDFC;
+  --brand-info: #EDF1FC;
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: #0B1120;
+  --paper: #0F172A;
+  --surface: #1E293B;
+  --code: #111827;
+  --tablehead: #111827;
+  --ink: #E5E7EB;
+  --ink-body: #CBD5E1;
+  --ink-secondary: #94A3B8;
+  --ink-muted: #64748B;
+  --line: #1F2937;
+  --line-subtle: #172033;
+  --line-strong: #334155;
+  --link: #93B4F5;
+  --brand-selected: #1E3A6E;
+  --brand-info: #172554;
 }
 
 html {

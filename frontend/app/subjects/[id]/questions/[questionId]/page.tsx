@@ -114,7 +114,7 @@ export default function QuestionAnswerPage() {
 
       <div className="mt-3 grid gap-5 lg:grid-cols-[minmax(0,1fr)_290px]">
         {/* Main reading card */}
-        <article className="rounded-card border border-line bg-white p-5 sm:p-7">
+        <article className="rounded-card border border-line bg-paper p-5 sm:p-7">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line-subtle pb-3">
             <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-ink-muted">
               <span className="rounded bg-brand-info px-1.5 py-0.5 font-semibold text-brand">
@@ -192,7 +192,7 @@ export default function QuestionAnswerPage() {
 
         {/* Paper navigator */}
         <aside className="lg:sticky lg:top-20 lg:self-start">
-          <div className="rounded-card border border-line bg-white p-4">
+          <div className="rounded-card border border-line bg-paper p-4">
             <p className="text-[11px] text-ink-muted">{subject?.code} · {session}</p>
             <h2 className="mt-0.5 text-[16px] font-semibold text-ink">Paper navigator</h2>
             <div className="mt-2 flex items-center justify-between border-b border-line-subtle pb-2 text-[11px]">

@@ -83,26 +83,26 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
                   value={search}
                   onChange={(e) => { setSearch(e.target.value); setOffset(0); setItems([]); }}
                   placeholder="Search question text…"
-                  className="h-8 w-full rounded-lg border border-slate-200 bg-white pl-8 pr-2 text-xs outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900"
+                  className="h-8 w-full rounded-lg border border-slate-200 bg-paper pl-8 pr-2 text-xs outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-900"
                 />
               </div>
               <select value={paperId} onChange={(e) => { setPaperId(e.target.value); setOffset(0); setItems([]); }}
-                className="h-8 rounded-lg border border-slate-200 bg-white px-2 text-xs dark:border-slate-700 dark:bg-slate-900">
+                className="h-8 rounded-lg border border-slate-200 bg-paper px-2 text-xs dark:border-slate-700 dark:bg-slate-900">
                 <option value="">All sessions</option>
                 {papers.map((p) => <option key={p.id} value={p.id}>{sessionLabel(p)}</option>)}
               </select>
               <select value={module} onChange={(e) => { setModule(e.target.value); setOffset(0); setItems([]); }}
-                className="h-8 rounded-lg border border-slate-200 bg-white px-2 text-xs dark:border-slate-700 dark:bg-slate-900">
+                className="h-8 rounded-lg border border-slate-200 bg-paper px-2 text-xs dark:border-slate-700 dark:bg-slate-900">
                 <option value="">All modules</option>
                 {[1, 2, 3, 4, 5].map((m) => <option key={m} value={m}>Module {m}</option>)}
               </select>
               <select value={marks} onChange={(e) => { setMarks(e.target.value); setOffset(0); setItems([]); }}
-                className="h-8 rounded-lg border border-slate-200 bg-white px-2 text-xs dark:border-slate-700 dark:bg-slate-900">
+                className="h-8 rounded-lg border border-slate-200 bg-paper px-2 text-xs dark:border-slate-700 dark:bg-slate-900">
                 <option value="">Any marks</option>
                 {[2, 3, 4, 5, 6, 7, 8, 9, 10, 14].map((m) => <option key={m} value={m}>{m} marks</option>)}
               </select>
               <select value={status} onChange={(e) => { setStatus(e.target.value); setOffset(0); setItems([]); }}
-                className="h-8 rounded-lg border border-slate-200 bg-white px-2 text-xs dark:border-slate-700 dark:bg-slate-900">
+                className="h-8 rounded-lg border border-slate-200 bg-paper px-2 text-xs dark:border-slate-700 dark:bg-slate-900">
                 <option value="">Any status</option>
                 <option value="not_started">Not started</option>
                 <option value="studying">Studying</option>

@@ -145,7 +145,7 @@ export default function LandingPage() {
       </section>
 
       {/* How it works */}
-      <section className="border-y border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-slate-950 md:py-24">
+      <section className="border-y border-slate-200 bg-paper py-16 dark:border-slate-800 dark:bg-slate-950 md:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold tracking-tight">How it works</h2>
@@ -215,12 +215,12 @@ export default function LandingPage() {
       </section>
 
       {/* FAQ */}
-      <section className="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-slate-950 md:py-24">
+      <section className="border-t border-slate-200 bg-paper py-16 dark:border-slate-800 dark:bg-slate-950 md:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <h2 className="text-center text-3xl font-bold tracking-tight">Frequently asked questions</h2>
           <div className="mt-10 space-y-3">
             {faqs.map((f) => (
-              <details key={f.q} className="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-sm dark:border-slate-800 dark:bg-slate-900">
+              <details key={f.q} className="group rounded-xl border border-slate-200 bg-paper p-5 open:shadow-sm dark:border-slate-800 dark:bg-slate-900">
                 <summary className="cursor-pointer list-none font-medium marker:hidden">
                   <span className="flex items-center justify-between gap-4">
                     {f.q}

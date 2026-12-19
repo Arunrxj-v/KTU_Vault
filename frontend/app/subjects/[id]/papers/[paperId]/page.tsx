@@ -78,7 +78,7 @@ export default function PaperQuestionListPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
       {/* Subject information card */}
-      <section className="rounded-card border border-line bg-white p-5 sm:p-6">
+      <section className="rounded-card border border-line bg-paper p-5 sm:p-6">
         <nav className="text-[12px] text-ink-muted" aria-label="Breadcrumb">
           <Link href="/subjects" className="text-link hover:underline">Subjects</Link>
           <span className="mx-1.5">/</span>
@@ -130,7 +130,7 @@ export default function PaperQuestionListPage() {
               <input value={search} onChange={(e) => setSearch(e.target.value)}
                 placeholder="Filter questions in this paper…"
                 aria-label="Filter questions"
-                className="h-8 w-full rounded-md border border-line bg-surface pl-8 pr-2.5 text-[12px] text-ink placeholder:text-ink-muted focus:border-brand focus:bg-white focus:outline-none" />
+                className="h-8 w-full rounded-md border border-line bg-surface pl-8 pr-2.5 text-[12px] text-ink placeholder:text-ink-muted focus:border-brand focus:bg-paper focus:outline-none" />
             </div>
           </div>
         </div>
@@ -139,14 +139,14 @@ export default function PaperQuestionListPage() {
       {/* Question list */}
       <div className="mt-5 space-y-3">
         {loading ? <LoadingBlock label="Loading questions…" /> : filtered.length === 0 ? (
-          <div className="rounded-card border border-dashed border-line bg-white p-10 text-center text-sm text-ink-secondary">
+          <div className="rounded-card border border-dashed border-line bg-paper p-10 text-center text-sm text-ink-secondary">
             {questions.length === 0
               ? "No extracted questions are available for this paper yet."
               : "No questions match this filter."}
           </div>
         ) : filtered.map((q) => (
           <article key={q.id}
-            className="flex flex-col gap-3 rounded-card border border-line bg-white p-4 sm:flex-row sm:items-start sm:justify-between sm:p-5">
+            className="flex flex-col gap-3 rounded-card border border-line bg-paper p-4 sm:flex-row sm:items-start sm:justify-between sm:p-5">
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-1.5">
                 <span className="rounded bg-brand-info px-1.5 py-0.5 text-[11px] font-semibold text-brand">

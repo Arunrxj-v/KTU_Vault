@@ -12,7 +12,7 @@ export function Footer() {
 
   if (compact) {
     return (
-      <footer className="mt-10 border-t border-line bg-white">
+      <footer className="mt-10 border-t border-line bg-paper">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-2 gap-y-1 px-4 py-3 text-[11px] text-ink-muted sm:px-6">
           <span className="font-medium text-ink-secondary">KTU SupplyPrep</span>
           <span aria-hidden>·</span>
@@ -27,7 +27,7 @@ export function Footer() {
   }
 
   return (
-    <footer className="mt-16 border-t border-line bg-white">
+    <footer className="mt-16 border-t border-line bg-paper">
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-4">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2">

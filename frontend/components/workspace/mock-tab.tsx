@@ -314,7 +314,7 @@ export function MockTab({ subjectId }: { subjectId: number }) {
               onBlur={() => void saveAttempt(attempt.id, drafts[attempt.id] ?? "", reviewFlags[attempt.id] ?? false)}
               rows={10}
               placeholder="Write your answer here. Drafts save automatically."
-              className="mt-4 w-full rounded-lg border border-slate-200 bg-white p-3 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-950"
+              className="mt-4 w-full rounded-lg border border-slate-200 bg-paper p-3 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-950"
             />
             <div className="mt-2 flex items-center justify-between text-[11px] text-slate-400">
               <span>{savedAt[attempt.id] ? `Saved at ${savedAt[attempt.id]}` : "Not saved yet"}</span>

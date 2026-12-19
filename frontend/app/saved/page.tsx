@@ -73,7 +73,7 @@ export default function SavedPage() {
           <Filter className="h-3.5 w-3.5 text-ink-muted" />
           <select value={subject} onChange={(e) => setSubject(e.target.value)}
             aria-label="Filter by subject"
-            className="h-8 rounded-md border border-line bg-white px-2 text-[12px]">
+            className="h-8 rounded-md border border-line bg-paper px-2 text-[12px]">
             <option value="">All subjects</option>
             {subjects.map((s) => (
               <option key={s.subject_id} value={s.subject_id}>{s.subject_code} · {s.subject_name}</option>
@@ -81,7 +81,7 @@ export default function SavedPage() {
           </select>
           <select value={session} onChange={(e) => setSession(e.target.value)}
             aria-label="Filter by session"
-            className="h-8 rounded-md border border-line bg-white px-2 text-[12px]">
+            className="h-8 rounded-md border border-line bg-paper px-2 text-[12px]">
             <option value="">All sessions</option>
             {sessions.map((s) => <option key={s} value={s}>{s}</option>)}
           </select>
@@ -97,7 +97,7 @@ export default function SavedPage() {
         <div className="mt-5 space-y-3">
           {filtered.map((item) => (
             <article key={item.question_id}
-              className="rounded-card border border-line bg-white p-4 sm:p-5">
+              className="rounded-card border border-line bg-paper p-4 sm:p-5">
               <div className="flex flex-wrap items-center gap-1.5">
                 <span className="rounded bg-brand-info px-1.5 py-0.5 text-[11px] font-semibold text-brand">
                   Q{item.question_number}{item.subquestion || ""}
