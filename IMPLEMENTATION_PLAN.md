@@ -9,8 +9,8 @@ Priority order: Phase 1 (academic data correctness) → Phase 2 (answer reliabil
 | 1.2 Unified layout-aware question parser | Printed number markers + left-margin geometry + part/module headings; uncertain rows -> ContentReviewJob; no silent invention | DONE (layout-v1) |
 | 1.3 CST402 May 2024 (`1960`) regression repair | Part A numbered 1–10, Part B 11–20, marks extracted, original PDF/snippets preserved; pytest fixture passes | DONE |
 | 1.4 CST402 Sept 2026 (`19`) regression repair | Image-only PDF rows separated by actual printed numbers/marks; no merged multi-question cards; pytest fixture passes | DONE |
-| 1.5 Marks extraction + validation | `marks_source` = extracted/inferred/verified; conflicts to review queue; scheme-aware totals | PENDING |
-| 1.6 Metadata normalization | `paper 800` year/month corrected or documented in review queue; duplicate/invalid metadata checks in admin review | PENDING |
+| 1.5 Marks extraction + validation | `marks_source` = extracted/inferred/verified; conflicts to review queue; scheme-aware totals | DONE (reusable pure validators in `ingestion/marks_validation.py`; no live DB writes) |
+| 1.6 Metadata normalization | `paper 800` year/month corrected or documented in review queue; duplicate/invalid metadata checks in admin review | DONE (`ingestion/metadata_normalization.py`; paper 800 documented as review reason, not guessed) |
 | 1.7 Centralized metrics service | Dashboard, subject workspace, `me.subject_progress`, `study.subject_analysis` return consistent definitions; CST402 unique concepts/progress agree; 0/0 impossible | DONE (`9d0a4b4`, backend only; frontend wiring still pending) |
 | 1.8 Phase 1 tests | Unit + integration tests pass; live CST402 pages verified | PENDING |
 

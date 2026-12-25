@@ -1,6 +1,6 @@
 # KTU Vault — Test Report
 
-Updated: 2026-12-25 10:45 UTC
+Updated: 2026-12-25 12:15 UTC
 
 ## Baseline (before implementation)
 - Audit method: source inspection + read-only PostgreSQL queries + PDF text extraction.
@@ -25,5 +25,15 @@ Updated: 2026-12-25 10:45 UTC
 - `.venv/bin/pytest -q tests/test_layout_question_parser.py` → **9 passed, 2 warnings** (38.18s).
 - `.venv/bin/pytest -q` → **37 passed, 3 warnings** (139.37s).
 
+## Phase 1.5 + 1.6 (marks validation + metadata normalization)
+- New modules: `ingestion/marks_validation.py`, `ingestion/metadata_normalization.py` (pure functions; no live DB writes, no deletions, no AI regeneration).
+- New tests: `tests/test_marks_and_metadata.py` (21 tests; synthetic/isolated + read-only live DB checks).
+- Verified live anomalies read-only:
+  - `paper 800` (`ECT312`): `exam_year=1202`, `exam_month='Decembe'`; year rejected with `invalid_exam_year` review reason (source URL year hint 2025 recorded as reviewer evidence only, not auto-applied); 'Decembe' → 'December' unambiguous spelling correction.
+  - CST402 May 2024 (`paper 1960`): all 14 Part B rows have `marks=None` in production; validator recovers only token-backed `(N)` values or single-unknown subquestion inference, leaving ambiguous rows `None` with `marks_missing` and paper-level `total_marks_incomplete` review reasons.
+  - No duplicate `ExaminationPaper` keys; no subject-name spacing artifacts in live DB.
+- `.venv/bin/pytest -q tests/test_marks_and_metadata.py` → **21 passed, 2 warnings** (2.87s).
+- `.venv/bin/pytest -q` → **58 passed, 3 warnings** (52.97s).
+
 ## Pending
-- Phase 1.5–1.6 (marks validation, metadata normalization), Phase 2–6 tests.
+- Phase 1.8 remaining checks, Phase 2–6 tests.
