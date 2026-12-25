@@ -17,5 +17,13 @@ Updated: 2026-12-25 10:45 UTC
 - Live CST402 metrics: `raw_questions=117`, `semantic_clusters=42`, `unique_concepts=42`, `repeated_concepts=14`, `total_unique=42`, `percentage=0.0` (no divide-by-zero / 0-of-0).
 - Reversible migration `database/migrations/0001_question_extraction_provenance.py` verified both upgrade and downgrade on isolated DB by OpenCode; not yet applied to production DB (no risky DB writes without backup).
 
+## Phase 1.2–1.4 (layout parser + regression tests)
+- New module `ingestion/layout_question_parser.py` (layout-aware parser, PyMuPDF geometry + OCR fallback, marks extraction, bbox/ocr_confidence/extraction_version/marks_source/needs_review).
+- `tests/test_layout_question_parser.py`: 9 passed.
+- Verified on CST402 May 2024: Part A 1–10, Part B 11–20, marks present, no duplicate `(section, question_number, subquestion)`.
+- Verified on CST402 Sept 2026: Part A 1–10, Part B 12–20, uncertain rows flagged (marks_missing), no duplicate 16 rows.
+- `.venv/bin/pytest -q tests/test_layout_question_parser.py` → **9 passed, 2 warnings** (38.18s).
+- `.venv/bin/pytest -q` → **37 passed, 3 warnings** (139.37s).
+
 ## Pending
-- Phase 1.2–1.6 (parser repair, marks extraction, metadata normalization), Phase 2–6 tests.
+- Phase 1.5–1.6 (marks validation, metadata normalization), Phase 2–6 tests.

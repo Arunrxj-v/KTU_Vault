@@ -63,6 +63,11 @@ class ParsedQuestion:
     source_page: int
     review_flags: list[str] = field(default_factory=list)
     figure_pages: list[int] = field(default_factory=list)
+    bbox: list | dict | None = None
+    ocr_confidence: float | None = None
+    marks_source: str | None = None
+    extraction_version: str | None = None
+    needs_review: bool = False
 
 
 @dataclass
