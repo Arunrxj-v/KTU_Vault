@@ -1,0 +1,94 @@
+{
+  "created_at": "2026-12-20T09:01:42.974308+00:00",
+  "description": "batch 37 reversible text moves: CE301 tails (2493/2494/2495), CE402 chain (2560..2564)",
+  "moves": [
+    {
+      "dest": 2493,
+      "source": 2494,
+      "token": "Determine the moment of resistance."
+    },
+    {
+      "dest": 2494,
+      "source": 2495,
+      "token": "M20 concrete and Fe 415 steel."
+    },
+    {
+      "dest": 2560,
+      "source": 2561,
+      "token": "design of sewers."
+    },
+    {
+      "dest": 2561,
+      "source": 2562,
+      "token": "What is its importance in wastewater analysis?"
+    },
+    {
+      "dest": 2562,
+      "source": 2563,
+      "token": "Justify your answer."
+    },
+    {
+      "dest": 2563,
+      "source": 2564,
+      "token": "Explain its significance in sewer design."
+    }
+  ],
+  "rows": {
+    "2493": {
+      "question_text": "Marks a) Why are over reinforced sections not used in practice? b) A concrete beam has 300 mm breadth and 500 mm effective depth; effective (10) cover 50 mm, reinforced with 3 nos. 20 mm diameter steel bars at tension side. M20 concrete and Fe 415 grade steel are used.",
+      "question_hash": "6bce7ac76f3a309904a164498badb5ee09ddbedb7b3e0af945b0d44b6bfd50a2",
+      "marks": 15,
+      "new_question_text": "Marks a) Why are over reinforced sections not used in practice? b) A concrete beam has 300 mm breadth and 500 mm effective depth; effective (10) cover 50 mm, reinforced with 3 nos. 20 mm diameter steel bars at tension side. M20 concrete and Fe 415 grade steel are used. Determine the moment of resistance.",
+      "new_question_hash": "7a4af13566a7019e95d542979f998ce512c4ab690366408a57b8785a86b07adc"
+    },
+    "2494": {
+      "question_text": "Determine the moment of resistance. a) What is the purpose of providing development length? b) Design the shear reinforcement for a beam section of width 200 mm and (10) effective depth 500 mm. The factored shear force is 100 kl'{ and it is reinforced with 3 Nos 16 mm diameterbars on the tension side at the critical section. Use",
+      "question_hash": "e1313eb3e5e595fc5c450e8cdfdddf7715e8863d4447040f30a9320ee0bed309",
+      "marks": 15,
+      "new_question_text": "a) What is the purpose of providing development length? b) Design the shear reinforcement for a beam section of width 200 mm and (10) effective depth 500 mm. The factored shear force is 100 kl'{ and it is reinforced with 3 Nos 16 mm diameterbars on the tension side at the critical section. Use M20 concrete and Fe 415 steel.",
+      "new_question_hash": "9841674f3d8f1928b26407d4f4944305dee4d5f52e006abcc08f329786cb50d7"
+    },
+    "2495": {
+      "question_text": "M20 concrete and Fe 415 steel. a) Explain characteristic strength of concrete and steel. b) Explain with figure the stress strain relationship of mild steel. c) Explain anchorage of reinforcing bars.",
+      "question_hash": "82dc7083bc3b22b45fd7afffb2999593a07ec5d2811625e57bce7c3d87ac9aa1",
+      "marks": 15,
+      "new_question_text": "a) Explain characteristic strength of concrete and steel. b) Explain with figure the stress strain relationship of mild steel. c) Explain anchorage of reinforcing bars.",
+      "new_question_hash": "20581f63df1cb0124e889129019f0a8ac81f8fef932fdb1cc84931023155f813"
+    },
+    "2560": {
+      "question_text": ", a) wha, is ^, I:::K:;:: ::?i\" i^';,\"\", \"::::;:\":::; b) Explain the importance of self cleaning velocity and non-scourilg u.lo.ity in the",
+      "question_hash": "a78d91ecdb781ee860737e5208ffccebc6202f8e22447b585d83f6c88f8c6f85",
+      "marks": null,
+      "new_question_text": ", a) wha, is ^, I:::K:;:: ::?i\" i^';,\"\", \"::::;:\":::; b) Explain the importance of self cleaning velocity and non-scourilg u.lo.ity in the design of sewers.",
+      "new_question_hash": "3d0aca9e77d55650f68f8c5ccad3fee4f476d7646997b1456320133e02450ecb"
+    },
+    "2561": {
+      "question_text": "design of sewers. c) What is relative stability?",
+      "question_hash": "7318fd1b721692bd166bc2942a4a92497fd51e1a337a7a794d7caad9e875630f",
+      "marks": null,
+      "new_question_text": "c) What is relative stability? What is its importance in wastewater analysis?",
+      "new_question_hash": "e5744df4808d45df8795187e7f71c872abd989078432c4a9692f34a772d3edbf"
+    },
+    "2562": {
+      "question_text": "What is its importance in wastewater analysis? a) Explain the fluctuations of sewage flow. b) Which system of sewage is suitable under Indian scenario?",
+      "question_hash": "ff9fdd271367b28d186430609bcf55bae03b5091ffa0d07a9385b2b3bbfd15b0",
+      "marks": null,
+      "new_question_text": "a) Explain the fluctuations of sewage flow. b) Which system of sewage is suitable under Indian scenario? Justify your answer.",
+      "new_question_hash": "19b26c8aed78500a9348b168452869ac7240cd4f5315b998afeac6d24c60aa47"
+    },
+    "2563": {
+      "question_text": "Justify your answer. c) What is Time of concentration?",
+      "question_hash": "84f6c5930851ae2f1374c7b5bf3628c1994a090997a46387f7fa66dece8095c2",
+      "marks": null,
+      "new_question_text": "c) What is Time of concentration? Explain its significance in sewer design.",
+      "new_question_hash": "f9374ca877d8eacbab9e5d166fba3f94ad5a4aeb10b229cb4207ae8b6cd5e8b4"
+    },
+    "2564": {
+      "question_text": "Explain its significance in sewer design. a) Explain any 3 physical characteristics of sewage. b) Describe different types of sewers. c) A wastewater flow of 8000m3/day with BOD; 350mg/l is received at a sewage treatment plant. Estimate the BOD load in Kg/day.",
+      "question_hash": "5b723d89c0ae80eead96c731d1b7fc246257c9d56c762099ffe43478997dbfef",
+      "marks": null,
+      "new_question_text": "a) Explain any 3 physical characteristics of sewage. b) Describe different types of sewers. c) A wastewater flow of 8000m3/day with BOD; 350mg/l is received at a sewage treatment plant. Estimate the BOD load in Kg/day.",
+      "new_question_hash": "af505cacd5f1ad4229f5b14cddbb2f0ed28f5685f42f392cb442db093d992c0f"
+    }
+  }
+}

@@ -6,6 +6,7 @@ import { api } from "@/lib/api";
 import type { AnswerPayload, ImportantItem, ImportantPayload } from "@/lib/types";
 import { Badge, Button, Card, EmptyState, LoadingBlock, SectionTitle } from "@/components/ui";
 import { Markdown } from "@/components/markdown";
+import { QuestionSnippet } from "@/components/question-snippet";
 
 const GROUPS = [
   { key: "high", title: "High priority", tone: "green" as const, icon: Target,
@@ -45,29 +46,33 @@ function ImportantCard({ item }: { item: ImportantItem }) {
         <Badge tone="amber">score {Math.round(item.importance_score)}</Badge>
         {item.answer_available && <Badge>answer</Badge>}
       </div>
-      <p className="mt-2 text-sm leading-6">{item.question_text}</p>
+      <QuestionSnippet text={item.question_text} figures={item.figures} />
       {item.evidence?.statement && (
-        <p className="mt-2 flex items-start gap-1.5 text-[11px] leading-5 text-slate-500">
+        <p className="mt-2 flex items-start gap-1.5 text-[12px] leading-5 text-ink-secondary">
           <History className="mt-0.5 h-3 w-3 shrink-0" /> {item.evidence.statement}
         </p>
       )}
       <div className="mt-3 flex items-center gap-2">
-        <Button size="sm" variant="secondary" onClick={() => void toggle()} loading={loading}>
-          {open ? "Hide Answer" : "See Answer"}
-        </Button>
-        {item.topic && <span className="text-[11px] text-slate-400">{item.topic}</span>}
+        {item.answer_available ? (
+          <Button size="sm" variant="secondary" onClick={() => void toggle()} loading={loading}>
+            {open ? "Hide Answer" : "See Answer"}
+          </Button>
+        ) : (
+          <span className="text-[12px] text-ink-muted">Answer not available yet</span>
+        )}
+        {item.topic && <span className="text-[12px] text-ink-muted">{item.topic}</span>}
       </div>
       {open && (
-        <div className="mt-3 rounded-lg bg-slate-50 p-3 dark:bg-slate-950">
+        <div className="mt-3 rounded-lg bg-surface p-3">
           {error ? (
             <p className="flex items-start gap-2 text-xs text-amber-700 dark:text-amber-300">
               <AlertTriangle className="mt-0.5 h-3.5 w-3.5" />
-              Answer is currently being prepared.
+              No answer is available for this question yet.
             </p>
           ) : loading ? <LoadingBlock label="Loading answer…" /> : answer ? (
             <>
               <Markdown>{answer.content_md}</Markdown>
-              <p className="mt-2 text-[10px] text-slate-400">{answer.notice}</p>
+              <p className="mt-2 text-[11px] text-ink-muted">{answer.notice}</p>
             </>
           ) : null}
         </div>
@@ -80,7 +85,7 @@ export function ImportantTab({ subjectId, data }: { subjectId: number; data: Imp
   if (!data) return <LoadingBlock label="Ranking important questions…" />;
   return (
     <div className="space-y-8">
-      <p className="rounded-lg border border-slate-200 bg-paper p-3 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900">
+      <p className="rounded-lg border border-line bg-paper p-3 text-xs text-ink-secondary">
         {data.note}
       </p>
       {GROUPS.map((group) => {

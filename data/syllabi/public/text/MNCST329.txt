@@ -1,0 +1,535 @@
+Page | 4  
+ 
+SEMESTER 3  
+SENSORS AND DEVICES 
+Course Code 
+MNCST329 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L:T:P) 
+3:1:0 
+ 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+NIL 
+Course Type 
+Theory 
+ 
+Course Objectives: 
+1. Understand the working principles of different types of sensors. 
+2. Understand the basics of IoT and scope of sensors for IoT applications. 
+3. Identify suitable sensors and actuators for real time applications. 
+SYLLABUS 
+Module 
+No.
+Syllabus Description 
+Contact 
+Hours
+1 
+Basics of transducers: Principles, characteristics, Signal processing-
+conversion of analog signal to digital signal-sampling-quantization-
+amplification. 
+Introduction to Embedded Systems-Application domain of 
+embedded systems, features and characteristics. 
+10 
+2 
+Internet of Things and Sensors  : Definition and Characteristics of 
+IoT, Introduction to Sensors and Actuators, Physical Design of IoT – 
+Protocols, IoT communication models, Communication APIs,  
+IoT Map Device. Primary factors driving the deployment of sensor 
+technology. 
+11 
+3 
+Sensors: Light sensor, temperature sensor with thermistor, voltage  
+sensor, ADC and DAC, Temperature and Humidity Sensor DHT11, 
+Motion Detection Sensors, Wireless Bluetooth Sensors, Level Sensors, 
+USB Sensors, Embedded Sensors, Distance Measurement with 
+ultrasound sensor 
+12 
+Downloaded from KTUNOTES.LIVE
+
+Page | 5  
+ 
+4 
+Industrial sensors : Description & Characteristics–First Generation – 
+Description & Characteristics–Advanced Generation – Description & 
+Characteristics–Integrated 
+IoT 
+Sensors 
+– 
+Description 
+& 
+Characteristics–Sensors' Swarm – Description & Characteristics–
+Printed Electronics – Description & Characteristics–IoT Generation 
+Roadmap 
+11 
+ 
+ 
+ 
+ 
+Course Assessment Method 
+(CIE: 40 marks, ESE: 60 marks) 
+ 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total
+● 2 Questions from each 
+module.  
+● Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+● Each question carries 9 marks.  
+● Two questions will be given from each module, out 
+of which 1 question should be answered.  
+● Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 6  
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1 
+Understanding how different physical phenomena can be converted into 
+electrical signals, Knowledge of signal amplification and conversion. 
+K2 
+CO2 
+Understand the physical design of IoT systems and the scope of Sensors 
+for  IoT system management
+K2 
+CO3 
+Distinguish the behaviour of various sensors and actuators 
+K2 
+CO4 
+Choose the suitable sensors for Industry Applications 
+K3 
+ 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+CO-PO Mapping Table: 
+ 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+Sensors and Transducers 
+D. Patranabis 
+PHI Learning Private 
+Limited
+2010, 2nd 
+Edition
+2 
+Internet of Things - A Hands-
+on Approach 
+Arshdeep Bahga and 
+Vijay Madisetti 
+ 
+Universities 
+Press, 2015  
+2015, ISBN: 
+9788173719547
+3 
+Getting Started with 
+Raspberry Pi 
+Matt 
+Richardson & 
+ShawnWallace 
+O'Reilly (SPD) 
+2014, ISBN: 
+9789350239759
+4 
+Hand Book of Modern 
+Sensors: Physics, Designs 
+and Application
+ Jacob Fraden 
+Springer 
+Fourth 
+Edition, 2010 
+5 
+Embedded Systems: An 
+integrated approach 
+Lyla B. Das 
+Pearson Education 
+2013 
+6 
+Signals and Systems 
+Alan V. Oppenheim and 
+Alan Willsky
+PHI 
+3/e, 2013 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+3 
+3 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CO2 
+3 
+3 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+CO3 
+3 
+3 
+3 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+CO4 
+3 
+3 
+3 
+2 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+Downloaded from KTUNOTES.LIVE
+
+Page | 7  
+ 
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year 
+1 
+Sensors, Actuators and Their 
+Interfaces
+N. Ida 
+SciTech Publishers 
+2014 
+2 
+Introduction to sensors 
+John veteline, Aravind 
+raghu
+CRC press 
+2011 
+3 
+Learning Internet of Things 
+Peter Waher 
+ Packt Publishing 
+Editors 
+Ovidiu 
+Vermesan,  
+2015  
+ 
+4 
+Internet of Things Ecosystem: 
+2nd Edition
+Maggie Lin and Qiang 
+Lin.,
+Independently 
+Published
+January, 2021 
+ 
+Video Links (NPTEL, SWAYAM…) 
+Module No. 
+Link ID  
+1 
+https://archive.nptel.ac.in/courses/108/108/108108147/
+2 
+https://nptel.ac.in/courses/117108107
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 8  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+THIRD SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND YEAR
+Course Code: MNCST329
+Course Name: Sensors and Devices 
+Max. Marks: 60
+  Duration:      2 Hours 30 Minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks
+1 
+ 
+What is Nyquist rate? 
+1 
+(3) 
+2 
+ 
+What is an embedded system? Give an example. 
+1 
+(3) 
+3 
+ 
+What are the characteristics of IoT? 
+2 
+(3) 
+4 
+ 
+List the primary factors driving the deployment of sensor technology. 
+2 
+(3) 
+5 
+ 
+What are the temperature sensors? 
+3 
+(3) 
+6 
+ 
+How are light sensors used in IoT systems? 
+3 
+(3) 
+7 
+ 
+Explain the key characteristics and description of the first generation of 
+IoT devices.  
+4 
+(3) 
+8 
+ 
+What are printed electronics, and what are their main characteristics? 
+4 
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+a)
+What is sampling? State sampling theorem. 
+1 
+5 
+b)
+Describe the main features and characteristics of embedded systems. How do 
+these features make embedded systems suitable for specific tasks? 
+1 
+4 
+10
+a)
+Explain quantization technique. 
+1 
+4 
+b)
+Describe the main features and characteristics of embedded systems. How do 
+these features make embedded systems suitable for specific tasks? 
+1 
+5 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+a)
+Describe the roles of sensors and actuators in an IoT system. 
+2 
+5 
+b)
+What are Communication APIs, and why are they important for IoT 
+development?
+2 
+4 
+12
+a)
+What is an IoT map device, and how does it function within an IoT 
+network? 
+2 
+5 
+b)
+What is the significance of physical design in IoT applications? 
+2 
+4 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 9  
+ 
+13
+a)
+What is the DHT11 sensor, and how does it measure temperature and 
+humidity? 
+3 
+5 
+b)
+Discuss the key characteristics and benefits of voltage sensors. 
+3 
+4 
+14
+ 
+With a neat sketch explain the operation of the ultrasonic proximity sensor 
+and lists the application areas of the proximity sensor. 
+3 
+9 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+15
+a)
+Explain the concept of a sensor swarm in IoT and its key characteristics. 
+4 
+5 
+b)
+Explain the characteristics of advanced generation IoT devices and their 
+role in the evolution of the IoT ecosystem.
+4 
+4 
+16
+a)
+Discuss the concept of printed electronics, their key characteristics, and 
+the potential applications they enable in the IoT landscape.
+4 
+5 
+b)
+Discuss the role and key characteristics of integrated IoT sensors. 
+4 
+4 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 10  
+ 
+ 
+ 
+ 
+SEMESTER 4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

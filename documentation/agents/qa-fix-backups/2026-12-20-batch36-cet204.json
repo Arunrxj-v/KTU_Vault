@@ -1,0 +1,56 @@
+{
+  "batch": 36,
+  "date": "2026-12-20",
+  "description": "Split row 2483 (Q17 b flow curve + Q18 a compaction vs consolidation) into two rows; divide answer 11902",
+  "before": {
+    "question": {
+      "id": 2483,
+      "paper_id": 160,
+      "section": "Part B",
+      "question_number": "12",
+      "subquestion": "b",
+      "marks": null,
+      "module_number": 4,
+      "question_type": "diagram",
+      "has_figure": false,
+      "source_page": 3,
+      "verification_status": "needs_review",
+      "question_text": "Sketch a flow curve and explain its uses. l8 a) Differentiate between compaction and consolidation.",
+      "question_hash": "38630315b2a8086a74ecba3301af78dee054b9b3039ddb07c515134cc108efad"
+    },
+    "answer": {
+      "id": 11902,
+      "question_id": 2483,
+      "content_md": "## Flow Curve and Its Uses\n\n**Flow curve.** In the liquid limit test the water content $w$ is plotted on the arithmetic (y) axis against the number of blows $N$ on a logarithmic (x) axis. For most fine-grained soils the points lie on a straight line:\n\n```\n w (%)\n  \u2502\n60\u251c\u25cf\n  \u2502  \u25cf\n55\u251c    \u25cf\n  \u2502      \u25cf\n50\u251c        \u25cf\n  \u2514\u2500\u2500\u252c\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u25ba N (log scale)\n    10  25   100\n```\n\n**Uses:**\n- The slope gives the **flow index**, $I_F = \\dfrac{\\Delta w}{\\Delta \\log N} = \\dfrac{w_1 - w_2}{\\log(N_2/N_1)}$ - a measure of the rate at which strength drops as water content increases (higher $I_F$ means a more sensitive soil).\n- It is used to obtain the liquid limit (water content at 25 blows) when the test is run at other blow counts.\n- Combined with the plasticity index it gives the **toughness index**, $I_t = I_P/I_F$ - the shearing strength of the soil at the plastic limit.\n- Together with $I_P$ it helps identify the state parameters ($I_c$, $I_L$) and classify fine-grained soils.\n\n## Compaction vs. Consolidation\n\n| Basis | Compaction | Consolidation |\n|---|---|---|\n| Definition | Densification of soil by expulsion of air under short-duration mechanical effort | Gradual volume reduction by expulsion of pore water under sustained static loading |\n| Process | Air is driven out; water content stays practically constant | Water is squeezed out; pore pressure dissipates |\n| Loading | Impact/rolling/kneading - dynamic, short | Static, long term |\n| Soil types | All soils, especially granular and partly saturated | Saturated fine-grained soils (clays) |\n| Governed by | Dry density vs. water content (Proctor curve) | Effective stress and coefficient of consolidation $c_v$ |\n| Test | Light/heavy compaction (Proctor) test | Oedometer (consolidation) test |\n| Purpose | Increase shear strength, reduce compressibility and permeability immediately | Predict long-term settlement and pore-pressure dissipation |\n| Time | Immediate | Time-dependent |\n\nThe two are related in principle (both expel pore fluid/air and densify) but differ in mechanism, loading and timescale.",
+      "provider": "opencode",
+      "model": "SubQ Savant 1.4",
+      "prompt_version": "authored-v1",
+      "quality_status": "ai_generated",
+      "review_status": "not_reviewed",
+      "references": [],
+      "generated_at": "2026-12-18T17:20:40.715273+00:00"
+    },
+    "figure": {
+      "id": 2441,
+      "question_id": 2483,
+      "file_path": "/figures/snippets/paper-160/q2483.png?v=1797662947",
+      "caption": "Original question paper snippet (page 3)",
+      "kind": "snippet",
+      "source_page": 3,
+      "verification_status": "auto_cropped"
+    }
+  },
+  "after": {
+    "question_2483_text": "Sketch a flow curve and explain its uses.",
+    "new_question_text": "Differentiate between compaction and consolidation.",
+    "answer_11902_part1": "## Flow Curve and Its Uses\n\n**Flow curve.** In the liquid limit test the water content $w$ is plotted on the arithmetic (y) axis against the number of blows $N$ on a logarithmic (x) axis. For most fine-grained soils the points lie on a straight line:\n\n```\n w (%)\n  \u2502\n60\u251c\u25cf\n  \u2502  \u25cf\n55\u251c    \u25cf\n  \u2502      \u25cf\n50\u251c        \u25cf\n  \u2514\u2500\u2500\u252c\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u25ba N (log scale)\n    10  25   100\n```\n\n**Uses:**\n- The slope gives the **flow index**, $I_F = \\dfrac{\\Delta w}{\\Delta \\log N} = \\dfrac{w_1 - w_2}{\\log(N_2/N_1)}$ - a measure of the rate at which strength drops as water content increases (higher $I_F$ means a more sensitive soil).\n- It is used to obtain the liquid limit (water content at 25 blows) when the test is run at other blow counts.\n- Combined with the plasticity index it gives the **toughness index**, $I_t = I_P/I_F$ - the shearing strength of the soil at the plastic limit.\n- Together with $I_P$ it helps identify the state parameters ($I_c$, $I_L$) and classify fine-grained soils.\n",
+    "new_answer_part2": "## Compaction vs. Consolidation\n\n| Basis | Compaction | Consolidation |\n|---|---|---|\n| Definition | Densification of soil by expulsion of air under short-duration mechanical effort | Gradual volume reduction by expulsion of pore water under sustained static loading |\n| Process | Air is driven out; water content stays practically constant | Water is squeezed out; pore pressure dissipates |\n| Loading | Impact/rolling/kneading - dynamic, short | Static, long term |\n| Soil types | All soils, especially granular and partly saturated | Saturated fine-grained soils (clays) |\n| Governed by | Dry density vs. water content (Proctor curve) | Effective stress and coefficient of consolidation $c_v$ |\n| Test | Light/heavy compaction (Proctor) test | Oedometer (consolidation) test |\n| Purpose | Increase shear strength, reduce compressibility and permeability immediately | Predict long-term settlement and pore-pressure dissipation |\n| Time | Immediate | Time-dependent |\n\nThe two are related in principle (both expel pore fluid/air and densify) but differ in mechanism, loading and timescale.\n"
+  },
+  "rollback_sql": [
+    "DELETE FROM answers WHERE question_id > 27275 AND question_id IN (SELECT id FROM questions WHERE paper_id=160 AND question_number='18' AND subquestion='a');",
+    "DELETE FROM questions WHERE paper_id=160 AND question_number='18' AND subquestion='a' AND id > 27275;",
+    "DELETE FROM answer_versions WHERE answer_id = 11902 AND version = 1;",
+    "UPDATE answers SET content_md = $old$## Flow Curve and Its Uses\n\n**Flow curve.** In the liquid limit test the water content $w$ is plotted on the arithmetic (y) axis against the number of blows $N$ on a logarithmic (x) axis. For most fine-grained soils the points lie on a straight line:\n\n```\n w (%)\n  \u2502\n60\u251c\u25cf\n  \u2502  \u25cf\n55\u251c    \u25cf\n  \u2502      \u25cf\n50\u251c        \u25cf\n  \u2514\u2500\u2500\u252c\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u25ba N (log scale)\n    10  25   100\n```\n\n**Uses:**\n- The slope gives the **flow index**, $I_F = \\dfrac{\\Delta w}{\\Delta \\log N} = \\dfrac{w_1 - w_2}{\\log(N_2/N_1)}$ - a measure of the rate at which strength drops as water content increases (higher $I_F$ means a more sensitive soil).\n- It is used to obtain the liquid limit (water content at 25 blows) when the test is run at other blow counts.\n- Combined with the plasticity index it gives the **toughness index**, $I_t = I_P/I_F$ - the shearing strength of the soil at the plastic limit.\n- Together with $I_P$ it helps identify the state parameters ($I_c$, $I_L$) and classify fine-grained soils.\n\n## Compaction vs. Consolidation\n\n| Basis | Compaction | Consolidation |\n|---|---|---|\n| Definition | Densification of soil by expulsion of air under short-duration mechanical effort | Gradual volume reduction by expulsion of pore water under sustained static loading |\n| Process | Air is driven out; water content stays practically constant | Water is squeezed out; pore pressure dissipates |\n| Loading | Impact/rolling/kneading - dynamic, short | Static, long term |\n| Soil types | All soils, especially granular and partly saturated | Saturated fine-grained soils (clays) |\n| Governed by | Dry density vs. water content (Proctor curve) | Effective stress and coefficient of consolidation $c_v$ |\n| Test | Light/heavy compaction (Proctor) test | Oedometer (consolidation) test |\n| Purpose | Increase shear strength, reduce compressibility and permeability immediately | Predict long-term settlement and pore-pressure dissipation |\n| Time | Immediate | Time-dependent |\n\nThe two are related in principle (both expel pore fluid/air and densify) but differ in mechanism, loading and timescale.$old$ WHERE id = 11902;",
+    "UPDATE questions SET question_text = $old$Sketch a flow curve and explain its uses. l8 a) Differentiate between compaction and consolidation.$old$, question_hash = '38630315b2a8086a74ecba3301af78dee054b9b3039ddb07c515134cc108efad', marks = NULL, question_number='12', subquestion='b' WHERE id = 2483;"
+  ]
+}

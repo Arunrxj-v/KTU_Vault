@@ -12,7 +12,7 @@ type ButtonSize = "sm" | "md" | "lg";
 
 const variants: Record<ButtonVariant, string> = {
   primary: "bg-brand text-white hover:bg-brand-hover active:bg-brand-active disabled:bg-brand/40",
-  secondary: "bg-brand-info text-brand hover:bg-brand-selected",
+  secondary: "bg-brand-info text-brand hover:bg-brand-selected dark:bg-brand-selected dark:text-link dark:hover:bg-[#2A4D85]",
   ghost: "text-ink-secondary hover:bg-surface hover:text-ink",
   outline: "border border-line-strong bg-paper text-ink-body hover:bg-surface",
   danger: "bg-bad text-white hover:opacity-90",
@@ -20,8 +20,8 @@ const variants: Record<ButtonVariant, string> = {
 };
 
 const sizes: Record<ButtonSize, string> = {
-  sm: "h-8 px-3 text-xs gap-1.5",
-  md: "h-9 px-4 text-[13px] gap-2",
+  sm: "h-9 px-3 text-xs gap-1.5 sm:h-8",
+  md: "h-10 px-4 text-[13px] gap-2 sm:h-9",
   lg: "h-11 px-5 text-sm gap-2",
 };
 
@@ -55,7 +55,7 @@ export function Card({ className, children, ...props }: HTMLAttributes<HTMLDivEl
 
 const badgeTones = {
   neutral: "bg-surface text-ink-secondary",
-  indigo: "bg-brand-info text-brand",
+  indigo: "bg-brand-info text-brand dark:bg-brand-selected dark:text-link",
   green: "bg-okay-bg text-okay-text",
   amber: "bg-warn-bg text-warn-text",
   rose: "bg-bad-bg text-bad-text",
@@ -66,7 +66,7 @@ export function Badge({ children, tone = "neutral", className, title }: {
 }) {
   return (
     <span title={title} className={cn(
-      "inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[11px] font-medium",
+      "inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[12px] font-medium",
       badgeTones[tone], className)}>
       {children}
     </span>
@@ -103,7 +103,7 @@ export function ProgressRing({ value, size = 72, stroke = 7, label }: {
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
         <span className="text-sm font-semibold text-ink">{Math.round(clamped)}%</span>
-        {label && <span className="text-[10px] text-ink-muted">{label}</span>}
+        {label && <span className="text-[11px] text-ink-muted">{label}</span>}
       </div>
     </div>
   );
@@ -140,11 +140,11 @@ export function Stat({ label, value, hint, icon }: {
   return (
     <Card className="p-4">
       <div className="flex items-center justify-between">
-        <p className="text-[11px] font-medium uppercase tracking-wide text-ink-muted">{label}</p>
+        <p className="text-[12px] font-medium uppercase tracking-wide text-ink-muted">{label}</p>
         {icon && <span className="text-brand">{icon}</span>}
       </div>
       <p className="mt-1.5 text-xl font-semibold text-ink">{value}</p>
-      {hint && <p className="mt-0.5 text-[11px] text-ink-muted">{hint}</p>}
+      {hint && <p className="mt-0.5 text-[12px] text-ink-muted">{hint}</p>}
     </Card>
   );
 }

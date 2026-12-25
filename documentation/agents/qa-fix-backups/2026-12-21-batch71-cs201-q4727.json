@@ -1,0 +1,46 @@
+{
+  "question": {
+    "id": 4727,
+    "paper_id": 321,
+    "section": "Part B",
+    "question_number": "12",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "tf (a+b)2=az+2ab+b2 V a,b,c \u20acR, Prove that R is a commutative Ring and (5) converselv. l3 a) Define bounded lattice. Give an example of lattice which is not bounded.",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "marks_missing"
+    ],
+    "question_hash": "8be7e7af500a7495746d2b03ba55696192d90661bde53062bf337a2c57bdde88",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:14.445259+00:00"
+  },
+  "answer": {
+    "id": 1068,
+    "question_id": 4727,
+    "content_md": "## $(a+b)^2=a^2+2ab+b^2$ for all $a,b$ implies $R$ is commutative (and conversely)\n\nIn a ring, expand:\n$$(a+b)^2=(a+b)(a+b)=a^2+ab+ba+b^2.$$\nIf $(a+b)^2=a^2+2ab+b^2$ for all $a,b$, then\n$$a^2+ab+ba+b^2=a^2+2ab+b^2\\ \\Rightarrow\\ ab+ba=2ab\\ \\Rightarrow\\ ba=ab.$$\nSo $R$ is commutative.\n\nConversely, if $R$ is commutative, $ba=ab$ and the expansion gives $a^2+ab+ab+b^2=a^2+2ab+b^2$. $\\blacksquare$\n\n## Bounded lattice\n\nA lattice $(L,\\vee,\\wedge)$ is **bounded** if it has a least element $0$ and a greatest element $1$ ($0\\le x\\le1$ for all $x$).\n\n**Example of a lattice that is not bounded:** $(\\mathbb Z,\\le)$ has neither a least nor a greatest element. The lattice of finite subsets of $\\mathbb N$ under $\\subseteq$ has a least element $\\varnothing$ but no greatest element, so it is not bounded either.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "generation_ms": null,
+    "generated_at": "2026-12-18 08:53:13.527444+00:00"
+  },
+  "figure": {
+    "id": 4685,
+    "question_id": 4727,
+    "file_path": "/figures/snippets/paper-321/q4727.png?v=1797662971",
+    "caption": "Original question paper snippet (page 2)",
+    "kind": "snippet",
+    "source_page": 2,
+    "verification_status": "auto_cropped"
+  }
+}

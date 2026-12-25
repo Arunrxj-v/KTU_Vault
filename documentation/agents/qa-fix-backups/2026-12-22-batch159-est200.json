@@ -1,0 +1,51 @@
+{
+ "batch": 159,
+ "date": "2026-12-22",
+ "split": {
+  "question": {
+   "id": 25973,
+   "paper_id": 1608,
+   "section": "Part B",
+   "question_number": "15",
+   "subquestion": null,
+   "choice_group": null,
+   "question_text": "Describe the role of mathematical modelling in design engineering. Show the Graphical design of a tripod for holding mobile phones and cameras. Provide a detailed design and communicate it through 2D drawings. Use only hand sketches.",
+   "marks": null,
+   "module_number": 3,
+   "topic": null,
+   "question_type": "theory",
+   "has_figure": false,
+   "source_page": 2,
+   "verification_status": "auto_extracted",
+   "review_flags": null,
+   "question_hash": "70a745f4d306bde39ade6ac276a70b09237c957e4715442505d4bd84b0163217",
+   "semantic_cluster_id": null,
+   "created_at": "2026-12-18T09:30:37.607777+00:00",
+   "answer_id": 4070,
+   "content_md": "## Role of mathematical modelling in design engineering\n\nMathematical modelling represents a design's behaviour with equations so it can be predicted, compared, optimized and communicated before it is built. It combines physics (mechanics, thermodynamics, fluids, electricity) with mathematics (algebra, calculus, differential equations, linear algebra, statistics, numerical methods). Models are used to size parts with safety factors, to optimize (minimum mass, maximum stiffness), to compare alternatives, to estimate performance and cost, and to check prototypes. They are approximations whose assumptions must be stated and whose predictions must be validated experimentally.\n\n## Graphic design of a tripod for holding mobile phones and cameras\n\n### 1. Requirements\nHold a phone or camera (up to ~1 kg) steadily at adjustable height, fit on a desk, fold for transport, be stable against tipping, allow tilt, and be cheap to make.\n\n### 2. Concept and 2D drawings (dimensions in mm, scale 1:4)\n\n```\n FRONT VIEW (1:4)                          SIDE VIEW (1:4)\n        +----+                                   +----+\n        |phone|  <- clamp                        |    | tilt 0-90 deg\n        +--+--+                                   +--+\n           | head (ball joint)                       |\n        +--+--+                                       +--+\n        |  hub |                                       |  |\n        +--+---+                                       |  |\n       /   |   \\                                       |  |\n     leg  leg  leg                                    |  |\n     /    |    \\                                      |  |\n   (o)   (o)   (o)  rubber feet                     (o) (o)\n\n dimensions: legs 180 long, spread 150; hub 40; head 60;\n phone clamp width 55-90 (spring), max load 1 kg.\n```\n\n```\n TOP VIEW (1:4): three legs at 120 deg apart, hub dia 40, clamp 90 wide.\n```\n\n### 3. Design detailing and materials\n- Legs: aluminium tubes 8 mm dia, anodized (light and stiff), with rubber tips.\n- Hub: glass-filled nylon, 3-way hinge with friction washers and a wing-nut lock.\n- Head: ball joint (dia 16 mm) with a 1/4 inch camera screw and a spring phone clamp.\n- Height: 120 mm from the desk to the phone centre; tilt 0-90 degrees; fold size 200 x 60 mm.\n- Tolerances: 1/4 inch screw pitch per standard; phone clamp spring force 5-10 N; ball-joint friction torque.\n\n### 4. Verification\nStability check: the centre of mass of the phone (1 kg at 120 mm height) must fall within the triangle of the feet under a small nudge; load test 1 kg; vibration test while typing; drop test folded. The trigonometry of the three legs (120-degree spacing) guarantees the support triangle, and a simple equilibrium calculation shows tipping is avoided for the specified tilt angles.",
+   "provider": "opencode",
+   "model": "SubQ Savant 1.4",
+   "prompt_version": "authored-v1",
+   "quality_status": "ai_generated",
+   "review_status": "not_reviewed",
+   "references": [],
+   "generation_ms": null,
+   "generated_at": "2026-12-18T12:55:29.135276+00:00"
+  },
+  "figures": [
+   {
+    "id": 25931,
+    "question_id": 25973,
+    "file_path": "/figures/snippets/paper-1608/q25973.png?v=1797663209",
+    "caption": "Original question paper snippet (page 2)",
+    "kind": "snippet",
+    "source_page": 2,
+    "verification_status": "auto_cropped"
+   }
+  ],
+  "answer_part1": "## Role of mathematical modelling in design engineering\n\nMathematical modelling represents a design's behaviour with equations so it can be predicted, compared, optimized and communicated before it is built. It combines physics (mechanics, thermodynamics, fluids, electricity) with mathematics (algebra, calculus, differential equations, linear algebra, statistics, numerical methods). Models are used to size parts with safety factors, to optimize (minimum mass, maximum stiffness), to compare alternatives, to estimate performance and cost, and to check prototypes. They are approximations whose assumptions must be stated and whose predictions must be validated experimentally.\n",
+  "answer_part2": "## Graphic design of a tripod for holding mobile phones and cameras\n\n### 1. Requirements\nHold a phone or camera (up to ~1 kg) steadily at adjustable height, fit on a desk, fold for transport, be stable against tipping, allow tilt, and be cheap to make.\n\n### 2. Concept and 2D drawings (dimensions in mm, scale 1:4)\n\n```\n FRONT VIEW (1:4)                          SIDE VIEW (1:4)\n        +----+                                   +----+\n        |phone|  <- clamp                        |    | tilt 0-90 deg\n        +--+--+                                   +--+\n           | head (ball joint)                       |\n        +--+--+                                       +--+\n        |  hub |                                       |  |\n        +--+---+                                       |  |\n       /   |   \\                                       |  |\n     leg  leg  leg                                    |  |\n     /    |    \\                                      |  |\n   (o)   (o)   (o)  rubber feet                     (o) (o)\n\n dimensions: legs 180 long, spread 150; hub 40; head 60;\n phone clamp width 55-90 (spring), max load 1 kg.\n```\n\n```\n TOP VIEW (1:4): three legs at 120 deg apart, hub dia 40, clamp 90 wide.\n```\n\n### 3. Design detailing and materials\n- Legs: aluminium tubes 8 mm dia, anodized (light and stiff), with rubber tips.\n- Hub: glass-filled nylon, 3-way hinge with friction washers and a wing-nut lock.\n- Head: ball joint (dia 16 mm) with a 1/4 inch camera screw and a spring phone clamp.\n- Height: 120 mm from the desk to the phone centre; tilt 0-90 degrees; fold size 200 x 60 mm.\n- Tolerances: 1/4 inch screw pitch per standard; phone clamp spring force 5-10 N; ball-joint friction torque.\n\n### 4. Verification\nStability check: the centre of mass of the phone (1 kg at 120 mm height) must fall within the triangle of the feet under a small nudge; load test 1 kg; vibration test while typing; drop test folded. The trigonometry of the three legs (120-degree spacing) guarantees the support triangle, and a simple equilibrium calculation shows tipping is avoided for the specified tilt angles.\n",
+  "new_question_text": "Show the Graphical design of a tripod for holding mobile phones and cameras. Provide a detailed design and communicate it through 2D drawings. Use only hand sketches.",
+  "new_question_number": "16"
+ }
+}

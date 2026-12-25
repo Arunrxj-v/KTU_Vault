@@ -1,0 +1,508 @@
+Page | 18  
+ 
+SEMESTER 5 
+EMBEDDED SYSTEMS 
+Course Code 
+MNMRT509 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L:T:P) 
+3:1:0 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+Basic concepts of 
+microprocessor and 
+microcontroller , 
+C/C++ programming
+Course Type 
+Theory 
+ 
+Course Objectives: 
+1. To mould students into high calibre embedded real time application designers by 
+enhancing their knowledge and skills in various system design aspects of embedded real 
+time system. 
+ 
+SYLLABUS 
+Module 
+No.
+Syllabus Description 
+Contact 
+Hours
+1 
+Embedded system overview- Design challenges: optimizing design 
+metrics, IC technology: Full custom/VLSI, Semi-custom ASIC, PLD. 
+RT- 
+level 
+combinational 
+components, 
+RT 
+level 
+sequential 
+components, custom single purpose processor design, RT level custom 
+single purpose processor design Optimizing custom single purpose 
+processors, FSMD, Datapath and FSM. 
+11 
+2 
+General purpose processors 
+ Basic architecture, Datapath, control unit, memory, pipelining, 
+superscalar and VLIW architecture, Application-Specific Instruction 
+Set Processor (ASIP), DSP, selecting a microcontroller r/general 
+purpose processor design. 
+11 
+3 
+PIC Microcontroller 
+ Basic concept of PIC microcontroller and architecture, Instruction 
+Set, Addressing mode, Timers, Interrupt logic, CCP modules, ADC. 
+11 
+Downloaded from KTUNOTES.LIVE
+
+Page | 19  
+ 
+4 
+Advanced communication principles Parallel, serial, wireless 
+communication; serial protocols: I2C Bus, CAN Bus, firewire Bus, 
+USB; Parallel protocols: PCI Bus, AMBA Bus; wireless protocols: 
+IrDA, Bluetooth, and IEEE802.11. 
+11 
+ 
+Course Assessment Method 
+(CIE: 40 marks,  ESE: 60 marks) 
+ 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total
+ 2 Questions from each 
+module.  
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks.  
+ Two questions will be given from each module, out 
+of which 1 question should be answered.  
+ Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 20  
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1 
+To study about the overview, design challenges and optimization 
+process evolved in embedded system design
+K1,K2,K3,K4 
+CO2 
+To understand about the basic architecture of different types of 
+embedded processors
+K1,K2,K3 
+CO3 
+Detailed study of PIC microcontroller with embedded c programming 
+K1,K2,K3,K4 
+CO4 
+To understand about various protocols associated with an Embedded 
+system.
+K1,K2,K3 
+ 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+CO-PO Mapping Table: 
+ 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+ “Embedded System- 
+Architecture, programming, 
+Design”
+Rajkamal 
+Tata McGraw Hill 
+2011 
+2 
+“Design with PIC 
+Microcontroller”
+John B. Peatman 
+Prentice Hall 
+2003 
+3 
+“Embedded System Design - A 
+Unified Hardware/Software 
+Introduction”
+Frank Vahid And Tony 
+Givargis 
+John Wiley & Sons 
+2002 
+ 
+ 
+ 
+ 
+ 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+3 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+CO2 
+3 
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+CO3 
+3 
+ 
+1 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+CO4 
+3 
+ 
+1 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+Downloaded from KTUNOTES.LIVE
+
+Page | 21  
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year 
+1 
+ “Embedded System Design”  
+Steve Health 
+Newner 
+Second 
+edition, 
+2002
+2 
+ “Specification and Design of 
+Embedded System” 
+Daniel D Gajski and 
+Frank Vahid
+Pearson Education 
+1994 
+ 
+ 
+Video Links (NPTEL, SWAYAM…) 
+Module No. 
+Link ID  
+1
+https://youtu.be/uFhDGagZzjs?si=_0nMjNuLVIt5H4Iw
+2
+https://youtu.be/0fSqoVwBj60?si=l-exIm9fit87vuV7
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 22  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+FIFTH SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND YEAR
+Course Code: MNMRT509
+Course Name: EMBEDDED SYSTEMS 
+Max. Marks: 60
+  Duration:      2 hours 30 minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks
+1 
+ 
+Write a short note on RT level sequential components. 
+C01 
+(3) 
+2 
+ 
+Define optimization in FSMD. 
+C01 
+(3) 
+3 
+ 
+Explain about pipelining. 
+C02 
+(3) 
+4 
+ 
+Write short note on superscalar architecture in an Embedded System. 
+C02 
+(3) 
+5 
+ 
+Explain Timers in PIC microcontrollers. 
+C03 
+(3) 
+6 
+ 
+Compare the different addressing modes in a PIC microcontroller. 
+C03 
+(3) 
+7 
+ 
+Write short note on AMBA Bus. 
+C04 
+(3) 
+8 
+ 
+Explain with specific reason the relevance of IrDA bus. 
+C04 
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+a)
+ Describe briefly the IC technologies 
+C01 
+(4) 
+b)
+ State the design challenges. associated in Embedded System 
+C01 
+(5) 
+10
+a)
+Explain the formation of custom single purpose processors. 
+C01 
+(4) 
+b)
+How a custom single purpose processor is optimized? Explain. 
+C01 
+(5) 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+ 
+Describe the architecture of general purpose processors. 
+C02 
+(9) 
+12
+a)
+Illustrate VLIW and superscalar architecture with an application. 
+C02 
+(4) 
+b)
+Classify ASIP with an example program and how a microprocessor 
+selected accordingly 
+C02 
+(5) 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+13
+ 
+With a neat diagram, explain the CCP modules in PIC microcontrollers. 
+C03 
+(9) 
+14
+a)
+State interrupt logic associated in an Embedded System.
+C03 
+(3) 
+b)
+Briefly explain the architecture of PIC microcontroller with a neat 
+diagram. 
+C03 
+(6) 
+Downloaded from KTUNOTES.LIVE
+
+Page | 23  
+ 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+15
+a)
+Differentiate I2C bus and CAN bus with neat sketches. 
+C04 
+(5) 
+b)
+Explain IEEE802.11 standard and its relevance in a communication 
+system.
+C04 
+(4) 
+16
+ 
+Show how a data or information is transmitted in a different manner in a 
+communication system with few examples and list down the standards 
+associated with it.
+C04 
+(9) 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 24  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 25  
+ 
+          
+ 
+ 
+ 
+ 
+SEMESTER 6 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

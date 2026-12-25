@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-12-22T15:31:31+00:00",
+  "batch": "batch 146 (qa-fix run 2026-12-22T15:26Z)",
+  "questions": {
+    "25052": {
+      "question_text": "Derive expression for differential gain. common mode gain, CMRR and differential inpul resistance for dual input unbalanced output differential amplifier Wilson current mirror is superior to normal current mirror. Establish mathematically For dual input balanced output differential amplifier Rc-2.2K Re=4.7K,"
+    },
+    "25053": {
+      "question_text": "Vcc=-10V, VeE=10V. For the transistors have β-100 and V=0.7V. Determine (a) Q points (b) Differential voltage gain"
+    },
+    "25087": {
+      "question_text": "Differentiate between Penetration Pricing and Price Skimming. Module /V Explain the various methods of measuring national income. Discuss the steps involved in each method. Differentiate between Final Goods and Intermediate Goods.",
+      "meta": "16|b|NULL|Part B|theory|2|auto_extracted|false"
+    }
+  },
+  "answers": {
+    "6541": {
+      "content_md": "## (a) Penetration Pricing versus Price Skimming\n\n| Basis | Penetration pricing | Price skimming |\n|---|---|---|\n| Strategy | Launch at a low price | Launch at a high price |\n| Objective | Capture market share quickly, deter entrants, build a customer base | Recover R&D costs fast, extract surplus from early adopters |\n| Demand | Highly price-sensitive | Less price-sensitive, novelty buyers |\n| Competition | Discourages entry by low margins | Attracts competitors with high margins |\n| Example | Jio's low tariffs; new FMCG brands | Smartphones, video game consoles at launch |\n| Risk | Low margin, may signal low quality | Slow adoption; may invite rivals |\n\nPrices often fall over the product life cycle: skimming early, then gradually moving down toward penetration levels.\n\n## (b) Methods of Measuring National Income\n\n**1. Product (value-added) method**\n- Steps: classify producing units into primary, secondary and tertiary sectors; value sales and deduct intermediate consumption (double counting) or sum value added $(= \\text{output} - \\text{intermediate input})$; add net factor income from abroad; adjust for depreciation and indirect taxes to get NNP at factor cost.\n- Includes only final goods; excludes second-hand sales and transfer payments.\n\n**2. Income method**\n- Steps: sum factor incomes - compensation of employees, rent, interest, profit, mixed income of the self-employed; add net factor income from abroad; exclude transfer payments and capital gains.\n- Gives NNP at factor cost directly.\n\n**3. Expenditure method**\n- Steps: sum $C + I + G + (X - M)$ (private consumption, gross investment, government spending, net exports); subtract imports; adjust for net factor income; add or remove indirect taxes.\n- Measures aggregate demand for final output.\n\nIn principle all three give the same total (the circular flow identity), and discrepancies arise from statistical errors.\n\n## (c) Final Goods versus Intermediate Goods\n\n| Basis | Final goods | Intermediate goods |\n|---|---|---|\n| Definition | Ready for final use by consumers or for capital formation | Used up or transformed in producing other goods |\n| Who buys | Households, firms (capital goods), government | Producers/firms |\n| Included in GDP? | Yes, their full value | No, only their value added is counted |\n| Example | Bread sold to a household, a machine bought for investment | Flour used by a bakery, steel used by a car maker |\n\nA good is final or intermediate depending on its use, not its nature: flour bought by a household is final, flour bought by a bakery is intermediate."
+    }
+  },
+  "planned_changes": [
+    "25052: remove trailing Q12 a) fragment; 25053: prepend it",
+    "25087: split printed 16 b) from printed 17 a)+17 b); 25087 keeps 16 b) (marks 4), new row gets Q17 (marks 14)"
+  ]
+}

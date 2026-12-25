@@ -1,0 +1,136 @@
+{
+ "batch": 186,
+ "date": "2026-12-23",
+ "rows": [
+  {
+   "question": {
+    "id": 27045,
+    "paper_id": 1658,
+    "section": "Part B",
+    "question_number": "14",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Write and explain methods forfinding FIRST andFOLLOW. Page lof3 Construct predictiveparsingtable for given grammar. E\u2192E+TIE-TIT T\u2192T*F/T/F/F F\u2192(E) /id",
+    "marks": null,
+    "module_number": 2,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "346cac43245c342639a7452a41668b2819027337b1c73811bb086ef5037100a2",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.91899+00:00",
+    "answer_id": 6431,
+    "content_md": "## FIRST and FOLLOW\n\n`FIRST(a)` is the set of terminals that can begin a string derived from `a`, plus `\u03b5` when `a` can derive the empty string. `FOLLOW(A)` is the set of terminals that can appear immediately to the right of `A` in some sentential form, with `$` marking the end of the input.\n\n### Computing FIRST(X)\n\n1. If `X` is a terminal, `FIRST(X) = {X}`.\n2. If `X \u2192 e` is a production, add `\u03b5` to `FIRST(X)`.\n3. For each production `X \u2192 Y1 Y2 ... Yk`: add `FIRST(Y1) - {\u03b5}`; if `\u03b5` belongs to `FIRST(Y1)`, also add `FIRST(Y2) - {\u03b5}`, and so on; if `\u03b5` belongs to every `FIRST(Yi)`, add `\u03b5` to `FIRST(X)`.\n\nApply the rules repeatedly until no set changes.\n\n### Computing FOLLOW(A)\n\n1. Put `$` in `FOLLOW(S)` for the start symbol `S`.\n2. If `A \u2192 a B b`, add `FIRST(b) - {\u03b5}` to `FOLLOW(B)`.\n3. If `A \u2192 a B` or `A \u2192 a B b` with `\u03b5` in `FIRST(b)`, add `FOLLOW(A)` to `FOLLOW(B)`.\n\nAgain, iterate to a fixed point.\n\n### Applying the methods to the given grammar\n\n```\nE \u2192 E + T | E - T | T\nT \u2192 T * F | T / F | F\nF \u2192 ( E ) | id\n```\n\nThe grammar is left-recursive, and a predictive parser cannot handle left recursion, so the first step is to eliminate it:\n\n```\nE  \u2192 T E'         E' \u2192 + T E' | - T E' | \u03b5\nT  \u2192 F T'         T' \u2192 * F T' | / F T' | \u03b5\nF  \u2192 ( E ) | id\n```\n\n**FIRST sets**\n\n| Symbol | FIRST |\n| E | `( , id` |\n| E' | `+ , - , e` |\n| T | `( , id` |\n| T' | `* , / , e` |\n| F | `( , id` |\n\n**FOLLOW sets**\n\n| Symbol | FOLLOW |\n| E | `) , $` |\n| E' | `) , $` |\n| T | `+ , - , ) , $` |\n| T' | `+ , - , ) , $` |\n| F | `+ , - , * , / , ) , $` |\n\n`E` is the start symbol, so `$` is in `FOLLOW(E)`; `F \u2192 ( E )` adds `)`. `E'` inherits `FOLLOW(E)`, `T'` inherits `FOLLOW(T)`, and `FOLLOW(T)` receives `FIRST(E') - {\u03b5}` together with `FOLLOW(E')`. The end marker `$` behaves like a terminal that appears only at the end of the input.\n\n### Predictive parsing table\n\nRows are nonterminals, columns are terminals; each filled cell holds the production to apply.\n\n| | id | + | - | * | / | ( | ) | $ |\n| E | E\u2192TE' | | | | | E\u2192TE' | | |\n| E' | | E'\u2192+TE' | E'\u2192-TE' | | | | E'\u2192\u03b5 | E'\u2192\u03b5 |\n| T | T\u2192FT' | | | | | T\u2192FT' | | |\n| T' | | T'\u2192\u03b5 | T'\u2192\u03b5 | T'\u2192*FT' | T'\u2192/FT' | | T'\u2192\u03b5 | T'\u2192\u03b5 |\n| F | F\u2192id | | | | | F\u2192(E) | | |\n\nNo cell holds two productions, so the grammar is LL(1) and this table drives a predictive parser: it looks at the top nonterminal and the next input symbol, applies the entry, and pushes the right side in reverse.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T14:01:56.335573+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1658/q27045.png?v=1797663243",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 1,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1658/q27045.png",
+     "caption": "Original question paper snippet (page 1)",
+     "kind": "snippet",
+     "source_page": 1,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "14",
+     "sub": "a",
+     "marks": 5,
+     "text": "Write and explain methods for finding FIRST and FOLLOW.",
+     "answer_md": "## FIRST and FOLLOW\n\n`FIRST(a)` is the set of terminals that can begin a string derived from `a`, plus `\u03b5` when `a` can derive the empty string. `FOLLOW(A)` is the set of terminals that can appear immediately to the right of `A` in some sentential form, with `$` marking the end of the input.\n\n### Computing FIRST(X)\n\n1. If `X` is a terminal, `FIRST(X) = {X}`.\n2. If `X \u2192 e` is a production, add `\u03b5` to `FIRST(X)`.\n3. For each production `X \u2192 Y1 Y2 ... Yk`: add `FIRST(Y1) - {\u03b5}`; if `\u03b5` belongs to `FIRST(Y1)`, also add `FIRST(Y2) - {\u03b5}`, and so on; if `\u03b5` belongs to every `FIRST(Yi)`, add `\u03b5` to `FIRST(X)`.\n\nApply the rules repeatedly until no set changes.\n\n### Computing FOLLOW(A)\n\n1. Put `$` in `FOLLOW(S)` for the start symbol `S`.\n2. If `A \u2192 a B b`, add `FIRST(b) - {\u03b5}` to `FOLLOW(B)`.\n3. If `A \u2192 a B` or `A \u2192 a B b` with `\u03b5` in `FIRST(b)`, add `FOLLOW(A)` to `FOLLOW(B)`.\n\nAgain, iterate to a fixed point."
+    },
+    {
+     "num": "14",
+     "sub": "b",
+     "marks": 9,
+     "text": "Construct predictive parsing table for given grammar. E -> E + T | E - T | T, T -> T * F | T / F | F, F -> ( E ) | id",
+     "answer_md": "### Applying the methods to the given grammar\n\n```\nE \u2192 E + T | E - T | T\nT \u2192 T * F | T / F | F\nF \u2192 ( E ) | id\n```\n\nThe grammar is left-recursive, and a predictive parser cannot handle left recursion, so the first step is to eliminate it:\n\n```\nE  \u2192 T E'         E' \u2192 + T E' | - T E' | \u03b5\nT  \u2192 F T'         T' \u2192 * F T' | / F T' | \u03b5\nF  \u2192 ( E ) | id\n```\n\n**FIRST sets**\n\n| Symbol | FIRST |\n| E | `( , id` |\n| E' | `+ , - , e` |\n| T | `( , id` |\n| T' | `* , / , e` |\n| F | `( , id` |\n\n**FOLLOW sets**\n\n| Symbol | FOLLOW |\n| E | `) , $` |\n| E' | `) , $` |\n| T | `+ , - , ) , $` |\n| T' | `+ , - , ) , $` |\n| F | `+ , - , * , / , ) , $` |\n\n`E` is the start symbol, so `$` is in `FOLLOW(E)`; `F \u2192 ( E )` adds `)`. `E'` inherits `FOLLOW(E)`, `T'` inherits `FOLLOW(T)`, and `FOLLOW(T)` receives `FIRST(E') - {\u03b5}` together with `FOLLOW(E')`. The end marker `$` behaves like a terminal that appears only at the end of the input.\n\n### Predictive parsing table\n\nRows are nonterminals, columns are terminals; each filled cell holds the production to apply.\n\n| | id | + | - | * | / | ( | ) | $ |\n| E | E\u2192TE' | | | | | E\u2192TE' | | |\n| E' | | E'\u2192+TE' | E'\u2192-TE' | | | | E'\u2192\u03b5 | E'\u2192\u03b5 |\n| T | T\u2192FT' | | | | | T\u2192FT' | | |\n| T' | | T'\u2192\u03b5 | T'\u2192\u03b5 | T'\u2192*FT' | T'\u2192/FT' | | T'\u2192\u03b5 | T'\u2192\u03b5 |\n| F | F\u2192id | | | | | F\u2192(E) | | |\n\nNo cell holds two productions, so the grammar is LL(1) and this table drives a predictive parser: it looks at the top nonterminal and the next input symbol, applies the entry, and pushes the right side in reverse."
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 27048,
+    "paper_id": 1658,
+    "section": "Part B",
+    "question_number": "17",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Write translation scheme for the evaluation of arithmetic expressions. Also perform evaluation of a valid expression. Explain type checking of arithmetic operations, array access and function call. Draw syntax tree representation for the given expression and write corresponding",
+    "marks": null,
+    "module_number": 4,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "5baa67898805e785269188bd71b76432e9a629fbcd267dc97c2f630769bea10b",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.918991+00:00",
+    "answer_id": 6434,
+    "content_md": "## Translation scheme for arithmetic expressions\n\nA translation scheme is a syntax-directed definition with semantic actions embedded in the right sides of productions. For the grammar `E \u2192 E + T | T`, `T \u2192 T * F | F`, `F \u2192 ( E ) | id`:\n\n```\nE \u2192 E1 + T   { E.place = newtemp(); emit(E.place, \"=\", E1.place, \"+\", T.place); }\nE \u2192 E1 - T   { E.place = newtemp(); emit(E.place, \"=\", E1.place, \"-\", T.place); }\nE \u2192 T        { E.place = T.place; }\nT \u2192 T1 * F   { T.place = newtemp(); emit(T.place, \"=\", T1.place, \"*\", F.place); }\nT \u2192 T1 / F   { T.place = newtemp(); emit(T.place, \"=\", T1.place, \"/\", F.place); }\nT \u2192 F        { T.place = F.place; }\nF \u2192 ( E )    { F.place = E.place; }\nF \u2192 id       { F.place = id.lexval; }\nF \u2192 num      { F.place = num.value; }\n```\n\n`newtemp()` returns t1, t2, ... and `emit` appends one three-address instruction.\n\n### Evaluating a valid expression\n\nFor the annotated parse tree of `3 * 4 + 5`:\n\n- `num(3)` gives `F.place = 3`; `num(4)` gives `F.place = 4`.\n- `T \u2192 T * F` with places 3 and 4: emit `t1 = 3 * 4`; `T.place = t1`.\n- `E \u2192 T`: `E1.place = t1`.\n- `num(5)`: `T.place = 5`.\n- `E \u2192 E1 + T`: emit `t2 = t1 + 5`; `E.place = t2`.\n\nEvaluating the temporaries: t1 = 12, t2 = 17. The value of the expression is 17.\n\n## Type checking\n\nThe checker computes a `type` attribute and reports an error when an operation is applied to incompatible types. Types are type expressions: `integer`, `real`, `array(T, n)`, function types `T1 x ... x Tn \u2192 Tr`, and the special `type_error`.\n\n### Arithmetic operations\n\nFor `E \u2192 E1 op E2` with `op` in `{+, -, *, /}`:\n\n```\nif E1.type = integer and E2.type = integer \u2192 E.type = integer\nelse if E1.type and E2.type are numeric (integer/real) \u2192 E.type = real\n     (insert an implicit integer-to-real conversion when needed)\nelse \u2192 E.type = type_error\n```\n\nDivision additionally checks a constant zero divisor at compile time. Once `type_error` is produced, further messages are suppressed so one mistake does not cascade.\n\n### Array access\n\nFor `E \u2192 id [ E1 ]`, with `id` declared as `array(T, n)`:\n\n- `id.type` must be an array type, otherwise \"not an array\";\n- `E1.type` must be integer (or coercible to integer);\n- the result type is the element type: `E.type = T`;\n- a bounds check `0 <= E1.value < n` is generated for run time, or proved statically when the index is constant.\n\n### Function call\n\nFor `E \u2192 id ( E1, ..., En )`, with `id` declared as `T1 x ... x Tn \u2192 Tr`:\n\n- the number of arguments must equal the number of parameters;\n- each `Ei.type` must match (or be coercible to) `Ti`;\n- the result type is the return type: `E.type = Tr`;\n- a non-function `id`, wrong arity, or mismatched argument is reported at the call site.\n\n## Syntax tree and three-address code\n\nThe exact expression from the paper was not captured in the question text, so the following uses the clearly labelled illustrative expression `a * (b + c) - d / e`.\n\nSyntax tree:\n\n```\n            -\n          /   \\\n         *     /\n        / \\   / \\\n       a   + d   e\n          / \\\n         b   c\n```\n\nCorresponding three-address code (postorder evaluation of the tree):\n\n```\nt1 = b + c\nt2 = a * t1\nt3 = d / e\nt4 = t2 - t3\n```",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T14:01:56.335579+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1658/q27048.png?v=1797663244",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 2,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1658/q27048.png",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "17",
+     "sub": "a",
+     "marks": 7,
+     "text": "Write translation scheme for the evaluation of arithmetic expressions. Also perform evaluation of a valid expression.",
+     "answer_md": "## Translation scheme for arithmetic expressions\n\nA translation scheme is a syntax-directed definition with semantic actions embedded in the right sides of productions. For the grammar `E \u2192 E + T | T`, `T \u2192 T * F | F`, `F \u2192 ( E ) | id`:\n\n```\nE \u2192 E1 + T   { E.place = newtemp(); emit(E.place, \"=\", E1.place, \"+\", T.place); }\nE \u2192 E1 - T   { E.place = newtemp(); emit(E.place, \"=\", E1.place, \"-\", T.place); }\nE \u2192 T        { E.place = T.place; }\nT \u2192 T1 * F   { T.place = newtemp(); emit(T.place, \"=\", T1.place, \"*\", F.place); }\nT \u2192 T1 / F   { T.place = newtemp(); emit(T.place, \"=\", T1.place, \"/\", F.place); }\nT \u2192 F        { T.place = F.place; }\nF \u2192 ( E )    { F.place = E.place; }\nF \u2192 id       { F.place = id.lexval; }\nF \u2192 num      { F.place = num.value; }\n```\n\n`newtemp()` returns t1, t2, ... and `emit` appends one three-address instruction.\n\n### Evaluating a valid expression\n\nFor the annotated parse tree of `3 * 4 + 5`:\n\n- `num(3)` gives `F.place = 3`; `num(4)` gives `F.place = 4`.\n- `T \u2192 T * F` with places 3 and 4: emit `t1 = 3 * 4`; `T.place = t1`.\n- `E \u2192 T`: `E1.place = t1`.\n- `num(5)`: `T.place = 5`.\n- `E \u2192 E1 + T`: emit `t2 = t1 + 5`; `E.place = t2`.\n\nEvaluating the temporaries: t1 = 12, t2 = 17. The value of the expression is 17."
+    },
+    {
+     "num": "17",
+     "sub": "b",
+     "marks": 7,
+     "text": "Explain type checking of arithmetic operations, array access and function call.",
+     "answer_md": "## Type checking\n\nThe checker computes a `type` attribute and reports an error when an operation is applied to incompatible types. Types are type expressions: `integer`, `real`, `array(T, n)`, function types `T1 x ... x Tn \u2192 Tr`, and the special `type_error`.\n\n### Arithmetic operations\n\nFor `E \u2192 E1 op E2` with `op` in `{+, -, *, /}`:\n\n```\nif E1.type = integer and E2.type = integer \u2192 E.type = integer\nelse if E1.type and E2.type are numeric (integer/real) \u2192 E.type = real\n     (insert an implicit integer-to-real conversion when needed)\nelse \u2192 E.type = type_error\n```\n\nDivision additionally checks a constant zero divisor at compile time. Once `type_error` is produced, further messages are suppressed so one mistake does not cascade.\n\n### Array access\n\nFor `E \u2192 id [ E1 ]`, with `id` declared as `array(T, n)`:\n\n- `id.type` must be an array type, otherwise \"not an array\";\n- `E1.type` must be integer (or coercible to integer);\n- the result type is the element type: `E.type = T`;\n- a bounds check `0 <= E1.value < n` is generated for run time, or proved statically when the index is constant.\n\n### Function call\n\nFor `E \u2192 id ( E1, ..., En )`, with `id` declared as `T1 x ... x Tn \u2192 Tr`:\n\n- the number of arguments must equal the number of parameters;\n- each `Ei.type` must match (or be coercible to) `Ti`;\n- the result type is the return type: `E.type = Tr`;\n- a non-function `id`, wrong arity, or mismatched argument is reported at the call site."
+    }
+   ]
+  }
+ ]
+}

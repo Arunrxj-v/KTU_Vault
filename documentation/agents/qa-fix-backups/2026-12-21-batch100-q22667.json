@@ -1,0 +1,44 @@
+{
+ "batch": 100,
+ "date": "2026-12-21",
+ "question": {
+  "id": 22667,
+  "paper_id": 1455,
+  "section": "Part B",
+  "question_number": "17",
+  "subquestion": null,
+  "choice_group": null,
+  "question_text": "Discuss in detail about thresholding Explain in detail any two boundary representation schemes and illustrate with examples.",
+  "marks": null,
+  "module_number": 4,
+  "topic": null,
+  "question_type": "theory",
+  "has_figure": false,
+  "source_page": 2,
+  "verification_status": "auto_extracted",
+  "review_flags": null,
+  "question_hash": "51ac81a415dda2575a608bde4595e581a6adf1b2bd0f2f87437ebce968b76c78",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-18T09:30:35.592505+00:00",
+  "answer_id": 25644,
+  "content_md": "## Thresholding\n\nThresholding segments an image by comparing grey levels with a threshold $T$:\n\n$$ g(x,y) = \\begin{cases} 1, & f(x,y) > T \\\\ 0, & f(x,y) \\le T \\end{cases} $$\n\n### Types\n1. **Global thresholding** \u2013 one $T$ for the whole image; works when the histogram is clearly bimodal.\n2. **Optimum global thresholding (Otsu)** \u2013 chooses the $T$ that maximises the between-class variance\n   $$ \\sigma_B^2(T) = \\omega_0(T)\\,\\omega_1(T)\\,[\\mu_0(T) - \\mu_1(T)]^2 $$\n   where $\\omega_0, \\omega_1$ are the class probabilities and $\\mu_0, \\mu_1$ the class means. Algorithm: compute the normalised histogram $p_i = n_i/MN$; for every candidate $T$ compute $\\omega_0, \\mu_0, \\omega_1, \\mu_1$ and $\\sigma_B^2$; select the $T$ with maximum $\\sigma_B^2$.\n3. **Multiple thresholds** \u2013 several values divide the histogram into more than two classes.\n4. **Variable/adaptive thresholding** \u2013 $T(x,y)$ from local statistics (local mean or standard deviation); needed when illumination is uneven.\n5. **Band thresholding** \u2013 keep a range $[T_1, T_2]$.\n\n### Merits and limitations\nMerits: simple, fast, no training, easy hardware implementation.\nLimitations: sensitive to noise and illumination; fails for unimodal histograms; ignores spatial structure; the choice of $T$ is critical.\n\n## Two Boundary Representation Schemes\n\n### 1. Chain code\nThe boundary is encoded as direction numbers of unit steps between consecutive boundary points (0 = East, 2 = North, 4 = West, 6 = South in the 8-directional code; diagonals use 1, 3, 5, 7).\n\nExample \u2013 a $2 \\times 2$ square walked clockwise from the top-left corner:\n\n$$ \\text{chain code} = 0,0,6,6,4,4,2,2 $$\n\nNormalisation:\n- **Rotation invariance:** first difference (differences between consecutive elements, mod 8): $0,6,0,6,0,6,0,6$.\n- **Starting-point invariance:** rotate the difference code to the minimal integer \u2192 shape number $06060606$.\n- **Scale invariance:** resample the boundary on a coarser grid.\n\nChain codes are compact and give perimeter and direction features directly.\n\n### 2. Polygon approximation\nThe boundary is approximated by a polygon with few vertices; only the vertex coordinates (and optionally each segment's length and direction) are stored.\n\n```text\n  boundary points                     polygon\n  \u00b7   \u00b7   \u00b7   \u00b7                    \u00b7\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u00b7\n \u00b7            \u00b7                   \u00b7                  \u00b7\n \u00b7             \u00b7        \u2192         \u00b7                   \u00b7\n \u00b7            \u00b7                   \u00b7                  \u00b7\n  \u00b7   \u00b7   \u00b7   \u00b7                    \u00b7\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u00b7\n```\n\nSplitting method: join the two farthest boundary points; compute the perpendicular distance of every boundary point from the segment; if the maximum distance exceeds a tolerance $T$, split there and recurse on both halves.\n\nMerits: very compact and suppresses digitisation noise. Demerits: loses fine detail and needs a tuned tolerance.\n\nOther boundary representations include the boundary signature $r(\\theta)$ and Fourier descriptors.",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "generated_at": "2026-12-19T01:43:22.241617+00:00"
+ },
+ "figures": [
+  {
+   "id": 22625,
+   "question_id": 22667,
+   "file_path": "/figures/snippets/paper-1455/q22667.png?v=1797663165",
+   "caption": "Original question paper snippet (page 2)",
+   "kind": "snippet",
+   "source_page": 2,
+   "verification_status": "auto_cropped"
+  }
+ ],
+ "answer_versions": []
+}

@@ -1,0 +1,46 @@
+{
+  "question": {
+    "id": 4715,
+    "paper_id": 320,
+    "section": "Part B",
+    "question_number": "4",
+    "subquestion": "a",
+    "choice_group": null,
+    "question_text": "Analyse the beam in Fig.5 by Flexibility method and draw the bending (14) moment diagram. Flexural rigidity of AB is twice that of BC. Analyse the frame shown in Fig.6 using cantilever method. Analyse the frame shown bending moment diagram. F** rs- -_-rlt__ .. _d Fig.6 in Fig.7 using stiffiress method ard draw the l0kl'f/m Fig.7 r20(rc8T302052302",
+    "marks": null,
+    "module_number": 2,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 3,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "marks_missing"
+    ],
+    "question_hash": "01553575349a1a7c0f418b516561fc89a09fac23cec3b6e600b886c3b4238bfe",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:14.435006+00:00"
+  },
+  "answer": {
+    "id": 12027,
+    "question_id": 4715,
+    "content_md": "# Part B items: flexibility method, cantilever method, stiffness method\n\nThe figures (Fig.5, Fig.6, Fig.7) are not available in the extracted text, so each item is answered by its complete solution procedure; numerical values cannot be computed without the spans, loads and rigidity data.\n\n## 1. Analyse the beam by the flexibility method (flexural rigidity of AB twice that of BC)\n\n1. Choose redundants (e.g. the reactions at one support) so that the remaining structure is statically determinate and stable.\n2. Compute the displacements at the released coordinates due to the applied loads ($\\Delta_L$) by the unit load method, remembering that $EI$ of AB is $2EI$ of BC: integrals $\\int M m/EI$ must use the correct rigidity in each segment.\n3. Compute the flexibility coefficients $f_{ij} = \\int m_i m_j / EI$.\n4. Solve the compatibility equations $F R + \\Delta_L = 0$ for the redundants $R$.\n5. Superpose the redundant reactions with the released-structure moments and draw the BMD (values at supports and under loads, plot with the correct sign convention).\n\n## 2. Analyse the frame by the cantilever method\n\n1. Compute the centroid of the column areas at each storey and each column's distance from it.\n2. Assume hinges at mid-heights of columns and mid-spans of beams.\n3. From the linear axial-force assumption, take moments for the whole frame above a cut to get the axial force in each column (force proportional to area \u00d7 distance).\n4. Use statics of the cut storey (shear balance) to get column shears.\n5. Compute column moments ($V \\times h/2$), then beam moments from joint equilibrium, and draw the BMD.\n\n## 3. Analyse the frame by the stiffness method\n\n1. Identify the unknown joint displacements (rotations, sway) as DOF.\n2. Form the element stiffness matrices, assemble $K$.\n3. Compute fixed-end moments for the member loads, assemble the equivalent joint load vector.\n4. Solve $K\\Delta = P$ for joint displacements.\n5. Member end moments $= k\\Delta^e + FEM$; draw the BMD from end moments and member loading.\n\nThe methods are complementary: flexibility uses force redundants (compatibility), stiffness uses displacements (equilibrium), and the cantilever method is an approximation for lateral loads on tall frames.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "generation_ms": null,
+    "generated_at": "2026-12-18 17:22:24.345740+00:00"
+  },
+  "figure": {
+    "id": 4673,
+    "question_id": 4715,
+    "file_path": "/figures/snippets/paper-320/q4715.png?v=1797662971",
+    "caption": "Original question paper snippet (page 3)",
+    "kind": "snippet",
+    "source_page": 3,
+    "verification_status": "auto_cropped"
+  }
+}

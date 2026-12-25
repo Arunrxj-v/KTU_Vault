@@ -1,0 +1,50 @@
+{
+  "question": {
+    "id": 19911,
+    "paper_id": 1274,
+    "section": "Part A",
+    "question_number": "10",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "PART C a) Explain the various stages in a generalized measuring system. b) Differentiate between the active and the passive transducers. a) Explain with suitable examples the static characteristics of a measuring device. (5) b) Explain the working of any three types of transducers.",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "question_number_inferred"
+    ],
+    "question_hash": "5bab337dc191ef8a7830718c722bf35e5e8f579159bc8a07eb649f5a51d215eb",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:58:43.376483+00:00"
+  },
+  "answer": {
+    "id": 19663,
+    "question_id": 19911,
+    "content_md": "## (i) Stages in a Generalised Measuring System\n\n```\n[Primary detector/transducer] -> [Variable conversion] -> [Variable manipulation]\n        -> [Data transmission] -> [Data processing] -> [Data presentation]\n```\n\n1. **Primary detector/transducer:** senses the measured quantity and converts it to an electrical or mechanical signal - thermocouple, diaphragm, strain gauge.\n2. **Variable conversion element:** changes the signal into a more convenient form - LVDT converting displacement to AC voltage, ADC converting analog to digital.\n3. **Variable manipulation element:** amplifies, filters or linearises - an instrumentation amplifier, demodulator.\n4. **Data transmission:** carries the signal - cables, 4-20 mA loop, radio telemetry.\n5. **Data processing:** computes, averages, corrects - a microcontroller or computer.\n6. **Data presentation:** displays or records - digital display, chart recorder, data logger.\n\nExample: a thermocouple (detector) \u2192 cold-junction compensation (conversion) \u2192 amplifier (manipulation) \u2192 ADC \u2192 microcontroller (processing) \u2192 display.\n\n## (ii) Active vs Passive Transducers\n\n| Active (self-generating) | Passive (externally powered) |\n|---|---|\n| Generates an electrical output from the physical quantity | Modulates an external excitation |\n| No external supply | Needs a power supply/bridge circuit |\n| Thermocouple, piezoelectric crystal, photodiode, tachogenerator | Strain gauge, RTD, LVDT, capacitance transducer |\n| Simple, but usually high impedance and low output | Higher output, but require excitation |\n\n## (iii) Static Characteristics with Examples\n\n- **Accuracy:** closeness of the reading to the true value (micrometer \u00b10.01 mm).\n- **Precision:** closeness of repeated readings to each other (repeatability).\n- **Sensitivity:** change of output per unit change of input (mV/\u00b0C for a thermocouple).\n- **Linearity:** maximum deviation from a straight-line calibration curve.\n- **Range and span:** the limits and the difference between them.\n- **Hysteresis:** difference between ascending and descending readings for the same input.\n- **Resolution:** smallest detectable change.\n- **Threshold/dead band:** input change required before the output responds.\n- **Drift, zero error, bias, loading effect, reproducibility.**\n\n## (iv) Working of Three Transducers\n\n1. **LVDT:** a movable core between a primary and two opposed secondaries; displacement changes the differential output voltage, linear with displacement and zero at the centre.\n2. **Thermocouple:** two dissimilar wires joined at the hot junction generate a Seebeck emf proportional to the junction temperature difference.\n3. **Strain gauge:** a metal foil grid bonded to a surface changes resistance with strain, $\\Delta R/R = GF \\cdot \\varepsilon$, measured in a Wheatstone bridge.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18 22:24:21.933063+00:00"
+  },
+  "figures": [
+    {
+      "id": 19869,
+      "question_id": 19911,
+      "file_path": "/figures/snippets/paper-1274/q19911.png?v=1797663136",
+      "caption": "Original question paper snippet (page 2)",
+      "kind": "snippet",
+      "source_page": 2,
+      "verification_status": "auto_cropped"
+    }
+  ],
+  "answer_versions": []
+}

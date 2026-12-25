@@ -128,22 +128,25 @@ def validate(answer_md: str, marks: int | None) -> list[str]:
 def propagate_identical(db) -> int:
     """Reuse an answer only for exact normalized-text duplicates with the same marks."""
     copied = 0
+    # One query for every unanswered target instead of one query per answered hash.
+    targets: dict[tuple[str, int | None], list[int]] = {}
+    for qid, qhash, marks in db.execute(
+        select(Question.id, Question.question_hash, Question.marks)
+        .outerjoin(Answer, Answer.question_id == Question.id)
+        .where(Answer.id.is_(None))
+    ).all():
+        targets.setdefault((qhash, marks or None), []).append(qid)
+    if not targets:
+        return 0
     answered = db.execute(
-        select(Question.question_hash, Question.marks, Answer.content_md, Answer.id)
+        select(Question.question_hash, Question.marks, Answer.content_md)
         .join(Answer, Answer.question_id == Question.id)
         .distinct(Question.question_hash, Question.marks)
     ).all()
-    for qhash, marks, content, _answer_id in answered:
-        targets = db.scalars(
-            select(Question)
-            .outerjoin(Answer, Answer.question_id == Question.id)
-            .where(Question.question_hash == qhash, Answer.id.is_(None))
-        ).all()
-        for target in targets:
-            if (target.marks or None) != (marks or None):
-                continue  # different marks => different expected depth
+    for qhash, marks, content in answered:
+        for target_id in targets.get((qhash, marks or None), []):
             db.add(Answer(
-                question_id=target.id,
+                question_id=target_id,
                 content_md=content,
                 provider="opencode",
                 model=MODEL,

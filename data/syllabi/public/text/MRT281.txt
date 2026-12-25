@@ -1,0 +1,531 @@
+Page | 4  
+ 
+ 
+SEMESTER 3 
+INTRODUCTION TO SENSORS AND ACTUATORS 
+Course Code 
+MNMRT309 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L:T:P) 
+3:1:0  
+ 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+ 
+Course Type 
+Theory 
+ 
+Course Objectives: 
+1. Provide foundational knowledge of various sensors and actuators, with a focus on 
+magnetic, linear, and rotary devices, and to understand their materials, design 
+principles, and industrial applications. 
+2. To introduce control systems used in NC machines and fluidic systems, enabling 
+students to comprehend the operation of stepping motors, feedback devices, and 
+fluidic logic elements used in automation and sensing technologies. 
+SYLLABUS 
+Module 
+No.
+Syllabus Description 
+Contact 
+Hours
+1 
+Introduction- Classification of Sensors and Actuators - Magnetic 
+Sensors - Linear and Latching Solenoid Actuators - Stepper Motors - 
+Special Magnetic Devices - Rotary and Linear Actuators - Magnetic 
+Materials and Technology - Soft Magnetic Materials - Hard Magnetic 
+Materials - Coating Technologies - Magnetic Materials Market and 
+Applications 
+11 
+2 
+Magnetic Sensors - Theory of Magnetic Sensors - Magnetic Sensor 
+Analysis - VR Sensors - Solid-State Sensors - Magnetic Sensor 
+Applications - Magnetic Speed Sensor Requirements - Magnetic 
+Speed Sensor Applications - Magnetic Position Sensor Applications - 
+VR Sensor Noise. 
+11 
+Downloaded from KTUNOTES.LIVE
+
+Page | 5  
+ 
+Linear Actuators - Mathematical Model for Linear Actuators - Fast-
+Acting Actuators – Disk Solenoids - Plunger Solenoids - Ball 
+Solenoids - Conical Solenoids - Applications of Solenoid Actuators - 
+Long Stroke Solenoid Fuel Pump 
+3 
+Gasoline Injectors - Natural Gas Injectors - Diesel Fuel Injectors - 
+compressor Solenoid Valves - Transmission Solenoids. 
+Rotary Actuators - Disk Rotary Actuators - Disk Rotary Actuator 
+Analysis - Disk Rotary Actuator Design - Disk Rotary Actuator 
+Excitation Electromagnetic Circuit - Disk Rotary Actuator Toothed 
+Magnetic Part - Disk Rotary Actuator PM - Claw Pole Rotary 
+Actuators - Claw Pole Rotary Actuator Analysis - Claw Pole Rotary 
+Actuator 
+Design 
+-Claw 
+Pole 
+Rotary 
+Actuator 
+Excitation 
+Electromagnetic Circuit - Claw Pole Actuator Toothed Magnetic Part - 
+Claw Pole Actuator PM - Cylindrical Rotary Actuators - Cylindrical 
+Rotary Actuator PM - Cylindrical Rotary Actuator Excitation 
+Electromagnetic Circuit - Cylindrical Rotary Actuator Toothed 
+Magnetic Structure - Rotary Actuator Applications - Disk Rotary 
+Actuator Application - Claw Pole Rotary Actuator Application – 
+Cylindrical Rotary Actuator Application 
+11 
+4 
+Controls in NC Machines and fluidic control- stepping motors- 
+feedback 
+devices- 
+encoders 
+- 
+resolvers 
+- 
+inductosync 
+–
+Tachogenerators - principles of fluid logic control -Coanda effect – 
+basic fluidic devices - fluidic logic gates - bistableflipflop - OR and 
+NOR gates - exclusive OR gates – fluidic sensors - backpressure 
+sensor - cone jet proximity sensor - interruptible jet sensor. 
+11 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 6  
+ 
+Course Assessment Method 
+(CIE: 40 marks,  ESE: 60 marks) 
+ 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total
+ 2 Questions from each 
+module.  
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks.  
+ Two questions will be given from each module, out 
+of which 1 question should be answered.  
+ Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1 
+Describe the classification and working principles of various sensors 
+and actuators, including magnetic sensors, solenoids, and stepper 
+motors.
+K2 
+CO2 
+Explain the theory and types of magnetic sensors and linear actuators, 
+and summarize their typical applications in speed and position sensing.
+K2 
+CO3 
+Interpret the structure, design, and functioning of different types of 
+rotary actuators and describe their applications in fuel injection and 
+transmission systems.
+K2 
+CO4 
+Explain the control mechanisms in NC machines and fluidic control 
+systems, including the role of stepping motors, feedback devices, and 
+basic fluidic logic components.
+K2 
+ 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+Downloaded from KTUNOTES.LIVE
+
+Page | 7  
+ 
+CO-PO Mapping Table: 
+ 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+Sensors and Actuators in 
+Mechatronics, Design and 
+Applications
+Andrzej M. Pawlak 
+Taylor & 
+Francis Group,  
+2006 
+ 
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year 
+1 
+Hydraulics and Pneumatics 
+Andrew Parr, 
+Jaico Publishing 
+House, Mumbai
+ 
+2 
+ ‘Computer control of 
+Manufacturing Systems’,  
+YoramKoren, 
+TataMc.Graw Hill 
+Publishers, New 
+Delhi
+ 
+3 
+ “Mechatronic systems, Sensors 
+and Actuators Fundamentals 
+and Modelling, 
+Robert H. Bishop, 
+Taylor & Francis 
+Group, 
+2007 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+3 
+2 
+2 
+ 
+ 
+ 
+ 
+ 
+2 
+ 
+ 
+3 
+CO2 
+3 
+2 
+2 
+ 
+ 
+ 
+ 
+ 
+2 
+ 
+ 
+3 
+CO3 
+3 
+2 
+2 
+ 
+ 
+ 
+ 
+ 
+2 
+ 
+ 
+3 
+CO4 
+3 
+2 
+2 
+ 
+ 
+ 
+ 
+ 
+2 
+ 
+ 
+3 
+Downloaded from KTUNOTES.LIVE
+
+Page | 8  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+THIRD SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND YEAR
+Course Code: MNMRT309
+Course Name: INTRODUCTION TO SENSORS AND ACTUATORS 
+Max. Marks: 60
+  Duration:      2 Hours 30 Minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks
+1 
+ 
+What is the difference between a sensor and actuators? 
+1 
+(3) 
+2 
+ 
+Why stepper motors are widely used in Robotic applications? 
+1 
+(3) 
+3 
+ 
+What are the applications of Magnetic Speed Sensors? 
+2 
+(3) 
+4 
+ 
+What are the applications of Solenoid Actuators? 
+2 
+(3) 
+5 
+ 
+List the applications of Claw Pole Rotary Actuator. 
+3 
+(3) 
+6 
+ 
+What do you mean by Rotary actuator?
+3 
+(3) 
+7 
+ 
+Define Coanda effect. 
+4 
+(3) 
+8 
+ 
+Write a short note on encoders. 
+4 
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+a)
+Explain the classification of sensors and actuators with suitable examples. 
+1 
+4 
+b)
+Describe the working principle of magnetic sensors. How are they used in 
+industrial and automotive applications?
+1 
+5 
+10
+a)
+Explain the construction and working of stepper motors. What are their 
+advantages in automation systems?
+1 
+4 
+b)
+Discuss soft and hard magnetic materials with respect to their magnetic 
+properties, examples, and specific applications. 
+1 
+5 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+a)
+Describe the construction, working, and noise issues associated with 
+Variable Reluctance (VR) sensors. How can VR sensor noise be 
+minimized?
+2 
+4 
+b)
+Explain the mathematical modeling of linear actuators. Include equations 
+of motion and the significance of each term involved.
+2 
+5 
+12
+a)
+What are the requirements of a magnetic speed sensor? Discuss the 
+design considerations and applications in automotive or industrial 
+settings. 
+2 
+4 
+b)
+Describe different types of fast-acting solenoid actuators such as disk, 
+plunger, ball, and conical solenoids. Highlight their construction and 
+2 
+5 
+Downloaded from KTUNOTES.LIVE
+
+Page | 9  
+ 
+application areas. 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+13
+a)
+Explain the construction and working principle of compressor solenoid 
+valves and transmission solenoids. What are the key differences in their 
+application environments? 
+3 
+5 
+b)
+Describe the working and electromagnetic excitation circuit of a disk rotary 
+actuator. How does its design affect torque output and response time?
+3 
+4 
+14
+a)
+Discuss the structural components and electromagnetic design of 
+cylindrical rotary actuators. How do cylindrical actuators differ from 
+disk and claw pole actuators? 
+3 
+4 
+b)
+Explain the application areas of rotary actuators (disk, claw pole, and 
+cylindrical). How does the actuator type influence system performance in 
+automotive or industrial systems? 
+3 
+5 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+15
+a)
+Compare and contrast encoders, resolvers, and inductosyns as position 
+feedback devices. 
+4 
+4 
+b)
+Describe the working of tachogenerators. How are they used in motion 
+control systems? Discuss their advantages and limitations.
+4 
+5 
+16
+a)
+Explain the principle of fluid logic control and the Coanda effect. How 
+do these concepts enable the creation of basic logic functions using 
+fluidics?
+4 
+5 
+b)
+Describe the construction and operation of basic fluidic logic gates such 
+as OR, NOR, and exclusive OR gates. 
+4 
+4 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 10  
+ 
+ 
+ 
+ 
+ 
+SYLLABUS 
+ 
+SEMESTER 4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

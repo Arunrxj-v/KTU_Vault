@@ -1,0 +1,69 @@
+{
+  "created_at": "2026-12-20T09:34:58.436754+00:00",
+  "description": "batch 38 split of CE205 row 2631 into six printed subparts",
+  "question": {
+    "id": 2631,
+    "fields": [
+      172,
+      "Part A",
+      "1",
+      null,
+      null,
+      15,
+      null,
+      null,
+      "theory",
+      false,
+      1,
+      "needs_review",
+      [
+        "question_number_inferred",
+        "marks_inferred_from_instructions"
+      ]
+    ]
+  },
+  "answer": {
+    "id": 6229,
+    "content_md": "## a) Significance of climate in physical weathering\n\nClimate controls the rate and type of physical (mechanical) weathering through temperature and moisture:\n\n- **Freeze-thaw (frost wedging)** dominates in cold/temperate and periglacial climates where water alternates between liquid and ice.\n- **Thermal expansion/contraction** dominates in deserts with large day-night temperature ranges (insolation weathering), aided by **salt crystallisation** where evaporation is high.\n- **Wetting-drying cycles** are strongest in humid tropics and monsoonal regions, promoting slaking of shales and swelling clays.\n- **Unloading (exfoliation)** is climate-independent but its manifestations (onion-skin layers) are enhanced where moisture is available.\n\nCold climates produce angular debris and blocky disintegration; hot arid climates produce salt weathering and granular disintegration; humid tropical climates combine physical breakdown with aggressive chemical weathering, producing thick regolith. Climate therefore determines which physical processes dominate, their rate, and the weathering products available to civil engineering.\n\n## b) Slake durability test\n\nA standard index test (ISRM / ASTM D4644) for the durability of weak rocks (mudstone, shale, siltstone) against repeated wetting and drying:\n\n1. Ten rock lumps of 40-60 g each are oven-dried and weighed (total dry mass).\n2. They are placed in a drum made of 2 mm mesh, partially immersed in water, and rotated at 20 rpm for 10 minutes.\n3. The material retained in the drum is oven-dried and weighed; the cycle is repeated.\n\nDurability index: Id = (mass retained after cycle / original dry mass) × 100%. Id2 after two cycles is the usual reported value. Interpretation: values above ~95% indicate very durable rock, 60-95% medium, low values show rapid slaking and high weathering susceptibility. It quantifies weathering intensity/durability and is used to reject weak aggregates and foundation rocks.\n\n## c) Vertical distribution of groundwater\n\nBelow the surface the voids are distributed in zones:\n\n- **Soil moisture (aeration) zone:** partial saturation; water held by adhesion, moved by gravity and capillarity.\n- **Intermediate zone:** between the soil zone and the capillary fringe; may contain perched water.\n- **Capillary fringe:** rises above the water table; saturated only by capillary suction.\n- **Saturation zone:** all voids filled; the upper surface is the water table. Pressure increases hydrostatically with depth.\n\nThe water table rises and falls with recharge and discharge, and its depth controls well yields, foundation dewatering and slope stability.\n\n## d) Hydraulic conductivity\n\nHydraulic conductivity K is a measure of the ease with which a porous medium transmits water, defined by Darcy's law:\n\nq = -K·(dh/dl),  Q = K·i·A\n\nwhere i is the hydraulic gradient and A the cross-section. K depends on the medium (grain size, sorting, porosity, connectivity, clay content) and the fluid (density, viscosity): K = k·ρ·g/μ, where k is the intrinsic permeability. Typical values: gravel ~10⁻¹ m/s, sand ~10⁻³ m/s, silt ~10⁻⁶ m/s, clay ~10⁻⁹ m/s. It is measured in the lab (constant-head and falling-head permeameters) and in the field (pumping, slug tests), and controls seepage through dams, drainage, and contaminant transport.\n\n## e) Merits and demerits of weathering for a civil engineer\n\n**Merits:** weathering produces soils (essential for agriculture and landscaping), provides workable/ quarriable rock, rounded and sorted aggregates, and exposes resources (ore minerals concentrated by weathering). Weathering grade classification helps engineers judge rock quality for foundations, slopes, tunnels and dams, and old weathered surfaces assist geological mapping and dating.\n\n**Demerits:** weathering reduces strength and stiffness, increases porosity and compressibility, turns rock into clay with swelling/shrinkage and low bearing capacity, promotes slope instability and differential settlement, accelerates deterioration of building stone and concrete (sulphate attack from weathered pyrite), increases permeability in some rocks and decreases it in others, and complicates foundation design. Weathering is therefore usually a hazard requiring site investigation, drainage control and protective measures.\n\n## f) Liners as methods to control groundwater\n\nA liner is a low-permeability barrier placed on a surface/boundary to limit water movement: compacted clay liners (CCL, K < 10⁻⁹ m/s), geosynthetic clay liners (GCL), HDPE geomembranes, asphalt and sprayed-bitumen liners. They are used in landfill bases/covers, canal and reservoir linings, lagoons, basements and dams.\n\nEvaluation: they work best when combined with drainage layers, protection of the liner from desiccation, UV and puncture, and proper subgrade. Limitations are cracking on drying, chemical incompatibility with leachate, construction quality risk and the impossibility of perfect long-term integrity. They are a first line of defence against contaminated groundwater, but not a substitute for sound site selection and leachate collection.",
+    "meta": [
+      "opencode",
+      "SubQ Savant 1.4",
+      "authored-v1",
+      "ai_generated",
+      "not_reviewed",
+      []
+    ]
+  },
+  "created": [
+    {
+      "question": 2631,
+      "answer": 6229,
+      "part": "1 a"
+    },
+    {
+      "question": 27285,
+      "answer": 26889,
+      "part": "1 b"
+    },
+    {
+      "question": 27286,
+      "answer": 26890,
+      "part": "2 a"
+    },
+    {
+      "question": 27287,
+      "answer": 26891,
+      "part": "2 b"
+    },
+    {
+      "question": 27288,
+      "answer": 26892,
+      "part": "3 a"
+    },
+    {
+      "question": 27289,
+      "answer": 26893,
+      "part": "3 b"
+    }
+  ]
+}

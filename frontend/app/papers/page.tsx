@@ -27,7 +27,7 @@ export default function PapersPage() {
   }, [papers, query]);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
+    <div className="mx-auto min-w-0 max-w-6xl px-3 py-6 sm:px-6">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold tracking-heading text-ink">Supplementary papers</h1>
@@ -55,7 +55,7 @@ export default function PapersPage() {
 
       <div className="mt-4 overflow-x-auto rounded-card border border-line bg-paper">
         <table className="w-full min-w-[760px] text-left text-[13px]">
-          <thead className="bg-tablehead text-[11px] uppercase tracking-wide text-ink-muted">
+          <thead className="bg-tablehead text-[12px] uppercase tracking-wide text-ink-muted">
             <tr>
               <th className="px-4 py-2.5 font-medium">Code</th>
               <th className="px-4 py-2.5 font-medium">Paper</th>

@@ -1,0 +1,46 @@
+{
+  "question": {
+    "id": 5382,
+    "paper_id": 364,
+    "section": "Part B",
+    "question_number": "8",
+    "subquestion": "c",
+    "choice_group": null,
+    "question_text": "Discuss the development of boundary layer over a flat plate. g a) Two pipes each 250 m long are available for connecting in a reservoir from which a flow (10) of 0.08m3/s is required. The pipe diameters are 10cni and 20 cm respectively. Compare the head loss through the system if the pipes constitute series and parallel arrangement. Neglect minor energy losses due to pipe transitions and fittings. Assume f-0.01",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "marks_missing"
+    ],
+    "question_hash": "bdb7c7250ed1e0122892ca07f586aa20dc3fa9e07f4eae8a17bd1533e6760e8a",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:14.893548+00:00"
+  },
+  "answer": {
+    "id": 5654,
+    "question_id": 5382,
+    "content_md": "## Development of the boundary layer over a flat plate\n\nAt the leading edge of a plate in a uniform stream U the no-slip condition creates a thin sheared layer which grows downstream:\n\n- **Laminar zone** (Re_x < 5 x 10^5): smooth, layered flow; Blasius profile; delta = 5x/sqrt(Re_x); wall shear tau_w = 0.332 rho U^2/sqrt(Re_x).\n- **Transition** (about 5 x 10^5 to 3 x 10^6): disturbances grow; transition is earlier if the free stream is turbulent or the plate rough.\n- **Turbulent zone**: strong eddy mixing, fuller profile, delta = 0.37x/Re_x^(1/5), a thin laminar sublayer at the wall, and a much larger drag.\n\nThe drag per unit width is F = (1/2) rho U^2 L C_D, with C_D = 1.328/sqrt(Re_L) (laminar) or 0.074/Re_L^(1/5) (turbulent).\n\n## Two pipes in series and in parallel\n\n**Data:** each pipe 250 m long, diameters 0.1 m and 0.2 m, Q = 0.08 m3/s, f = 0.01.\n\n**Series** (both pipes carry Q): V1 = 0.08/0.007854 = 10.19 m/s, V2 = 0.08/0.031416 = 2.546 m/s.\nh1 = f L/d1 x V1^2/2g = 25 x 5.288 = 132.2 m; h2 = 12.5 x 0.3306 = 4.13 m; total = 136.3 m.\n\n**Parallel** (same head loss): V1^2/0.1 = V2^2/0.2 => V1 = 0.7071 V2, and 0.007854 V1 + 0.031416 V2 = 0.08 gives V2 = 2.164 m/s, V1 = 1.530 m/s.\nh = 12.5 x 2.164^2/19.62 = 2.98 m.\n\n**Comparison:** for the same discharge, 136.3 m of head in series against 2.98 m in parallel - the parallel arrangement is far more efficient.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "generation_ms": null,
+    "generated_at": "2026-12-18 13:35:15.984765+00:00"
+  },
+  "figure": {
+    "id": 5340,
+    "question_id": 5382,
+    "file_path": "/figures/snippets/paper-364/q5382.png?v=1797662980",
+    "caption": "Original question paper snippet (page 2)",
+    "kind": "snippet",
+    "source_page": 2,
+    "verification_status": "auto_cropped"
+  }
+}

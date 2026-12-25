@@ -1,0 +1,495 @@
+Page | 11  
+ 
+ 
+SEMESTER 4 
+SENSORS AND TRANSDUCERS 
+Course Code 
+MNICT409 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L:T:P) 
+3:1:0 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+ 
+Course Type 
+Theory 
+ 
+Course Objectives: 
+1. Understand the Basics of Sensors and Transducers. 
+2. Classification, Working Principles and selection of sensors and transducers. 
+ 
+SYLLABUS 
+Module 
+No. 
+Syllabus Description 
+Contact 
+Hours 
+1 
+Introduction to sensors and transducer; compare sensor and 
+transducer. Role of sensors in measurement systems, Applications of 
+sensors in various industries,  
+Classification of sensors/transducers 
+{Absolute and secondary instruments; Deflection and null type; 
+manually operated and automatic type; analogue and digital types; 
+self-generating and power operated types; contacting and non-
+contacting types; dumb and intelligent types.} 
+11  
+2 
+Resistive, Capacitive and Inductive transducers 
+Resistive (potentiometric type): Forms, material, resolution, accuracy, 
+sensitivity; 
+Strain 
+gauge: 
+Theory, 
+type, 
+materials, 
+design 
+consideration, sensitivity, gauge factor, variation with 
+temperature and compensation, adhesive, rosettes; Capacitive: 
+Variable distance-parallel plate type, variable area- parallel plate, 
+serrated plate/teeth type and cylindrical type, variable 
+11 
+Downloaded from KTUNOTES.LIVE
+
+Page | 12  
+ 
+dielectric constant type, calculation of sensitivity; Inductive: Mutual 
+inductance change type, transformer action type; LVDT: Construction, 
+material, output input relationship, I/O curve. 
+3 
+Thermal Sensors 
+Thermocouple; Material expansion type: solid, liquid, gas & vapour; 
+Resistance change type: RTD, Thermistor, material, shape, ranges and 
+accuracy specification; Thermo-emf sensor: types, thermoelectric 
+power, general consideration, Junction semiconductor type IC and 
+PTAT type. 
+Magnetic Sensors 
+Sensor based on Villari effect for assessment of force, torque, 
+proximity, Thomson effect, Hall Effect, performance characteristics; 
+Radiation sensors: LDR, Photovoltaic cells, photodiodes, photo 
+emissive cell types, materials, construction, response. Geiger counters, 
+Scintillation detectors, Introduction to smart sensors. 
+11 
+4 
+Sensor Characteristics and Performance 
+Static and Dynamic Characteristics (Static characteristics: 
+Linearity, sensitivity, offset, drift & Dynamic characteristics: 
+Response time, bandwidth, transient response) 
+Calibration and Error Analysis (Importance of calibration, Methods 
+of calibration (manual, automated), Sources of errors in sensor 
+measurements: Drift, noise, non-linearity) 
+Measurement Accuracy and Precision 
+Difference between accuracy, precision, and resolution, Error analysis 
+and its impact on system performance 
+Signal Conditioning and Processing 
+Signal Conditioning Overview, Types of Signal Conditioning Circuits, 
+Digital Signal Processing (DSP)
+11 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 13  
+ 
+Course Assessment Method 
+(CIE: 40 marks,  ESE: 60 marks) 
+ 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total
+ 2 Questions from each 
+module.  
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks.  
+ Two questions will be given from each module, out 
+of which 1 question should be answered.  
+ Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+ 
+ 
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1 
+Explain the concept, application and functional elements of sensors 
+and transducers.
+K1 
+CO2 
+Explain the resistive, inductive and capacitive transducers which are 
+used to convert a physical parameter into an electrical quantity.
+K2 
+CO3 
+Explain the principle and operation of transducers used for the 
+measurement of temperature, strain, motion, position and light.
+K2 
+CO4 
+Explain the characteristics, performance and signal conditioning of 
+sensors and transducers.
+K2 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 14  
+ 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+CO-PO Mapping Table: 
+ 
+Text Books 
+Sl. 
+No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+“Measurement Systems”,  
+Ernest.ODoeblin 
+McGraw Hill 
+Education, 6/e. 
+ 
+ 
+ 
+Reference Books 
+Sl. 
+No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year 
+1 
+“A Course In Mechanical 
+Measurements And 
+Instrumentation &Control” 
+A.K Sawhney 
+Dhanpat Rai & Co. 
+ 
+2 
+“Instrumentation: Devices and 
+Systems” 
+C.S. Rangan, G.R. 
+Sarma, and V.S.V. 
+Mani
+McGraw Hill 
+Education, 2/e. 
+ 
+3 
+“Transducers and 
+Instrumentation” 
+DVS Murthy 
+Prentice Hall India 
+Learning 
+Private Limited, 2/e. 
+ 
+4 
+“Sensors and Transducers” 
+D. Patranabis 
+Prentice Hall India 
+Learning Private 
+Limited, 2/e. 
+ 
+ 
+ 
+Video Links (NPTEL, SWAYAM…) 
+Module No. 
+Link ID  
+1
+http://www.digimat.in/nptel/courses/video/108102191/L18.html
+2 
+https://archive.nptel.ac.in/courses/108/108/108108147/ 
+3 
+https://onlinecourses.nptel.ac.in/noc23_ee105/preview 
+4 
+https://nptel.ac.in/courses/108102191 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+CO2 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+CO3 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+CO4 
+2 
+ 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+Downloaded from KTUNOTES.LIVE
+
+Page | 15  
+ 
+ 
+ 
+ 
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+FORTH SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND 
+YEAR 
+Course Code: MNICT409
+Course Name:  
+Max. Marks: 60
+  Duration:      2 hours 30 minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks
+1 
+ 
+Compare sensors and actuators. 
+ 
+(3) 
+2 
+ 
+Briefly explain Applications of sensors in various industries 
+ 
+(3) 
+3 
+ 
+How a strain gauge is working as a resistive transducer. 
+ 
+(3) 
+4 
+ 
+Briefly explain the constructional details of LVDT. 
+ 
+(3) 
+5 
+ 
+Explain the working of LDR. 
+ 
+(3) 
+6 
+ 
+Explain the concept of smart sensors 
+ 
+(3) 
+7 
+ 
+Compare static and dynamic characteristic. 
+ 
+(3) 
+8 
+ 
+Explain drift and noise. 
+ 
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+a)
+Give the functional elements of an instrumentation system. 
+ 
+(9) 
+10
+a)
+Classify measuring instruments. Minimum five classifications with examples. 
+ 
+(4) 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+a)
+Give the principle and working of any two resistive transducer 
+ 
+ 
+(4)
+b)
+How LVDT can be used for the measurement of displacement. 
+ 
+(5) 
+12
+a)
+Derive the gauge factor of a strain gauge and give its significant in the 
+measurement of strain. 
+ 
+(9) 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+13
+a)
+What you meant by villari effect? How it is useful in analysing different 
+ 
+(9) 
+Downloaded from KTUNOTES.LIVE
+
+Page | 16  
+ 
+parameters such as force, torque and proximity. 
+14
+a)
+What are Thermo-emf sensors? Explain the different types in detail. 
+ 
+ 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+15
+a)
+Explain desirable and non-desirable characteristics of a measurement 
+system, with suitable examples. 
+ 
+(9) 
+16
+a)
+What are the types of Signal Conditioning Circuits? Explain in detail.  
+ 
+(9) 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 17  
+ 
+ 
+ 
+ 
+SEMESTER 5 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

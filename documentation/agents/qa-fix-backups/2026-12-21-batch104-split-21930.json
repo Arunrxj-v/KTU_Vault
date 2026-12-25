@@ -1,0 +1,39 @@
+{
+  "question": {
+    "id": 21930,
+    "paper_id": 1402,
+    "section": "Part B",
+    "question_number": "7",
+    "subquestion": "c",
+    "choice_group": null,
+    "question_text": "What is meant by frictional chocking? A long pipe of 25.4 mm diameter has a mean coefficient of friction of 0.003. Air (10) enters the pipe at a Mach number of 2.5, stagnation temperature 310 K and the \" static pressure 0.507 bar. Determine for a section at which Mach number reaches i) static pressure and temperature ii) stagnation pressure and temperature iii) velocity of air iv) distance of this section from the inlet v) mass flow rate of air PART C",
+    "marks": 8,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "question_hash": "cdc71302e20654114a626a2352ab8789c736e86461b1a275cc6e459dcda1ffbf"
+  },
+  "answer": {
+    "id": 20539,
+    "content_md": "## Frictional choking and a duct-flow calculation\n\n**Frictional choking.** In Fanno flow the Mach number always tends to unity: friction accelerates subsonic flow and decelerates supersonic flow until $M = 1$ at the choking length $L^*$. Once sonic, no further length can carry the same mass flow; if the duct is longer, the flow adjusts upstream (the mass flow decreases) or the conditions at inlet change. Choking therefore limits the mass flow that a given duct can pass and is a key design constraint of gas lines and bleed systems.\n\n**Given:** $D = 25.4$ mm, $f = 0.003$, $M_1 = 2.5$, $T_{01} = 310$ K, $p_1 = 0.507$ bar, air.\n\nThe target Mach number of the section is missing from the extracted text; the limiting (choked) section $M = 1$ is solved, since the question asks for the distance and mass flow, which are defined by choking.\n\n- $T_1 = T_0/(1+0.2M_1^2) = 310/2.25 = 137.8$ K; $V_1 = 2.5\\sqrt{1.4\\times287\\times137.8} = 588$ m/s; $\\rho_1 = p_1/(RT_1) = 1.282$ kg/m³.\n- $\\frac{4fL^*}{D} = \\frac{1-M_1^2}{\\gamma M_1^2} + \\frac{\\gamma+1}{2\\gamma}\\ln\\left[\\frac{(\\gamma+1)M_1^2}{2(1+\\frac{\\gamma-1}{2}M_1^2)}\\right] = -0.6 + 1.032 = 0.432$\n- $L^* = 0.432\\times0.0254/(4\\times0.003) = 0.914$ m\n\n**At the sonic section (using $T/T^* = \\frac{\\gamma+1}{2+(\\gamma-1)M^2}$, $p/p^* = \\frac{1}{M}\\sqrt{\\frac{\\gamma+1}{2+(\\gamma-1)M^2}}$):**\n\n| Quantity | Value |\n|---|---|\n| (i) static pressure $p^*$ | 1.736 bar |\n| (i) static temperature $T^*$ | 258.3 K |\n| (ii) stagnation pressure $p_0^*$ | 3.286 bar |\n| (ii) stagnation temperature $T_0^*$ | 310 K (constant) |\n| (iii) velocity $V^*$ | 322 m/s |\n| (iv) distance from inlet | 0.914 m |\n| (v) mass flow rate $\\dot{m}$ | 0.382 kg/s |\n\nThe inlet stagnation pressure is $p_{01} = p_1(1+0.2M_1^2)^{3.5} = 8.66$ bar, so most of it is lost to friction by the time the flow chokes.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": []
+  },
+  "figures": [
+    {
+      "id": 21888,
+      "file_path": "/figures/snippets/paper-1402/q21930.png?v=1797663159",
+      "caption": "Original question paper snippet (page 2)",
+      "kind": "snippet",
+      "source_page": 2,
+      "verification_status": "auto_cropped"
+    }
+  ]
+}

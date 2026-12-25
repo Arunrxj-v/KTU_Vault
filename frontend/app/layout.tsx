@@ -6,11 +6,11 @@ import { Footer } from "@/components/footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "KTU SupplyPrep — Clear Your Backlogs",
-    template: "%s · KTU SupplyPrep",
+    default: "KTU Prep — Classes, Notes & PYQs",
+    template: "%s · KTU Prep",
   },
   description:
-    "Supplementary examination preparation for KTU B.Tech students: previous year questions, syllabus-linked answers, important questions, predicted papers and progress tracking.",
+    "KTU B.Tech exam preparation: module notes, previous year questions with answers, syllabus-linked study material, predicted papers, video classes and progress tracking.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

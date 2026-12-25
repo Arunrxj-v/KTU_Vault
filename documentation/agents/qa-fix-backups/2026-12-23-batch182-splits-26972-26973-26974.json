@@ -1,0 +1,237 @@
+{
+ "batch": 182,
+ "date": "2026-12-23",
+ "rows": [
+  {
+   "question": {
+    "id": 26972,
+    "paper_id": 1655,
+    "section": "Part B",
+    "question_number": "15",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Explain inductance measurement using Maxwell'sInductance Capacitance Bridge with neat circuit diagram and phasor diagram. Also derive the general equation of Bridge balance with neat figure. List its advantages and disadvantages. With neat figure explain how sphere gaps measure voltages. What are the advantages and disadvantages of using sphere gaps? List any two precautions while operating sphere gap. 16(b) With neat figures explain any two applications of DC Potentiometer",
+    "marks": null,
+    "module_number": 3,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "6ec7d8115525d4d91f47df89e5c4308fd8ca18430411c6eb7afd4463ed044ee7",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.849466+00:00",
+    "answer_id": 21306,
+    "content_md": "## Maxwell's inductance-capacitance bridge\n\n```\n     A \u2500\u2500\u2500\u2500\u2500\u2500 Z1 = R1 + j\u03c9L1 (unknown) \u2500\u2500\u2500\u2500\u2500\u2500 B\n     \u2502                                       \u2502\n    R3                                     R2\n     \u2502                                       \u2502\n     D \u2500\u2500\u2500\u2500\u2500\u2500 Z3 = R4 \u2225 C4 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 C\n     (source across A-C, detector across B-D)\n```\n\n**General bridge balance**: at balance the detector current is zero, so\n\n$$\\frac{Z_1}{Z_2} = \\frac{Z_4}{Z_3} \\quad\\Rightarrow\\quad Z_1Z_3 = Z_2Z_4$$\n\nIn polar form $|Z_1||Z_3|\\angle(\\theta_1 + \\theta_3) = |Z_2||Z_4|\\angle(\\theta_2 + \\theta_4)$, giving two conditions - magnitude and phase - that must be satisfied together.\n\n**Derivation for the Maxwell bridge**: $Z_1 = R_1 + j\\omega L_1$, $Z_2 = R_2$, $Z_3 = R_4/(1 + j\\omega R_4 C_4)$, $Z_4 = R_3$.\n\n$$(R_1 + j\\omega L_1)\\frac{R_4}{1 + j\\omega R_4C_4} = R_2R_3$$\n\n$$R_1R_4 + j\\omega L_1R_4 = R_2R_3(1 + j\\omega R_4C_4)$$\n\nEquating real and imaginary parts:\n\n$$R_1 = \\frac{R_2R_3}{R_4}, \\qquad L_1 = R_2R_3C_4$$\n\nand the Q factor is $Q = \\frac{\\omega L_1}{R_1} = \\omega R_4C_4$.\n\n**Advantages**: simple, the balance equations are independent of frequency, and a cheap standard capacitor replaces an inductor. **Disadvantages**: two balances interact (slow convergence for low Q), it suits medium-Q coils (roughly 1 < Q < 10), and it needs a good standard capacitor.\n\n## Sphere gap for voltage measurement\n\n```\n        \u250c\u2500\u2500 sphere 1 (HV)\n        \u2502\n      \u25cf\u2500\u2500gap d\u2500\u2500\u25cf\n        \u2502\n        \u2514\u2500\u2500 sphere 2 (earth)\n```\n\nTwo metal spheres of diameter D have their spacing d set by a gauge and are connected across the voltage to be measured. The air breaks down at a reproducible peak voltage that depends on d, D, air density and humidity, so calibrated tables give the peak voltage: $V = k\\, \\delta\\, d$ with \u03b4 the air-density correction. It measures the **peak** of AC, DC or impulse voltages.\n\n**Advantages**: simple, robust, no electronics, directly measures the peak, and is a primary-type reference for impulse testing.\n**Disadvantages**: requires correction tables for D, air density and humidity; accuracy is only a few %; breakdown is affected by UV light, dirt and nearby earthed objects; it only gives the peak.\n**Precautions**: keep the spheres clean, smooth and polished; set the gap accurately with a gauge; avoid proximity of grounded objects; apply density/humidity corrections; use a series resistance to limit the discharge current.\n\n## Applications of the DC potentiometer\n\n1. **Measurement of unknown emf/voltage** by comparison with a standard cell (very accurate, no current drawn).\n2. **Calibration of voltmeters, ammeters and wattmeters** (for the wattmeter, measure V and I separately).\n3. **Measurement of resistance** (current calculated from a standard resistor, voltage from the potentiometer).\n4. **Power measurement** as the product of voltage and current.\n5. **Calibration of standard cells** and measurement of small currents.\n6. **Temperature measurement** with thermocouples (emf to temperature).",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T23:20:07.692832+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1655/q26972.png?v=1797663241",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 2,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1655/q26972.png",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "15",
+     "sub": "",
+     "marks": 14,
+     "text": "Explain inductance measurement using Maxwell's Inductance Capacitance Bridge with neat circuit diagram and phasor diagram. Also derive the general equation of Bridge balance with neat figure. List its advantages and disadvantages.",
+     "answer_md": "## Maxwell's inductance-capacitance bridge\n\n```\n     A \u2500\u2500\u2500\u2500\u2500\u2500 Z1 = R1 + j\u03c9L1 (unknown) \u2500\u2500\u2500\u2500\u2500\u2500 B\n     \u2502                                       \u2502\n    R3                                     R2\n     \u2502                                       \u2502\n     D \u2500\u2500\u2500\u2500\u2500\u2500 Z3 = R4 \u2225 C4 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 C\n     (source across A-C, detector across B-D)\n```\n\n**General bridge balance**: at balance the detector current is zero, so\n\n$$\\frac{Z_1}{Z_2} = \\frac{Z_4}{Z_3} \\quad\\Rightarrow\\quad Z_1Z_3 = Z_2Z_4$$\n\nIn polar form $|Z_1||Z_3|\\angle(\\theta_1 + \\theta_3) = |Z_2||Z_4|\\angle(\\theta_2 + \\theta_4)$, giving two conditions - magnitude and phase - that must be satisfied together.\n\n**Derivation for the Maxwell bridge**: $Z_1 = R_1 + j\\omega L_1$, $Z_2 = R_2$, $Z_3 = R_4/(1 + j\\omega R_4 C_4)$, $Z_4 = R_3$.\n\n$$(R_1 + j\\omega L_1)\\frac{R_4}{1 + j\\omega R_4C_4} = R_2R_3$$\n\n$$R_1R_4 + j\\omega L_1R_4 = R_2R_3(1 + j\\omega R_4C_4)$$\n\nEquating real and imaginary parts:\n\n$$R_1 = \\frac{R_2R_3}{R_4}, \\qquad L_1 = R_2R_3C_4$$\n\nand the Q factor is $Q = \\frac{\\omega L_1}{R_1} = \\omega R_4C_4$.\n\n**Advantages**: simple, the balance equations are independent of frequency, and a cheap standard capacitor replaces an inductor. **Disadvantages**: two balances interact (slow convergence for low Q), it suits medium-Q coils (roughly 1 < Q < 10), and it needs a good standard capacitor."
+    },
+    {
+     "num": "16",
+     "sub": "a",
+     "marks": 8,
+     "text": "With neat figure explain how sphere gaps measure voltages. What are the advantages and disadvantages of using sphere gaps? List any two precautions while operating sphere gap.",
+     "answer_md": "## Sphere gap for voltage measurement\n\n```\n        \u250c\u2500\u2500 sphere 1 (HV)\n        \u2502\n      \u25cf\u2500\u2500gap d\u2500\u2500\u25cf\n        \u2502\n        \u2514\u2500\u2500 sphere 2 (earth)\n```\n\nTwo metal spheres of diameter D have their spacing d set by a gauge and are connected across the voltage to be measured. The air breaks down at a reproducible peak voltage that depends on d, D, air density and humidity, so calibrated tables give the peak voltage: $V = k\\, \\delta\\, d$ with \u03b4 the air-density correction. It measures the **peak** of AC, DC or impulse voltages.\n\n**Advantages**: simple, robust, no electronics, directly measures the peak, and is a primary-type reference for impulse testing.\n**Disadvantages**: requires correction tables for D, air density and humidity; accuracy is only a few %; breakdown is affected by UV light, dirt and nearby earthed objects; it only gives the peak.\n**Precautions**: keep the spheres clean, smooth and polished; set the gap accurately with a gauge; avoid proximity of grounded objects; apply density/humidity corrections; use a series resistance to limit the discharge current."
+    },
+    {
+     "num": "16",
+     "sub": "b",
+     "marks": 6,
+     "text": "With neat figures explain any two applications of DC Potentiometer",
+     "answer_md": "## Applications of the DC potentiometer\n\n1. **Measurement of unknown emf/voltage** by comparison with a standard cell (very accurate, no current drawn).\n2. **Calibration of voltmeters, ammeters and wattmeters** (for the wattmeter, measure V and I separately).\n3. **Measurement of resistance** (current calculated from a standard resistor, voltage from the potentiometer).\n4. **Power measurement** as the product of voltage and current.\n5. **Calibration of standard cells** and measurement of small currents.\n6. **Temperature measurement** with thermocouples (emf to temperature)."
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26973,
+    "paper_id": 1655,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "measured employing Lloyd Fisher Square method. Explain with neat figure how hysteresis loop can be determined using the method of reversals. What are thermistors? Explain the construction of thermistors. Describe any three applications of thermistors and list down the salient features of thermistors. What are photoconductive cells? Explain their characteristics.",
+    "marks": null,
+    "module_number": 4,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "73b4cd2f9623c04d37a85e9df729b693d973cf0db8132e0e4c380d0f2dd7db6c",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.849466+00:00",
+    "answer_id": 21307,
+    "content_md": "## Hysteresis loop by the method of reversals\n\nA ring specimen is magnetised with a known current, and a search coil feeds a ballistic galvanometer. The current is changed step by step and the galvanometer throw is noted at each step; since each throw measures the change in flux, the flux is accumulated to give B at each H:\n\n- Start from the unmagnetised state or from saturation, note the deflections as H is increased to +H_max.\n- Then **reverse** the current by decreasing it in equal steps through zero to \u2212H_max, and back to +H_max, accumulating $\\Delta B$ at every step (with a reversal, the flux change is twice the value at that point).\n\nPlotting accumulated B against H gives the full hysteresis loop, whose area is the hysteresis loss per cycle per unit volume.\n\n**Lloyd-Fisher square method**: a stack of laminations is built into a square (closed magnetic circuit), with magnetising and search windings. Reversals of the magnetising current are applied and the ballistic-galvanometer deflections give B at each H. Repeating for several peak values gives a family of loops; the loss rises roughly as $P_h = k f B_{max}^{1.6}$ (Steinmetz law). Advantages: uses sheet material in the form it is used in machines; the closed path avoids air-gap errors.\n\n## Thermistors\n\n**What they are**: semiconductor resistors (sintered oxides of Mn, Ni, Co, Fe) with a large temperature coefficient - NTC (resistance falls with temperature) or PTC (resistance rises near the Curie point).\n\n**Construction**: a small bead, disc or rod of the sintered oxide is fired, with platinum/lead wires attached and a glass or epoxy coating for protection.\n\n**Three applications**: (1) temperature measurement and control (as a sensor in a bridge); (2) temperature compensation of electronic circuits; (3) inrush-current limiting and overcurrent protection in power supplies (self-heating raises R, limiting current).\n\n**Salient features**: high sensitivity (\u22123 to \u22126 %/K), small size and fast response, low cost, nonlinear characteristic, limited range, self-heating error, and drift.\n\n## Photoconductive cells\n\nA photoconductive cell (LDR) is a semiconductor (CdS, CdSe, PbS, InSb) whose conductivity rises when illuminated: absorbed photons create electron-hole pairs and increase the carrier density, so resistance falls.\n\n**Characteristics**: dark resistance (high, M\u03a9), illuminated resistance falling roughly as a power law with illumination ($R \\propto E^{-\\gamma}$, shown on a log-log plot), spectral response peaking at the material's bandgap (CdS in the visible, PbS in the IR), and a finite response time (ms - the trap-limited rise and decay). Applications: light-operated switches, street-light control, exposure meters, flame detectors and optical counters.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T23:20:07.692832+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1655/q26973.png?v=1797663241",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 2,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1655/q26973.png",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "17",
+     "sub": "a",
+     "marks": 8,
+     "text": "Using wattmeter explain how iron loss in magnetic materials can be measured employing Lloyd Fisher Square method.",
+     "answer_md": "## Lloyd-Fisher square method for iron loss\n\n**Lloyd-Fisher square method**: a stack of laminations is built into a square (closed magnetic circuit), with magnetising and search windings. Reversals of the magnetising current are applied and the ballistic-galvanometer deflections give B at each H. Repeating for several peak values gives a family of loops; the loss rises roughly as $P_h = k f B_{max}^{1.6}$ (Steinmetz law). Advantages: uses sheet material in the form it is used in machines; the closed path avoids air-gap errors."
+    },
+    {
+     "num": "17",
+     "sub": "b",
+     "marks": 6,
+     "text": "Explain with neat figure how hysteresis loop can be determined using the method of reversals.",
+     "answer_md": "## Hysteresis loop by the method of reversals\n\nA ring specimen is magnetised with a known current, and a search coil feeds a ballistic galvanometer. The current is changed step by step and the galvanometer throw is noted at each step; since each throw measures the change in flux, the flux is accumulated to give B at each H:\n\n- Start from the unmagnetised state or from saturation, note the deflections as H is increased to +H_max.\n- Then **reverse** the current by decreasing it in equal steps through zero to \u2212H_max, and back to +H_max, accumulating $\\Delta B$ at every step (with a reversal, the flux change is twice the value at that point).\n\nPlotting accumulated B against H gives the full hysteresis loop, whose area is the hysteresis loss per cycle per unit volume."
+    },
+    {
+     "num": "18",
+     "sub": "a",
+     "marks": 9,
+     "text": "What are thermistors? Explain the construction of thermistors. Describe any three applications of thermistors and list down the salient features of thermistors.",
+     "answer_md": "## Thermistors\n\n**What they are**: semiconductor resistors (sintered oxides of Mn, Ni, Co, Fe) with a large temperature coefficient - NTC (resistance falls with temperature) or PTC (resistance rises near the Curie point).\n\n**Construction**: a small bead, disc or rod of the sintered oxide is fired, with platinum/lead wires attached and a glass or epoxy coating for protection.\n\n**Three applications**: (1) temperature measurement and control (as a sensor in a bridge); (2) temperature compensation of electronic circuits; (3) inrush-current limiting and overcurrent protection in power supplies (self-heating raises R, limiting current).\n\n**Salient features**: high sensitivity (\u22123 to \u22126 %/K), small size and fast response, low cost, nonlinear characteristic, limited range, self-heating error, and drift."
+    },
+    {
+     "num": "18",
+     "sub": "b",
+     "marks": 5,
+     "text": "What are photoconductive cells? Explain their characteristics.",
+     "answer_md": "## Photoconductive cells\n\nA photoconductive cell (LDR) is a semiconductor (CdS, CdSe, PbS, InSb) whose conductivity rises when illuminated: absorbed photons create electron-hole pairs and increase the carrier density, so resistance falls.\n\n**Characteristics**: dark resistance (high, M\u03a9), illuminated resistance falling roughly as a power law with illumination ($R \\propto E^{-\\gamma}$, shown on a log-log plot), spectral response peaking at the material's bandgap (CdS in the visible, PbS in the IR), and a finite response time (ms - the trap-limited rise and decay). Applications: light-operated switches, street-light control, exposure meters, flame detectors and optical counters."
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26974,
+    "paper_id": 1655,
+    "section": "Part B",
+    "question_number": "14",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "With neat block diagram explain the vertical and horizontal deflection system of an oscilloscope. Make use of the block diagram to explain the working of a digital storage oscilloscope. resistance of an element changes when strained. Derive gauge factor. What are the merits and demerits of strain gauge With neat sketch explain electromagnetic flow meter. What are the advantages and limitations of electromagnetic flow meter?",
+    "marks": null,
+    "module_number": 5,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 3,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "2bb0d80c2a5c4d93fcb0f3539b266cbe23cf3717e95224060c1e9d60fd6d4246",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.849467+00:00",
+    "answer_id": 21308,
+    "content_md": "## Oscilloscope - vertical and horizontal deflection systems\n\n```\n Vertical input \u2500\u25ba input coupling \u2500\u25ba attenuator \u2500\u25ba preamp \u2500\u25ba delay line \u2500\u25ba Y amplifier \u2500\u25ba Y plates\n                                                                     \u25b2\n Trigger \u2500\u25ba trigger circuit \u2500\u25ba time-base (sawtooth) \u2500\u25ba X amplifier \u2500\u2500\u2534\u2500\u2500\u25ba X plates\n                                              Z control \u2500\u25ba CRT grid (blanking)\n```\n\n**Vertical deflection system**: input coupling (AC/DC/GND), a compensated attenuator for range selection, a preamplifier, a delay line (so the leading edge of fast transients is visible after triggering) and the output amplifier driving the Y deflection plates. Its job is to scale the signal to the CRT deflection sensitivity without distortion.\n\n**Horizontal deflection system**: the trigger circuit starts the time-base generator (a sawtooth sweep) on a selected event; the sweep is amplified to drive the X plates. In X-Y mode the horizontal amplifier takes an external input instead. The Z-axis modulates beam intensity (blanking during flyback).\n\n## Digital storage oscilloscope\n\nThe DSO digitises the signal, stores it in acquisition memory and reconstructs it on the display: attenuator \u2192 preamp \u2192 sample-and-hold \u2192 ADC \u2192 memory \u2192 microprocessor (measurements, FFT, averaging) \u2192 LCD. The trigger sets the acquisition window, and pre-trigger samples are kept, so events before the trigger can be seen. Advantages: single-shot capture, pre-trigger, averaging, cursor measurements and data export.\n\n## Strain gauge - derivation of gauge factor\n\nResistance of a conductor: $R = \\rho L/A$. Differentiate logarithmically:\n\n$$\\frac{dR}{R} = \\frac{d\\rho}{\\rho} + \\frac{dL}{L} - \\frac{dA}{A}$$\n\nWith $A = \\pi D^2/4$, $dA/A = 2\\,dD/D$, and for axial strain $\\varepsilon = dL/L$ with Poisson ratio \u03bd, $dD/D = -\\nu\\varepsilon$. Hence\n\n$$\\frac{dR}{R} = \\varepsilon(1 + 2\\nu) + \\frac{d\\rho}{\\rho}$$\n\n$$G = \\frac{dR/R}{\\varepsilon} = 1 + 2\\nu + \\frac{d\\rho/\\rho}{\\varepsilon}$$\n\nThe first term is geometric and the last is piezoresistive.\n\n**Merits**: small, cheap, wide range, high sensitivity (semiconductor), fast response, no moving parts, good accuracy with a bridge.\n**Demerits**: temperature-sensitive (needs compensation), non-linear at large strain, needs excitation and amplification, creep and bonding problems, limited strain range.\n\n## Electromagnetic flow meter\n\n```\n        magnet N\n     \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n   \u2500\u2500\u25ba pipe, conducting liquid flowing v    E = B D v\n     \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n        magnet S       electrodes across the pipe\n```\n\n**Principle** (Faraday's law of induction): a conductor moving in a magnetic field develops an emf. For a pipe of diameter D carrying conducting liquid at mean velocity v in flux density B, the voltage between electrodes is\n\n$$E = B\\,D\\,v \\quad\\Rightarrow\\quad v = \\frac{E}{BD}, \\qquad Q = A v = \\frac{\\pi D}{4}\\frac{E}{B}$$\n\nso flow is proportional to the measured voltage.\n\n**Advantages**: no obstruction (no pressure drop), no moving parts, suitable for slurries, corrosive and viscous liquids, bidirectional and linear, independent of density/viscosity/temperature within limits.\n**Limitations**: liquid must be electrically conductive (a few \u00b5S/cm minimum, so it fails for hydrocarbons and gases), electrodes can foul, non-conducting pipe linings are needed, and it is costlier.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T23:20:07.692833+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1655/q26974.png?v=1797663241",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 3,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1655/q26974.png",
+     "caption": "Original question paper snippet (page 3)",
+     "kind": "snippet",
+     "source_page": 3,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "19",
+     "sub": "a",
+     "marks": 8,
+     "text": "With neat block diagram explain the vertical and horizontal deflection system of an oscilloscope.",
+     "answer_md": "## Oscilloscope - vertical and horizontal deflection systems\n\n```\n Vertical input \u2500\u25ba input coupling \u2500\u25ba attenuator \u2500\u25ba preamp \u2500\u25ba delay line \u2500\u25ba Y amplifier \u2500\u25ba Y plates\n                                                                     \u25b2\n Trigger \u2500\u25ba trigger circuit \u2500\u25ba time-base (sawtooth) \u2500\u25ba X amplifier \u2500\u2500\u2534\u2500\u2500\u25ba X plates\n                                              Z control \u2500\u25ba CRT grid (blanking)\n```\n\n**Vertical deflection system**: input coupling (AC/DC/GND), a compensated attenuator for range selection, a preamplifier, a delay line (so the leading edge of fast transients is visible after triggering) and the output amplifier driving the Y deflection plates. Its job is to scale the signal to the CRT deflection sensitivity without distortion.\n\n**Horizontal deflection system**: the trigger circuit starts the time-base generator (a sawtooth sweep) on a selected event; the sweep is amplified to drive the X plates. In X-Y mode the horizontal amplifier takes an external input instead. The Z-axis modulates beam intensity (blanking during flyback)."
+    },
+    {
+     "num": "19",
+     "sub": "b",
+     "marks": 6,
+     "text": "Make use of the block diagram to explain the working of a digital storage oscilloscope.",
+     "answer_md": "## Digital storage oscilloscope\n\nThe DSO digitises the signal, stores it in acquisition memory and reconstructs it on the display: attenuator \u2192 preamp \u2192 sample-and-hold \u2192 ADC \u2192 memory \u2192 microprocessor (measurements, FFT, averaging) \u2192 LCD. The trigger sets the acquisition window, and pre-trigger samples are kept, so events before the trigger can be seen. Advantages: single-shot capture, pre-trigger, averaging, cursor measurements and data export."
+    },
+    {
+     "num": "20",
+     "sub": "a",
+     "marks": 8,
+     "text": "Describe strain gauge. With necessary equations show how the resistance of an element changes when strained. Derive gauge factor. What are the merits and demerits of strain gauge",
+     "answer_md": "## Strain gauge - derivation of gauge factor\n\nResistance of a conductor: $R = \\rho L/A$. Differentiate logarithmically:\n\n$$\\frac{dR}{R} = \\frac{d\\rho}{\\rho} + \\frac{dL}{L} - \\frac{dA}{A}$$\n\nWith $A = \\pi D^2/4$, $dA/A = 2\\,dD/D$, and for axial strain $\\varepsilon = dL/L$ with Poisson ratio \u03bd, $dD/D = -\\nu\\varepsilon$. Hence\n\n$$\\frac{dR}{R} = \\varepsilon(1 + 2\\nu) + \\frac{d\\rho}{\\rho}$$\n\n$$G = \\frac{dR/R}{\\varepsilon} = 1 + 2\\nu + \\frac{d\\rho/\\rho}{\\varepsilon}$$\n\nThe first term is geometric and the last is piezoresistive.\n\n**Merits**: small, cheap, wide range, high sensitivity (semiconductor), fast response, no moving parts, good accuracy with a bridge.\n**Demerits**: temperature-sensitive (needs compensation), non-linear at large strain, needs excitation and amplification, creep and bonding problems, limited strain range."
+    },
+    {
+     "num": "20",
+     "sub": "b",
+     "marks": 6,
+     "text": "With neat sketch explain electromagnetic flow meter. What are the advantages and limitations of electromagnetic flow meter?",
+     "answer_md": "## Electromagnetic flow meter\n\n```\n        magnet N\n     \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n   \u2500\u2500\u25ba pipe, conducting liquid flowing v    E = B D v\n     \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n        magnet S       electrodes across the pipe\n```\n\n**Principle** (Faraday's law of induction): a conductor moving in a magnetic field develops an emf. For a pipe of diameter D carrying conducting liquid at mean velocity v in flux density B, the voltage between electrodes is\n\n$$E = B\\,D\\,v \\quad\\Rightarrow\\quad v = \\frac{E}{BD}, \\qquad Q = A v = \\frac{\\pi D}{4}\\frac{E}{B}$$\n\nso flow is proportional to the measured voltage.\n\n**Advantages**: no obstruction (no pressure drop), no moving parts, suitable for slurries, corrosive and viscous liquids, bidirectional and linear, independent of density/viscosity/temperature within limits.\n**Limitations**: liquid must be electrically conductive (a few \u00b5S/cm minimum, so it fails for hydrocarbons and gases), electrodes can foul, non-conducting pipe linings are needed, and it is costlier."
+    }
+   ]
+  }
+ ]
+}

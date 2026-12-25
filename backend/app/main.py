@@ -8,7 +8,7 @@ from starlette.middleware.sessions import SessionMiddleware
 
 from app.config import get_settings
 from app.db import engine
-from app.routers import admin, auth, catalog, me, questions, study
+from app.routers import admin, auth, catalog, me, notes, questions, study
 
 settings = get_settings()
 
@@ -19,7 +19,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="KTU SupplyPrep API",
+    title="KTU Prep API",
     version="0.1.0",
     description="Supplementary examination preparation platform for KTU B.Tech students.",
     lifespan=lifespan,
@@ -45,7 +45,7 @@ app.add_middleware(
 
 api = "/api"
 for router in (auth.router, catalog.router, questions.router, me.router,
-               study.router, admin.router):
+               study.router, notes.router, admin.router):
     app.include_router(router, prefix=api)
 
 figures_dir = settings.data_dir / "extracted-figures"

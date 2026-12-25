@@ -174,19 +174,19 @@ export function MockTab({ subjectId }: { subjectId: number }) {
       <div className="mx-auto max-w-2xl">
         <SectionTitle title="Mock examination" subtitle="Timed, exam-style attempt of a predicted paper" />
         <Card className="p-6">
-          <label className="text-xs font-medium uppercase tracking-wide text-slate-400">Choose a paper set</label>
+          <label className="text-xs font-medium uppercase tracking-wide text-ink-muted">Choose a paper set</label>
           <div className="mt-2 flex gap-2">
             {papers.map((p) => (
               <button key={p.id} onClick={() => setSelectedSet(p.set_label)}
                 className={cn("rounded-lg border px-4 py-2 text-sm font-medium",
                   selectedSet === p.set_label
-                    ? "border-brand bg-brand-info text-brand-hover dark:bg-brand-info dark:text-brand"
+                    ? "border-brand bg-brand-info text-brand-hover dark:bg-brand-info dark:text-link"
                     : "border-slate-200 dark:border-slate-700")}>
                 Paper {p.set_label}
               </button>
             ))}
           </div>
-          <ul className="mt-5 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+          <ul className="mt-5 space-y-2 text-sm text-ink-secondary dark:text-slate-300">
             <li>• 3-hour timer, auto-saved drafts, question navigation.</li>
             <li>• AI-assisted marks afterwards are unofficial estimates.</li>
             <li>• Model answers and module-wise recommendations are shown on submission.</li>
@@ -206,18 +206,18 @@ export function MockTab({ subjectId }: { subjectId: number }) {
         <Card className="p-6 text-center">
           <CheckCircle2 className="mx-auto h-10 w-10 text-emerald-500" />
           <h2 className="mt-3 text-xl font-bold">Exam submitted</h2>
-          <p className="mt-1 text-sm text-slate-500">{result.notice}</p>
+          <p className="mt-1 text-sm text-ink-secondary">{result.notice}</p>
           <div className="mx-auto mt-5 grid max-w-md grid-cols-2 gap-3">
             <div className="rounded-xl bg-brand-info p-4 dark:bg-brand-info">
-              <p className="text-3xl font-bold text-brand-hover dark:text-brand">{result.estimated_marks}</p>
-              <p className="text-xs text-brand/70 dark:text-brand/70">estimated marks</p>
+              <p className="text-3xl font-bold text-brand-hover dark:text-link">{result.estimated_marks}</p>
+              <p className="text-xs text-brand/70 dark:text-link/70">estimated marks</p>
             </div>
             <div className="rounded-xl bg-slate-100 p-4 dark:bg-slate-800">
               <p className="text-3xl font-bold">{result.max_marks}</p>
-              <p className="text-xs text-slate-500">maximum marks</p>
+              <p className="text-xs text-ink-secondary">maximum marks</p>
             </div>
           </div>
-          <p className="mt-2 text-[11px] text-slate-400">Unofficial · not a KTU evaluation</p>
+          <p className="mt-2 text-[12px] text-ink-muted">Unofficial · not a KTU evaluation</p>
         </Card>
         {Object.keys(result.module_performance || {}).length > 0 && (
           <Card className="p-5">
@@ -227,7 +227,7 @@ export function MockTab({ subjectId }: { subjectId: number }) {
                 <div key={mod}>
                   <div className="flex justify-between text-xs">
                     <span>Module {mod}</span>
-                    <span className="text-slate-500">{perf.scored} / {perf.max}</span>
+                    <span className="text-ink-secondary">{perf.scored} / {perf.max}</span>
                   </div>
                   <ProgressBar value={perf.max ? (perf.scored / perf.max) * 100 : 0} className="mt-1" />
                 </div>
@@ -261,7 +261,7 @@ export function MockTab({ subjectId }: { subjectId: number }) {
                 {modelAnswer && modelAnswer.id === (a.related_question_ids || [])[0] && (
                   <div className="mt-2 rounded-lg bg-slate-50 p-3 dark:bg-slate-950">
                     {modelAnswer.payload ? <Markdown>{modelAnswer.payload.content_md}</Markdown>
-                      : <p className="text-xs text-slate-500">No answer available for this question yet.</p>}
+                      : <p className="text-xs text-ink-secondary">No answer available for this question yet.</p>}
                   </div>
                 )}
               </div>
@@ -316,7 +316,7 @@ export function MockTab({ subjectId }: { subjectId: number }) {
               placeholder="Write your answer here. Drafts save automatically."
               className="mt-4 w-full rounded-lg border border-slate-200 bg-paper p-3 text-sm outline-none focus:ring-2 focus:ring-brand dark:border-slate-700 dark:bg-slate-950"
             />
-            <div className="mt-2 flex items-center justify-between text-[11px] text-slate-400">
+            <div className="mt-2 flex items-center justify-between text-[12px] text-ink-muted">
               <span>{savedAt[attempt.id] ? `Saved at ${savedAt[attempt.id]}` : "Not saved yet"}</span>
               <span>{(drafts[attempt.id] || "").split(/\s+/).filter(Boolean).length} words</span>
             </div>
@@ -326,7 +326,7 @@ export function MockTab({ subjectId }: { subjectId: number }) {
           <Button variant="outline" size="sm" disabled={active === 0} onClick={() => setActive((i) => i - 1)}>
             <ChevronLeft className="h-4 w-4" /> Previous
           </Button>
-          <span className="text-xs text-slate-500">{active + 1} / {mock.attempts.length}</span>
+          <span className="text-xs text-ink-secondary">{active + 1} / {mock.attempts.length}</span>
           <Button variant="outline" size="sm" disabled={active === mock.attempts.length - 1} onClick={() => setActive((i) => i + 1)}>
             Next <ChevronRight className="h-4 w-4" />
           </Button>
@@ -334,8 +334,8 @@ export function MockTab({ subjectId }: { subjectId: number }) {
       </div>
       <aside>
         <Card className="sticky top-36 p-4">
-          <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-400">Questions</h3>
-          <p className="mt-1 text-[11px] text-slate-500">{answered} of {mock.attempts.length} answered</p>
+          <h3 className="text-xs font-semibold uppercase tracking-wide text-ink-muted">Questions</h3>
+          <p className="mt-1 text-[12px] text-ink-secondary">{answered} of {mock.attempts.length} answered</p>
           <ProgressBar value={mock.attempts.length ? (answered / mock.attempts.length) * 100 : 0} className="mt-2" />
           <div className="mt-3 grid grid-cols-5 gap-1.5">
             {mock.attempts.map((a, i) => {
@@ -343,17 +343,17 @@ export function MockTab({ subjectId }: { subjectId: number }) {
               const flagged = reviewFlags[a.id];
               return (
                 <button key={a.id} onClick={() => setActive(i)}
-                  className={cn("flex h-8 items-center justify-center rounded-md text-[11px] font-medium transition-colors",
+                  className={cn("flex h-8 items-center justify-center rounded-md text-[12px] font-medium transition-colors",
                     i === active && "ring-2 ring-brand ring-offset-1 dark:ring-offset-slate-900",
                     flagged ? "bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300"
                       : has ? "bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"
-                        : "bg-slate-100 text-slate-500 dark:bg-slate-800")}>
+                        : "bg-slate-100 text-ink-secondary dark:bg-slate-800")}>
                   {a.question_number}
                 </button>
               );
             })}
           </div>
-          <div className="mt-4 space-y-1 text-[11px] text-slate-500">
+          <div className="mt-4 space-y-1 text-[12px] text-ink-secondary">
             <p className="flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-emerald-400" /> answered</p>
             <p className="flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-amber-400" /> marked for review</p>
             <p className="flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-slate-300" /> not answered</p>

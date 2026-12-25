@@ -11,7 +11,7 @@ class Settings(BaseSettings):
 
     model_config = SettingsConfigDict(env_file=str(PROJECT_ROOT / ".env"), extra="ignore")
 
-    app_name: str = "KTU SupplyPrep"
+    app_name: str = "KTU Prep"
     app_env: str = "development"  # development | test | production
     debug: bool = False
     api_prefix: str = "/api"
@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     google_redirect_uri: str = "http://localhost:8000/api/auth/google/callback"
 
     # Development-only email sign-in. Never enabled in production.
-    dev_auth_enabled: bool = True
+    dev_auth_enabled: bool = False
 
     # NOTE: there is deliberately no AI provider configuration here. Answer
     # generation is an offline content-preparation activity; the running

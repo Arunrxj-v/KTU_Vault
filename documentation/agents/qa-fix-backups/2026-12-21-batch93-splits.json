@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-12-21T13:00:55.261216+00:00",
+  "splits": [
+    {
+      "question_id": 20886,
+      "answer_id": 18966,
+      "old_text": "What is meant by CSG in solid modelling? , c) Compare Linear sweep and Roktional sweep",
+      "old_marks": null,
+      "old_prompt_version": "authored-v1",
+      "new_text": ", c) Compare Linear sweep and Roktional sweep",
+      "new_qno": "7",
+      "new_sub": "c",
+      "new_marks": 4,
+      "new_question_id": 27365
+    },
+    {
+      "question_id": 20917,
+      "answer_id": 10337,
+      "old_text": "Discuss briefly about wide band pass filter. State and prove the De Morgan's Theorem.",
+      "old_marks": 4,
+      "old_prompt_version": "authored-v1",
+      "new_text": "State and prove the De Morgan's Theorem.",
+      "new_qno": "4",
+      "new_sub": null,
+      "new_marks": 5,
+      "new_question_id": 27366
+    },
+    {
+      "question_id": 20919,
+      "answer_id": 10546,
+      "old_text": "Compare the characteristics of SRAM and DRAM. Design a 4- bit ring counter using D flip flop.",
+      "old_marks": 7,
+      "old_prompt_version": "authored-v1",
+      "new_text": "Design a 4- bit ring counter using D flip flop.",
+      "new_qno": "7",
+      "new_sub": null,
+      "new_marks": 5,
+      "new_question_id": 27367
+    },
+    {
+      "question_id": 20945,
+      "answer_id": 19242,
+      "old_text": "3 a) What are the benefits of solar energy? b) With a neat sketch explain flat plate solar collector. 4 a) How do solar photovoltaic (PV) panels work? b) Compare between mono-crystalline & poly-crystalline solar panel.",
+      "old_marks": 10,
+      "old_prompt_version": "authored-v1",
+      "new_text": "4 a) How do solar photovoltaic (PV) panels work? b) Compare between mono-crystalline & poly-crystalline solar panel.",
+      "new_qno": "4",
+      "new_sub": null,
+      "new_marks": 10,
+      "new_question_id": 27368
+    }
+  ]
+}

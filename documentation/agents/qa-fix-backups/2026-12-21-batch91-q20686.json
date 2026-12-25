@@ -1,0 +1,51 @@
+{
+ "question": {
+  "id": 20686,
+  "paper_id": 1321,
+  "section": "Part A",
+  "question_number": "2",
+  "subquestion": null,
+  "choice_group": null,
+  "question_text": "Show the constructional details of a Locomotive boiler using a neat diagram. (10 marks) 3. a) Draw the combined velocity diagram for a moving blade of a single stage impulse steam turbine. Clearly denote all the components. (4 marks) b) Define the terms: (i) Degree of reaction. (ii) Stage efficiency. (iii) Reheat factor. (6 marks)",
+  "marks": null,
+  "module_number": null,
+  "topic": null,
+  "question_type": "diagram",
+  "has_figure": false,
+  "source_page": 1,
+  "verification_status": "needs_review",
+  "review_flags": [
+   "question_number_inferred",
+   "split_from_merged_ocr_line"
+  ],
+  "question_hash": "2ff52a5511e7705ee463a0daa054ff243fe362dfe51eced7cdf75310989bd298",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-18 07:58:44.363337+00:00"
+ },
+ "answer": {
+  "id": 20471,
+  "question_id": 20686,
+  "content_md": "## 1. Locomotive boiler - construction\n\n```text\n        Chimney\n           \u25b2\n    \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2510        Steam dome      Safety valve\n    \u2502  Smokebox   \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\n    \u2502             \u2502  \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2510\n    \u2502  fire tubes \u2502  \u2502       Boiler barrel           \u2502\n    \u2502  + super-   \u2502  \u2502   (fire tubes inside)         \u2502\n    \u2502  heater     \u2502  \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n    \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2518        \u250c\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2510\n           \u2502               \u2502  Fire box \u2502  (Belpaire, brick arch)\n           \u2502               \u2502   grate   \u2502\n           \u2502               \u2514\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2518\n           \u2502                   Ash pan\n```\n\nMain parts and functions:\n\n- **Fire box** (inner and outer shell, Belpaire type) with a grate and a brick arch - the combustion space.\n- **Boiler barrel** containing many horizontal fire tubes and smoke tubes through which hot gases pass, surrounded by water.\n- **Superheater** - steam is superheated by the hot gases before it leaves.\n- **Smokebox, blast pipe and chimney** - exhaust steam from the cylinders through the blast pipe creates a strong draught, drawing the flames through the tubes.\n- **Steam dome** - collects dry steam; **sand box**, **safety valves**, whistle and feed-water gear are mounted on top.\n\nIt is a fire-tube boiler with high steam-raising capacity and a compact form suitable for locomotives, though it has a limited pressure, a poor efficiency and a large weight per kW.\n\n## 2. Combined velocity diagram - single-stage impulse turbine\n\n```text\n              V1 (absolute inlet)\n             \u2571\u2572\n      Vr1  \u2571    \u2572 Vr2\n         \u2571        \u2572\n        \u2571 \u03b1      \u03b22\u2572\n   \u2500\u2500\u2500\u2500\u25cf\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25cf\u2500\u2500\u2500\u2500\u2500\u2500\u25b6\n       A     u = AB   B\n        (inlet triangle A, outlet triangle B)\n```\n\nDraw the blade velocity u as a common horizontal base. At the inlet, the absolute velocity V1 enters at nozzle angle \u03b1; the relative velocity Vr1 is obtained by subtracting u (Vr1 = V1 \u2212 u vectorially), with blade angle \u03b21. At the outlet, the relative velocity Vr2 leaves at blade angle \u03b22, and adding u gives the absolute exit velocity V2. The labels also show whirl components Vw1, Vw2 and flow components Vf1, Vf2, which are used for the work (u(Vw1 \u2212 Vw2)) and the axial thrust (m(Vf1 \u2212 Vf2)).\n\n## 3. Definitions\n\n- **Degree of reaction (R):** ratio of the static enthalpy drop in the rotor to that in the whole stage: R = (h2 \u2212 h3)/(h1 \u2212 h3). For an impulse stage R = 0 (expansion only in the nozzle); for a 50 % reaction stage R = 0.5.\n- **Stage efficiency:** ratio of the actual work done in a stage to the isentropic heat drop available: \u03b7_stage = (h1 \u2212 h3)/(h1 \u2212 h3s).\n- **Reheat factor (RF):** ratio of the sum of the isentropic heat drops of the individual stages to the isentropic drop of the whole turbine: RF = \u03a3(\u0394h_is, stage)/\u0394h_is, overall. Because the expansion line on the Mollier chart curves away from the vertical, RF > 1 (typically 1.02-1.06), and the overall efficiency \u2248 RF \u00d7 stage efficiency.",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "reviewed_by": null,
+  "references": [],
+  "generation_ms": null,
+  "generated_at": "2026-12-18 22:58:39.840194+00:00"
+ },
+ "figures": [
+  {
+   "id": 20644,
+   "question_id": 20686,
+   "file_path": "/figures/snippets/paper-1321/q20686.png?v=1797663146",
+   "caption": "Original question paper snippet (page 1)",
+   "kind": "snippet",
+   "source_page": 1,
+   "verification_status": "auto_cropped"
+  }
+ ],
+ "answer_versions": []
+}

@@ -1,0 +1,109 @@
+{
+  "created_at": "2026-12-21T17:31:19.359988+00:00",
+  "splits": [
+    {
+      "question": {
+        "id": 21679,
+        "paper_id": 1387,
+        "section": "Part B",
+        "question_number": "9",
+        "subquestion": "b",
+        "choice_group": null,
+        "question_text": "What are the basic elements of an automated system * l1 a) What are the different levels of Autorpatiolr? Explain with a neat diagram , (10)",
+        "marks": null,
+        "module_number": null,
+        "topic": null,
+        "question_type": "theory",
+        "has_figure": false,
+        "source_page": 1,
+        "verification_status": "needs_review",
+        "review_flags": [
+          "marks_missing"
+        ],
+        "question_hash": "9e7811b05c260be1542bc6ca7d7b6915b15307d8afbe2fa0f45c6a77bd6f8a2a",
+        "semantic_cluster_id": null,
+        "created_at": "2026-12-18 07:58:45.601754+00:00"
+      },
+      "answer": {
+        "id": 20284,
+        "question_id": 21679,
+        "content_md": "## (a) Basic elements of an automated system\n\nEvery automated system has three fundamental elements:\n\n1. **Power source.** Provides the energy to drive the process and the control - electric motors, hydraulic or pneumatic actuators. In manufacturing, electric power dominates, with hydraulics/pneumatics for force and fast response.\n2. **Program of instructions.** The set of commands that determines the sequence and parameters of operations - NC part programs, PLC ladder logic, robot teach programs, recipes.\n3. **Control system.** Executes the program and regulates the process: it reads sensors, compares the actual state with the desired one, and commands the actuators (closed-loop control). It also handles safety interlocks and diagnostics.\n\n```mermaid\nflowchart LR\n  E[\"Energy source\"] --> A[\"Actuators\"]\n  P[\"Program of instructions\"] --> C[\"Control system\"]\n  S[\"Sensors\"] --> C\n  C --> A\n  A --> Pr[\"Process\"]\n  Pr --> O[\"Output\"]\n  Pr --> S\n```\n\n## (b) Levels of automation with a neat diagram\n\n**Hierarchy of automation (the automation pyramid)** - from the shop floor upward:\n\n```mermaid\nflowchart TB\n  L5[\"Level 5: Enterprise / ERP - business planning\"] --> L4[\"Level 4: Plant management - MES, quality, inventory\"]\n  L4 --> L3[\"Level 3: Supervisory - SCADA, HMI, scheduling\"]\n  L3 --> L2[\"Level 2: Control - PLC, DCS, CNC\"]\n  L2 --> L1[\"Level 1: Field / device - sensors, actuators, drives\"]\n```\n\n- **Level 1 - Field:** sensors, actuators, valves, motors.\n- **Level 2 - Control:** real-time control of the process (PLC, DCS, CNC).\n- **Level 3 - Supervisory:** monitoring and operator interface, data acquisition, supervision (SCADA).\n- **Level 4 - Planning:** production scheduling, quality management, maintenance (MES).\n- **Level 5 - Enterprise:** ERP, sales, supply chain, CAD/CAM/PDM.\n\nIn terms of degree, one also speaks of: manual \u2192 mechanised \u2192 semi-automatic \u2192 automatic \u2192 fully integrated (CIM) operation.",
+        "provider": "opencode",
+        "model": "SubQ Savant 1.4",
+        "prompt_version": "authored-v1",
+        "quality_status": "ai_generated",
+        "review_status": "not_reviewed",
+        "reviewed_by": null,
+        "references": [],
+        "generation_ms": null,
+        "generated_at": "2026-12-18 22:38:24.962182+00:00"
+      },
+      "figures": [
+        {
+          "id": 21637,
+          "question_id": 21679,
+          "file_path": "/figures/snippets/paper-1387/q21679.png?v=1797663157",
+          "caption": "Original question paper snippet (page 1)",
+          "kind": "snippet",
+          "source_page": 1,
+          "verification_status": "auto_cropped"
+        }
+      ],
+      "new_question_id": 27389,
+      "new_answer_id": null,
+      "created_answer_version_ids": []
+    },
+    {
+      "question": {
+        "id": 21747,
+        "paper_id": 1390,
+        "section": "Part B",
+        "question_number": "9",
+        "subquestion": "b",
+        "choice_group": null,
+        "question_text": "What do you understand by the term static and dynamic characteristics of an (6) instrument? Explain any two characteristics from each with examples. I I a) What is the working principle behind strain gauges? What are load cells?",
+        "marks": null,
+        "module_number": null,
+        "topic": null,
+        "question_type": "theory",
+        "has_figure": false,
+        "source_page": 2,
+        "verification_status": "needs_review",
+        "review_flags": [
+          "marks_missing"
+        ],
+        "question_hash": "0f10b04dddf52f24495b97f2124c4da7c17ebc7e5245818f8aa4c79a987afba1",
+        "semantic_cluster_id": null,
+        "created_at": "2026-12-18 07:58:45.663290+00:00"
+      },
+      "answer": {
+        "id": 19676,
+        "question_id": 21747,
+        "content_md": "## (a) Static and Dynamic Characteristics of an Instrument\n\n**Static characteristics** apply to steady inputs: accuracy, precision, sensitivity, linearity, range/span, hysteresis, repeatability, resolution, threshold, drift, dead band, bias and loading effect.\n\n**Dynamic characteristics** apply when the input varies with time: speed of response, time constant, natural frequency, damping ratio, bandwidth, fidelity, phase lag, rise time, settling time, overshoot and dynamic error.\n\n**Two static examples:**\n\n- **Accuracy:** closeness of the indication to the true value - a micrometer reading 10.00 mm for a true 10.01 mm has 0.01 mm error.\n- **Sensitivity:** output per unit input - a thermocouple giving 40 \u00b5V per \u00b0C.\n\n**Two dynamic examples:**\n\n- **Time constant:** a first-order thermometer that reaches 63.2% of a step change in 10 s lags badly when the temperature changes quickly.\n- **Damping ratio/natural frequency:** a galvanometer with $\\zeta \\approx 0.7$ settles quickly with little overshoot, whereas $\\zeta = 0.1$ oscillates for a long time.\n\n## (b) Working Principle of Strain Gauges; Load Cells\n\n**Strain gauge:** a fine metal foil or wire grid bonded to the surface. When strained, its length and cross-section change, altering resistance: $\\Delta R/R = GF\\cdot\\varepsilon$, with $GF \\approx 2$ for metal foil and up to 200 for semiconductors. The gauge is connected in a Wheatstone bridge to convert the small resistance change into a voltage proportional to strain. Applications: stress analysis, force, pressure, torque and weight measurement.\n\n**Load cells:** a load cell is a transducer that converts force into an electrical signal using an elastic element (proving ring, column, beam, shear web) with strain gauges bonded to it. Under load the element strains, the bridge becomes unbalanced and gives a voltage proportional to the load. Types: compression, tension, bending-beam, shear-beam and S-type; applications include weighing scales, platforms, force testing and industrial batching.",
+        "provider": "opencode",
+        "model": "SubQ Savant 1.4",
+        "prompt_version": "authored-v1",
+        "quality_status": "ai_generated",
+        "review_status": "not_reviewed",
+        "reviewed_by": null,
+        "references": [],
+        "generation_ms": null,
+        "generated_at": "2026-12-18 22:24:34.302068+00:00"
+      },
+      "figures": [
+        {
+          "id": 21705,
+          "question_id": 21747,
+          "file_path": "/figures/snippets/paper-1390/q21747.png?v=1797663157",
+          "caption": "Original question paper snippet (page 2)",
+          "kind": "snippet",
+          "source_page": 2,
+          "verification_status": "auto_cropped"
+        }
+      ],
+      "new_question_id": 27390,
+      "new_answer_id": null,
+      "created_answer_version_ids": []
+    }
+  ]
+}

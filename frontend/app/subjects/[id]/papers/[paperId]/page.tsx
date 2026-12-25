@@ -3,10 +3,11 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
-import { AlertTriangle, ArrowRight, Search } from "lucide-react";
-import { api } from "@/lib/api";
+import { AlertTriangle, ArrowRight, Download, Eye, Search, Youtube } from "lucide-react";
+import { api, API_URL } from "@/lib/api";
 import type { PaperSummary, QuestionItem, QuestionPage } from "@/lib/types";
 import { Badge, LoadingBlock, cn } from "@/components/ui";
+import { QuestionSnippet } from "@/components/question-snippet";
 import { Markdown } from "@/components/markdown";
 
 interface SubjectDetail {
@@ -29,17 +30,21 @@ export default function PaperQuestionListPage() {
   const [loading, setLoading] = useState(true);
   const [part, setPart] = useState<string>("all");
   const [search, setSearch] = useState("");
+  const [topicVideos, setTopicVideos] = useState<Record<string, { title: string; url: string; channel?: string }>>({});
 
   useEffect(() => {
     if (!subjectId) return;
     api<SubjectDetail>(`/api/subjects/${subjectId}`).then(setSubject).catch(() => {});
     api<PaperSummary[]>(`/api/subjects/${subjectId}/papers`).then(setPapers).catch(() => {});
+    api<{ videos: Record<string, { title: string; url: string; channel?: string }> }>(
+      `/api/subjects/${subjectId}/question-topic-videos`
+    ).then((d) => setTopicVideos(d.videos || {})).catch(() => {});
   }, [subjectId]);
 
   useEffect(() => {
     if (!subjectId || !paperId) return;
     setLoading(true);
-    api<QuestionPage>(`/api/subjects/${subjectId}/questions?paper_id=${paperId}&limit=100&include_answers=false`)
+    api<QuestionPage>(`/api/subjects/${subjectId}/questions?paper_id=${paperId}&limit=100&include_answers=true`)
       .then((page) => setQuestions(page.items))
       .catch(() => setQuestions([]))
       .finally(() => setLoading(false));
@@ -73,10 +78,10 @@ export default function PaperQuestionListPage() {
     });
   }, [questions, part, search]);
 
-  if (!subject) return <div className="mx-auto max-w-6xl px-4 py-8"><LoadingBlock /></div>;
+  if (!subject) return <div className="mx-auto min-w-0 max-w-6xl px-3 py-8"><LoadingBlock /></div>;
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
+    <div className="mx-auto min-w-0 max-w-6xl px-3 py-6 sm:px-6">
       {/* Subject information card */}
       <section className="rounded-card border border-line bg-paper p-5 sm:p-6">
         <nav className="text-[12px] text-ink-muted" aria-label="Breadcrumb">
@@ -99,7 +104,7 @@ export default function PaperQuestionListPage() {
           {papers.map((p) => (
             <Link key={p.id} href={`/subjects/${subjectId}/papers/${p.id}`}
               className={cn(
-                "rounded-full px-3 py-1 text-[11px] font-medium transition-colors",
+                "rounded-full px-3 py-1 text-[12px] font-medium transition-colors",
                 p.id === paperId
                   ? "bg-brand text-white"
                   : "border border-line bg-surface text-ink-secondary hover:border-line-strong hover:text-ink"
@@ -109,17 +114,32 @@ export default function PaperQuestionListPage() {
           ))}
         </div>
 
+        {selectedPaper?.pdf_available && (
+          <div className="mt-3 flex flex-wrap gap-2">
+            <a href={`${API_URL}/api/papers/${selectedPaper.id}/pdf?inline=1`}
+              target="_blank" rel="noreferrer"
+              className="inline-flex max-w-full items-center gap-1.5 rounded-md border border-line bg-surface px-2.5 py-1.5 text-[12px] font-medium text-link transition-colors hover:border-line-strong hover:text-ink">
+              <Eye className="h-3.5 w-3.5" /> View original paper
+            </a>
+            <a href={`${API_URL}/api/papers/${selectedPaper.id}/pdf`}
+              target="_blank" rel="noreferrer"
+              className="inline-flex max-w-full items-center gap-1.5 rounded-md border border-line bg-surface px-2.5 py-1.5 text-[12px] font-medium text-link transition-colors hover:border-line-strong hover:text-ink">
+              <Download className="h-3.5 w-3.5" /> Download PDF
+            </a>
+          </div>
+        )}
+
         <div className="mt-4 border-t border-line-subtle pt-3">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex flex-wrap items-center gap-1.5">
               <button onClick={() => setPart("all")}
-                className={cn("rounded-full px-2.5 py-1 text-[11px] font-medium",
+                className={cn("rounded-full px-2.5 py-1 text-[12px] font-medium",
                   part === "all" ? "bg-brand text-white" : "border border-line bg-surface text-ink-secondary")}>
                 All parts
               </button>
               {parts.map((p) => (
                 <button key={p.label} onClick={() => setPart(p.label)}
-                  className={cn("rounded-full px-2.5 py-1 text-[11px] font-medium",
+                  className={cn("rounded-full px-2.5 py-1 text-[12px] font-medium",
                     part === p.label ? "bg-brand text-white" : "border border-line bg-surface text-ink-secondary")}>
                   {p.label}{p.marks != null ? ` · ${p.marks} marks` : ""}
                 </button>
@@ -149,10 +169,10 @@ export default function PaperQuestionListPage() {
             className="flex flex-col gap-3 rounded-card border border-line bg-paper p-4 sm:flex-row sm:items-start sm:justify-between sm:p-5">
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-1.5">
-                <span className="rounded bg-brand-info px-1.5 py-0.5 text-[11px] font-semibold text-brand">
+                <span className="rounded bg-brand-info px-1.5 py-0.5 text-[12px] font-semibold text-brand">
                   Q{q.question_number}{q.subquestion || ""}
                 </span>
-                <span className="text-[11px] text-ink-muted">
+                <span className="text-[12px] text-ink-muted">
                   {q.section || "Unassigned"}{q.marks != null ? ` · ${q.marks} marks` : ""}
                 </span>
                 {q.verification_status === "needs_review" && (
@@ -161,20 +181,41 @@ export default function PaperQuestionListPage() {
                   </Badge>
                 )}
               </div>
-              <div className="mt-2 text-[14px] leading-6 text-ink-body">
-                <Markdown>{q.question_text}</Markdown>
+              <QuestionSnippet
+                text={q.question_text}
+                figures={q.figures}
+                className="mt-2 text-[14px] leading-6"
+              />
+              {topicVideos[String(q.id)] && (
+                <div className="mt-3">
+                  <a
+                    href={topicVideos[String(q.id)].url}
+                    target="_blank"
+                    rel="noreferrer"
+                    title={topicVideos[String(q.id)].title}
+                    className="inline-flex max-w-full items-center gap-1.5 rounded-md border border-line bg-paper px-2.5 py-1.5 text-[12px] font-medium text-ink transition-colors hover:bg-surface"
+                  >
+                    <Youtube className="h-3.5 w-3.5 shrink-0 text-red-500" />
+                    <span className="min-w-0 truncate">Watch topic class: {topicVideos[String(q.id)].title}</span>
+                  </a>
+                </div>
+              )}
+              <div className="mt-3 rounded-md border border-line bg-surface/60 p-3">
+                {q.answer ? (
+                  <Markdown>{q.answer.content_md}</Markdown>
+                ) : (
+                  <p className="text-[12px] text-ink-muted">
+                    No answer is available for this question yet.
+                  </p>
+                )}
               </div>
             </div>
-            <Link href={`/subjects/${subjectId}/questions/${q.id}`}
-              className="shrink-0 self-start rounded-md border border-line bg-brand-info px-2.5 py-1.5 text-[11px] font-medium text-brand transition-colors hover:bg-brand-selected sm:mt-6">
-              Open answer →
-            </Link>
           </article>
         ))}
       </div>
 
       {selectedPaper && (
-        <p className="mt-5 text-center text-[11px] text-ink-muted">
+        <p className="mt-5 text-center text-[12px] text-ink-muted">
           {selectedPaper.exam_month} {selectedPaper.exam_year} {selectedPaper.exam_type} paper ·
           {" "}{selectedPaper.max_marks ? `${selectedPaper.max_marks} marks · ` : ""}
           {selectedPaper.duration_minutes ? `${selectedPaper.duration_minutes / 60} hours` : ""}

@@ -1,15 +1,16 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   AlertTriangle, Bookmark, BookmarkCheck, CheckCircle2, ChevronDown, ChevronUp,
-  Flag, History, RotateCcw, Sparkles,
+  Flag, History, RotateCcw, Sparkles, Youtube,
 } from "lucide-react";
 import { api } from "@/lib/api";
 import type { AnswerPayload, InlineAnswer, QuestionItem } from "@/lib/types";
 import { Badge, Button, Card, Spinner } from "@/components/ui";
 import { Markdown } from "@/components/markdown";
+import { QuestionSnippet } from "@/components/question-snippet";
 import { useAuth } from "@/components/providers";
 
 const statusTone: Record<string, "green" | "amber" | "indigo"> = {
@@ -34,6 +35,7 @@ export function QuestionCard({
   const [answer, setAnswer] = useState<AnswerPayload | InlineAnswer | null>(question.answer ?? null);
   const [answerError, setAnswerError] = useState<string | null>(null);
   const [loadingAnswer, setLoadingAnswer] = useState(false);
+  const [topicVideo, setTopicVideo] = useState<{ title: string; url: string; channel?: string } | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
 
   const update = (patch: Partial<QuestionItem>) => {
@@ -67,6 +69,12 @@ export function QuestionCard({
       setLoadingAnswer(false);
     }
   };
+
+  useEffect(() => {
+    api<{ video: { title: string; url: string; channel?: string } | null }>(
+      `/api/questions/${item.id}/topic-video`
+    ).then((d) => setTopicVideo(d.video)).catch(() => setTopicVideo(null));
+  }, [item.id]);
 
   const setProgress = async (status: string) => {
     if (!requireAuth()) return;
@@ -118,9 +126,10 @@ export function QuestionCard({
   };
 
   const done = item.user_progress === "completed" || item.user_progress === "confident";
+  const canAnswer = item.answer_available || Boolean(item.answer);
 
   return (
-    <Card className="overflow-hidden">
+    <Card className="min-w-0 overflow-hidden">
       <div className="p-4 sm:p-5">
         <div className="flex flex-wrap items-center gap-1.5">
           <span className="rounded-md bg-slate-900 px-2 py-0.5 text-xs font-semibold text-white dark:bg-slate-100 dark:text-slate-900">
@@ -147,20 +156,26 @@ export function QuestionCard({
           )}
         </div>
 
-        <p className={`mt-3 whitespace-pre-wrap ${compact ? "text-sm" : "text-[15px]"} leading-7`}>
-          {item.question_text}
-        </p>
+        <QuestionSnippet
+          text={item.question_text}
+          figures={item.figures}
+          className={`mt-3 ${compact ? "text-sm" : "text-[15px]"} leading-7`}
+        />
 
         {item.topic && (
-          <p className="mt-2 text-xs text-slate-500">Topic: {item.topic}</p>
+          <p className="mt-2 text-xs text-ink-secondary">Topic: {item.topic}</p>
         )}
 
         <div className="mt-4 flex flex-wrap items-center gap-2">
-          <Button size="sm" variant="secondary" onClick={() => void toggleAnswer()}>
-            <Sparkles className="h-3.5 w-3.5" />
-            {open ? "Hide Answer" : "See Answer"}
-            {open ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
-          </Button>
+          {canAnswer ? (
+            <Button size="sm" variant="secondary" onClick={() => void toggleAnswer()}>
+              <Sparkles className="h-3.5 w-3.5" />
+              {open ? "Hide Answer" : "See Answer"}
+              {open ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
+            </Button>
+          ) : (
+            <span className="text-[12px] text-ink-muted">Answer not available yet</span>
+          )}
           {user ? (
             <>
               <Button
@@ -171,21 +186,28 @@ export function QuestionCard({
               >
                 <CheckCircle2 className="h-3.5 w-3.5" /> {done ? "Done" : "Mark as Done"}
               </Button>
-              <Button
-                size="sm"
-                variant={item.bookmarked ? "primary" : "outline"}
-                loading={busy === "bookmark"}
-                onClick={() => void toggleBookmark()}
-              >
-                {item.bookmarked ? <BookmarkCheck className="h-3.5 w-3.5" /> : <Bookmark className="h-3.5 w-3.5" />}
-                {item.bookmarked ? "Bookmarked" : "Bookmark"}
-              </Button>
-              <Button size="sm" variant="outline" loading={busy === "revision"} onClick={() => void addRevision()}>
-                <RotateCcw className="h-3.5 w-3.5" /> {item.revision ? "In revision" : "Revise"}
-              </Button>
-              <Button size="sm" variant="ghost" onClick={() => void reportError()}>
-                <Flag className="h-3.5 w-3.5" /> Report
-              </Button>
+              <details className="text-[12px] text-ink-secondary">
+                <summary className="flex h-8 cursor-pointer list-none items-center rounded-md border border-line px-2.5 font-medium hover:bg-surface">
+                  More actions <ChevronDown className="ml-1 h-3 w-3" />
+                </summary>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  <Button
+                    size="sm"
+                    variant={item.bookmarked ? "primary" : "outline"}
+                    loading={busy === "bookmark"}
+                    onClick={() => void toggleBookmark()}
+                  >
+                    {item.bookmarked ? <BookmarkCheck className="h-3.5 w-3.5" /> : <Bookmark className="h-3.5 w-3.5" />}
+                    {item.bookmarked ? "Bookmarked" : "Bookmark"}
+                  </Button>
+                  <Button size="sm" variant="outline" loading={busy === "revision"} onClick={() => void addRevision()}>
+                    <RotateCcw className="h-3.5 w-3.5" /> {item.revision ? "In revision" : "Revise"}
+                  </Button>
+                  <Button size="sm" variant="ghost" onClick={() => void reportError()}>
+                    <Flag className="h-3.5 w-3.5" /> Report
+                  </Button>
+                </div>
+              </details>
             </>
           ) : (
             <Link href="/login" className="text-xs font-medium text-brand hover:underline">
@@ -195,10 +217,25 @@ export function QuestionCard({
         </div>
       </div>
 
+      {topicVideo && (
+        <div className="border-t border-line-subtle px-4 pb-1 pt-3 sm:px-5">
+          <a
+            href={topicVideo.url}
+            target="_blank"
+            rel="noreferrer"
+            title={topicVideo.title}
+            className="inline-flex max-w-full items-center gap-1.5 rounded-md border border-line bg-paper px-2.5 py-1.5 text-[12px] font-medium text-ink transition-colors hover:bg-surface"
+          >
+            <Youtube className="h-3.5 w-3.5 shrink-0 text-red-500" />
+            <span className="min-w-0 truncate">Watch topic class: {topicVideo.title}</span>
+          </a>
+        </div>
+      )}
+
       {open && (
-        <div className="border-t border-slate-100 bg-slate-50/70 p-4 sm:p-5 dark:border-slate-800 dark:bg-slate-950/40">
+        <div className="min-w-0 border-t border-line bg-surface/70 p-4 sm:p-5">
           {loadingAnswer && (
-            <div className="flex items-center gap-2 text-sm text-slate-500">
+            <div className="flex items-center gap-2 text-sm text-ink-secondary">
               <Spinner /> Loading answer…
             </div>
           )}
@@ -207,7 +244,7 @@ export function QuestionCard({
               <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
               <div>
                 {answerError === "preparing"
-                  ? "Answer is currently being prepared."
+                  ? "No answer is available for this question yet."
                   : answerError}
               </div>
             </div>
@@ -219,12 +256,12 @@ export function QuestionCard({
                 <Badge tone={answer.quality_status === "human_reviewed" ? "green" : "amber"}>
                   {answer.quality_status.replace(/_/g, " ")}
                 </Badge>
-                <span className="text-[11px] text-slate-500">
+                <span className="text-[12px] text-ink-muted">
                   {answer.provider}{answer.model ? ` · ${answer.model}` : ""}
                 </span>
               </div>
               <Markdown>{answer.content_md}</Markdown>
-              <p className="mt-3 border-t border-slate-200 pt-2 text-[11px] text-slate-500 dark:border-slate-800">
+              <p className="mt-3 border-t border-line pt-2 text-[12px] text-ink-muted">
                 {answer.notice}
               </p>
             </div>

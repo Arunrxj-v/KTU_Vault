@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-21T13:33:21.567857+00:00",
+  "splits": [
+    {
+      "question_id": 21008,
+      "answer_id": 19507,
+      "old_text": "Discuss the factors affecting fatigue strength ofthe material. l0 a) Define fatigue and explain the characteristics of fatigue failure.",
+      "old_marks": null,
+      "old_question_number": "9",
+      "old_subquestion": "b",
+      "old_prompt_version": "authored-v1",
+      "new_text": "Define fatigue and explain the characteristics of fatigue failure.",
+      "new_qno": "10",
+      "new_sub": "a",
+      "new_marks": 5,
+      "head_answer_len": 1283,
+      "tail_answer_len": 599,
+      "new_question_id": 27369
+    },
+    {
+      "question_id": 21009,
+      "answer_id": 19508,
+      "old_text": "List and explain the methods used to prevent fatigue failure. I I a) Explain Griffith theory of fracture.",
+      "old_marks": null,
+      "old_question_number": "9",
+      "old_subquestion": "b",
+      "old_prompt_version": "authored-v1",
+      "new_text": "Explain Griffith theory of fracture.",
+      "new_qno": "11",
+      "new_sub": "a",
+      "new_marks": 5,
+      "head_answer_len": 1233,
+      "tail_answer_len": 913,
+      "new_question_id": 27370
+    }
+  ]
+}

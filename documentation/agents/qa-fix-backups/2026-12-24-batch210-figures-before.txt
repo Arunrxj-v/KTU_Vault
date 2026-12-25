@@ -1,0 +1,8 @@
+25300|25342|page_fallback|fallback_needs_manual_crop|3|/figures/snippets/paper-1578/q25342.png?v=1797663203
+25349|25391|page_fallback|fallback_needs_manual_crop|1|/figures/snippets/paper-1581/q25391.png?v=1797663203
+25352|25394|page_fallback|fallback_needs_manual_crop|2|/figures/snippets/paper-1581/q25394.png?v=1797663203
+25353|25395|page_fallback|fallback_needs_manual_crop|2|/figures/snippets/paper-1581/q25395.png?v=1797663203
+25354|25396|page_fallback|fallback_needs_manual_crop|2|/figures/snippets/paper-1581/q25396.png?v=1797663203
+25477|25519|page_fallback|fallback_needs_manual_crop|2|/figures/snippets/paper-1588/q25519.png?v=1797663205
+25478|25520|page_fallback|fallback_needs_manual_crop|2|/figures/snippets/paper-1588/q25520.png?v=1797663205
+25484|25526|page_fallback|fallback_needs_manual_crop|3|/figures/snippets/paper-1588/q25526.png?v=1797663204

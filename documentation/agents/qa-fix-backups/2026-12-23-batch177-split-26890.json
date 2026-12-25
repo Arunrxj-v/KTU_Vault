@@ -1,0 +1,62 @@
+{
+ "batch": 177,
+ "date": "2026-12-23",
+ "question": {
+  "id": 26890,
+  "paper_id": 1651,
+  "section": "Part B",
+  "question_number": "19",
+  "subquestion": null,
+  "choice_group": null,
+  "question_text": "A hollow cylindrical cast iron column is 4m long with both ends fixed. Determine the maximum diameter of the column if it must carry a safe load of 250 kN with a factor of safety of 5. Take the internal diameter as 0.8 times the external diameter. Take 0c = 550 N/mm\u00b2 and \u03b1 = 1/1600 in Rankine's formula. A bolt is designed to take up direct tensile load of 25 kN and a shear load of kN with a factor of safety of 3. The yield stress is 300 MPa. Calculate the size of the bolt using any three theories of failure. Assume Poisson' ratio as 0.3",
+  "marks": 18,
+  "module_number": 5,
+  "topic": null,
+  "question_type": "numerical",
+  "has_figure": false,
+  "source_page": 3,
+  "verification_status": "auto_extracted",
+  "review_flags": null,
+  "question_hash": "a21fffdbcc41e693d02d8b750cbc9ab346c58a009169c6a1bf3d6f9805f64246",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-18T10:11:54.715977+00:00",
+  "answer_id": 23434,
+  "content_md": "## Part (a) \u2013 Hollow cast iron column (Rankine's formula)\n\n**Given:** $L = 4\\ \\text{m} = 4000\\ \\text{mm}$; both ends fixed; safe load 250 kN; FOS = 5; $d_i = 0.8d_o$; $\\sigma_c = 550\\ \\text{N/mm}^2$; $\\alpha = 1/1600$.\n\n**Crippling load:** $P = 5(250) = 1250\\ \\text{kN} = 1.25\\times10^6\\ \\text{N}$.\n\n**Effective length:** both ends fixed, $L_e = L/2 = 2000\\ \\text{mm}$.\n\n**Section properties**\n\n$$A = \\frac{\\pi}{4}(d_o^2-d_i^2) = 0.2827d_o^2, \\qquad I = \\frac{\\pi}{64}(d_o^4-d_i^4) = 0.02898d_o^4$$\n\n$$k^2 = \\frac{I}{A} = 0.1025d_o^2 \\;\\Rightarrow\\; k = 0.3202d_o$$\n\n**Rankine's formula**\n\n$$P = \\frac{\\sigma_cA}{1+\\alpha\\left(\\frac{L_e}{k}\\right)^2}, \\qquad \\left(\\frac{L_e}{k}\\right)^2 = \\frac{2000^2}{0.1025d_o^2} = \\frac{39.02\\times10^6}{d_o^2}$$\n\nIt combines the crushing load $\\sigma_cA$ (valid for short columns) with the Euler load $\\pi^2EI/L_e^2$ (valid for slender columns) through $\\frac{1}{P} = \\frac{1}{P_c}+\\frac{1}{P_E}$, so it covers the whole slenderness range.\n\n$$1.25\\times10^6 = \\frac{550(0.2827d_o^2)}{1+\\frac{39.02\\times10^6}{1600d_o^2}} = \\frac{155.5d_o^2}{1+\\frac{24{,}390}{d_o^2}}$$\n\n$$155.5d_o^4-1.25\\times10^6d_o^2-3.049\\times10^{10} = 0$$\n\n$$d_o^2 = \\frac{1.25\\times10^6+\\sqrt{(1.25\\times10^6)^2+4(155.5)(3.049\\times10^{10})}}{2(155.5)} = \\frac{1.25\\times10^6+4.531\\times10^6}{311} = 18{,}586\\ \\text{mm}^2$$\n\n$$d_o = 136.3\\ \\text{mm}, \\qquad d_i = 0.8(136.3) = 109\\ \\text{mm}$$\n\nThis is the required (limiting) diameter: the Rankine load increases with $d_o$, so the column must be at least this size. Adopting $d_o = 140$ mm and $d_i = 112$ mm gives a safe load of about 271 kN > 250 kN, so the section is adequate.\n\n## Part (b) \u2013 Bolt under combined tension and shear\n\n**Given:** direct tensile load $P = 25$ kN, shear load $V$ (the value was lost from the extracted text; $V = 10$ kN is used below only to illustrate the method), FOS = 3, $\\sigma_y = 300$ MPa, $\\nu = 0.3$.\n\nAllowable stress $= 300/3 = 100\\ \\text{N/mm}^2$. With bolt area $A = \\pi d^2/4$:\n\n$$\\sigma = \\frac{25{,}000}{A}, \\qquad \\tau = \\frac{10{,}000}{A}, \\qquad R = \\sqrt{\\left(\\frac{\\sigma}{2}\\right)^2+\\tau^2} = \\frac{\\sqrt{12{,}500^2+10{,}000^2}}{A} = \\frac{16{,}008}{A}$$\n\n$$\\sigma_1 = \\frac{\\sigma}{2}+R = \\frac{28{,}508}{A}, \\qquad \\sigma_2 = \\frac{\\sigma}{2}-R = -\\frac{3{,}508}{A}, \\qquad \\sigma_3 = 0$$\n\nThe bolt surface is in plane stress, so the three principal stresses are $\\sigma_1$ (tension), $\\sigma_3 = 0$ and $\\sigma_2$ (compression). Each theory compares a different combination of them with the yield strength:\n\n**1. Rankine (maximum principal stress):** failure when $\\sigma_1 = \\sigma_y$. $\\sigma_1 \\le 100 \\;\\Rightarrow\\; A \\ge 285.1\\ \\text{mm}^2 \\;\\Rightarrow\\; d \\ge 19.05\\ \\text{mm}$.\n\n**2. Guest (maximum shear stress):** failure when $\\tau_{\\max} = \\frac{\\sigma_1-\\sigma_3}{2} = \\frac{\\sigma_y}{2}$. Here $\\frac{\\sigma_1-\\sigma_3}{2} = R$, so $R \\le \\dfrac{300}{2(3)} = 50 \\;\\Rightarrow\\; A \\ge 320.2\\ \\text{mm}^2 \\;\\Rightarrow\\; d \\ge 20.19\\ \\text{mm}$.\n\n**3. Saint-Venant (maximum principal strain):** failure when $\\varepsilon_1 = \\frac{\\sigma_1-\\nu(\\sigma_2+\\sigma_3)}{E} = \\frac{\\sigma_y}{E}$. Thus $\\sigma_1-\\nu(\\sigma_2+\\sigma_3) \\le 100 \\;\\Rightarrow\\; \\dfrac{28{,}508+0.3(3508)}{A} = \\dfrac{29{,}560}{A} \\le 100 \\;\\Rightarrow\\; A \\ge 295.6\\ \\text{mm}^2 \\;\\Rightarrow\\; d \\ge 19.40\\ \\text{mm}$.\n\n(For reference, von Mises gives $\\sqrt{\\sigma^2+3\\tau^2} = \\dfrac{30{,}414}{A} \\le 100 \\;\\Rightarrow\\; d \\ge 19.68\\ \\text{mm}$.)\n\n**Conclusion:** the three theories give 19.05, 20.19 and 19.40 mm. Guest's theory is the most conservative here, so the bolt diameter is taken as about 20.2 mm and a standard bolt of 22 mm (M22) is adopted. The differences arise because the theories weight the tensile and shear parts differently; for ductile bolt steel the shear-based (Guest/von Mises) predictions are the most realistic.\n",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "references": [],
+  "generation_ms": null,
+  "generated_at": "2026-12-19T00:16:32.386518+00:00"
+ },
+ "figures": [
+  {
+   "file_path": "/figures/snippets/paper-1651/q26890.png",
+   "caption": "Original question paper snippet (page 3)",
+   "kind": "snippet",
+   "source_page": 3,
+   "verification_status": "auto_cropped"
+  },
+  {
+   "file_path": "/figures/snippets/paper-1651/q26890.png?v=1797663228",
+   "caption": "Full page fallback - question could not be isolated",
+   "kind": "page_fallback",
+   "source_page": 3,
+   "verification_status": "fallback_needs_manual_crop"
+  }
+ ],
+ "keep": {
+  "text": "A hollow cylindrical cast iron column is 4m long with both ends fixed. Determine the maximum diameter of the column if it must carry a safe load of 250 kN with a factor of safety of 5. Take the internal diameter as 0.8 times the external diameter. Take \u03c3c = 550 N/mm\u00b2 and \u03b1 = 1/1600 in Rankine's formula.",
+  "marks": 6,
+  "num": "19",
+  "part": "## Part (a) \u2013 Hollow cast iron column (Rankine's formula)\n\n**Given:** $L = 4\\ \\text{m} = 4000\\ \\text{mm}$; both ends fixed; safe load 250 kN; FOS = 5; $d_i = 0.8d_o$; $\\sigma_c = 550\\ \\text{N/mm}^2$; $\\alpha = 1/1600$.\n\n**Crippling load:** $P = 5(250) = 1250\\ \\text{kN} = 1.25\\times10^6\\ \\text{N}$.\n\n**Effective length:** both ends fixed, $L_e = L/2 = 2000\\ \\text{mm}$.\n\n**Section properties**\n\n$$A = \\frac{\\pi}{4}(d_o^2-d_i^2) = 0.2827d_o^2, \\qquad I = \\frac{\\pi}{64}(d_o^4-d_i^4) = 0.02898d_o^4$$\n\n$$k^2 = \\frac{I}{A} = 0.1025d_o^2 \\;\\Rightarrow\\; k = 0.3202d_o$$\n\n**Rankine's formula**\n\n$$P = \\frac{\\sigma_cA}{1+\\alpha\\left(\\frac{L_e}{k}\\right)^2}, \\qquad \\left(\\frac{L_e}{k}\\right)^2 = \\frac{2000^2}{0.1025d_o^2} = \\frac{39.02\\times10^6}{d_o^2}$$\n\nIt combines the crushing load $\\sigma_cA$ (valid for short columns) with the Euler load $\\pi^2EI/L_e^2$ (valid for slender columns) through $\\frac{1}{P} = \\frac{1}{P_c}+\\frac{1}{P_E}$, so it covers the whole slenderness range.\n\n$$1.25\\times10^6 = \\frac{550(0.2827d_o^2)}{1+\\frac{39.02\\times10^6}{1600d_o^2}} = \\frac{155.5d_o^2}{1+\\frac{24{,}390}{d_o^2}}$$\n\n$$155.5d_o^4-1.25\\times10^6d_o^2-3.049\\times10^{10} = 0$$\n\n$$d_o^2 = \\frac{1.25\\times10^6+\\sqrt{(1.25\\times10^6)^2+4(155.5)(3.049\\times10^{10})}}{2(155.5)} = \\frac{1.25\\times10^6+4.531\\times10^6}{311} = 18{,}586\\ \\text{mm}^2$$\n\n$$d_o = 136.3\\ \\text{mm}, \\qquad d_i = 0.8(136.3) = 109\\ \\text{mm}$$\n\nThis is the required (limiting) diameter: the Rankine load increases with $d_o$, so the column must be at least this size. Adopting $d_o = 140$ mm and $d_i = 112$ mm gives a safe load of about 271 kN > 250 kN, so the section is adequate."
+ },
+ "new": {
+  "num": "20",
+  "marks": null,
+  "text": "A bolt is designed to take up direct tensile load of 25 kN and a shear load of 18 kN with a factor of safety of 3. The yield stress is 300 MPa. Calculate the size of the bolt using any three theories of failure. Assume Poisson' ratio as 0.3",
+  "part": "## Bolt under combined tension and shear (printed Q20)\n\n**Given:** direct tensile load $P = 25$ kN, shear load $V = 18$ kN, FOS = 3,\n$\\sigma_y = 300$ MPa, $\\nu = 0.3$.\n\nAllowable stress $= 300/3 = 100\\ \\text{N/mm}^2$. With bolt area $A = \\pi d^2/4$:\n\n$$\\sigma = \\frac{25{,}000}{A}, \\qquad \\tau = \\frac{18{,}000}{A}$$\n\n**Principal stresses** (the bolt surface is in plane stress, so $\\sigma_3 = 0$):\n\n$$R = \\sqrt{\\left(\\frac{\\sigma}{2}\\right)^2+\\tau^2} = \\frac{\\sqrt{12{,}500^2+18{,}000^2}}{A} = \\frac{21\\,914.6}{A}$$\n\n$$\\sigma_1 = \\frac{\\sigma}{2}+R = \\frac{34\\,414.6}{A}, \\qquad \\sigma_2 = \\frac{\\sigma}{2}-R = -\\frac{9\\,414.6}{A}$$\n\n**1. Rankine (maximum principal stress theory):** $\\sigma_1 = \\sigma_y/3$\n$\\Rightarrow \\dfrac{34\\,414.6}{A} \\le 100 \\Rightarrow A \\ge 344.1\\ \\text{mm}^2 \\Rightarrow d \\ge 20.9\\ \\text{mm}$.\n\n**2. Guest (maximum shear stress theory):** $\\dfrac{\\sigma_1-\\sigma_3}{2} = R \\le \\dfrac{300}{2(3)} = 50$\n$\\Rightarrow A \\ge 438.3\\ \\text{mm}^2 \\Rightarrow d \\ge 23.6\\ \\text{mm}$.\n\n**3. Saint-Venant (maximum principal strain theory):** $\\sigma_1-\\nu(\\sigma_2+\\sigma_3) \\le 100$\n$\\Rightarrow \\dfrac{34\\,414.6+0.3(9\\,414.6)}{A} = \\dfrac{37\\,239}{A} \\le 100 \\Rightarrow A \\ge 372.4\\ \\text{mm}^2 \\Rightarrow d \\ge 21.8\\ \\text{mm}$.\n\n(For reference, von Mises: $\\sqrt{\\sigma^2+3\\tau^2} = \\dfrac{39\\,963}{A} \\le 100 \\Rightarrow d \\ge 22.6\\ \\text{mm}$.)\n\n**Conclusion:** the three theories give 20.9, 23.6 and 21.8 mm; Guest's theory is\nthe most conservative, so $d \\approx 23.6$ mm and a standard M24 bolt is adopted.\nThe differences arise because each theory weights the tensile and shear parts\ndifferently; for ductile bolt steel the shear-based (Guest/von Mises)\npredictions are the most realistic."
+ }
+}

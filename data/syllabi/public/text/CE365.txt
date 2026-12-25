@@ -1,0 +1,510 @@
+Page | 15  
+ 
+SEMESTER 5 
+FUNCTIONAL DESIGN OF BUILDINGS 
+Course Code 
+MNCET509 
+CIE Marks 
+40 
+Teaching Hours/Week (L:T:P) 
+3:1:0 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+None 
+Course Type 
+Theory 
+Course Objectives: 
+1. To develop an understanding of acoustical design and noise control techniques .  
+2. To  Understand elemental concepts of natural and artificial lighting designs 
+3. To  know the principles involved in the design of buildings for thermal comfort and 
+influence of climate on design of buildings 
+SYLLABUS 
+Module 
+No. 
+Syllabus Description 
+Contact 
+Hours 
+1 
+Introduction to Functional Design Principles. Space Planning and 
+Circulation 
+Acoustical / Sonic Environment and acoustical comfort: Sound, Nature 
+of sound- Behavior of sound in enclosed spaces-Concept of Geometric 
+Acoustics-Reflection of sound and their applications- Absorption of 
+sound-Sound 
+absorption 
+coefficient-Human 
+Audibility 
+range- 
+Reverberation & Reverberation Time Calculation- Flanking paths- 
+Sound absorption-materials and fixings- Reverberation-Sabine’s 
+formula-Eyrings modification.-Basic design of the elements for the 
+required degree of sound insulation- Air and structure born noises-
+equivalent noise levels-day and night equivalent. 
+Acoustics, applications: Measures of noise control- Source-path and 
+receiving end. TL value and computation of TL value, Acoustical 
+defects- acoustical design of auditoriums and small lecture halls-
+Acoustical considerations of offices, hospitals and Industrial buildings.
+11 
+2 
+Indoor Environmental Quality: Day lighting, air ventilation, exhaust 
+systems, low VOC paints, materials & adhesives. Codes related to green 
+buildings: NBC, ECBC, ASHRAE, UPC, etc. 
+11 
+Downloaded from KTUNOTES.LIVE
+
+Page | 16  
+ 
+Natural lighting: Visual task requirements, Units of Light, Light, Vision 
+and Buildings, Standards of Lighting and Visual comfort-The sky as a 
+source of light, Daylight factor, Daylight penetration- Calculation of 
+daylight factor. Design of side-lit windows-BIS and CBRI methods- 
+skylights 
+Artificial lighting: Artificial lighting- illumination requirements-lux 
+meter – lamps and luminaries – polar distribution curves– Color 
+temperature and color rendering index- glare - Design of artificial 
+lighting – lumen method – point by point method. Basic idea of street 
+lighting and outside lighting 
+3 
+Thermal comfort: Factors affecting thermal comfort- effective 
+temperature- thermal comfort indices-ET-CET Charts- Bioclimatic 
+chart- Psychrometry and Psycrometric chart. 
+Earth-Sun relationship: Sun’s apparent movement with respect to the 
+earth. Solar angles- Computation of solar radiation on different 
+surfaces-solar path diagram-shadow-throw concept and design of 
+shading devices 
+Thermal design of buildings: Thermo physical properties of building 
+materials and thermal control: passive and active building design- 
+Steady and periodic heat flow through building envelope. 
+Design approaches: Climate conscious designs- Climatic zones in 
+India- orientation and shape of buildings in different climatic zones- 
+Passive solar-Active solar and Active approaches. 
+Requirements of buildings in tropical areas-Thermal insulation 
+11 
+4 
+Energy Efficiency: Environmental impact of building constructions, 
+Concepts of embodied energy, operational energy and life cycle energy. 
+Methods to reduce operational energy: Energy efficient building 
+envelopes, Solar Heat Gain Coefficient, U-Values for facade materials, 
+efficient lighting technologies, energy efficient and BEE rated 
+appliances for heating and air-conditioning systems in buildings, zero 
+ozone depleting potential (ODP) materials, wind and solar energy 
+harvesting, energy metering and monitoring, concept of NET ZERO 
+buildings. 
+11 
+Downloaded from KTUNOTES.LIVE
+
+Page | 17  
+ 
+Course Assessment Method 
+(CIE: 40 marks,  ESE: 60 marks) 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total
+ 2 Questions from each 
+module.  
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks.  
+ Two questions will be given from each module, out 
+of which 1 question should be answered.  
+ Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1
+Understand and apply the principles of acoustical design and sound 
+management in various built environments
+K2 
+CO2
+Design and evaluate indoor environmental quality systems with focus 
+on lighting, ventilation, and sustainable materials
+K3 
+CO3
+Understand and apply the principles of thermal comfort and thermal 
+design in buildings
+K2 
+CO4
+Understand and apply the principles of energy efficiency in building 
+construction and operation
+K2 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+CO-PO Mapping Table: 
+ 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+3 
+ 
+ 
+ 
+ 
+3 
+3 
+ 
+ 
+ 
+ 
+3 
+CO2 
+3 
+ 
+ 
+ 
+ 
+3 
+3 
+ 
+ 
+ 
+ 
+3 
+CO3 
+3 
+ 
+ 
+ 
+ 
+3 
+3 
+ 
+ 
+ 
+ 
+3 
+CO4 
+3 
+ 
+ 
+ 
+ 
+3 
+3 
+ 
+ 
+ 
+ 
+3 
+Downloaded from KTUNOTES.LIVE
+
+Page | 18  
+ 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+Architectural Design and 
+Drafting
+S.C. Rangwala 
+Charotar Publishing 
+House
+2018 
+2 
+Design of Buildings 
+H. L. N. G. Narasimhan 
+Oxford University 
+Press
+2018 
+3 
+Architectural Acoustics 
+Handbook 
+K. S. Krishnan and R. K. 
+Gupta 
+Wiley Eastern 
+Limited 
+2005 
+4 
+Architectural Lighting Design 
+Gary Steffy 
+Wiley 
+3rd Edition 
+(2017) 
+5 
+Environmental Design: An 
+Introduction for Architects and 
+Engineers
+S. C. Bhatia 
+PHI Learning 
+2017 
+6 
+Design of Solar Thermal 
+Systems 
+R. R. Ziyad and P. D. 
+Nagpal 
+Wiley 
+2015 
+7 
+Energy-Efficient Building 
+Systems: Green Strategies for 
+Operation and Maintenance 
+Kenny H. Chien 
+Wiley 
+2nd Edition 
+(2017) 
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year 
+1 
+Time-Saver Standards for 
+Building Types 
+Joseph De Chiara, 
+Michael J. Crosbie, and 
+John Callender
+McGraw-Hill 
+Education 
+4th Edition 
+(2001) 
+2 
+Architectural Design: A 
+Process of Inquiry
+Jon T. Lang 
+Van Nostrand 
+Reinhold
+1987 
+ 
+Video Links (NPTEL, SWAYAM…) 
+ 
+Link ID  
+1 
+  https://onlinecourses.nptel.ac.in/noc20_ce08/preview
+2 
+https://onlinecourses.nptel.ac.in/noc20_de10/preview
+3 
+ https://onlinecourses.nptel.ac.in/noc21_ar15/preview
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 19  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+FIFTH SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND YEAR
+Course Code: 
+Course Name:  
+Max. Marks: 60
+  Duration:      2 hours 30 minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks
+1 
+ 
+What is space planning in functional building design? 
+ 
+(3) 
+2 
+ 
+What is reverberation time? 
+ 
+(3) 
+3 
+ 
+What is a daylight factor ? 
+ 
+(3) 
+4 
+ 
+What is colour rendering index (CRI) in lighting? 
+ 
+(3) 
+5 
+ 
+List the main factors that affect thermal comfort in buildings? 
+ 
+(3) 
+6 
+ 
+What is the purpose of shading devices in buildings? 
+ 
+(3) 
+7 
+ 
+What is the difference between embodied energy and operational energy 
+in buildings? 
+ 
+(3) 
+8 
+ 
+What is a Net Zero building? 
+ 
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+a)
+Explain the basic principles of functional design and how space planning and 
+circulation affect the efficiency of a building.
+ 
+(9) 
+10
+a)
+Explain Sabine’s formula and Eyring’s modification in simple terms. How are 
+they used in designing rooms for proper sound control?
+ 
+(9)
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+a)
+Explain the key elements of indoor environmental quality in buildings. 
+ 
+(5) 
+b)
+Describe the principles of natural lighting in buildings. 
+ 
+(4) 
+12
+a)
+Compare artificial and natural lighting in buildings. Explain the basic 
+design methods used for artificial lighting, such as the lumen method and 
+point-by-point method. 
+ 
+(9) 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+13
+a)
+Explain the concept of thermal comfort. What are effective temperature 
+and thermal comfort indices, and how are they used in building design? 
+ 
+(9) 
+Downloaded from KTUNOTES.LIVE
+
+Page | 20  
+ 
+14
+a)
+Compare passive and active thermal control methods in buildings. What 
+are the thermophysical properties of building materials that affect heat 
+flow through the building envelope? 
+ 
+(9) 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+15
+a)
+Explain the environmental impact of building construction and the 
+concept of life cycle energy. 
+ 
+(9) 
+16
+a)
+What is the importance of energy metering and monitoring in buildings? 
+ 
+(5) 
+b)
+Discuss the use of renewable energy sources in building design. 
+ 
+(4) 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 21  
+ 
+ 
+ 
+ 
+SEMESTER 6 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

@@ -1,0 +1,6 @@
+  id   | question_id |     kind      |    verification_status     |                      file_path                       
+-------+-------------+---------------+----------------------------+------------------------------------------------------
+ 25990 |       26032 | page_fallback | fallback_needs_manual_crop | /figures/snippets/paper-1611/q26032.png?v=1797663209
+ 25779 |       25821 | page_fallback | fallback_needs_manual_crop | /figures/snippets/paper-1601/q25821.png?v=1797663207
+(2 rows)
+

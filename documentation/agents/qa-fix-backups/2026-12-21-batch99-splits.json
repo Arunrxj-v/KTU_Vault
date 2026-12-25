@@ -1,0 +1,86 @@
+{
+ "batch": 99,
+ "date": "2026-12-21",
+ "splits": [
+  {
+   "question": {
+    "id": 21468,
+    "paper_id": 1373,
+    "section": "Part B",
+    "question_number": "17",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Discuss the role of High Courts in state judiciary' l8 a) Explain the composition and functions of State Executive'",
+    "marks": 7,
+    "module_number": 4,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "semantic_cluster_id": null,
+    "answer_id": 23321,
+    "content_md": "## Part A: Role of High Courts in the State judiciary (Articles 214-231)\n\n### Composition\n- Each State has a High Court, and one court may serve several States or UTs (for example Gauhati, or Punjab and Haryana).\n- Each consists of a Chief Justice and such other judges as the President may determine (Article 216).\n- Judges are appointed by the President after consultation with the Chief Justice of India, the Governor and the Chief Justice of the High Court (Article 217, as interpreted by the Second and Third Judges Cases). Qualifications: a citizen who has held a High Court judicial office for ten years or been a High Court advocate for ten years. Retirement age: 62; removal is as for Supreme Court judges (Article 124(4)).\n\n### Jurisdiction and role\n- **Writ jurisdiction (Article 226):** wider than Article 32 - for fundamental rights and other legal rights.\n- **Appellate and original jurisdiction** in civil, criminal, revenue and constitutional matters.\n- **Superintendence (Article 227)** over subordinate courts and tribunals, power to transfer cases (228), and contempt power as a court of record (215).\n- Judicial review of State laws and executive action; guardian of citizens' rights, subject to the Supreme Court's appellate authority (Article 141).\n\n## Part B: Composition and functions of the State Executive (Articles 153-167)\n\n- **Governor:** the constitutional head of the State, appointed by the President (155) and holding office during his pleasure (156); powers include pardons (161), assent to Bills (200) and ordinances (213).\n- **Chief Minister and Council of Ministers:** the Governor appoints the CM, and the other ministers on the CM's advice (164). The Council aids and advises the Governor (163), except where the Constitution requires him to act in his discretion (for example choosing a CM in a hung Assembly, or reserving a Bill under Article 200). The Council is collectively responsible to the Assembly (164(2)), and its size may not exceed 15% of the Assembly (164(1A)).\n- **Functions:** policy-making and administration of the State, preparation of the budget and legislation, control of the police and civil services, and advice to the Governor.\n\nThe State executive mirrors the Union executive: a nominal head (Governor), a real executive (Chief Minister) and a legislature to which it is responsible.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 21426,
+     "question_id": 21468,
+     "file_path": "/figures/snippets/paper-1373/q21468.png?v=1797663154",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## Part A: Role of High Courts in the State judiciary (Articles 214-231)\n\n### Composition\n- Each State has a High Court, and one court may serve several States or UTs (for example Gauhati, or Punjab and Haryana).\n- Each consists of a Chief Justice and such other judges as the President may determine (Article 216).\n- Judges are appointed by the President after consultation with the Chief Justice of India, the Governor and the Chief Justice of the High Court (Article 217, as interpreted by the Second and Third Judges Cases). Qualifications: a citizen who has held a High Court judicial office for ten years or been a High Court advocate for ten years. Retirement age: 62; removal is as for Supreme Court judges (Article 124(4)).\n\n### Jurisdiction and role\n- **Writ jurisdiction (Article 226):** wider than Article 32 - for fundamental rights and other legal rights.\n- **Appellate and original jurisdiction** in civil, criminal, revenue and constitutional matters.\n- **Superintendence (Article 227)** over subordinate courts and tribunals, power to transfer cases (228), and contempt power as a court of record (215).\n- Judicial review of State laws and executive action; guardian of citizens' rights, subject to the Supreme Court's appellate authority (Article 141).\n",
+   "answer_part2": "## Composition and functions of the State Executive (Articles 153-167)\n\n- **Governor:** the constitutional head of the State, appointed by the President (155) and holding office during his pleasure (156); powers include pardons (161), assent to Bills (200) and ordinances (213).\n- **Chief Minister and Council of Ministers:** the Governor appoints the CM, and the other ministers on the CM's advice (164). The Council aids and advises the Governor (163), except where the Constitution requires him to act in his discretion (for example choosing a CM in a hung Assembly, or reserving a Bill under Article 200). The Council is collectively responsible to the Assembly (164(2)), and its size may not exceed 15% of the Assembly (164(1A)).\n- **Functions:** policy-making and administration of the State, preparation of the budget and legislation, control of the police and civil services, and advice to the Governor.\n\nThe State executive mirrors the Union executive: a nominal head (Governor), a real executive (Chief Minister) and a legislature to which it is responsible.\n"
+  },
+  {
+   "question": {
+    "id": 21471,
+    "paper_id": 1373,
+    "section": "Part B",
+    "question_number": "19",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Discuss the circumstances under which Parliament can make laws on subjects in the state lis. Z0 a) Discuss the role of Finance Commission in the distribution of financial resources 6",
+    "marks": 5,
+    "module_number": 5,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "semantic_cluster_id": null,
+    "answer_id": 23334,
+    "content_md": "## When Parliament can legislate on State List subjects\n\n- **Article 249:** if the Rajya Sabha resolves by two-thirds of members present and voting that it is necessary in the national interest, Parliament may legislate on a State subject - valid for one year and renewable.\n- **Article 250:** during a national emergency (Article 352) Parliament may legislate on any State subject; such laws expire six months after the emergency ends.\n- **Article 252:** if two or more States ask Parliament by resolution, it may legislate on a State subject for those States (for example the Wildlife Protection Act); only consenting States are bound.\n- **Article 253:** Parliament may legislate on any subject, including State List subjects, to implement international treaties and agreements.\n- **Article 356:** under President's rule, Parliament exercises the State legislature's powers (Article 357); such laws continue until repealed by the State legislature.\n- Article 246(4) also gives Parliament power over Union Territories.\n\n## Role of the Finance Commission (Article 280)\n\n- **Constitution:** the President constitutes it every five years or earlier, with a chairman and four members.\n- **Functions:**\n  (i) distribution between the Union and the States of the net proceeds of shared taxes (Article 270), and their allocation among States;\n  (ii) principles governing grants-in-aid to States (Article 275);\n  (iii) measures to augment State financial resources;\n  (iv) measures for local bodies (Articles 243I, 243Y).\n- **Role:** the recommendations are advisory but accepted by convention. The 15th Finance Commission (2021-26) recommended 41% vertical devolution, with horizontal criteria including income distance (45%), area, population, forest and ecology, demographic performance and tax effort. It is the central institution of fiscal federalism, though the Union has been criticised for narrowing the States' share through cesses and surcharges outside the divisible pool.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 21429,
+     "question_id": 21471,
+     "file_path": "/figures/snippets/paper-1373/q21471.png?v=1797663155",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## When Parliament can legislate on State List subjects\n\n- **Article 249:** if the Rajya Sabha resolves by two-thirds of members present and voting that it is necessary in the national interest, Parliament may legislate on a State subject - valid for one year and renewable.\n- **Article 250:** during a national emergency (Article 352) Parliament may legislate on any State subject; such laws expire six months after the emergency ends.\n- **Article 252:** if two or more States ask Parliament by resolution, it may legislate on a State subject for those States (for example the Wildlife Protection Act); only consenting States are bound.\n- **Article 253:** Parliament may legislate on any subject, including State List subjects, to implement international treaties and agreements.\n- **Article 356:** under President's rule, Parliament exercises the State legislature's powers (Article 357); such laws continue until repealed by the State legislature.\n- Article 246(4) also gives Parliament power over Union Territories.\n",
+   "answer_part2": "## Role of the Finance Commission (Article 280)\n\n- **Constitution:** the President constitutes it every five years or earlier, with a chairman and four members.\n- **Functions:**\n  (i) distribution between the Union and the States of the net proceeds of shared taxes (Article 270), and their allocation among States;\n  (ii) principles governing grants-in-aid to States (Article 275);\n  (iii) measures to augment State financial resources;\n  (iv) measures for local bodies (Articles 243I, 243Y).\n- **Role:** the recommendations are advisory but accepted by convention. The 15th Finance Commission (2021-26) recommended 41% vertical devolution, with horizontal criteria including income distance (45%), area, population, forest and ecology, demographic performance and tax effort. It is the central institution of fiscal federalism, though the Union has been criticised for narrowing the States' share through cesses and surcharges outside the divisible pool.\n"
+  }
+ ]
+}

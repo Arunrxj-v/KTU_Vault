@@ -1,0 +1,70 @@
+{
+ "batch": 189,
+ "date": "2026-12-23",
+ "rows": [
+  {
+   "question": {
+    "id": 27096,
+    "paper_id": 1660,
+    "section": "Part B",
+    "question_number": "12",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Find the solution of the wave equation corresponding to the when 0< x triangular initial deflection f(x) = and initial 2k(l-x) when velocity zero. A bar of 1Ocm long, with insulated sides has its ends A and B maintained at temperatures 50\u00b0C and 100\u00b0c respectively, until steady state conditions prevail. The temperature A is suddenly raised to 9o'\u00b0C and at the same time that at B is lowered to 6o\u00b0C. Find the temperature distribution in the bar at",
+    "marks": null,
+    "module_number": 2,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "31dd62004a6c59327d47e12027465fce548e6bde940a4a0d75465d16a8ba44f6",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.962708+00:00",
+    "answer_id": 22254,
+    "content_md": "## Part (a): Triangular initial deflection, zero initial velocity\n\nFor the wave equation on $0 < x < l$ with fixed ends,\n\n$$y(x,t) = \\sum_{n=1}^{\\infty} b_n\\sin\\frac{n\\pi x}{l}\\cos\\frac{n\\pi at}{l}, \\qquad b_n = \\frac{2}{l}\\int_0^l f(x)\\sin\\frac{n\\pi x}{l}\\,dx,$$\n\nwith $f(x) = \\frac{2kx}{l}$ for $0 < x < \\frac{l}{2}$ and $f(x) = \\frac{2k(l-x)}{l}$ for $\\frac{l}{2} < x < l$ (peak value $k$ at $x = l/2$).\n\nSplitting the integral at $l/2$ and using $\\int x\\sin\\frac{n\\pi x}{l}\\,dx = -\\frac{lx}{n\\pi}\\cos\\frac{n\\pi x}{l} + \\frac{l^2}{n^2\\pi^2}\\sin\\frac{n\\pi x}{l}$, the two halves combine to\n\n$$b_n = \\frac{8k}{n^2\\pi^2}\\sin\\frac{n\\pi}{2} = \\begin{cases}\\pm\\dfrac{8k}{n^2\\pi^2}, & n\\text{ odd},\\\\[2mm] 0, & n\\text{ even},\\end{cases}$$\n\nwith the sign $(-1)^{(n-1)/2}$. Hence\n\n$$\\boxed{y(x,t) = \\frac{8k}{\\pi^2}\\sum_{n\\text{ odd}}\\frac{(-1)^{(n-1)/2}}{n^2}\\sin\\frac{n\\pi x}{l}\\cos\\frac{n\\pi at}{l}.}$$\n\n## Part (b): Bar with ends suddenly changed\n\nInitially the ends $A$ ($x=0$) and $B$ ($x=10$ cm) are at $50^\\circ$C and $100^\\circ$C, so $u_{s1}(x) = 50 + 5x$. At $t=0$ the end temperatures become $90^\\circ$C and $60^\\circ$C; the new steady state is $u_{s2}(x) = 90 - 3x$. Writing $u = u_{s2} + w$, the transient $w$ satisfies\n\n$$w_t = \\alpha^2 w_{xx}, \\qquad w(0,t) = w(10,t) = 0, \\qquad w(x,0) = (50 + 5x) - (90 - 3x) = 8x - 40.$$\n\nSeparation gives $w = \\sum c_n\\sin\\frac{n\\pi x}{10}\\,e^{-\\alpha^2n^2\\pi^2t/100}$ with\n\n$$c_n = \\frac{2}{10}\\int_0^{10}(8x-40)\\sin\\frac{n\\pi x}{10}\\,dx = \\begin{cases}0, & n\\text{ odd},\\\\[1mm] -\\dfrac{160}{n\\pi}, & n\\text{ even}.\\end{cases}$$\n\nTherefore\n\n$$\\boxed{u(x,t) = 90 - 3x - \\frac{160}{\\pi}\\sum_{\\substack{n\\ge2\\\\ n\\text{ even}}}\\frac{1}{n}\\sin\\frac{n\\pi x}{10}\\,e^{-\\alpha^2n^2\\pi^2t/100}.}$$",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T23:45:40.81077+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1660/q27096.png?v=1798030809",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 2,
+     "verification_status": "resolved_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1660/q27096.png?v=1798030809",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "14",
+     "sub": "a",
+     "marks": 7,
+     "text": "Find the solution of the wave equation d2u/dt2 = a2 d2u/dx2, corresponding to the triangular initial deflection f(x) = 2kx/l when 0 < x < l/2 and f(x) = 2k(l-x)/l when l/2 < x < l, and initial velocity zero.",
+     "answer_md": "## Part (a): Triangular initial deflection, zero initial velocity\n\nFor the wave equation on $0 < x < l$ with fixed ends,\n\n$$y(x,t) = \\sum_{n=1}^{\\infty} b_n\\sin\\frac{n\\pi x}{l}\\cos\\frac{n\\pi at}{l}, \\qquad b_n = \\frac{2}{l}\\int_0^l f(x)\\sin\\frac{n\\pi x}{l}\\,dx,$$\n\nwith $f(x) = \\frac{2kx}{l}$ for $0 < x < \\frac{l}{2}$ and $f(x) = \\frac{2k(l-x)}{l}$ for $\\frac{l}{2} < x < l$ (peak value $k$ at $x = l/2$).\n\nSplitting the integral at $l/2$ and using $\\int x\\sin\\frac{n\\pi x}{l}\\,dx = -\\frac{lx}{n\\pi}\\cos\\frac{n\\pi x}{l} + \\frac{l^2}{n^2\\pi^2}\\sin\\frac{n\\pi x}{l}$, the two halves combine to\n\n$$b_n = \\frac{8k}{n^2\\pi^2}\\sin\\frac{n\\pi}{2} = \\begin{cases}\\pm\\dfrac{8k}{n^2\\pi^2}, & n\\text{ odd},\\\\[2mm] 0, & n\\text{ even},\\end{cases}$$\n\nwith the sign $(-1)^{(n-1)/2}$. Hence\n\n$$\\boxed{y(x,t) = \\frac{8k}{\\pi^2}\\sum_{n\\text{ odd}}\\frac{(-1)^{(n-1)/2}}{n^2}\\sin\\frac{n\\pi x}{l}\\cos\\frac{n\\pi at}{l}.}$$"
+    },
+    {
+     "num": "14",
+     "sub": "b",
+     "marks": 7,
+     "text": "A bar of 10cm long, with insulated sides has its ends A and B maintained at temperatures 50 degree C and 100 degree C respectively, until steady state conditions prevail. The temperature at A is suddenly raised to 90 degree C and at the same time that at B is lowered to 60 degree C. Find the temperature distribution in the bar at time t.",
+     "answer_md": "## Part (b): Bar with ends suddenly changed\n\nInitially the ends $A$ ($x=0$) and $B$ ($x=10$ cm) are at $50^\\circ$C and $100^\\circ$C, so $u_{s1}(x) = 50 + 5x$. At $t=0$ the end temperatures become $90^\\circ$C and $60^\\circ$C; the new steady state is $u_{s2}(x) = 90 - 3x$. Writing $u = u_{s2} + w$, the transient $w$ satisfies\n\n$$w_t = \\alpha^2 w_{xx}, \\qquad w(0,t) = w(10,t) = 0, \\qquad w(x,0) = (50 + 5x) - (90 - 3x) = 8x - 40.$$\n\nSeparation gives $w = \\sum c_n\\sin\\frac{n\\pi x}{10}\\,e^{-\\alpha^2n^2\\pi^2t/100}$ with\n\n$$c_n = \\frac{2}{10}\\int_0^{10}(8x-40)\\sin\\frac{n\\pi x}{10}\\,dx = \\begin{cases}0, & n\\text{ odd},\\\\[1mm] -\\dfrac{160}{n\\pi}, & n\\text{ even}.\\end{cases}$$\n\nTherefore\n\n$$\\boxed{u(x,t) = 90 - 3x - \\frac{160}{\\pi}\\sum_{\\substack{n\\ge2\\\\ n\\text{ even}}}\\frac{1}{n}\\sin\\frac{n\\pi x}{10}\\,e^{-\\alpha^2n^2\\pi^2t/100}.}$$"
+    }
+   ]
+  }
+ ]
+}

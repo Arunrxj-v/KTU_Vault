@@ -1,0 +1,46 @@
+{
+  "question": {
+    "id": 5400,
+    "paper_id": 366,
+    "section": "Part A",
+    "question_number": "2",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Dimsianilm Fig.l a) Explain different tlpes of weld b) Determine the tensile strength of ISA 125 x 95.x 8 mm connected to the gusset plate of 10mm through the shorter leg by 4,1\\/n0 bolts arranged in one row. The grade of steel is Fe410. Take p : 65 mm ,Edge & End distance :40mm a) Explain the purpose of lug angles in tension member connection? b) Determine the design tensile strength of the plate 200 x 10mm with the holes as shown below if the yield shength and ultimate shength of steel are 250MPa and 4l0MPa. M20 bolts and lOmm thick gusset plates are used.",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "question_number_inferred"
+    ],
+    "question_hash": "85fb424db593cf7ad839f941b9d36bdb8e9aa31991735d77013b16426c6866fe",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:14.922533+00:00"
+  },
+  "answer": {
+    "id": 8091,
+    "question_id": 5400,
+    "content_md": "## (a) Types of welds\n\n**Butt welds:** the plates are in line and the weld fills the full thickness. Shapes: square (thin plates), single-V, double-V, single-U, double-U, single-J and double-J (thicker plates). They are strong (full-penetration butt welds can develop the member) but need edge preparation.\n\n**Fillet welds:** triangular welds in the corner between two surfaces, the most common type. The throat thickness is $0.7s$ for a $45^\\circ$ equal-leg fillet. They may be:\n- side or longitudinal fillet (parallel to the load),\n- end fillet (perpendicular to the load),\n- combined side and end fillet.\n\n**Plug and slot welds:** used to join overlapping plates where fillet welding is not possible.\n\n**Other types:** seam welds (resistance), spot welds, and shop versus field welds. Fillet welds are designed for the throat area, $1.5 \\times$ effective length $\\times$ throat, per IS 800 cl. 10.5.\n\n## (b) Tensile strength of ISA 125 x 95 x 8 connected through the shorter leg\n\n$A_g = 1696$ mm$^2$ (nominal, $8(125+95-8)$), $f_y = 250$, $f_u = 410$ N/mm$^2$, $d_0 = 22$ mm, one row of 4 M20 bolts, pitch 65 mm, edge 40 mm.\n\n**Yielding:**\n\n$$T_{dg} = \\frac{1696\\times250}{1.1} = 385.5\\ \\text{kN}$$\n\n**Net section** (shorter 95 mm leg connected):\n\n$$A_1 = (95-22)\\times8 = 584\\ \\text{mm}^2,\\qquad A_2 = 125\\times8 = 1000\\ \\text{mm}^2$$\n\n$$k = \\frac{3A_1}{3A_1+A_2} = \\frac{1752}{2752} = 0.637,\\qquad A_n = 584+0.637\\times1000 = 1221\\ \\text{mm}^2$$\n\n$$T_{dn} = \\frac{0.9\\times1221\\times410}{1.1} = 409\\ \\text{kN}$$\n\n**Block shear:** $A_{vg} = (40+3\\times65)\\times8 = 1880$ mm$^2$, $A_{vn} = 1880-3.5\\times22\\times8 = 1264$ mm$^2$, $A_{tn} \\approx 1352$ mm$^2$:\n\n$$T_{db} = \\min(751,\\ 719) = 719\\ \\text{kN}$$\n\n**Design strength:** $T_d = \\min(385.5,\\ 409,\\ 719) = 385.5$ kN, governed by yielding.\n\nThe 4-bolt connection (about 181 kN for class 4.6) is weaker than the member and would have to be increased to develop it.\n\n## (c) Purpose of lug angles\n\nA lug angle is a short angle with one leg bolted to the outstanding leg of the tension angle and the other to the gusset. It serves to:\n- transfer the force from the outstanding leg, reducing **shear lag**;\n- increase the effective net area and hence the efficiency at the connection;\n- shorten the number of bolts needed in the main angle's connected leg;\n- distribute the load more evenly across the angle.\n\nThe lug angle and its connections are designed for the force in the outstanding leg (with a margin per IS 800), and it should be placed as close to the end of the member as possible.\n\n## (d) Tensile strength of a 200 x 10 mm plate\n\nGiven $f_y = 250$, $f_u = 410$ N/mm$^2$, M20 holes ($d_0=22$ mm), 10 mm gusset.\n\n$$A_g = 2000\\ \\text{mm}^2,\\qquad T_{dg} = \\frac{2000\\times250}{1.1} = 454.5\\ \\text{kN}$$\n\nThe hole pattern decides the net section (the figure is not available in the text):\n\n- one hole in the chain: $A_n = (200-22)\\times10 = 1780$ mm$^2$ \u2192 $T_{dn} = 0.9\\times1780\\times410/1.1 = 597$ kN\n- two holes in a row: $A_n = (200-44)\\times10 = 1560$ mm$^2$ \u2192 $T_{dn} = 523$ kN\n- staggered chain: $A_n = A_g - \\sum td_0 + \\sum \\frac{s^2}{4g}t$\n\nBlock shear at the end (e.g. 40 mm edge, 2 bolts at 60 mm): $A_{vg}=1600$, $A_{vn}=1050$, $A_{tn}=1560$ mm$^2$ gives $T_{db}\\approx 820$ kN. Hence $T_d$ is 454.5 kN (yielding) or the net-section value depending on the hole layout, and the connection should be proportioned to it.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "generation_ms": null,
+    "generated_at": "2026-12-18 15:09:54.028049+00:00"
+  },
+  "figure": {
+    "id": 5358,
+    "question_id": 5400,
+    "file_path": "/figures/snippets/paper-366/q5400.png?v=1797662980",
+    "caption": "Original question paper snippet (page 1)",
+    "kind": "snippet",
+    "source_page": 1,
+    "verification_status": "auto_cropped"
+  }
+}

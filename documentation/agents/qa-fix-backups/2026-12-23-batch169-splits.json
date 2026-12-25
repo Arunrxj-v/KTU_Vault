@@ -1,0 +1,163 @@
+{
+ "batch": 169,
+ "date": "2026-12-23",
+ "splits": [
+  {
+   "question": {
+    "id": 26670,
+    "paper_id": 1641,
+    "section": "Part B",
+    "question_number": "12",
+    "subquestion": "a",
+    "choice_group": null,
+    "question_text": "Describe the features of the WiMAX system architecture with the help ofa neat block diagram. Explain with necessary equations the relation between co-channel signal-to- interference ratio, cluster size and system in a cellular system. Pagelof3 Module H Derive the expression for the impulse response model of a multipath channel expression for capacity of flat fading AWGN channel with CSIR.",
+    "marks": null,
+    "module_number": 1,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "39ad6b0ab8118f274567998fa39d9f83ed2ae60c02b49fb2958970038eaafd5e",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:38.017791+00:00",
+    "answer_id": 21747,
+    "content_md": "# WiMAX architecture and related topics\n\n## 1. WiMAX system architecture (IEEE 802.16)\n\n```\n MS/SS\n   |  R1 (air interface, OFDMA)\n [ BS ] ----R6---- [ ASN-GW ] ----R3---- [ CSN: AAA, DHCP, HA ] ---> Internet / IMS\n   |                    |                        |\n   +------R8 (BS-BS)--+                        +--- R5 (CSN-CSN)\n```\n\nComponents:\n- **MS/SS** (Mobile/Local Subscriber Station): the user terminal.\n- **ASN (Access Service Network)**: base stations (BS) plus the ASN gateway (ASN-GW). The BS handles radio access (PHY/MAC, scheduling, handover); the gateway aggregates BSs, relays authentication, and anchors paging and mobility.\n- **CSN (Connectivity Service Network)**: AAA server, DHCP server, Home Agent (Mobile IP), policy and charging functions, and the gateway to other networks (Internet, IMS).\n- **NAP/NSP**: the network access provider owns the ASN; the network service provider owns the CSN.\n\nInterfaces: R1 (MS-BS, air interface), R2 (MS-CSN logical), R3 (ASN-CSN), R4 (BS-ASN-GW), R5 (CSN-CSN), R6 (BS-ASN-GW), R8 (BS-BS for handover). The PHY uses scalable OFDMA (128-2048 point FFT) and the MAC is connection-oriented with QoS classes (UGS, rtPS, nrtPS, BE).\n\n## 2. Co-channel SIR, cluster size and system capacity\n\nFor a hexagonal layout with cell radius $R$ and cluster size $N$, the reuse distance is $D = R\\sqrt{3N}$. With path loss proportional to $d^{-\\kappa}$ and $i_0$ first-tier co-channel interferers,\n\n$$\\frac{S}{I} = \\frac{P_t R^{-\\kappa}}{i_0 P_t D^{-\\kappa}} = \\frac{1}{i_0}\\left(\\frac{D}{R}\\right)^{\\kappa} = \\frac{(3N)^{\\kappa/2}}{i_0}.$$\n\nExample: $N = 7$, $\\kappa = 4$, $i_0 = 6$ gives $S/I = 21^{2}/6 = 73.5$, i.e. $18.7$ dB. The capacity per unit area is proportional to the channels per cell divided by $N$, so a smaller $N$ raises capacity but lowers SIR - the classical trade-off.\n\n## 3. Impulse-response model of a multipath channel\n\nThe wideband channel is a time-varying linear filter with impulse response\n\n$$h(\\tau,t) = \\sum_{k} a_k(t)\\, e^{j\\theta_k(t)}\\,\\delta(\\tau-\\tau_k(t)),$$\n\nwhere $a_k$, $\\theta_k = 2\\pi f_c\\tau_k$ and $\\tau_k$ are the amplitude, phase and excess delay of the $k$-th path. The received signal is\n\n$$r(t) = \\int_{-\\infty}^{\\infty} h(\\tau,t)\\,s(t-\\tau)\\,d\\tau + n(t).$$\n\nSampled at the symbol rate with $L$ resolvable taps,\n\n$$h_l(n) = \\sum_i a_i(n)\\, e^{-j2\\pi f_c\\tau_i(n)}\\,\\operatorname{sinc}\\!\\left(l-\\frac{\\tau_i(n)}{T_s}\\right),$$\n\nand a common model uses the exponential power-delay profile $E[|h_l|^2] = e^{-lT_s/\\tau_{rms}}$. The rms delay spread fixes the coherence bandwidth $B_c \\approx 1/(5\\tau_{rms})$.\n\n## 4. Capacity of a flat-fading AWGN channel with CSIR\n\nWith perfect channel state information at the receiver but none at the transmitter, the transmitter cannot adapt its power, so constant power $P$ is optimal and the instantaneous capacity for gain $h$ is\n\n$$C(h) = B\\log_2\\left(1+\\frac{P|h|^2}{N_0B}\\right).$$\n\nAveraging over the fading distribution gives the ergodic capacity\n\n$$C = B\\int_0^\\infty \\log_2\\left(1+\\frac{P|h|^2}{N_0B}\\right) p_{|h|^2}(|h|^2)\\, d|h|^2.$$\n\nFor Rayleigh fading, with $\\gamma = P|h|^2/(N_0B)$ exponential of mean $\\bar\\gamma$,\n\n$$C = B\\int_0^\\infty \\log_2(1+\\gamma)\\frac{1}{\\bar\\gamma}e^{-\\gamma/\\bar\\gamma}\\,d\\gamma \\approx B\\log_2(e)\\,e^{1/\\bar\\gamma}E_1(1/\\bar\\gamma).$$\n\nFor pure AWGN (constant $h$) this reduces to $C = B\\log_2(1+SNR)$. With CSIT, water-filling over time can improve on constant power.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [
+     {
+      "kind": "textbook",
+      "title": "Rappaport, Wireless Communications: Principles and Practice"
+     }
+    ],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T23:29:46.146759+00:00"
+   },
+   "keep": {
+    "text": "Describe the features of the WiMAX system architecture with the help of a neat block diagram. Explain with necessary equations the relation between co-channel signal-to-interference ratio, cluster size and system in a cellular system.",
+    "num": "12",
+    "sub": "",
+    "marks": 14
+   },
+   "keep_part": "# WiMAX architecture and related topics\n\n## 1. WiMAX system architecture (IEEE 802.16)\n\n```\n MS/SS\n   |  R1 (air interface, OFDMA)\n [ BS ] ----R6---- [ ASN-GW ] ----R3---- [ CSN: AAA, DHCP, HA ] ---> Internet / IMS\n   |                    |                        |\n   +------R8 (BS-BS)--+                        +--- R5 (CSN-CSN)\n```\n\nComponents:\n- **MS/SS** (Mobile/Local Subscriber Station): the user terminal.\n- **ASN (Access Service Network)**: base stations (BS) plus the ASN gateway (ASN-GW). The BS handles radio access (PHY/MAC, scheduling, handover); the gateway aggregates BSs, relays authentication, and anchors paging and mobility.\n- **CSN (Connectivity Service Network)**: AAA server, DHCP server, Home Agent (Mobile IP), policy and charging functions, and the gateway to other networks (Internet, IMS).\n- **NAP/NSP**: the network access provider owns the ASN; the network service provider owns the CSN.\n\nInterfaces: R1 (MS-BS, air interface), R2 (MS-CSN logical), R3 (ASN-CSN), R4 (BS-ASN-GW), R5 (CSN-CSN), R6 (BS-ASN-GW), R8 (BS-BS for handover). The PHY uses scalable OFDMA (128-2048 point FFT) and the MAC is connection-oriented with QoS classes (UGS, rtPS, nrtPS, BE).\n\n## 2. Co-channel SIR, cluster size and system capacity\n\nFor a hexagonal layout with cell radius $R$ and cluster size $N$, the reuse distance is $D = R\\sqrt{3N}$. With path loss proportional to $d^{-\\kappa}$ and $i_0$ first-tier co-channel interferers,\n\n$$\\frac{S}{I} = \\frac{P_t R^{-\\kappa}}{i_0 P_t D^{-\\kappa}} = \\frac{1}{i_0}\\left(\\frac{D}{R}\\right)^{\\kappa} = \\frac{(3N)^{\\kappa/2}}{i_0}.$$\n\nExample: $N = 7$, $\\kappa = 4$, $i_0 = 6$ gives $S/I = 21^{2}/6 = 73.5$, i.e. $18.7$ dB. The capacity per unit area is proportional to the channels per cell divided by $N$, so a smaller $N$ raises capacity but lowers SIR - the classical trade-off.",
+   "parts": [
+    {
+     "meta": {
+      "num": "13",
+      "sub": "",
+      "marks": 14,
+      "text": "Derive the expression for the impulse response model of a multipath channel. Describe the concept of ergodic capacity in flat fading channels. Give the expression for capacity of flat fading AWGN channel with CSIR."
+     },
+     "content": "## 3. Impulse-response model of a multipath channel\n\nThe wideband channel is a time-varying linear filter with impulse response\n\n$$h(\\tau,t) = \\sum_{k} a_k(t)\\, e^{j\\theta_k(t)}\\,\\delta(\\tau-\\tau_k(t)),$$\n\nwhere $a_k$, $\\theta_k = 2\\pi f_c\\tau_k$ and $\\tau_k$ are the amplitude, phase and excess delay of the $k$-th path. The received signal is\n\n$$r(t) = \\int_{-\\infty}^{\\infty} h(\\tau,t)\\,s(t-\\tau)\\,d\\tau + n(t).$$\n\nSampled at the symbol rate with $L$ resolvable taps,\n\n$$h_l(n) = \\sum_i a_i(n)\\, e^{-j2\\pi f_c\\tau_i(n)}\\,\\operatorname{sinc}\\!\\left(l-\\frac{\\tau_i(n)}{T_s}\\right),$$\n\nand a common model uses the exponential power-delay profile $E[|h_l|^2] = e^{-lT_s/\\tau_{rms}}$. The rms delay spread fixes the coherence bandwidth $B_c \\approx 1/(5\\tau_{rms})$.\n\n## 4. Capacity of a flat-fading AWGN channel with CSIR\n\nWith perfect channel state information at the receiver but none at the transmitter, the transmitter cannot adapt its power, so constant power $P$ is optimal and the instantaneous capacity for gain $h$ is\n\n$$C(h) = B\\log_2\\left(1+\\frac{P|h|^2}{N_0B}\\right).$$\n\nAveraging over the fading distribution gives the ergodic capacity\n\n$$C = B\\int_0^\\infty \\log_2\\left(1+\\frac{P|h|^2}{N_0B}\\right) p_{|h|^2}(|h|^2)\\, d|h|^2.$$\n\nFor Rayleigh fading, with $\\gamma = P|h|^2/(N_0B)$ exponential of mean $\\bar\\gamma$,\n\n$$C = B\\int_0^\\infty \\log_2(1+\\gamma)\\frac{1}{\\bar\\gamma}e^{-\\gamma/\\bar\\gamma}\\,d\\gamma \\approx B\\log_2(e)\\,e^{1/\\bar\\gamma}E_1(1/\\bar\\gamma).$$\n\nFor pure AWGN (constant $h$) this reduces to $C = B\\log_2(1+SNR)$. With CSIT, water-filling over time can improve on constant power."
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26700,
+    "paper_id": 1642,
+    "section": "Part B",
+    "question_number": "20",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Define the flag register of 8085 and explain the working of each pin. Draw the block diagram of 8085 architecture. Explains the cause of the errors in the following instructions",
+    "marks": null,
+    "module_number": 1,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "93244abb0f2e0a0b6bf4aea2dede52a3d404c18179e26484162330037ed4ba82",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:38.031429+00:00",
+    "answer_id": 25580,
+    "content_md": "## (a) Flag register of the 8085\n\nThe 8085 has an 8-bit flag register that forms the lower half of the PSW (Program Status Word). Only five bits are used:\n\n| Bit | Flag | Meaning |\n|---|---|---|\n| D7 | S (Sign) | set when the MSB of the result is 1 (treated as negative) |\n| D6 | Z (Zero) | set when the result is zero |\n| D5 | - | undefined |\n| D4 | AC (Auxiliary Carry) | carry from bit 3 to bit 4; used by DAA for BCD arithmetic |\n| D3 | - | undefined |\n| D2 | P (Parity) | set when the result has an even number of 1s |\n| D1 | - | undefined |\n| D0 | CY (Carry) | set on a carry out of the MSB, or borrow in subtraction |\n\nThe flags are updated by arithmetic and logical instructions and are tested by conditional instructions (JZ, JNZ, JC, JNC, JP, JM). The PSW is saved and restored with `PUSH PSW` / `POP PSW`.\n\n## (b) Block diagram of the 8085\n\n```\n                 \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n   A15-A8  \u25c4\u2500\u2500\u2500\u2500\u2500\u2524 address buffer                                       \u2502\n                 \u2502                                                      \u2502\n   AD7-AD0 \u25c4\u2500\u2500\u2500\u2500\u25ba\u2524 address/data buffer                                  \u2502\n                 \u2502        \u2502                                             \u2502\n                 \u2502        \u25bc                \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510         \u2502\n                 \u2502   \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510  \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2510 \u2502 instruction      \u2502         \u2502\n                 \u2502   \u2502   ALU   \u2502\u25c4\u25ba\u2502  A   \u2502 \u2502 register and     \u2502         \u2502\n                 \u2502   \u2514\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2518  \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2518 \u2502 decoder          \u2502         \u2502\n                 \u2502        \u2502                \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518         \u2502\n                 \u2502   \u250c\u2500\u2500\u2500\u2500\u25bc\u2500\u2500\u2500\u2500\u2510                    \u25bc                   \u2502\n                 \u2502   \u2502flag reg \u2502             \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510           \u2502\n                 \u2502   \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518             \u2502 timing and   \u2502\u2500\u25ba control \u2502\n                 \u2502   \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510    \u2502 control      \u2502   signals \u2502\n                 \u2502   \u2502 B C D E H L, SP, \u2502    \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518           \u2502\n                 \u2502   \u2502 PC, temp regs    \u2502                              \u2502\n                 \u2502   \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518    \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510          \u2502\n                 \u2502                           \u2502 interrupt    \u2502          \u2502\n                 \u2502                           \u2502 control      \u2502          \u2502\n                 \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\nMain units: the ALU and accumulator, flag register, general-purpose registers B-L, stack pointer and program counter, instruction register/decoder, timing and control unit, interrupt control, serial I/O control, and the address and address/data buffers driving the 16-bit address bus and 8-bit data bus.\n\n## (c) Errors in the given instructions\n\nThe actual instruction list was not included in the extracted question text, so the checking method and illustrative examples are given:\n\n- Check that the operands are of the type allowed (register, direct, immediate `#`, register indirect `M`).\n- Check the immediate size: the 8085 accumulator is 8-bit.\n- Check that register pairs are valid: only B-C, D-E and H-L (with M = memory through H-L).\n\nIllustrative examples:\n- `MVI A, B` - error: MVI needs immediate data; register-to-register transfer is `MOV A, B`.\n- `MOV A, #25H` - error: MOV does not take immediate data; correct is `MVI A, 25H`.\n- `MVI A, 300H` - error: a 16-bit immediate value cannot be loaded into the 8-bit accumulator.\n- `LDAX B` - valid: loads A from the address in B-C.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T01:40:54.339682+00:00"
+   },
+   "keep": {
+    "text": "Define the flag register of 8085 and explain the working of each pin. Draw the block diagram of 8085 architecture.",
+    "num": "11",
+    "sub": "",
+    "marks": 14
+   },
+   "keep_part": "## (a) Flag register of the 8085\n\nThe 8085 has an 8-bit flag register that forms the lower half of the PSW (Program Status Word). Only five bits are used:\n\n| Bit | Flag | Meaning |\n|---|---|---|\n| D7 | S (Sign) | set when the MSB of the result is 1 (treated as negative) |\n| D6 | Z (Zero) | set when the result is zero |\n| D5 | - | undefined |\n| D4 | AC (Auxiliary Carry) | carry from bit 3 to bit 4; used by DAA for BCD arithmetic |\n| D3 | - | undefined |\n| D2 | P (Parity) | set when the result has an even number of 1s |\n| D1 | - | undefined |\n| D0 | CY (Carry) | set on a carry out of the MSB, or borrow in subtraction |\n\nThe flags are updated by arithmetic and logical instructions and are tested by conditional instructions (JZ, JNZ, JC, JNC, JP, JM). The PSW is saved and restored with `PUSH PSW` / `POP PSW`.\n\n## (b) Block diagram of the 8085\n\n```\n                 \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n   A15-A8  \u25c4\u2500\u2500\u2500\u2500\u2500\u2524 address buffer                                       \u2502\n                 \u2502                                                      \u2502\n   AD7-AD0 \u25c4\u2500\u2500\u2500\u2500\u25ba\u2524 address/data buffer                                  \u2502\n                 \u2502        \u2502                                             \u2502\n                 \u2502        \u25bc                \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510         \u2502\n                 \u2502   \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510  \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2510 \u2502 instruction      \u2502         \u2502\n                 \u2502   \u2502   ALU   \u2502\u25c4\u25ba\u2502  A   \u2502 \u2502 register and     \u2502         \u2502\n                 \u2502   \u2514\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2518  \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2518 \u2502 decoder          \u2502         \u2502\n                 \u2502        \u2502                \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518         \u2502\n                 \u2502   \u250c\u2500\u2500\u2500\u2500\u25bc\u2500\u2500\u2500\u2500\u2510                    \u25bc                   \u2502\n                 \u2502   \u2502flag reg \u2502             \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510           \u2502\n                 \u2502   \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518             \u2502 timing and   \u2502\u2500\u25ba control \u2502\n                 \u2502   \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510    \u2502 control      \u2502   signals \u2502\n                 \u2502   \u2502 B C D E H L, SP, \u2502    \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518           \u2502\n                 \u2502   \u2502 PC, temp regs    \u2502                              \u2502\n                 \u2502   \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518    \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510          \u2502\n                 \u2502                           \u2502 interrupt    \u2502          \u2502\n                 \u2502                           \u2502 control      \u2502          \u2502\n                 \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\nMain units: the ALU and accumulator, flag register, general-purpose registers B-L, stack pointer and program counter, instruction register/decoder, timing and control unit, interrupt control, serial I/O control, and the address and address/data buffers driving the 16-bit address bus and 8-bit data bus.",
+   "parts": [
+    {
+     "meta": {
+      "num": "12",
+      "sub": "a",
+      "marks": 14,
+      "text": "Explain the cause of the errors in the following instructions: MOV R0, R4; CPL P1; PUSH A; MOV @R2, #4; MOV 2,3; MOVC @A+DPTR, A"
+     },
+     "content": "## (c) Errors in the given instructions\n\nThe actual instruction list was not included in the extracted question text, so the checking method and illustrative examples are given:\n\n- Check that the operands are of the type allowed (register, direct, immediate `#`, register indirect `M`).\n- Check the immediate size: the 8085 accumulator is 8-bit.\n- Check that register pairs are valid: only B-C, D-E and H-L (with M = memory through H-L).\n\nIllustrative examples:\n- `MVI A, B` - error: MVI needs immediate data; register-to-register transfer is `MOV A, B`.\n- `MOV A, #25H` - error: MOV does not take immediate data; correct is `MVI A, 25H`.\n- `MVI A, 300H` - error: a 16-bit immediate value cannot be loaded into the 8-bit accumulator.\n- `LDAX B` - valid: loads A from the address in B-C."
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26746,
+    "paper_id": 1644,
+    "section": "Part B",
+    "question_number": "10",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "layers of soil, each of 2m height. The top layer of soil has a unit weight of kN/m3, angle of internal friction of 3o\u00b0 and cohesion of 0 kN/m2. The bottom layer has a saturated unit weight of 19 kN/m3, angle of internal friction of 240 and cohesion of 10 kN/m2. Assume the water table at a depth of 2 m below the ground surface. Take unit weight of water as 10 kN/m3. Also find the point of application of the calculated lateral thrust. What is lateral earth pressure? Explain the different types of lateral earth pressure with practical examples.",
+    "marks": 16,
+    "module_number": 1,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "f4c8a23f64ac206d920d96131423a956d3a8f3824e555cd034a31fc30f9f2bf1",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:38.060038+00:00",
+    "answer_id": 13001,
+    "content_md": "## Part 1 - Lateral earth pressure and its types\n\n**Lateral earth pressure** is the horizontal pressure that a soil mass exerts on a retaining structure (wall, sheet pile, basement wall). Its magnitude depends on wall movement, soil properties and drainage.\n\n**Types**\n- **At rest** ($K_0$): the wall does not move and the soil stays in its natural state. $K_0 = 1-\\sin\\phi$ (Jaky). *Examples:* basement walls, unyielding bridge abutments.\n- **Active** ($K_a$): the wall moves away from the soil, which expands and mobilises its shear strength; the pressure falls to a minimum. $K_a = \\tan^2(45-\\phi/2) = \\dfrac{1-\\sin\\phi}{1+\\sin\\phi}$. *Examples:* a cantilever retaining wall tilting outward, the back of a sheet-pile wall.\n- **Passive** ($K_p$): the wall is pushed into the soil, compressing it; the soil mobilises its maximum resistance. $K_p = \\tan^2(45+\\phi/2) = 1/K_a$. *Examples:* the front of a sheet pile below the dredge line, an anchor block pulled against the soil.\n\nRankine theory assumes a homogeneous backfill, a smooth vertical wall, a horizontal ground surface and plastic equilibrium. For a $c$-$\\phi$ soil: $\\sigma_a = K_a\\sigma_v' - 2c\\sqrt{K_a}$ and $\\sigma_p = K_p\\sigma_v' + 2c\\sqrt{K_p}$.\n\n## Part 2 - Layered backfill\n\nData: 4 m retained height in two 2 m layers. Top layer: $\\gamma = 17\\ \\text{kN/m}^3$ (this value is missing in the question text and 17 is assumed), $\\phi = 30\u00b0$, $c = 0$. Bottom layer: $\\gamma_{sat} = 19\\ \\text{kN/m}^3$, $\\phi = 24\u00b0$, $c = 10\\ \\text{kN/m}^2$. Water table at 2 m; $\\gamma_w = 10\\ \\text{kN/m}^3$.\n\n$$K_{a1} = \\tan^2(45-15) = \\frac{1}{3}, \\qquad K_{a2} = \\tan^2(45-12) = 0.4217$$\n\nEffective vertical stress:\n- $z = 0$: 0\n- $z = 2$ m: $17 \\times 2 = 34$ kPa\n- $z = 4$ m: $34 + (19-10)\\times 2 = 52$ kPa\n\nActive pressure $\\sigma_a = K_a\\sigma_v' - 2c\\sqrt{K_a}$:\n- $z = 0$: 0\n- $z = 2^-$ (top layer): $\\tfrac13 \\times 34 = 11.33$ kPa\n- $z = 2^+$ (bottom layer): $0.4217\\times34 - 2\\times10\\times0.6494 = 14.34-12.99 = 1.35$ kPa\n- $z = 4$ m: $0.4217\\times52 - 12.99 = 21.93-12.99 = 8.94$ kPa\n\nThere is no tension zone because the pressure at the interface is positive.\n\n**Active earth thrust:**\n$$P_a = \\tfrac12(11.33)(2) + \\tfrac12(1.35+8.94)(2) = 11.33+10.29 = 21.62\\ \\text{kN/m}$$\n\n**Point of application** (moments about the base):\n$$M = 11.33(2.667) + (1.35\\times2)(1.0) + \\left(\\tfrac12\\times7.59\\times2\\right)(0.667) = 30.21+2.70+5.06 = 37.97\\ \\text{kN\u00b7m/m}$$\n$$\\bar{y} = \\frac{37.97}{21.62} = 1.76\\ \\text{m above the base (2.24 m below the top)}$$\n\n**Water pressure:** $u$ at the base $= 20$ kPa, thrust $= \\tfrac12(20)(2) = 20$ kN/m at 0.67 m above the base. The total lateral thrust including water is $41.6$ kN/m at $\\bar{y} = (37.97+13.33)/41.62 = 1.23$ m above the base.\n\n**If passive resistance is required:** $K_{p1} = 3$, $K_{p2} = 2.372$, giving $p_p$ = 0 at the top, 102 kPa at 2 m, 111.4 kPa just below and 154.1 kPa at the base; $P_p = \\tfrac12(102)(2)+\\tfrac12(111.4+154.1)(2) = 367.5$ kN/m (plus 20 kN/m of water).",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T18:06:36.017737+00:00"
+   },
+   "keep": {
+    "text": "Determine the Rankine's passive force per unit length of the wall retaining 2 layers of soil, each of 2m height. The top layer of soil has a unit weight of 16 kN/m3, angle of internal friction of 30\u00b0 and cohesion of 0 kN/m2. The bottom layer has a saturated unit weight of 19 kN/m3, angle of internal friction of 24\u00b0 and cohesion of 10 kN/m2. Assume the water table at a depth of 2 m below the ground surface. Take unit weight of water as 10 kN/m3. Also find the point of application of the calculated lateral thrust.",
+    "num": "11",
+    "sub": "b",
+    "marks": 10
+   },
+   "keep_part": "## Part 2 - Layered backfill\n\nData: 4 m retained height in two 2 m layers. Top layer: $\\gamma = 17\\ \\text{kN/m}^3$ (this value is missing in the question text and 17 is assumed), $\\phi = 30\u00b0$, $c = 0$. Bottom layer: $\\gamma_{sat} = 19\\ \\text{kN/m}^3$, $\\phi = 24\u00b0$, $c = 10\\ \\text{kN/m}^2$. Water table at 2 m; $\\gamma_w = 10\\ \\text{kN/m}^3$.\n\n$$K_{a1} = \\tan^2(45-15) = \\frac{1}{3}, \\qquad K_{a2} = \\tan^2(45-12) = 0.4217$$\n\nEffective vertical stress:\n- $z = 0$: 0\n- $z = 2$ m: $17 \\times 2 = 34$ kPa\n- $z = 4$ m: $34 + (19-10)\\times 2 = 52$ kPa\n\nActive pressure $\\sigma_a = K_a\\sigma_v' - 2c\\sqrt{K_a}$:\n- $z = 0$: 0\n- $z = 2^-$ (top layer): $\\tfrac13 \\times 34 = 11.33$ kPa\n- $z = 2^+$ (bottom layer): $0.4217\\times34 - 2\\times10\\times0.6494 = 14.34-12.99 = 1.35$ kPa\n- $z = 4$ m: $0.4217\\times52 - 12.99 = 21.93-12.99 = 8.94$ kPa\n\nThere is no tension zone because the pressure at the interface is positive.\n\n**Active earth thrust:**\n$$P_a = \\tfrac12(11.33)(2) + \\tfrac12(1.35+8.94)(2) = 11.33+10.29 = 21.62\\ \\text{kN/m}$$\n\n**Point of application** (moments about the base):\n$$M = 11.33(2.667) + (1.35\\times2)(1.0) + \\left(\\tfrac12\\times7.59\\times2\\right)(0.667) = 30.21+2.70+5.06 = 37.97\\ \\text{kN\u00b7m/m}$$\n$$\\bar{y} = \\frac{37.97}{21.62} = 1.76\\ \\text{m above the base (2.24 m below the top)}$$\n\n**Water pressure:** $u$ at the base $= 20$ kPa, thrust $= \\tfrac12(20)(2) = 20$ kN/m at 0.67 m above the base. The total lateral thrust including water is $41.6$ kN/m at $\\bar{y} = (37.97+13.33)/41.62 = 1.23$ m above the base.\n\n**If passive resistance is required:** $K_{p1} = 3$, $K_{p2} = 2.372$, giving $p_p$ = 0 at the top, 102 kPa at 2 m, 111.4 kPa just below and 154.1 kPa at the base; $P_p = \\tfrac12(102)(2)+\\tfrac12(111.4+154.1)(2) = 367.5$ kN/m (plus 20 kN/m of water).",
+   "parts": [
+    {
+     "meta": {
+      "num": "12",
+      "sub": "a",
+      "marks": 7,
+      "text": "What is lateral earth pressure? Explain the different types of lateral earth pressure with practical examples."
+     },
+     "content": "## Part 1 - Lateral earth pressure and its types\n\n**Lateral earth pressure** is the horizontal pressure that a soil mass exerts on a retaining structure (wall, sheet pile, basement wall). Its magnitude depends on wall movement, soil properties and drainage.\n\n**Types**\n- **At rest** ($K_0$): the wall does not move and the soil stays in its natural state. $K_0 = 1-\\sin\\phi$ (Jaky). *Examples:* basement walls, unyielding bridge abutments.\n- **Active** ($K_a$): the wall moves away from the soil, which expands and mobilises its shear strength; the pressure falls to a minimum. $K_a = \\tan^2(45-\\phi/2) = \\dfrac{1-\\sin\\phi}{1+\\sin\\phi}$. *Examples:* a cantilever retaining wall tilting outward, the back of a sheet-pile wall.\n- **Passive** ($K_p$): the wall is pushed into the soil, compressing it; the soil mobilises its maximum resistance. $K_p = \\tan^2(45+\\phi/2) = 1/K_a$. *Examples:* the front of a sheet pile below the dredge line, an anchor block pulled against the soil.\n\nRankine theory assumes a homogeneous backfill, a smooth vertical wall, a horizontal ground surface and plastic equilibrium. For a $c$-$\\phi$ soil: $\\sigma_a = K_a\\sigma_v' - 2c\\sqrt{K_a}$ and $\\sigma_p = K_p\\sigma_v' + 2c\\sqrt{K_p}$."
+    }
+   ]
+  }
+ ]
+}

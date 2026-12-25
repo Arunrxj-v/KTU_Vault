@@ -1,0 +1,119 @@
+{
+  "created_at": "2026-12-20T10:02:31.317754+00:00",
+  "splits": [
+    {
+      "question": {
+        "id": 2658,
+        "paper_id": 173,
+        "section": "Part B",
+        "question_number": "6",
+        "subquestion": "b",
+        "marks": null,
+        "question_text": "Elaborate on the various types of budgets in construction projects. PART C Explain the inventory-related cost components and elaborate on the concept of Economic Order Quantity (EOQ. Discuss the elements of implementing quality control in a construction project. (10) Explain the significance of inventory control policies for materials. Describe (10) ABC analysis for selective inventory control.",
+        "question_hash": "2bfd54d2faf591bbf34f9a27320a3316d4f4310d9d51a280edc510733c3d3c09",
+        "has_figure": false,
+        "source_page": 2,
+        "verification_status": "needs_review",
+        "question_type": "theory",
+        "created_at": "2026-12-18T07:27:12.941712+00:00"
+      },
+      "answer": {
+        "id": 7627,
+        "content_md": "## Budgets, inventory costs, EOQ, quality control, inventory policies and ABC analysis\n\n### Types of budgets in construction projects\n- **Project (capital) budget** - estimated cost of a specific project by work package.\n- **Operating budget** - annual revenue and expenses of the organisation.\n- **Cash-flow budget** - expected receipts and payments over time, to avoid cash shortage.\n- **Revenue/billing budget** - planned bills raised on the owner.\n- **Master budget** - consolidated overall plan.\n- **Flexible budget** - adjusts to the level of activity.\n- **Zero-based budget** - every item justified afresh.\n- **Rolling budget** - continuously updated over a fixed horizon.\n- **Labour, material and equipment budgets** - by resource.\n\nBudgets give targets, allow cost comparison and enable control through variance analysis.\n\n### Inventory-related cost components\n- **Purchase cost** - unit price x quantity.\n- **Ordering cost** - clerical work, transport and inspection per order.\n- **Holding (carrying) cost** - storage, interest, insurance, deterioration, obsolescence.\n- **Shortage cost** - loss from stockout: idle labour, delay, penalty, goodwill.\n- **Total inventory cost** = purchase + ordering + holding + shortage.\n\n### Economic Order Quantity (EOQ)\nEOQ is the order quantity that minimises ordering plus holding cost for a constant demand:\n\nEOQ = square root of (2 x D x S / H)\n\nwhere D = annual demand, S = ordering cost per order, H = holding cost per unit per year. At the EOQ, ordering cost equals holding cost and the total cost curve is at its minimum. Assumptions: known constant demand, fixed ordering cost, no shortages, constant price.\n\n### Elements of implementing quality control\nQuality policy and plan; clear specifications and acceptance criteria; material testing; inspection hold points and checklists; workmanship supervision; statistical control; non-conformance and corrective action; documentation and audits; training; independent assurance.\n\n### Inventory control policies\nReorder level (ROL = lead-time demand + safety stock), EOQ, safety stock, periodic or continuous review (P-system/Q-system), two-bin system for C items, ABC/VED prioritisation, stock verification and obsolescence review.\n\n### ABC analysis for selective inventory control\nItems are ranked by annual consumption value: A items (10-20% of items, 70-80% of value) get tight control, frequent review and low safety stock; B items get moderate control; C items (50-70% of items, 5-10% of value) get loose control, large safety stock and simple systems. This focuses managerial effort where most of the money is.",
+        "provider": "opencode",
+        "model": "SubQ Savant 1.4",
+        "prompt_version": "authored-v1",
+        "quality_status": "ai_generated",
+        "review_status": "not_reviewed",
+        "generated_at": "2026-12-18T14:38:40.425668+00:00"
+      },
+      "new_parts": [
+        {
+          "num": "7",
+          "sub": "a",
+          "marks": 10,
+          "text": "Explain the inventory-related cost components and elaborate on the concept of Economic Order Quantity (EOQ).",
+          "answer_md": "### Inventory-related cost components\n- **Purchase cost** - unit price x quantity.\n- **Ordering cost** - clerical work, transport and inspection per order.\n- **Holding (carrying) cost** - storage, interest, insurance, deterioration, obsolescence.\n- **Shortage cost** - loss from stockout: idle labour, delay, penalty, goodwill.\n- **Total inventory cost** = purchase + ordering + holding + shortage.\n\n### Economic Order Quantity (EOQ)\nEOQ is the order quantity that minimises ordering plus holding cost for a constant demand:\n\nEOQ = square root of (2 x D x S / H)\n\nwhere D = annual demand, S = ordering cost per order, H = holding cost per unit per year. At the EOQ, ordering cost equals holding cost and the total cost curve is at its minimum. Assumptions: known constant demand, fixed ordering cost, no shortages, constant price."
+        },
+        {
+          "num": "7",
+          "sub": "b",
+          "marks": 10,
+          "text": "Discuss the elements of implementing quality control in a construction project.",
+          "answer_md": "### Elements of implementing quality control\nQuality policy and plan; clear specifications and acceptance criteria; material testing; inspection hold points and checklists; workmanship supervision; statistical control; non-conformance and corrective action; documentation and audits; training; independent assurance."
+        },
+        {
+          "num": "8",
+          "sub": "a",
+          "marks": 10,
+          "text": "Explain the significance of inventory control policies for materials. Describe ABC analysis for selective inventory control.",
+          "answer_md": "### Inventory control policies\nReorder level (ROL = lead-time demand + safety stock), EOQ, safety stock, periodic or continuous review (P-system/Q-system), two-bin system for C items, ABC/VED prioritisation, stock verification and obsolescence review.\n\n### ABC analysis for selective inventory control\nItems are ranked by annual consumption value: A items (10-20% of items, 70-80% of value) get tight control, frequent review and low safety stock; B items get moderate control; C items (50-70% of items, 5-10% of value) get loose control, large safety stock and simple systems. This focuses managerial effort where most of the money is."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": 2662,
+        "paper_id": 174,
+        "section": "Part A",
+        "question_number": "1",
+        "subquestion": null,
+        "marks": 15,
+        "question_text": "I a) Explain different chemical weathering processes. b) Examine different horizons of residual soil profile and their significance. 2 a) Explain permeability and hydraulic conductivity. b) Discuss the conditions that give rise to an artesian system. 3 a) Compare the roles (any three) of liners and barriers to control subsurface water in construction sites. b) Assess the causes of frost wedging.",
+        "question_hash": "028d0345db715806e720ff513f24112cff3a36a234ecfb8a80f53fd7d5c680ae",
+        "has_figure": false,
+        "source_page": 1,
+        "verification_status": "needs_review",
+        "question_type": "theory",
+        "created_at": "2026-12-18T07:27:12.952920+00:00"
+      },
+      "answer": {
+        "id": 6235,
+        "content_md": "## 1 a) Chemical weathering processes\n\n- **Solution (dissolution):** minerals dissolve in water - halite, gypsum, and limestone via carbonic acid: CaCO3 + H2CO3 -> Ca\u00b2\u207a + 2HCO3\u207b.\n- **Hydrolysis:** water and H+ react with silicates, breaking bonds - feldspar to kaolinite: 2KAlSi3O8 + 2H+ + H2O -> Al2Si2O5(OH)4 + 4SiO2 + 2K+.\n- **Hydration:** water is incorporated into the mineral lattice - anhydrite: CaSO4 + 2H2O -> gypsum; hematite to limonite with swelling.\n- **Oxidation:** loss of electrons by elements, usually Fe\u00b2\u207a -> Fe\u00b3\u207a - pyrite: 2FeS2 + 7O2 + 2H2O -> 2FeSO4 + 2H2SO4; olivine/magnetite to iron oxides (rust).\n- **Carbonation:** CO2 dissolved in water forms carbonic acid, attacking carbonates and speeding hydrolysis.\n- **Reduction:** the opposite of oxidation in anoxic environments (green/grey mottled soils).\n- **Chelation/complexation:** organic acids bind metals and remove them in solution (podzolisation).\n\nThese processes are favoured by warm, humid climate, abundant rainfall, acid organic matter, and jointed rock (more surface). Their products are clays, iron oxides, soluble ions and resistant quartz.\n\n## 1 b) Horizons of the residual soil profile\n\n- **O horizon:** organic litter; source of humus and acids.\n- **A horizon:** topsoil, humus and mineral mixture; high biological activity; controls fertility and erodibility.\n- **E horizon:** eluvial (leached) zone; loss of clay, iron, carbonate; paler, coarser.\n- **B horizon:** illuvial accumulation of clay, iron, carbonate; denser, lower permeability; significant for foundations and drainage.\n- **C horizon:** weathered rock fragments, little soil structure; transitional to bedrock.\n- **R horizon:** unweathered bedrock.\n\nSignificance: horizon depth and properties determine bearing capacity, compressibility, permeability, shrink-swell potential, and erosion susceptibility; the B horizon is often the least permeable and can perch water.\n\n## 2 a) Permeability and hydraulic conductivity\n\nPermeability (intrinsic permeability k, unit m\u00b2 or darcy) is a property of the porous medium alone, describing how easily it transmits a fluid. Hydraulic conductivity K (m/s) combines the medium with the fluid: K = k\u00b7\u03c1g/\u03bc. K is what Darcy's law uses directly (q = K\u00b7i), while k allows comparison across fluids. Significance: they control groundwater storage/flow, seepage through dams, drainage, contaminant spread and slope stability.\n\n## 2 b) Conditions for an artesian system\n\n- A permeable (confined) aquifer sandwiched between impermeable aquitards.\n- A recharge area where the aquifer outcrops at a higher elevation than the point of interest.\n- The aquifer must be fully saturated and confined, so the water is under pressure and rises in a well to the **piezometric surface** (potentiometric surface).\n- The piezometric surface must be above ground level for the well to flow naturally (true artesian well); otherwise a pump is needed.\n\nRegions with dipping beds, synclines or alluvial fans can satisfy these conditions.\n\n## 3 a) Liners vs barriers to control subsurface water\n\n| Aspect | Liners | Barriers (cut-off walls) |\n|---|---|---|\n| Position | Surface/boundary membrane or blanket | Vertical wall through the subsurface |\n| Function | Reduce infiltration over an area | Block lateral flow across a line |\n| Examples | Compacted clay liner, GCL, HDPE geomembrane, asphalt | Slurry trench, sheet piles, secant piles, grout curtain |\n| Best for | Landfill covers/bases, canals, lagoons | Excavation dewatering, dam foundations, contaminated sites |\n| Limitations | Desiccation cracks, puncture, chemical attack | Depth limits, joints, cost |\n\nBoth are combined with drainage and monitoring for effective groundwater control.\n\n## 3 b) Causes of frost wedging\n\nWater entering joints and pores freezes; ice has ~9% greater volume than water, and further growth of ice crystals draws in more water (ice segregation). The resulting expansive pressure (tens of MPa in confined cracks, far exceeding the tensile strength of most rocks, a few MPa) prises the rock apart. Repeated freeze-thaw cycles in cold climates with available moisture produce shattered blocks, talus and angular debris. It is a dominant form of physical weathering in periglacial and high-mountain regions, and a significant durability problem for concrete and building stone.",
+        "provider": "opencode",
+        "model": "SubQ Savant 1.4",
+        "prompt_version": "authored-v1",
+        "quality_status": "ai_generated",
+        "review_status": "not_reviewed",
+        "generated_at": "2026-12-18T13:44:09.687654+00:00"
+      },
+      "new_parts": [
+        {
+          "num": "1",
+          "sub": "b",
+          "marks": 7,
+          "text": "Examine different horizons of residual soil profile and their significance.",
+          "answer_md": "## 1 b) Horizons of the residual soil profile\n\n- **O horizon:** organic litter; source of humus and acids.\n- **A horizon:** topsoil, humus and mineral mixture; high biological activity; controls fertility and erodibility.\n- **E horizon:** eluvial (leached) zone; loss of clay, iron, carbonate; paler, coarser.\n- **B horizon:** illuvial accumulation of clay, iron, carbonate; denser, lower permeability; significant for foundations and drainage.\n- **C horizon:** weathered rock fragments, little soil structure; transitional to bedrock.\n- **R horizon:** unweathered bedrock.\n\nSignificance: horizon depth and properties determine bearing capacity, compressibility, permeability, shrink-swell potential, and erosion susceptibility; the B horizon is often the least permeable and can perch water."
+        },
+        {
+          "num": "2",
+          "sub": "a",
+          "marks": 7,
+          "text": "Explain permeability and hydraulic conductivity.",
+          "answer_md": "## 2 a) Permeability and hydraulic conductivity\n\nPermeability (intrinsic permeability k, unit m\u00b2 or darcy) is a property of the porous medium alone, describing how easily it transmits a fluid. Hydraulic conductivity K (m/s) combines the medium with the fluid: K = k\u00b7\u03c1g/\u03bc. K is what Darcy's law uses directly (q = K\u00b7i), while k allows comparison across fluids. Significance: they control groundwater storage/flow, seepage through dams, drainage, contaminant spread and slope stability."
+        },
+        {
+          "num": "2",
+          "sub": "b",
+          "marks": 8,
+          "text": "Discuss the conditions that give rise to an artesian system.",
+          "answer_md": "## 2 b) Conditions for an artesian system\n\n- A permeable (confined) aquifer sandwiched between impermeable aquitards.\n- A recharge area where the aquifer outcrops at a higher elevation than the point of interest.\n- The aquifer must be fully saturated and confined, so the water is under pressure and rises in a well to the **piezometric surface** (potentiometric surface).\n- The piezometric surface must be above ground level for the well to flow naturally (true artesian well); otherwise a pump is needed.\n\nRegions with dipping beds, synclines or alluvial fans can satisfy these conditions."
+        },
+        {
+          "num": "3",
+          "sub": "a",
+          "marks": 10,
+          "text": "Compare the roles (any three) of liners and barriers to control subsurface water in construction sites.",
+          "answer_md": "## 3 a) Liners vs barriers to control subsurface water\n\n| Aspect | Liners | Barriers (cut-off walls) |\n|---|---|---|\n| Position | Surface/boundary membrane or blanket | Vertical wall through the subsurface |\n| Function | Reduce infiltration over an area | Block lateral flow across a line |\n| Examples | Compacted clay liner, GCL, HDPE geomembrane, asphalt | Slurry trench, sheet piles, secant piles, grout curtain |\n| Best for | Landfill covers/bases, canals, lagoons | Excavation dewatering, dam foundations, contaminated sites |\n| Limitations | Desiccation cracks, puncture, chemical attack | Depth limits, joints, cost |\n\nBoth are combined with drainage and monitoring for effective groundwater control."
+        },
+        {
+          "num": "3",
+          "sub": "b",
+          "marks": 5,
+          "text": "Assess the causes of frost wedging.",
+          "answer_md": "## 3 b) Causes of frost wedging\n\nWater entering joints and pores freezes; ice has ~9% greater volume than water, and further growth of ice crystals draws in more water (ice segregation). The resulting expansive pressure (tens of MPa in confined cracks, far exceeding the tensile strength of most rocks, a few MPa) prises the rock apart. Repeated freeze-thaw cycles in cold climates with available moisture produce shattered blocks, talus and angular debris. It is a dominant form of physical weathering in periglacial and high-mountain regions, and a significant durability problem for concrete and building stone."
+        }
+      ]
+    }
+  ]
+}

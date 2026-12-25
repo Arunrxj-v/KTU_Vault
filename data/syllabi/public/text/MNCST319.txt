@@ -1,0 +1,503 @@
+Page | 4  
+ 
+SEMESTER 3 
+PYTHON FOR ARTIFICIAL INTELLIGENCE 
+Course Code 
+MNCST319  
+CIE Marks 
+40 
+Teaching Hours/Week (L:T:P) 
+3:1:0 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+None 
+Course Type 
+Theory 
+Course Objectives: 
+ To provide learners an insight into Python programming in a scientific computation 
+context and develop programming skills to solve engineering problems 
+ To give insights in developing AI & web based applications  
+ To familiarize Data Visualization  tools & its application . 
+SYLLABUS 
+Modul
+e No. 
+Syllabus Description 
+Contac
+t Hours 
+1 
+Foundations of Coding - Control statements - Selection structure (if-
+else), Iteration structure (for, while), Using built in functions and 
+modules, Working with List, tuples. Sets, Dictionaries, Work with 
+Functions -Arguments and return values, Lambda functions. 
+11 
+2 
+Design with classes - Objects and Classes, Methods, Instance 
+Variables, Constructor, Accessors and Mutators. Structuring classes 
+with Inheritance and Polymorphism. Abstract Classes. 
+Exceptions - Handle a single exception, handle multiple exceptions. 
+11 
+3 
+Packages for Numerical Operations: NumPy - Basics, creating 
+arrays, Arithmetic, Slicing, Matrix Operations, Random Numbers, 
+Linear Algebra-Solving System of Equations 
+Plotting and visualization Packages- Matplotlib, Basic plot, Ticks, 
+Labels, and Legends, Ploting graph with Numpy and Matplotlib-line, 
+scatter plot, bar chart, pie chart, sine and sigmoid functions etc, Basics 
+of Seaborn package. 
+11 
+Downloaded from KTUNOTES.LIVE
+
+Page | 5  
+ 
+4 
+Packages for data processing and prediction: Pandas - Series and 
+DataFrame, Reading Data from Files Using Pandas, Extracting 
+Information from a DataFrame, Grouping and Aggregation, Data 
+cleaning functions. 
+Implentation of Simple Regression Problem-Reading and 
+preprocessing the data from CSV file, Prediction using scikit-learn 
+library. 
+11 
+ 
+ 
+Course Assessment Method 
+(CIE: 40 marks,  ESE: 60 marks) 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can choose any one 
+full question out of two questions 
+Part A 
+Part B 
+Total 
+ 2 Questions from each 
+module. 
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+1. Each question carries 9 marks. 
+2. Two questions will be given from each module, 
+out of which 1 question should be answered. 
+3. Each question can have a maximum of 3 sub 
+divisions. 
+(4x9 = 36 marks) 
+60 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 6  
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1 
+Write, test and debug Python programs using conditional and 
+iterative statements
+K3 
+CO2 
+Develop programs by utilizing the modules Lists, Tuples, Sets and 
+Dictionaries in Python and functions
+K3 
+CO3 
+Implement Object Oriented programs with exception handling 
+K3 
+CO4 
+Write programs in Python to process data stored in files for 
+predicting the results 
+K3 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+CO-PO Mapping Table: 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+Fundamentals of Python : First 
+Programs 
+Kenneth A Lambert 
+Cengage Publishing 
+2/e, 2016 
+2 
+Python for Data Analysis, 
+Wes McKinney 
+Shroff / O’Reilly 
+Publishers
+2/e, 2017 
+3 
+Introduction to Python for 
+Science and Engineering,
+David J. Pine, 
+CRC Press 
+ 1/e, 2021 
+4
+The Complete Reference Python
+Martin C. Brown
+Mc Graw Hill
+1/e, 2018
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year
+1 
+Think Python: How to Think 
+Like a Computer Scientist,
+Allen B. Downey 
+Schroff 
+2/e, 2016 
+2 
+Python Programming, 
+Shroff/Murach
+Michael Urban and 
+Joel Murac
+Shroff/Murach, 2016 
+2016 
+3 
+Python Essential Reference. 
+David M.Baezly 
+Addison-Wesley 
+Professional 
+4/e, 2009. 
+4 
+ Python for Informatics: 
+Exploring Information, 
+ Charles Severance 
+Addison-Wesley 
+Professional 
+2009 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10 
+PO11 
+PO12 
+CO1 
+3 
+ 
+3 
+ 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+CO2 
+3 
+ 
+3 
+ 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+CO3 
+3 
+3 
+3 
+ 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+CO4 
+3 
+3 
+3 
+ 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+Downloaded from KTUNOTES.LIVE
+
+Page | 7  
+ 
+ 
+Video Links (NPTEL, SWAYAM…) 
+Module No. 
+Link ID 
+1 
+The Joy of Computing using Python - Course By Prof. Sudarshan Iyengar, Prof. Yayati Gupta | 
+IIT Ropar
+2
+Programming in Python - Course By Dr. Rizwan Rehman | Dibrugarh University
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 8  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+THIRD SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND YEAR 
+Course Code: MNCST319 
+Course Name: PYTHON FOR ARTIFICIAL INTELLIGENCE 
+Max. Marks: 60 
+ 
+Duration: 
+2 hours 30 minutes 
+ 
+ 
+ 
+PART A
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO Mark s
+1 
+ 
+Explain the syntax of for loop to display the even numbers within the 
+range 2 and 100 in reverse order. 
+1 
+3 
+2 
+ 
+Write a Python script to find the factorial of a given number. 
+1 
+3 
+3 
+ 
+Discuss the use of   init  method in a class with suitable examples. 
+2 
+3 
+4 
+ 
+What is polymorphism? Give an example in the context of OOP in 
+Python. 
+2 
+3 
+5 
+ 
+Describe random number generation using Python. 
+3 
+3 
+6 
+ 
+Write Python code to plot Sine wave. 
+3 
+3 
+7 
+ 
+Show creation the Series object with suitable example. 
+4 
+3 
+8 
+ 
+Discuss Simple Linear Regression model. 
+4 
+3 
+PART B 
+Answer any one full question from each module. Each question carries 9 marks 
+Module 1 
+9 
+a) Discuss the relation between tuples, lists, and dictionaries in detail 
+1 
+5 
+b) Write a Python code to check whether a given year is a leap year or not 
+[An year is a leap year if it’s divisible by 4 but not divisible by 100 except 
+for those divisible by 400]. 
+1 
+4 
+10 
+a) Explain the use of Lambda function with suitable example. 
+1 
+4 
+b) Write a Python program to read a list of numbers and sort the list in 
+a nondecreasing order without using any built in functions. Separate 
+function should be written to sort the list wherein the name of the list is 
+passed as the parameter. 
+1 
+5 
+Downloaded from KTUNOTES.LIVE
+
+Page | 9  
+ 
+Module 2 
+11 
+a) Explain inheritance in Python. Give examples for each type of 
+inheritance 
+2 
+4 
+ 
+b) Write a Python class named Circle constructed by a radius and two 
+methods which will compute the area and the perimeter of a given 
+circle. 
+2 
+5 
+12 
+a) How is exception handling accomplished in Python programs? 
+2 
+4 
+ 
+b) Write Python program to create a class called as Complex and implement   
+add  ( ) method to add two complex numbers. Display the result by 
+overloading the + Operator. 
+2 
+5 
+Module 3 
+13
+a) Describe the slicing operation of NumPy Array. 
+3 
+4 
+b) Write a Python program to add two matrices and also find the transpose of the 
+resultant matrix. 
+3 
+5 
+14
+a) Discuss the syntax for plotting scatter plot and pie chart 
+3 
+4 
+b) Write python program to solve the following system of equations x1 − 2x2 + 9x3 
++ 13x4 = 1 
+−5x1 + x2 + 6x3 − 7x4 = −3 4x1 + 8x2 − 4x3 − 2x4 = −2 
+8x1 + 5x2 − 7x3 + x4 = 5 
+3 
+5 
+Module 4 
+15
+a) Discuss the data pre-processing methods of Dataframe for replacing 
+empty values and deleting the duplicate rows. 
+4 
+4 
+b) Given a file “auto.csv” of automobile data with the fields index, company, 
+body-style, wheel- base, length, engine-type, num-of- cylinders, 
+horsepower, average-mileage, and price, write Python codes using Pandas 
+to 
+ Load the data 
+ Find the average mileage of all companies 
+ Find the highest priced car of all companies. 
+4 
+5 
+16
+a) Explain the basic steps in creating a model. 
+4 
+4 
+b) Write a Python code to predict value of y for x=6, using simple linear 
+regression model trained using the following dataset. 
+ 
+4 
+5 
+***** 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 10  
+ 
+ 
+ 
+ 
+ 
+SEMESTER 4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

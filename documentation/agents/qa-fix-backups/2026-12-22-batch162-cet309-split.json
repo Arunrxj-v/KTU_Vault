@@ -1,0 +1,52 @@
+{
+ "batch": 162,
+ "date": "2026-12-22",
+ "split": {
+  "question": {
+   "id": 26182,
+   "paper_id": 1618,
+   "section": "Part B",
+   "question_number": "17",
+   "subquestion": null,
+   "choice_group": null,
+   "question_text": "List out the 3 phases included in the life cycle of a construction project. List out any activities to be completed in the 1st phase List out the types of tenders and explain What is a contract? Explain any 5 types.",
+   "marks": 4,
+   "module_number": 4,
+   "topic": null,
+   "question_type": "theory",
+   "has_figure": false,
+   "source_page": 2,
+   "verification_status": "auto_extracted",
+   "review_flags": null,
+   "question_hash": "e5efaa2f64e93cc98f1e31c9cfc2a9cf503abeeca54098cb1c7d46389d059139",
+   "semantic_cluster_id": null,
+   "created_at": "2026-12-18T09:30:37.729095+00:00",
+   "answer_id": 12103,
+   "content_md": "## Project Life Cycle, Tenders and Contracts\n\n### Three phases of the life cycle of a construction project\n\n1. **Planning and design phase (pre-construction)** \u2013 feasibility, project definition, site investigation, preliminary estimates, tendering and award.\n2. **Construction phase** \u2013 execution, procurement, quality control, progress monitoring, cost control.\n3. **Completion phase (post-construction)** \u2013 testing, commissioning, handover, final accounts, and operation/maintenance.\n\n### Activities in the first phase\n\nProject identification and feasibility study; market/demand analysis; site selection and soil investigation; preliminary cost estimate and financing; preparation of drawings, specifications and tender documents; invitation of tenders; negotiation and award of contract.\n\n### Types of tenders\n\n- **Open tender** \u2013 advertised publicly; anyone eligible may bid.\n- **Selective (limited) tender** \u2013 invited from pre-qualified contractors only.\n- **Negotiated tender** \u2013 contract negotiated with one or a few parties.\n- **Single tender** \u2013 only one agency is asked (specialised/emergency work).\n- **Two-envelope tender** \u2013 technical and financial bids separately.\n\n### Contract and its types\n\nA **contract** is a legally binding agreement between two or more parties, enforceable by law, in which one party agrees to do certain work for a consideration.\n\nFive types: (1) **Lump sum** \u2013 fixed price for the whole work; (2) **Item-rate** \u2013 payment per measured item at quoted rates; (3) **Percentage-rate** \u2013 contractor gets a percentage over/under estimated cost; (4) **Cost-plus** \u2013 actual cost plus a fee (good for urgent/undefined work); (5) **EPC/turnkey** \u2013 one agency designs, procures and constructs.",
+   "provider": "opencode",
+   "model": "SubQ Savant 1.4",
+   "prompt_version": "authored-v1",
+   "quality_status": "ai_generated",
+   "review_status": "not_reviewed",
+   "references": [],
+   "generation_ms": null,
+   "generated_at": "2026-12-18T17:23:23.917832+00:00"
+  },
+  "figures": [
+   {
+    "id": 26140,
+    "question_id": 26182,
+    "file_path": "/figures/snippets/paper-1618/q26182.png?v=1797663210",
+    "caption": "Original question paper snippet (page 2)",
+    "kind": "snippet",
+    "source_page": 2,
+    "verification_status": "auto_cropped"
+   }
+  ],
+  "answer_part1": "## Project Life Cycle and Tenders\n\n### Three phases of the life cycle of a construction project\n\n1. **Planning and design phase (pre-construction)** \u2013 feasibility, project definition, site investigation, preliminary estimates, tendering and award.\n2. **Construction phase** \u2013 execution, procurement, quality control, progress monitoring, cost control.\n3. **Completion phase (post-construction)** \u2013 testing, commissioning, handover, final accounts, and operation/maintenance.\n\n### Activities in the first phase\n\nProject identification and feasibility study; market/demand analysis; site selection and soil investigation; preliminary cost estimate and financing; preparation of drawings, specifications and tender documents; invitation of tenders; negotiation and award of contract.\n\n### Types of tenders\n\n- **Open tender** \u2013 advertised publicly; anyone eligible may bid.\n- **Selective (limited) tender** \u2013 invited from pre-qualified contractors only.\n- **Negotiated tender** \u2013 contract negotiated with one or a few parties.\n- **Single tender** \u2013 only one agency is asked (specialised/emergency work).\n- **Two-envelope tender** \u2013 technical and financial bids separately.",
+  "answer_part2": "# Contract and Its Types\n\nA **contract** is a legally binding agreement between two or more parties, enforceable by law, in which one party agrees to do certain work for a consideration.\n\nFive types: (1) **Lump sum** \u2013 fixed price for the whole work; (2) **Item-rate** \u2013 payment per measured item at quoted rates; (3) **Percentage-rate** \u2013 contractor gets a percentage over/under estimated cost; (4) **Cost-plus** \u2013 actual cost plus a fee (good for urgent/undefined work); (5) **EPC/turnkey** \u2013 one agency designs, procures and constructs.\n",
+  "new_question_text": "What is a contract? Explain any 5 types.",
+  "new_question_number": "18",
+  "new_subquestion": "a"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "batch": 36,
+  "date": "2026-12-20",
+  "description": "Move Q4 c) tail from row 2470 to row 2469",
+  "before": {
+    "2469": {
+      "id": 2469,
+      "question_number": "14",
+      "subquestion": "",
+      "marks": null,
+      "question_text": "Explain. b) Briefly explain resource smoothing and resource levelling. c) What is slack?",
+      "question_hash": "4d7659d99b784e8102a68fc84d9232475aa7d5d3698b0df8d83a6a0e2fcfb1b8"
+    },
+    "2470": {
+      "id": 2470,
+      "question_number": "15",
+      "subquestion": "",
+      "marks": null,
+      "question_text": "Explain different types of slack? a) Explain the purpose of codification and aspects/data needed for codification. b) Explain pumping and dewatering equipments used in construction.",
+      "question_hash": "3998e6ab57d2ecf3ba208882b1945eb7e04c70570a24e2747dc2aa2f3c40a4a9"
+    }
+  },
+  "after": {
+    "2469": "Explain. b) Briefly explain resource smoothing and resource levelling. c) What is slack? Explain different types of slack?",
+    "2470": "a) Explain the purpose of codification and aspects/data needed for codification. b) Explain pumping and dewatering equipments used in construction."
+  }
+}

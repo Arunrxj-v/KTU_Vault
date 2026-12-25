@@ -1,0 +1,51 @@
+{
+ "batch": 161,
+ "date": "2026-12-22",
+ "split": {
+  "question": {
+   "id": 26136,
+   "paper_id": 1616,
+   "section": "Part B",
+   "question_number": "11",
+   "subquestion": null,
+   "choice_group": null,
+   "question_text": "Describe dc shunt generator with neat circuit diagram and necessary equations. Also explain internal and external characteristics dc shunt generator. Explain working of three point starter with help of neat diagram.",
+   "marks": null,
+   "module_number": 1,
+   "topic": null,
+   "question_type": "diagram",
+   "has_figure": false,
+   "source_page": 1,
+   "verification_status": "auto_extracted",
+   "review_flags": null,
+   "question_hash": "8bd86b9a98abc4187d12de0bc0dcff46557e1630cd9d7e5a43db7ea6ce7b5e93",
+   "semantic_cluster_id": null,
+   "created_at": "2026-12-18T09:30:37.703473+00:00",
+   "answer_id": 23967,
+   "content_md": "# DC Shunt Generator and Three-Point Starter\n\n## Circuit diagram\n```\n        \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n        \u2502               \u2502              \u2502\n     Ia \u2502            Ish\u2502             \u2502\n   \u250c\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2510          \u2502             \u2502\n   \u2502Armature \u2502          \u2502             \u2502\n   \u2502    A    \u2502          \u2502             \u2502\n   \u2514\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2518          \u2502             \u2502\n        \u2502               \u2502             \u2502\n        \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518             \u2502\n        \u2502      \u2502  Shunt field        \u2502\n        \u2502     \u250c\u2534\u2510                    \u2502\n        \u2502     \u2502 \u2502 Rsh                \u2502\n        \u2502     \u2514\u252c\u2518                    \u2502\n        \u2502      \u2502                     \u2502\n        \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n        \u2502                 \u2502\n        IL                \u25bc\n        \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25ba Load\n```\n\n## Basic equations\n- Field current: Ish = V / Rsh\n- Armature current: Ia = IL + Ish\n- Induced EMF: Ea = V + Ia Ra\n- Terminal voltage: V = Ea \u2212 Ia Ra\n- Output power: Po = V IL\n\n## Voltage build-up\nResidual magnetism induces a small EMF, which drives a field current that increases the flux and the EMF further, until the magnetisation curve intersects the field-resistance line. Build-up fails if the field resistance exceeds the *critical resistance*, if the field is reversed (no build-up) or if the speed is below the critical speed.\n\n## Characteristics\n```\n E, V \u2502  \u2500\u2500\u2500\u2500\u2500 internal E vs Ia\n      \u2502 \u2572\n      \u2502  \u2572\u2500\u2500 external V vs IL\n      \u2502   \u2572\n      \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Ia, IL\n```\n- **Internal characteristic (E vs Ia):** slightly drooping because of armature reaction.\n- **External characteristic (V vs IL):** droops more steeply, since V = E \u2212 IaRa and the field current also falls with V. Beyond a certain load the voltage collapses.\n\n## Three-point starter\n```\n   L \u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500 handle \u2500\u2500\u25ba to studs with R\n       \u2502\n   A \u2500\u2500\u2534\u2500\u2500\u2500 (armature circuit) \u2500\u2500 three-point\n       \u2502\n   F \u2500\u2500 no-volt coil \u2500\u2500 field\n```\nThe three terminals are L (supply), A (armature) and F (field). Starting resistance is in series with the armature; the handle moves over studs, cutting the resistance as the motor accelerates. The no-volt release coil (in series with the field) holds the handle while the supply is on and releases it (with a spring) if the supply fails. An overload release coil protects against excessive armature current. Because the no-volt coil carries field current, a three-point starter restricts the reduction of field current for speed control - the four-point starter overcomes this limitation.",
+   "provider": "opencode",
+   "model": "SubQ Savant 1.4",
+   "prompt_version": "authored-v1",
+   "quality_status": "ai_generated",
+   "review_status": "not_reviewed",
+   "references": [],
+   "generation_ms": null,
+   "generated_at": "2026-12-19T00:27:01.522928+00:00"
+  },
+  "figures": [
+   {
+    "id": 26094,
+    "question_id": 26136,
+    "file_path": "/figures/snippets/paper-1616/q26136.png?v=1797663210",
+    "caption": "Original question paper snippet (page 1)",
+    "kind": "snippet",
+    "source_page": 1,
+    "verification_status": "auto_cropped"
+   }
+  ],
+  "answer_part1": "# DC Shunt Generator\n\n## Circuit diagram\n```\n        \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n        \u2502               \u2502              \u2502\n     Ia \u2502            Ish\u2502             \u2502\n   \u250c\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2510          \u2502             \u2502\n   \u2502Armature \u2502          \u2502             \u2502\n   \u2502    A    \u2502          \u2502             \u2502\n   \u2514\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2518          \u2502             \u2502\n        \u2502               \u2502             \u2502\n        \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518             \u2502\n        \u2502      \u2502  Shunt field        \u2502\n        \u2502     \u250c\u2534\u2510                    \u2502\n        \u2502     \u2502 \u2502 Rsh                \u2502\n        \u2502     \u2514\u252c\u2518                    \u2502\n        \u2502      \u2502                     \u2502\n        \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n        \u2502                 \u2502\n        IL                \u25bc\n        \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25ba Load\n```\n\n## Basic equations\n- Field current: Ish = V / Rsh\n- Armature current: Ia = IL + Ish\n- Induced EMF: Ea = V + Ia Ra\n- Terminal voltage: V = Ea \u2212 Ia Ra\n- Output power: Po = V IL\n\n## Voltage build-up\nResidual magnetism induces a small EMF, which drives a field current that increases the flux and the EMF further, until the magnetisation curve intersects the field-resistance line. Build-up fails if the field resistance exceeds the *critical resistance*, if the field is reversed (no build-up) or if the speed is below the critical speed.\n\n## Characteristics\n```\n E, V \u2502  \u2500\u2500\u2500\u2500\u2500 internal E vs Ia\n      \u2502 \u2572\n      \u2502  \u2572\u2500\u2500 external V vs IL\n      \u2502   \u2572\n      \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Ia, IL\n```\n- **Internal characteristic (E vs Ia):** slightly drooping because of armature reaction.\n- **External characteristic (V vs IL):** droops more steeply, since V = E \u2212 IaRa and the field current also falls with V. Beyond a certain load the voltage collapses.",
+  "answer_part2": "# Three-Point Starter\n\n```\n   L \u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500 handle \u2500\u2500\u25ba to studs with R\n       \u2502\n   A \u2500\u2500\u2534\u2500\u2500\u2500 (armature circuit) \u2500\u2500 three-point\n       \u2502\n   F \u2500\u2500 no-volt coil \u2500\u2500 field\n```\nThe three terminals are L (supply), A (armature) and F (field). Starting resistance is in series with the armature; the handle moves over studs, cutting the resistance as the motor accelerates. The no-volt release coil (in series with the field) holds the handle while the supply is on and releases it (with a spring) if the supply fails. An overload release coil protects against excessive armature current. Because the no-volt coil carries field current, a three-point starter restricts the reduction of field current for speed control - the four-point starter overcomes this limitation.\n",
+  "new_question_text": "Explain working of three point starter with help of neat diagram.",
+  "new_question_number": "12"
+ }
+}

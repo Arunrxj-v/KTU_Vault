@@ -1,0 +1,521 @@
+Page | 4  
+ 
+SEMESTER 3 
+FUNDAMENTALS OF ELECTRIC AND HYBRID VEHICLES 
+Course Code 
+MNMUT309 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L:T:P) 
+3:1:0  
+ 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+ 
+Course Type 
+Theory 
+ 
+Course Objectives: 
+1. Understand the fundamental principles, configurations, architecture and classifications 
+of electric and hybrid vehicle technologies 
+2. Understand the basic concepts in vehicle dynamics, energy consumption, and 
+regenerative braking systems. 
+SYLLABUS 
+Module 
+No.
+Syllabus Description 
+Contact 
+Hours
+1 
+Electric Vehicles (EV): - History, Components of EV, General 
+Layout of EV, EV classification Comparison with Internal combustion 
+Engine: Technology, Advantages & Disadvantages of EV. 
+Hybrid Electric Vehicles (HEV): - History, Principle of Energy 
+Hybridisation, Components of HEV, General Layout of HEV, Mild 
+Hybrid and Full Hybrid Vehicles, Regenerative system in HEV, 
+Comparison of HEV with Electric Vehicles, Advantages & 
+Disadvantages of HEV.  
+11 
+2 
+Fundamentals of Vehicle dynamics: - Vehicle resistance, Types: 
+Rolling Resistance, grade resistance, Aerodynamic drag and vehicle 
+performance, Effects of air resistance in vehicle performance and 
+stability, Calculating the Acceleration Force, maximum speed, Finding 
+the Total Tractive Effort, Torque Required on The Drive Wheel, 
+Transmission system components: Differential, clutch & gear box. 
+Braking efficiency and performance of an automotive. 
+Drive Cycles: - Importance of Drive cycles in vehicle modelling, 
+analysis, simulation, and design. Indian Drive cycle, Modified Indian 
+drive cycle, American Urban Drive cycle, New European Drive cycle,  
+11 
+3 
+Hybrid Electric Drive-trains: Basic concept of hybrid traction, 
+introduction to various hybrid drive-train topologies, power flow 
+11 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 5  
+ 
+control in hybrid drive-train topologies, fuel efficiency analysis. 
+Electric Drive-trains: Basic concept of electric traction, introduction 
+to various electric drive-train topologies, power flow control in 
+electric drive-train topologies, fuel efficiency analysis. Sizing electric 
+vehicle drive system, Sizing the propulsion motor.  
+Switching techniques in Hybrid electric Power train.  
+4 
+Autonomous technologies in Electric Vehicles: - Autonomous 
+Vehicles - Introduction - Levels of vehicle autonomy (SAE levels 0-
+5), Layout of autonomous vehicles, Overview of autonomous vehicle 
+architectures. Regulatory and Ethical Considerations- Legal aspects of 
+autonomous driving, Ethical considerations, and safety standards. 
+Current regulations in Autonomous vehicles. Role of AI in 
+autonomous vehicles.  
+11 
+ 
+Course Assessment Method 
+(CIE: 40 marks, ESE: 60 marks) 
+ 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total
+ 2 Questions from each 
+module.  
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks.  
+ Two questions will be given from each module, out 
+of which 1 question should be answered.  
+ Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 6  
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1 
+Understand the working principles and configurations of electric 
+and hybrid vehicle systems.
+K2 
+CO2 
+To introduce the principles of vehicle dynamics including forces 
+and moments acting on a vehicle.
+K2 
+CO3 
+To understand the function and components of electric vehicle 
+and Hybrid vehicles drivetrains. 
+K2 
+CO4 
+To understand the integration of electric vehicle (EV) 
+technologies with autonomous driving systems.
+K2 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+CO-PO Mapping Table: 
+ 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+Fundamentals of Hybrid and 
+Electric Vehicles 
+K.C.Jain, Amit R.Patil, 
+Arvind J. Bhosale, S.S. 
+Raghuvanshi.
+Khanna Publisher 
+First 
+2024 
+2 
+ 
+Electric and Hybrid Vehicles 
+Design Fundamentals
+Iqbal Husain 
+CRC Press 
+2021 
+3 
+Electric & Hybrid Vehicles 
+A.K. Babu 
+KHANNA 
+PUBLISHING 
+HOUSE
+1st edition  
+2019 
+ 
+ 
+ 
+ 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+CO2 
+2 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+CO3 
+2 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+CO4 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 7  
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year 
+1 
+Electric and Hybrid Vehicles
+Tom Denton
+Routledge
+2016
+2 
+Electric and Hybrid Vehicles 
+Technologies, Modelling and 
+Control - A Mechatronic 
+Approach
+Amir Khajepour, M. 
+Saber Fallah, Avesta 
+Goodarzi 
+Wiley 
+2014 
+3 
+Hybrid Electric Vehicles 
+Principles and Applications 
+with Practical Perspectives 
+Chris Mi, M. Abul 
+Masrur 
+Wiley 
+2nd Edition  
+2017 
+4 
+Electric and Hybrid Cars 
+A History 
+Curtis D. Anderson, Judy 
+Anderson 
+McFarland, 
+Incorporated, 
+Publishers 
+2nd edition  
+2010 
+5 
+Modern 
+Electric, 
+Hybrid 
+Electric, and Fuel Cell Vehicles
+Mehrdad Ehsani, Yimin 
+Gao, Ali Emadi
+CRC Press 
+2nd edition  
+2009
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 8  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+THIRD SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND YEAR
+Course Code: MNMUT309
+Course Name: Fundamentals of Electric and Hybrid Vehicles 
+Max. Marks: 60
+  Duration:      2 Hours 30 Minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks
+1 
+ 
+State the advantages and disadvantages of Electric vehicles.  
+1 
+(3) 
+2 
+ 
+What do you mean by Energy Hybridization?  
+1 
+(3) 
+3 
+ 
+Define Rolling resistance and grade resistance.  
+2 
+(3) 
+4 
+ 
+List the major applications of Drive cycles. 
+2 
+(3) 
+5 
+ 
+How fuel efficiency in Hybrid vehicles are determined? 
+3 
+(3) 
+6 
+ 
+List various switching techniques applied in Hybrid electric power trains. 
+3 
+(3) 
+7 
+ 
+How Autonomous vehicles are classified? 
+4 
+(3) 
+8 
+ 
+State the applications of AI in Autonomous vehicles.  
+4 
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+ 
+Explain the most common configurations of electric vehicle. 
+1 
+9 
+10
+a)
+Draw the architecture of hybrid electric drive train. 
+1 
+5 
+b)
+Discuss the advantages and disadvantages of HEV compared to EV 
+1 
+4 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+a)
+Discuss the effects of air resistance in the performance of an automobile. 
+2 
+3 
+b)
+How torque required on the driving wheels are calculated? 
+2 
+6 
+12
+ 
+Explain the peculiarities of Indian driving cycle, Urban life cycle and 
+European drive cycles.  
+2 
+9 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+13
+ 
+With the help of neat sketches, explain various hybrid drive train 
+topologies.  
+3 
+9 
+14
+ 
+Discuss how power flow control is done in various electric drive train 
+topologies.  
+3 
+9 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 9  
+ 
+15
+ 
+With the help of block diagram, explain the architecture of an 
+autonomous vehicle.  
+4 
+9 
+16
+a)
+Explain the ethical considerations of an autonomous vehicle 
+4 
+4 
+b)
+Discuss the current regulations applicable to Autonomous vehicles.  
+4 
+5 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 10  
+ 
+ 
+ 
+ 
+ 
+SEMESTER 4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

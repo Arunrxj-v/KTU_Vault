@@ -1,0 +1,47 @@
+{
+  "question": {
+    "id": 5463,
+    "paper_id": 373,
+    "section": "Part A",
+    "question_number": "1",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Marks I a) Describe examples of three geotechnical problems that can be caused by (6) problematic soil. b) Explain the construction procedure ofjet grouting with neat sketches' 2 a) Write short note on pre-grouting site investigation' b) Describe the group of materials used in practice for reclamation purpose' 3 a) How can ground improvement methods be classified based on their function? (5) b) Draw a typical layout of a grouting plant and explain the function of each unit'",
+    "marks": 20,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "question_number_inferred",
+      "marks_inferred_from_instructions"
+    ],
+    "question_hash": "0e859373e77091b4c75dffd3b27046842d6f5adf01b15b0f8fd5aaf4a971f4b6",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:15.005186+00:00"
+  },
+  "answer": {
+    "id": 7251,
+    "question_id": 5463,
+    "content_md": "## 1 (a) Three geotechnical problems caused by problematic soil\n\n1. **Expansive clays (black cotton soil):** seasonal heave and shrinkage cause cracking and differential movement of pavements, floors, retaining walls and light foundations, with swelling pressures of hundreds of kPa.\n2. **Soft clays and organic/peaty soils:** low bearing capacity and large primary and secondary settlements, leading to tilting and overstressing of structures, embankments and tanks.\n3. **Loose saturated sands and silty sands:** liquefaction during earthquakes or vibrations, loss of bearing capacity, sand boiling, and settlement; also collapsible soils settle heavily on wetting.\n\n## 1 (b) Construction procedure of jet grouting with sketches\n\n```text\n  step 1: drill            step 2: jet & rotate        step 3: withdraw\n     rig                       high-pressure jet            soilcrete column\n      \u2502                          \\\\  //                       \u2588\u2588\u2588\u2588\n      \u25bc                           ====                        \u2588\u2588\u2588\u2588\n   \u2500\u2500\u2500\u2500\u2500\u2500  small hole         \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500             \u2500\u2500\u2500\u2500\u2500\u2500\u2588\u2588\u2588\u2588\u2500\u2500\u2500\u2500\u2500\u2500\n   soil  \u25cf \u25cf \u25cf                 soil cut by jet              soil mixed with\n                                                              cement grout\n```\n\n1. **Survey and design:** locate the column layout, depth, diameter and system (single, double or triple fluid); trial columns are made.\n2. **Set up the rig** and drill a small guide hole (often with wash water) to the design depth.\n3. **Insert the monitor** (nozzle rod) to depth.\n4. **Jet and rotate:** pump grout (and air/water for double/triple systems) at 20-40 MPa while rotating the monitor; the jet cuts the soil.\n5. **Withdraw** the monitor slowly and continuously; the cut soil mixes with grout and rises as spoil to the surface.\n6. **Spoil management:** collect and dispose of the slurry in settlement tanks.\n7. **Curing and checking:** allow the soilcrete to set; verify by core sampling, test columns and monitoring.\n\n## 2 (a) Pre-grouting site investigation\n\nBefore designing a grout curtain or consolidation grouting, investigate:\n- **Geology:** rock type, weathering, faults, joints (orientation, spacing, aperture, infilling), karst, and soil stratification.\n- **Hydrology:** groundwater level, flow, chemistry, seepage paths.\n- **Permeability:** Lugeon water-pressure tests in rock, falling-head tests in soil, pump tests.\n- **Groutability:** joint aperture vs grout particle size; trials.\n- **Adjacent structures:** settlement tolerance, existing damage, monitoring needs.\n- **Available access, services and environmental constraints.**\n- **Trial grouting** to fix mix, pressure and acceptance criteria.\nThis information determines hole spacing, depth, grout type, pressure and the verification method.\n\n## 2 (b) Materials used in practice for reclamation\n\n- **Hydraulic sand fill** - the main bulk fill for land reclamation.\n- **Gravel, rubble and rock fill** - toes, bunds and structural fill.\n- **Dredged marine clay/mud** - cheap but compressible material for raising levels.\n- **Fly ash, bottom ash and slag** - industrial by-products for bulk fill.\n- **Construction and demolition debris, quarry waste and mine spoil.**\n- **Geotextile tubes/mattresses** filled with sand or slurry for containment bunds.\nSelection considers gradation, strength, compressibility, drainage, contamination and cost.\n\n## 3 (a) Classification of ground improvement methods by function\n\n1. **Densification:** surface and deep compaction, vibro-compaction, dynamic compaction, explosive compaction, compaction grouting.\n2. **Hydraulic modification:** dewatering, drainage, artificial recharge, electro-osmosis.\n3. **Chemical modification:** grouting (permeation, jet, fracture), lime/cement/bitumen/polymer stabilization.\n4. **Reinforcement and inclusion:** soil nailing, anchors, rock bolts, geosynthetics, stone columns, micro-piles.\n5. **Thermal modification:** freezing and heating.\n6. **Miscellaneous:** lightweight fill, preloading, erosion control, containment.\n\n## 3 (b) Typical layout of a grouting plant\n\n```text\n  water \u2500\u2500\u25ba [ mixer ] \u2500\u2500\u25ba [ agitator/holding tank ] \u2500\u2500\u25ba [ pump ] \u2500\u2500\u25ba [ pressure gauge / flow meter ]\n  cement \u2500\u25ba    \u2502              \u2502                             \u2502                    \u2502\n  additive \u25ba   \u25bc              \u25bc                             \u25bc                    \u25bc\n            weighing      circulating line         relief valve         distribution manifold\n                                                                        \u2502\n                                                     injection lines \u2500\u2500\u2500\u2524\n                                                                        \u25bc\n                                                                  packers / sleeve pipes\n                                                                  in boreholes\n```\n\nFunctions:\n- **Mixer:** blends cement, water, bentonite and additives into grout.\n- **Agitator/holding tank:** keeps the grout in suspension and supplies the pump steadily.\n- **Pump:** delivers grout at controlled pressure and rate (piston or progressive-cavity pump).\n- **Pressure gauge and flow meter:** record injection pressure and volume - the basic quality records.\n- **Relief valve:** protects lines from over-pressure.\n- **Manifold and injection lines:** distribute grout to several holes.\n- **Packers or sleeve pipes:** isolate the zone to be grouted.\n- **Water supply, storage and spoil/washwater handling:** complete the plant.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "generation_ms": null,
+    "generated_at": "2026-12-18 14:31:08.017417+00:00"
+  },
+  "figure": {
+    "id": 5421,
+    "question_id": 5463,
+    "file_path": "/figures/snippets/paper-373/q5463.png?v=1797662980",
+    "caption": "Original question paper snippet (page 1)",
+    "kind": "snippet",
+    "source_page": 1,
+    "verification_status": "auto_cropped"
+  }
+}

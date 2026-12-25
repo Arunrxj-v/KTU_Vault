@@ -1,0 +1,554 @@
+Page | 4  
+ 
+ 
+SEMESTER 3 
+FUNDAMENTALS OF INSTRUMENT TECHNOLOGY 
+Course Code 
+MNRUT309 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L:T:P) 
+3:1:0  
+ 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+ 
+Course Type 
+Theory 
+ 
+Course Objectives: 
+ 
+Understand and discuss the fundamental elementary concepts of 
+Robotics 
+ 
+Provide insight into different types of robots 
+ 
+Understand basic laws and phenomena on which sensors operate  
+ 
+Select the appropriate actuators for the given application 
+SYLLABUS 
+Module 
+No.
+Syllabus Description 
+Contact 
+Hours
+1 
+Introduction to Robotics and Automation:-laws of robot, brief history 
+of robotics,robotic system components,safety measures in robotics 
+Types of robots:Manipulator, Legged robot, wheeled robot, aerial 
+robots, Industrial robots, humanoids, Cobots, Autonomous robots and 
+Swarm robots, Robotics Applications. 
+11 
+2 
+Transducers 
+and 
+sensors:-Static 
+and 
+Dynamic 
+Characteristics,Classification of sensors, Robotic Sensors 
+Proximity sensor- Eddy current proximity sensor, Inductive Proximity 
+sensor, Capacitive Proximity sensor, 
+Force 
+Sensor, 
+Piezoelectric 
+Sensor, 
+Tactile 
+sensor- 
+Touch 
+Sensor/Contact Sensor. 
+11 
+3 
+Temperature Sensors:Thermistors, Thermocouples  
+Motion sensor: Encoder sensors, LVDT, Accelerometer, gyroscope-
+11 
+Downloaded from KTUNOTES.LIVE
+
+Page | 5  
+ 
+working 
+principle 
+only, 
+PIR 
+sensor, 
+Range 
+Sensors: 
+RF 
+beacons,Ultrasonic Ranging, Reflective beacons 
+4 
+Actuators: Introduction: classification-Electric, Hydraulic, Pneumatic 
+actuators; their advantages and disadvantages; Ideal characteristics of 
+Actuators, Electric actuators: Stepper motors, DC motors, DC servo 
+motors AC motors, Linear actuators, Hydraulic actuators: Components 
+and typical circuit, advantages and disadvantages, Pneumatic 
+Actuators: 
+Components 
+and 
+typical 
+circuit, 
+advantages 
+and 
+disadvantages.  
+11 
+ 
+Course Assessment Method 
+(CIE: 40 marks,  ESE: 60 marks) 
+ 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total
+ 2 Questions from each 
+module.  
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks.  
+ Two questions will be given from each module, out 
+of which 1 question should be answered.  
+ Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 6  
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1 
+Understand the significance, social impact and future prospects of 
+robotics and automation in various engineering applications  
+K2 
+CO2 
+Demonstrate the working principle and characteristics of proximity, 
+force and pressure sensors
+K2 
+CO3 
+Categorize and choose the suitable sensor to measure position, motion, 
+and range of the obstacles
+K2 
+CO4 
+Describe the working principle of optical sensor, vision and imaging 
+sensors and micro sensors
+K2 
+ 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+CO-PO Mapping Table: 
+ 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+Sensors 
+and 
+actuators: 
+Engineering 
+system 
+instrumentation
+De Silva, Clarence W 
+CRC Press 
+2015 
+2 
+Instrumentation: Devices and 
+Systems
+Rangan & Mani 
+McGraw Hill 
+ 
+3 
+Process 
+Control 
+Instrumentation Technology
+Curtis D. Johnson 
+Prentice 
+Hall 
+India
+ 
+4 
+Industrial 
+Robots 
+-
+Technology, 
+Programming 
+and Applications
+Mikell P. Groover et. 
+al 
+McGraw 
+Hill, 
+Special Edition 
+2012 
+5 
+Robotics Technology and 
+flexible automation
+S.R. Deb 
+Tata 
+McGraw-
+Hill Education
+2009  
+ 
+ 
+ 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+CO1
+2 
+1 
+1 
+- 
+- 
+1 
+- 
+1 
+- 
+- 
+- 
+CO2 
+CO2
+2
+1
+1
+-
+-
+1
+-
+1
+-
+-
+-
+CO3 
+CO3
+2
+1
+1
+-
+-
+1
+-
+1
+-
+-
+-
+CO4 
+CO4
+2 
+1 
+1 
+- 
+- 
+1 
+1 
+1 
+- 
+- 
+- 
+Downloaded from KTUNOTES.LIVE
+
+Page | 7  
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year 
+1 
+Sensor, Actuators and their 
+Interfaces: A 
+Multidisciplinary 
+Introductions. (1st eds)
+Ida.N 
+SciTech, Edison 
+ 
+2 
+Fundamentals of robotics – 
+Analysis and control
+Robert. J. Schilling 
+Prentice Hall of 
+India 
+1996 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 8  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+THIRD SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND YEAR 
+Course Code: MNRUT309
+Course Name: Fundamentals of Instrument Technology  
+Max. Marks: 60
+  Duration:      2 Hours 30 Minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks 
+1 
+ 
+ 
+CO1
+(3) 
+2 
+ 
+ 
+CO1
+(3) 
+3 
+ 
+ 
+CO2
+(3) 
+4 
+ 
+ 
+CO2
+(3) 
+5 
+ 
+ 
+CO3
+(3) 
+6 
+ 
+ 
+CO3
+(3) 
+7 
+ 
+ 
+CO4
+(3) 
+8 
+ 
+ 
+CO4
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+a)
+ 
+CO1 
+(9) 
+ 
+ 
+ 
+ 
+10
+a)
+ 
+CO1
+(9) 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+a)
+ 
+CO2
+(9) 
+ 
+ 
+ 
+ 
+12
+a)
+ 
+CO2
+(9) 
+b)
+ 
+ 
+ 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+13
+a)
+ 
+CO3
+(9) 
+b)
+ 
+ 
+ 
+14
+a)
+ 
+CO3
+(9) 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 9  
+ 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+15
+a)
+ 
+CO4
+(9) 
+ 
+ 
+ 
+ 
+16
+a)
+ 
+CO4
+(9) 
+ 
+ 
+ 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 10  
+ 
+ 
+ 
+ 
+ 
+SEMESTER 4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

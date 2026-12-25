@@ -14,7 +14,7 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
   const [total, setTotal] = useState(0);
   const [offset, setOffset] = useState(0);
   const [loading, setLoading] = useState(true);
-  const [showFilters, setShowFilters] = useState(true);
+  const [showFilters, setShowFilters] = useState(false);
   const [paperId, setPaperId] = useState<string>("");
   const [module, setModule] = useState<string>("");
   const [marks, setMarks] = useState<string>("");
@@ -61,24 +61,28 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
 
   const sessionLabel = (p: PaperSummary) =>
     `${p.exam_month} ${p.exam_year} · ${p.exam_type}`;
+  const activeFilters = [
+    paperId, module, marks, status, bookmarked, debouncedSearch.trim(),
+  ].filter(Boolean).length;
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[1fr_280px]">
-      <div>
+    <div className="grid min-w-0 gap-6 lg:grid-cols-[1fr_280px]">
+      <div className="min-w-0">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-ink-secondary">
             {loading && items.length === 0 ? "Searching…" : `${total} question${total === 1 ? "" : "s"} match your filters`}
           </p>
           <Button variant="outline" size="sm" onClick={() => setShowFilters((v) => !v)}>
             <SlidersHorizontal className="h-3.5 w-3.5" /> Filters
+            {activeFilters > 0 ? ` (${activeFilters})` : ""}
           </Button>
         </div>
 
         {showFilters && (
           <Card className="mb-4 p-3">
             <div className="flex flex-wrap items-center gap-2">
-              <div className="relative min-w-[200px] flex-1">
-                <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
+              <div className="relative min-w-0 flex-1">
+                <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted" />
                 <input
                   value={search}
                   onChange={(e) => { setSearch(e.target.value); setOffset(0); setItems([]); }}
@@ -88,7 +92,7 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
               </div>
               <select value={paperId} onChange={(e) => { setPaperId(e.target.value); setOffset(0); setItems([]); }}
                 className="h-8 rounded-lg border border-slate-200 bg-paper px-2 text-xs dark:border-slate-700 dark:bg-slate-900">
-                <option value="">All sessions</option>
+                <option value="">All supplementary papers</option>
                 {papers.map((p) => <option key={p.id} value={p.id}>{sessionLabel(p)}</option>)}
               </select>
               <select value={module} onChange={(e) => { setModule(e.target.value); setOffset(0); setItems([]); }}
@@ -113,11 +117,11 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
               <button onClick={() => { setBookmarked((v) => !v); setOffset(0); setItems([]); }}
                 className={cn("flex h-8 items-center gap-1 rounded-lg border px-2 text-xs",
                   bookmarked
-                    ? "border-brand bg-brand-info text-brand-hover dark:bg-brand-info dark:text-brand"
+                    ? "border-brand bg-brand-info text-brand-hover dark:bg-brand-info dark:text-link"
                     : "border-slate-200 dark:border-slate-700")}>
                 <Filter className="h-3 w-3" /> Bookmarked
               </button>
-              <button onClick={reset} className="h-8 rounded-lg px-2 text-xs text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+              <button onClick={reset} className="h-8 rounded-lg px-2 text-xs text-ink-secondary hover:bg-slate-100 dark:hover:bg-slate-800">
                 Reset
               </button>
             </div>
@@ -129,7 +133,7 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
         {!loading && items.length === 0 ? (
           <EmptyState title="No questions match" description="Try clearing a filter or another examination session." />
         ) : (
-          <div className="space-y-3">
+          <div className="min-w-0 space-y-3">
             {items.map((q) => (
               <QuestionCard key={q.id} question={q}
                 onChanged={(next) => setItems((cur) => cur.map((c) => (c.id === next.id ? next : c)))} />
@@ -148,7 +152,7 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
 
       <aside className="hidden lg:block">
         <Card className="sticky top-36 p-4">
-          <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-400">Examination sessions</h3>
+          <h3 className="text-xs font-semibold uppercase tracking-wide text-ink-muted">Supplementary papers</h3>
           <div className="mt-3 space-y-1">
             {papers.map((p) => (
               <button key={p.id}
@@ -156,16 +160,16 @@ export function QuestionsTab({ subjectId, papers }: { subjectId: number; papers:
                 className={cn(
                   "flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-left text-xs transition-colors",
                   paperId === String(p.id)
-                    ? "bg-brand-info font-medium text-brand-hover dark:bg-brand-info dark:text-brand"
-                    : "text-slate-600 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-800"
+                    ? "bg-brand-info font-medium text-brand-hover dark:bg-brand-info dark:text-link"
+                    : "text-ink-secondary hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-800"
                 )}>
                 <span>{p.exam_month} {p.exam_year}</span>
-                <span className="text-[10px] text-slate-400">{p.question_count} Q</span>
+                <span className="text-[11px] text-ink-muted">{p.question_count} Q</span>
               </button>
             ))}
-            {papers.length === 0 && <p className="text-xs text-slate-400">No papers ingested yet.</p>}
+            {papers.length === 0 && <p className="text-xs text-ink-muted">No papers ingested yet.</p>}
           </div>
-          <div className="mt-4 border-t border-slate-100 pt-3 text-[11px] leading-5 text-slate-400 dark:border-slate-800">
+          <div className="mt-4 border-t border-slate-100 pt-3 text-[12px] leading-5 text-ink-muted dark:border-slate-800">
             Questions flagged <span className="text-rose-500">Needs review</span> were extracted from
             noisy OCR and should be verified against the original paper.
           </div>

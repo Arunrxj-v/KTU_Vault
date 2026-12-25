@@ -1,0 +1,58 @@
+{
+ "batch": 150,
+ "date": "2026-12-22",
+ "split": {
+  "question": {
+   "id": 25359,
+   "paper_id": 1579,
+   "section": "Part B",
+   "question_number": "15",
+   "subquestion": "b",
+   "choice_group": null,
+   "question_text": "Explain the need of Antenna arrays. Derive the expressions for the array factor of a linear array of n-isotropic point sources of equal amplitude and spacing and calculate direction of maximum radiation and direction of null. What are phased arrays?",
+   "marks": null,
+   "module_number": null,
+   "topic": null,
+   "question_type": "theory",
+   "has_figure": false,
+   "source_page": 2,
+   "verification_status": "auto_extracted",
+   "review_flags": null,
+   "question_hash": "ee9145f0247219e257c11bdad1353656b81ecc54aa2e48a0894c2c169a988f5e",
+   "semantic_cluster_id": null,
+   "answer_id": 21712,
+   "content_md": "## Need of antenna arrays\n\nA single element has a fixed, usually broad pattern (a short dipole has D = 1.5). An array of elements combines their fields to:\n- increase directivity and gain,\n- control the beamwidth and side-lobe level,\n- steer the beam electronically,\n- place nulls in interfering directions or shape the beam for a coverage requirement.\n\n## Array factor of n isotropic sources (equal amplitude, spacing d)\n\nFor n elements with equal excitation and progressive phase \u03b4, the far field is the sum of phasors with phase difference \u03c8 = \u03b2d cos\u03b8 + \u03b4:\n\nAF = \u03a3_{m=0}^{n\u22121} e^{jm\u03c8} = (1 \u2212 e^{jn\u03c8})/(1 \u2212 e^{j\u03c8})\n\nTaking magnitudes:\n\n**AF = |sin(n\u03c8/2)/sin(\u03c8/2)|**\n\n**Direction of maximum radiation:** AF is maximum when \u03c8 = 0 (or multiples of 2\u03c0):\n\n\u03b2d cos\u03b8_max + \u03b4 = 0  \u2192  cos\u03b8_max = \u2212\u03b4/(\u03b2d)\n\n- Broadside array (\u03b4 = 0): \u03b8_max = 90\u00b0.\n- Endfire array (\u03b4 = \u2212\u03b2d): \u03b8_max = 0\u00b0.\n\n**Direction of nulls:** AF = 0 when n\u03c8/2 = \u00b1k\u03c0 but \u03c8/2 \u2260 \u00b1m\u03c0:\n\n\u03c8 = \u00b12k\u03c0/n  (k = 1, 2, ... not multiples of n)\n\nFor example, n = 4, d = \u03bb/2, \u03b4 = 0: \u03c8 = \u03c0 cos\u03b8, nulls at \u03c0 cos\u03b8 = \u00b1k\u03c0/2 \u2192 cos\u03b8 = \u00b11/2 \u2192 \u03b8 = 60\u00b0, 120\u00b0 (first nulls).\n\n## Phased arrays\n\nA **phased array** is an array in which the progressive phase \u03b4 (and/or the amplitude) of each element is varied electronically - by phase shifters and amplifiers - so that the beam can be steered without mechanical movement. The main beam direction follows cos\u03b8_max = \u2212\u03b4/(\u03b2d); a full 360\u00b0 scan needs 0-360\u00b0 phase shifters (or 180\u00b0 plus switching). Phased arrays are used in radar, 5G/satellite communications and electronic warfare because they allow fast beam steering, multiple beams and adaptive nulling.",
+   "provider": "opencode",
+   "model": "SubQ Savant 1.4",
+   "prompt_version": "authored-v1",
+   "quality_status": "ai_generated",
+   "review_status": "not_reviewed"
+  },
+  "figures": [
+   {
+    "id": 25317,
+    "question_id": 25359,
+    "file_path": "/figures/snippets/paper-1579/q25359.png?v=1797663202",
+    "caption": "Original question paper snippet (page 2)",
+    "kind": "snippet",
+    "source_page": 2,
+    "verification_status": "auto_cropped"
+   }
+  ],
+  "answer_versions": [],
+  "answer_part1": "## Need of antenna arrays\n\nA single element has a fixed, usually broad pattern (a short dipole has D = 1.5). An array of elements combines their fields to:\n- increase directivity and gain,\n- control the beamwidth and side-lobe level,\n- steer the beam electronically,\n- place nulls in interfering directions or shape the beam for a coverage requirement.\n",
+  "answer_part2": "## Array factor of n isotropic sources (equal amplitude, spacing d)\n\nFor n elements with equal excitation and progressive phase \u03b4, the far field is the sum of phasors with phase difference \u03c8 = \u03b2d cos\u03b8 + \u03b4:\n\nAF = \u03a3_{m=0}^{n\u22121} e^{jm\u03c8} = (1 \u2212 e^{jn\u03c8})/(1 \u2212 e^{j\u03c8})\n\nTaking magnitudes:\n\n**AF = |sin(n\u03c8/2)/sin(\u03c8/2)|**\n\n**Direction of maximum radiation:** AF is maximum when \u03c8 = 0 (or multiples of 2\u03c0):\n\n\u03b2d cos\u03b8_max + \u03b4 = 0  \u2192  cos\u03b8_max = \u2212\u03b4/(\u03b2d)\n\n- Broadside array (\u03b4 = 0): \u03b8_max = 90\u00b0.\n- Endfire array (\u03b4 = \u2212\u03b2d): \u03b8_max = 0\u00b0.\n\n**Direction of nulls:** AF = 0 when n\u03c8/2 = \u00b1k\u03c0 but \u03c8/2 \u2260 \u00b1m\u03c0:\n\n\u03c8 = \u00b12k\u03c0/n  (k = 1, 2, ... not multiples of n)\n\nFor example, n = 4, d = \u03bb/2, \u03b4 = 0: \u03c8 = \u03c0 cos\u03b8, nulls at \u03c0 cos\u03b8 = \u00b1k\u03c0/2 \u2192 cos\u03b8 = \u00b11/2 \u2192 \u03b8 = 60\u00b0, 120\u00b0 (first nulls).\n\n## Phased arrays\n\nA **phased array** is an array in which the progressive phase \u03b4 (and/or the amplitude) of each element is varied electronically - by phase shifters and amplifiers - so that the beam can be steered without mechanical movement. The main beam direction follows cos\u03b8_max = \u2212\u03b4/(\u03b2d); a full 360\u00b0 scan needs 0-360\u00b0 phase shifters (or 180\u00b0 plus switching). Phased arrays are used in radar, 5G/satellite communications and electronic warfare because they allow fast beam steering, multiple beams and adaptive nulling.\n",
+  "new_question": {
+   "question_number": "16",
+   "subquestion": null,
+   "marks": 14,
+   "question_text": "Derive the expressions for the array factor of a linear array of n-isotropic point sources of equal amplitude and spacing and calculate direction of maximum radiation and direction of null. What are phased arrays?"
+  },
+  "kept_question": {
+   "question_number": "15",
+   "subquestion": "b",
+   "marks": 4,
+   "question_text": "Explain the need of Antenna arrays."
+  }
+ }
+}

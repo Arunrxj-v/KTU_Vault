@@ -1,0 +1,122 @@
+[
+  {
+    "question": {
+      "id": 22008,
+      "paper_id": 1407,
+      "section": "Part A",
+      "question_number": "6",
+      "subquestion": null,
+      "choice_group": null,
+      "question_text": "a) What is Hawthorne experiment ? b) Discuss the impact of Hawthorne studies on management thought. a) What are lhe assumptions of McGregor Theor;r X and Theory Y ? b) Explain Mckinsey 7-S frame work.",
+      "marks": 7,
+      "module_number": null,
+      "topic": null,
+      "question_type": "theory",
+      "has_figure": false,
+      "source_page": 1,
+      "verification_status": "needs_review",
+      "question_hash": "c84944eed7ab235e3e3c4c52e91a93efa10dca114836fdfcf8b2e5f541f6f9a9"
+    },
+    "answer": {
+      "id": 11575,
+      "content_md": "## a) What is the Hawthorne experiment?\n\nThe Hawthorne studies (1924-1932) were a series of experiments at the Hawthorne Works of Western Electric near Chicago, associated with **Elton Mayo** and his Harvard team. Originally a study of the effect of lighting on worker productivity, it found that output rose whether illumination was increased or decreased - because workers felt observed and important. Later phases (relay-assembly room, bank-wiring observation) showed that informal groups, social relationships and norms controlled output more than physical conditions. It gave birth to the human-relations movement.\n\n## b) Impact of the Hawthorne studies on management thought\n\n- Shifted attention from machines and physical conditions to **human and social factors** at work.\n- Showed the importance of **informal groups and group norms** alongside the formal organisation.\n- Emphasised **attention, recognition and participation** as motivators (the \"Hawthorne effect\" - behaviour changes because people are being studied).\n- Promoted **human-relations** and later behavioural approaches, participative supervision, counselling and concern for worker satisfaction - a bridge from scientific management to OB.\n\n## a) Assumptions of McGregor's Theory X and Theory Y\n\n**Theory X** (pessimistic, traditional view):\n1. The average employee dislikes work and avoids it if possible.\n2. Because of this, people must be coerced, controlled and punished to meet goals.\n3. Employees prefer to be directed, avoid responsibility, have low ambition and seek security.\n\n**Theory Y** (optimistic, humanistic view):\n1. Work is as natural as play or rest.\n2. People will exercise self-direction and self-control for objectives they are committed to.\n3. Commitment comes from rewards - especially the satisfaction of ego and self-actualisation needs.\n4. The average person accepts and seeks responsibility; imagination and creativity are widely distributed.\n\n## b) McKinsey 7-S framework\n\nA model of organisational alignment with seven interdependent elements:\n- **Hard elements:** Strategy, Structure, Systems.\n- **Soft elements:** Shared values (the centre), Skills, Style, Staff.\n\nAn organisation performs well only when all seven are aligned. Example: if a firm adopts a \"customer-centric strategy\" but its structure is functional, its systems reward internal efficiency and its staff lacks the skills, the change fails - the framework is used to diagnose such misalignments during change programmes.",
+      "provider": "opencode",
+      "model": "SubQ Savant 1.4",
+      "prompt_version": "authored-v1",
+      "quality_status": "ai_generated",
+      "review_status": "not_reviewed",
+      "references": [],
+      "generated_at": "2026-12-18T17:15:57.691424+00:00"
+    },
+    "figures": [
+      {
+        "id": 21966,
+        "file_path": "/figures/snippets/paper-1407/q22008.png?v=1797663159",
+        "caption": "Original question paper snippet (page 1)",
+        "kind": "snippet",
+        "source_page": 1,
+        "verification_status": "auto_cropped"
+      }
+    ]
+  },
+  {
+    "question": {
+      "id": 22010,
+      "paper_id": 1407,
+      "section": "Part B",
+      "question_number": "4",
+      "subquestion": "b",
+      "choice_group": null,
+      "question_text": "Differentiate between prograrnmed and non-programmed decisions with respect (5) to organisationizational hierarchy. PART C What is meant by selqction of a candidate? Explain the steps of selection process (10)",
+      "marks": null,
+      "module_number": null,
+      "topic": null,
+      "question_type": "program",
+      "has_figure": false,
+      "source_page": 1,
+      "verification_status": "needs_review",
+      "question_hash": "d298a711f4fae8a36566bec34f1a3e367ca36e9e0bec2871c1f7720d95072876"
+    },
+    "answer": {
+      "id": 11577,
+      "content_md": "## Programmed vs non-programmed decisions with respect to organisational hierarchy\n\n| Aspect | Programmed decisions | Non-programmed decisions |\n|---|---|---|\n| Nature | Routine, repetitive, well structured | Novel, unstructured, one-of-a-kind |\n| Basis | Rules, policies, procedures, past precedent | Judgement, creativity, intuition, analysis |\n| Level in hierarchy | Lower levels - operational supervisors and clerks | Top management - board, CEO, senior executives |\n| Information | Complete, readily available | Ambiguous, incomplete |\n| Examples | Reordering stock when it falls below a level, sanctioning routine leave, paying bills | Entering a new country, building a new plant, handling a hostile takeover, a product recall |\n\nThe hierarchy matters because lower-level decisions are programmable and can be standardised, while top-level decisions involve uncertainty, big stakes and require experience and vision. Middle managers handle semi-structured decisions (e.g. budget allocation for a department). Modern organisations push programmed decisions down (or automate them) so senior managers can devote time to the non-programmed ones.\n\n## Selection of a candidate - meaning and steps\n\n**Selection** is the process of identifying the most suitable candidate from the pool of applicants for a job - it is the negative process that rejects unsuitable people, complementing recruitment (which attracts them).\n\n### Steps of the selection process\n1. **Preliminary screening** - check applications against the job description and required qualifications; reject the clearly unfit.\n2. **Selection tests** - aptitude, technical, personality, interest tests.\n3. **Employment / selection interview** - structured or panel interviews assess knowledge, communication and fit.\n4. **Reference and background checks** - verify past employment, certificates and character.\n5. **Medical examination** - ensure physical fitness for the job.\n6. **Final selection and offer** - rank candidates, make the job offer and appointment letter, followed by placement and induction.\n\nFor example, a firm filling 5 assistant-engineer posts advertises (recruitment), screens 200 applications to 60, tests them, interviews the top 25, checks references of the top 10 and offers the jobs to the best 5.",
+      "provider": "opencode",
+      "model": "SubQ Savant 1.4",
+      "prompt_version": "authored-v1",
+      "quality_status": "ai_generated",
+      "review_status": "not_reviewed",
+      "references": [],
+      "generated_at": "2026-12-18T17:15:57.691426+00:00"
+    },
+    "figures": [
+      {
+        "id": 21968,
+        "file_path": "/figures/snippets/paper-1407/q22010.png?v=1797663159",
+        "caption": "Original question paper snippet (page 1)",
+        "kind": "snippet",
+        "source_page": 1,
+        "verification_status": "auto_cropped"
+      }
+    ]
+  },
+  {
+    "question": {
+      "id": 22092,
+      "paper_id": 1410,
+      "section": "Part B",
+      "question_number": "5",
+      "subquestion": "b",
+      "choice_group": null,
+      "question_text": "What are the effects of air pollution in humans? What are industrial hazards? Explain any six of them with an example. Suggest (10) any fwo methods to control industrial hazards. Page lof2",
+      "marks": 6,
+      "module_number": null,
+      "topic": null,
+      "question_type": "theory",
+      "has_figure": false,
+      "source_page": 1,
+      "verification_status": "auto_extracted",
+      "question_hash": "ac631871c39527c58dc05c15e660a6d50fbad08363bd0510dba09dbde543c5c4"
+    },
+    "answer": {
+      "id": 20614,
+      "content_md": "## 1. Effects of air pollution on humans\n\n- **Particulate matter (PM10/PM2.5):** lung and heart disease, asthma attacks, bronchitis, lung cancer; fine particles reach the alveoli and the bloodstream.\n- **Sulphur dioxide:** bronchoconstriction and aggravated asthma.\n- **Oxides of nitrogen:** respiratory infections and photochemical smog formation.\n- **Carbon monoxide:** binds haemoglobin (carboxyhaemoglobin), reducing oxygen transport - dizziness, headache, asphyxia at high levels.\n- **Ozone:** eye and throat irritation, reduced lung function.\n- **Lead and heavy metals:** damage to the nervous system, especially in children.\n- Overall effects: reduced life expectancy, allergies, eye irritation and increased hospital admissions.\n\n## 2. Industrial hazards\n\nA hazard is anything in the workplace that can cause harm. Six common types with examples:\n\n1. **Chemical hazard** - exposure to toxic solvents or acids, e.g. degreasing with trichloroethylene without ventilation.\n2. **Electrical hazard** - shock or electrocution, e.g. contact with an unguarded live busbar.\n3. **Fire and explosion hazard** - flammable solvents or combustible dust, e.g. an ignited paint-booth vapour.\n4. **Mechanical hazard** - entanglement, crushing or cutting, e.g. a hand caught in the nip point of a conveyor.\n5. **Noise and vibration hazard** - hearing loss and white-finger disease in forging or grinding shops.\n6. **Ergonomic hazard** - musculoskeletal disorders from repetitive lifting, e.g. manual pallet loading.\n\n(Others: thermal, radiation and biological hazards.)\n\n## 3. Two methods to control industrial hazards\n\n- **Engineering controls:** machine guards and interlocks, local exhaust ventilation, substitution of a toxic chemical by a safer one, proper earthing.\n- **Administrative controls with PPE:** training, job rotation, safe work procedures, lockout-tagout, and the correct personal protective equipment (helmet, gloves, ear plugs, respirator) as the last line of defence.",
+      "provider": "opencode",
+      "model": "SubQ Savant 1.4",
+      "prompt_version": "authored-v1",
+      "quality_status": "ai_generated",
+      "review_status": "not_reviewed",
+      "references": [],
+      "generated_at": "2026-12-18T23:02:30.648943+00:00"
+    },
+    "figures": [
+      {
+        "id": 22050,
+        "file_path": "/figures/snippets/paper-1410/q22092.png?v=1797663161",
+        "caption": "Original question paper snippet (page 1)",
+        "kind": "snippet",
+        "source_page": 1,
+        "verification_status": "auto_cropped"
+      }
+    ]
+  }
+]

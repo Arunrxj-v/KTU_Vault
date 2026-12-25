@@ -1,0 +1,50 @@
+{
+  "question": {
+    "id": 5499,
+    "paper_id": 375,
+    "section": "Part B",
+    "question_number": "4",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Design a singly reinforced concrete beam of rectangular section subjected to a (10) uniformly distributed live load of l0 kN/m over the entire span and a concentrated load of kN at the mid span. Clear span of the beam is m. The beam is supported on masonry walls of 230 mm thick on both sides. Assume moderate exposure conditions. Use M30 grade concrete and Fe 415 grade steel. 4 5 Design and detail asimplysupported reinforced concrete slab3 m x8 m fora (15) verandah. Assume a live load of kN/m2. The slab is supported with 230 mm thick walls around. Use M25 concrete and Fe4l5 grade steel. 5",
+    "marks": 3,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "marks_position_uncertain"
+    ],
+    "question_hash": "3618f1eb234c642f2334735bceaeb494a4d79cde46849fb37e1e5ada2b46d1e4",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:15.029488+00:00"
+  },
+  "answer": {
+    "id": 6748,
+    "question_id": 5499,
+    "content_md": "## 1. Design of the singly reinforced beam\n\nGiven: UDL 10 kN/m over the span, a concentrated load at midspan, M30 concrete, Fe415, moderate exposure. Two values are not legible in the extracted text; assume **span 6 m** and **concentrated load 30 kN** (clearly an assumption - the procedure is the same for any values).\n\n**1. Factored loads**: wu = 1.5 \u00d7 10 = 15 kN/m; Pu = 1.5 \u00d7 30 = 45 kN.\n\n**2. Maximum moment**: Mu = wu\u00b7L^2/8 + Pu\u00b7L/4 = 15 \u00d7 36/8 + 45 \u00d7 6/4 = 67.5 + 67.5 = **135 kNm**.\n\n**3. Section**: b = 230 mm, D = 500 mm, d = 450 mm (25 mm cover + 8 mm stirrup + 10 mm bar).\n\n**4. Limiting moment**: Mu,lim = 0.138 \u00d7 30 \u00d7 230 \u00d7 450^2 = 192.9 kNm > 135 kNm, so a singly reinforced section is adequate.\n\n**5. Tension steel**:\n\nxu = 0.87 \u00d7 415 \u00d7 Ast/(0.36 \u00d7 30 \u00d7 230) = 0.1451\u00b7Ast\n\n135\u00d710^6 = 0.87 \u00d7 415 \u00d7 Ast \u00d7 (450 \u2212 0.42\u00b7xu)\n\nSolving: Ast = 956 mm2. **Provide 5 nos. 16 mm (1005 mm2)**: xu = 145.8 mm < 216 mm, Mu = 139.4 kNm > 135 kNm. Safe.\n\n**6. Shear**: Vu = 15 \u00d7 6/2 + 45/2 = 67.5 kN; tau_v = 0.65 MPa; pt = 0.97% -> tau_c (M30) about 0.66 MPa, so tau_v < tau_c: nominal stirrups 8 mm two-legged @ 300 mm. tau_c,max = 3.5 MPa - OK.\n\n## 2. Design of the verandah slab 3 m x 8 m\n\nGiven: verandah slab supported on 230 mm walls all around, M25, Fe415; live load not legible - assume **3 kN/m2**. Ratio 8/3 = 2.67 > 2 -> one-way slab spanning 3 m.\n\n- Depth: l/d about 28 -> d = 105 mm, D = 130 mm (20 mm cover, 10 mm bars).\n- leff = 3.0 + 0.105 = 3.105 m.\n- Loads: self 0.13 \u00d7 25 = 3.25, finishes 1.0, live 3.0 = 7.25; wu = 10.875 kN/m2.\n- Mu = 10.875 \u00d7 3.105^2/8 = 13.1 kNm/m.\n- Main steel: xu = 0.0401\u00b7Ast (M25); 13.1\u00d710^6 = 0.87 \u00d7 415 \u00d7 Ast \u00d7 (105 \u2212 0.42\u00b7xu) => **Ast = 368 mm2/m -> 10 mm @ 200 mm c/c (393 mm2/m)**.\n- Distribution steel: 0.12% of 130 \u00d7 1000 = 156 mm2/m -> **8 mm @ 250 mm c/c (201 mm2/m)**.\n- Shear: Vu = 10.875 \u00d7 3.105/2 = 16.9 kN; tau_v = 0.16 MPa < tau_c - OK.\n- Detailing: bottom bars across the 3 m span, alternate bent up at supports, distribution bars on top of the main bars, 1 m wide top mesh at the supports, edge bars at the free edges.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18 14:07:30.725921+00:00"
+  },
+  "figures": [
+    {
+      "id": 5457,
+      "question_id": 5499,
+      "file_path": "/figures/snippets/paper-375/q5499.png?v=1797662981",
+      "caption": "Original question paper snippet (page 2)",
+      "kind": "snippet",
+      "source_page": 2,
+      "verification_status": "auto_cropped"
+    }
+  ],
+  "question_versions": []
+}

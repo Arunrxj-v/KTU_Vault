@@ -1,0 +1,4431 @@
+{
+  "generated_at": "2026-12-19T19:51:10.784196+00:00",
+  "source": "Public KTU notes pages resolved to Google Drive",
+  "documents": [
+    {
+      "file_id": "0B9ojglPaasIEM01QOEtwT0hRSlk",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEM01QOEtwT0hRSlk/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS202/module-5/0B9ojglPaasIEM01QOEtwT0hRSlk.pdf",
+      "sha256": "19544b22a5cdf871adf532c91fdcaab68fc9290b6da8ed26bf5906abd75217ce",
+      "size_bytes": 6727954,
+      "page_count": 92,
+      "mappings": [
+        {
+          "code": "CS202",
+          "module": 5,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEM1g0WmpyMmRqeG8",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEM1g0WmpyMmRqeG8/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS202/module-4/0B9ojglPaasIEM1g0WmpyMmRqeG8.pdf",
+      "sha256": "8311927ed8776c206c2550bb526e48e3b926c3832694e0a29a2a94eb0a3d87ca",
+      "size_bytes": 1319866,
+      "page_count": 32,
+      "mappings": [
+        {
+          "code": "CS202",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIENE5ZcW84ZURBRUk",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIENE5ZcW84ZURBRUk/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS202/module-6/0B9ojglPaasIENE5ZcW84ZURBRUk.pdf",
+      "sha256": "56e7b856dfd6a5f1f5347cfae43709c471cc2f69b1d7a2dbed6c43582bccefe8",
+      "size_bytes": 912689,
+      "page_count": 40,
+      "mappings": [
+        {
+          "code": "CS202",
+          "module": 6,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIENk03VVJFa05saGM",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIENk03VVJFa05saGM/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/MA202/module-4/0B9ojglPaasIENk03VVJFa05saGM.pdf",
+      "sha256": "3f67544831674ac7b206ee39bec0c7e81d25c0f7be62613f4a641a94d5ce423e",
+      "size_bytes": 2751222,
+      "page_count": 13,
+      "mappings": [
+        {
+          "code": "MA202",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEQ011bHU2bTIxazA",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEQ011bHU2bTIxazA/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-2/0B9ojglPaasIEQ011bHU2bTIxazA.pdf",
+      "sha256": "83b529b43fc24458af735d4ed7b533ac0839d08417d3a10621ce6ed00b87a8c8",
+      "size_bytes": 98304,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIER0xtTENrVm5MZFZ5R1l3LUYwdGtORFJZcmtv",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIER0xtTENrVm5MZFZ5R1l3LUYwdGtORFJZcmtv/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-5/0B9ojglPaasIER0xtTENrVm5MZFZ5R1l3LUYwdGtORFJZcmtv.pdf",
+      "sha256": "54f09b0b43cff52fbbc564e44e265b1de80c9e347dc43173c926135b56662191",
+      "size_bytes": 3000320,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 5,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIER2Q0dGZqc0laVmc",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIER2Q0dGZqc0laVmc/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIER2Q0dGZqc0laVmc.pdf",
+      "sha256": "f6aa5aef359c33876cc8422dda3c8331fe598f8291bd2c423b8f60c3e8b3fdd9",
+      "size_bytes": 97563,
+      "page_count": 16,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIERDQ2c3RuSGdFYWM",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIERDQ2c3RuSGdFYWM/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIERDQ2c3RuSGdFYWM.pdf",
+      "sha256": "24f0a68d14a4078c0c7c25c0a4185fd472f0846a24cd1bdabe7cdd3c85a1dee9",
+      "size_bytes": 194080,
+      "page_count": 9,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIERzh1eFZEMnRqbms",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIERzh1eFZEMnRqbms/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS202/module-1/0B9ojglPaasIERzh1eFZEMnRqbms.pdf",
+      "sha256": "9f633c737fb6dfbbb367c8b42554e3e143dc7ab149ad10cd26cacd90246a058e",
+      "size_bytes": 765506,
+      "page_count": 29,
+      "mappings": [
+        {
+          "code": "CS202",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIESHB5dFI3NjJzQmM",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIESHB5dFI3NjJzQmM/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/MA202/module-4/0B9ojglPaasIESHB5dFI3NjJzQmM.pdf",
+      "sha256": "3af500150d7e63b963f0e5894ed2056f81a8dc404d0921a94ee1b54a17565feb",
+      "size_bytes": 3979935,
+      "page_count": 20,
+      "mappings": [
+        {
+          "code": "MA202",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIET0ZDWHVCZ25lR28",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIET0ZDWHVCZ25lR28/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-2/0B9ojglPaasIET0ZDWHVCZ25lR28.pdf",
+      "sha256": "75296b01507c7b136f7c647af7fb0a217df1d9e53ea3bd5e157bb3f0f1452e68",
+      "size_bytes": 1466880,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIET3FUVlduMkZwbFk",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIET3FUVlduMkZwbFk/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS202/module-2/0B9ojglPaasIET3FUVlduMkZwbFk.pdf",
+      "sha256": "413bb297ee400290a2bd02cae53bb6db6f526cc00612fa5b3519a4c5b76c23a0",
+      "size_bytes": 6150669,
+      "page_count": 18,
+      "mappings": [
+        {
+          "code": "CS202",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIETDY0MTB3SGVDd2c",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIETDY0MTB3SGVDd2c/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIETDY0MTB3SGVDd2c.pdf",
+      "sha256": "550ce3b65789ae83cd0b3fb0ccca126e2f57ec7824070ffca1fb191144383083",
+      "size_bytes": 162304,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEU1JKNzFrVXJfYW8",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEU1JKNzFrVXJfYW8/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-3/0B9ojglPaasIEU1JKNzFrVXJfYW8.pdf",
+      "sha256": "8b3571af66c22a6260e170368c169e5650a114f3dbc9a420344e76f949df4eb5",
+      "size_bytes": 262869,
+      "page_count": 231,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEV2NtTlRMM1lKaUk",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEV2NtTlRMM1lKaUk/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS202/module-3/0B9ojglPaasIEV2NtTlRMM1lKaUk.pdf",
+      "sha256": "f73e9081f9bf69defa7ba0035803721a4723638c029aaded0bbfb1d6fa352aa9",
+      "size_bytes": 2123324,
+      "page_count": 57,
+      "mappings": [
+        {
+          "code": "CS202",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEVlpFVDN0R2d0MWs",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEVlpFVDN0R2d0MWs/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIEVlpFVDN0R2d0MWs.pdf",
+      "sha256": "864cda12f54c3ceff3d744de71f5a08dc9e115804836ba7dce40729758c44f83",
+      "size_bytes": 196608,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEWFp2b214ZmFtZXc",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEWFp2b214ZmFtZXc/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIEWFp2b214ZmFtZXc.pdf",
+      "sha256": "12ba3d10e5b404a016918989e9f48f3026cb6e08694b86a8ddaf6bb780676561",
+      "size_bytes": 711168,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEWkRQWU5zWldaZW1MXzFpRC1ERlhCZTNZdGJj",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEWkRQWU5zWldaZW1MXzFpRC1ERlhCZTNZdGJj/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-5/0B9ojglPaasIEWkRQWU5zWldaZW1MXzFpRC1ERlhCZTNZdGJj.pdf",
+      "sha256": "931ce1c36a7e1e4b36c6e8ca995e0cc66ea1606885e80ee828f7bf8c67db5e89",
+      "size_bytes": 192512,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 5,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEYVdFTHdzNkZYWVV4bWZkMVpBeXFsTEg3djlB",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEYVdFTHdzNkZYWVV4bWZkMVpBeXFsTEg3djlB/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-4/0B9ojglPaasIEYVdFTHdzNkZYWVV4bWZkMVpBeXFsTEg3djlB.pdf",
+      "sha256": "f2eaf4a6caad824c430d7be5e12c0a20e076b892b94a12b2730e6fdd210ac8fd",
+      "size_bytes": 7261696,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEYjVLdk5YRTVoaDBaZlBjSFRxZl94WFVQdUFj",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEYjVLdk5YRTVoaDBaZlBjSFRxZl94WFVQdUFj/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-3/0B9ojglPaasIEYjVLdk5YRTVoaDBaZlBjSFRxZl94WFVQdUFj.pdf",
+      "sha256": "a90815cc1425fcccb303579f2272686a8501092a28b9bea35ad9831ff975bc9e",
+      "size_bytes": 32877,
+      "page_count": 9,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEYmRtNktoYTVZS0k",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEYmRtNktoYTVZS0k/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIEYmRtNktoYTVZS0k.pdf",
+      "sha256": "ffa88175627d2cbb2cfa718892fc7bc9abc0115796e14007121670160b0fa744",
+      "size_bytes": 372662,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEYy1mTlNjdEE3RVE",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEYy1mTlNjdEE3RVE/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/MA202/module-4/0B9ojglPaasIEYy1mTlNjdEE3RVE.pdf",
+      "sha256": "6752d54f48743b10d43705e3f0bcaefb544d8b04cb637dc93bb010a5364702ea",
+      "size_bytes": 30395908,
+      "page_count": 56,
+      "mappings": [
+        {
+          "code": "MA202",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEZXB5bU5EbkxTd00",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEZXB5bU5EbkxTd00/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-1/0B9ojglPaasIEZXB5bU5EbkxTd00.pdf",
+      "sha256": "27b5bf92973dc36acbca157a10f253f26c7d5459081eb5ebe86506a83b305917",
+      "size_bytes": 125440,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEZjEtYmR5STZEaFE",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEZjEtYmR5STZEaFE/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIEZjEtYmR5STZEaFE.pdf",
+      "sha256": "5e0d8be2a8fef1e2f8b67e247fec998bc53e3fcf2fb50a1bec89bcc00dec0de4",
+      "size_bytes": 3530240,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEZzM0LTBNT0RjNTJReFltMDJORXpmbzV3UEIw",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEZzM0LTBNT0RjNTJReFltMDJORXpmbzV3UEIw/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-4/0B9ojglPaasIEZzM0LTBNT0RjNTJReFltMDJORXpmbzV3UEIw.pdf",
+      "sha256": "d2159dc78314dfe507a414da85276b0605092927011b89ba9ff86914c50fd16c",
+      "size_bytes": 5739520,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEaTYtckdaOUZlc3c",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEaTYtckdaOUZlc3c/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-2/0B9ojglPaasIEaTYtckdaOUZlc3c.pdf",
+      "sha256": "ad7552f91698ee93fb45112ae48a9d59d31b9fe5666f28ce74d4e793f4c1cbad",
+      "size_bytes": 635392,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEaWJmQ0JIaWZZejA",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEaWJmQ0JIaWZZejA/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIEaWJmQ0JIaWZZejA.pdf",
+      "sha256": "68dd1260d10d60660355fb1a54971c3a02e58ecc1c794608de915400f2953ef5",
+      "size_bytes": 1127271,
+      "page_count": 26,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEalluVnhmRnNYdUE",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEalluVnhmRnNYdUE/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/ME100/module-1/0B9ojglPaasIEalluVnhmRnNYdUE.pdf",
+      "sha256": "a7b63c67752a9a5efe421c56554e5219ec07fc3d2cb38fa341e72799d828c2a4",
+      "size_bytes": 1134080,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "ME100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEbDhzN3NUU3FDbkk",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEbDhzN3NUU3FDbkk/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIEbDhzN3NUU3FDbkk.pdf",
+      "sha256": "31de63a704bbfff5122997e0e3292db70ae1da2d09acf311ec8c75d0190f9675",
+      "size_bytes": 63177,
+      "page_count": 4,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEbGRJX2hmREZhRGc",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEbGRJX2hmREZhRGc/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/PH100/module-1/0B9ojglPaasIEbGRJX2hmREZhRGc.pdf",
+      "sha256": "32983aa2db980079df968bc8879a50651de714c65e08390e64c2a3feb92a285f",
+      "size_bytes": 727440,
+      "page_count": 32,
+      "mappings": [
+        {
+          "code": "PH100",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEbzZlYXVOR09acjg",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEbzZlYXVOR09acjg/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-1/0B9ojglPaasIEbzZlYXVOR09acjg.pdf",
+      "sha256": "c37d6f615e8a9d8c8dd08a20d5430f7799331cf27a5b5453673f4f25806999b7",
+      "size_bytes": 1525204,
+      "page_count": 17,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEck9yRU9jcUgzdEU",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEck9yRU9jcUgzdEU/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-3/0B9ojglPaasIEck9yRU9jcUgzdEU.pdf",
+      "sha256": "0433a6fabb3a88398ff228794b63a437bce4cd4c8ff6fb18fd5b2ee73cff9a91",
+      "size_bytes": 22404,
+      "page_count": 6,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEcnowc3lTUjR6RFdzOTFub1AyTUg5ZzhLZkZj",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEcnowc3lTUjR6RFdzOTFub1AyTUg5ZzhLZkZj/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-3/0B9ojglPaasIEcnowc3lTUjR6RFdzOTFub1AyTUg5ZzhLZkZj.pdf",
+      "sha256": "3ad4880a022ba2be7039f7e2ba127b27c731800d03f6470f84f7b431234351e9",
+      "size_bytes": 506368,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEdVo0Rk1jR25wSXZjSFlxby1NUnBhZzNzeHhz",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEdVo0Rk1jR25wSXZjSFlxby1NUnBhZzNzeHhz/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-6/0B9ojglPaasIEdVo0Rk1jR25wSXZjSFlxby1NUnBhZzNzeHhz.pdf",
+      "sha256": "ee0ec6e48510e4d9902ad2972279decddce9a100d4400b47e951d7d4e099c1e5",
+      "size_bytes": 2067456,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 6,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEdW1USE9ybmgyNlRCR25GRVRCaUltOG5iNzZ3",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEdW1USE9ybmgyNlRCR25GRVRCaUltOG5iNzZ3/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-3/0B9ojglPaasIEdW1USE9ybmgyNlRCR25GRVRCaUltOG5iNzZ3.pdf",
+      "sha256": "313482863d5e3c2c7ebe00650ec32eeeae21feafd852fb99e6b7a8c5fed41abf",
+      "size_bytes": 6179328,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "0B9ojglPaasIEejJnLUdNVERDVWM",
+      "url": "https://drive.google.com/file/d/0B9ojglPaasIEejJnLUdNVERDVWM/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/BE103/module-2/0B9ojglPaasIEejJnLUdNVERDVWM.pdf",
+      "sha256": "90151e60c0ccf8ec326c1444c6278c3996ee305a8a2c866d7b60c0b7ea0dc91b",
+      "size_bytes": 1417743,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "BE103",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1-DwiMVmAJLanjOaltyND0QBg-3kWbI4I",
+      "url": "https://drive.google.com/file/d/1-DwiMVmAJLanjOaltyND0QBg-3kWbI4I/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/ME376/module-5/1-DwiMVmAJLanjOaltyND0QBg-3kWbI4I.pdf",
+      "sha256": "ed68cda9dfbfdffdce9bc4e0b089331bd5318bef25b0403096e5dd4f98abc550",
+      "size_bytes": 775494,
+      "page_count": 15,
+      "mappings": [
+        {
+          "code": "ME376",
+          "module": 5,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "10m4x3_dkNq6vFX0_kznBTtNy2A4zZKNJ",
+      "url": "https://drive.google.com/file/d/10m4x3_dkNq6vFX0_kznBTtNy2A4zZKNJ/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS364/module-2/10m4x3_dkNq6vFX0_kznBTtNy2A4zZKNJ.pdf",
+      "sha256": "7687c19eabf1ce43d118f76e83c36acef85c233fd79a368a57ae4f108efb3875",
+      "size_bytes": 4935839,
+      "page_count": 14,
+      "mappings": [
+        {
+          "code": "CS364",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "12GVyNN5sx1F4OGCuvB0yZPpBBtT0xYx1",
+      "url": "https://drive.google.com/file/d/12GVyNN5sx1F4OGCuvB0yZPpBBtT0xYx1/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GXEST104/module-1/12GVyNN5sx1F4OGCuvB0yZPpBBtT0xYx1.pdf",
+      "sha256": "51b7ffdb818456f858f87ff02cfdfb3b526ba2d095d5e911650860df521638bc",
+      "size_bytes": 521214,
+      "page_count": 6,
+      "mappings": [
+        {
+          "code": "GXEST104",
+          "module": 1,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "12_s-wcUd_qvZN5CQ76bXsLZtf9KNwf39",
+      "url": "https://drive.google.com/file/d/12_s-wcUd_qvZN5CQ76bXsLZtf9KNwf39/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS304/module-6/12_s-wcUd_qvZN5CQ76bXsLZtf9KNwf39.pdf",
+      "sha256": "1691c3617f9dc16154c438b8e98163a6be1cf2a9cb6b54baa362be58ddb39554",
+      "size_bytes": 1657765,
+      "page_count": 8,
+      "mappings": [
+        {
+          "code": "CS304",
+          "module": 6,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1450exiOJu4g6rLDxlTTemrCbBf7XPF0V",
+      "url": "https://drive.google.com/file/d/1450exiOJu4g6rLDxlTTemrCbBf7XPF0V/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS305/module-2/1450exiOJu4g6rLDxlTTemrCbBf7XPF0V.pdf",
+      "sha256": "0bbff804d672a2deb1763d1f175f4fbeed970f4b0894f49e1227e13fca97d1b5",
+      "size_bytes": 3815784,
+      "page_count": 10,
+      "mappings": [
+        {
+          "code": "CS305",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "15o9A3hsBoD9ApIVa7RpZaoHACm4s7cUP",
+      "url": "https://drive.google.com/file/d/15o9A3hsBoD9ApIVa7RpZaoHACm4s7cUP/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/ME376/module-4/15o9A3hsBoD9ApIVa7RpZaoHACm4s7cUP.pdf",
+      "sha256": "f9f53373c271edd129036efff2561578c8a54ae31d32b14f2e5e07d91a019f87",
+      "size_bytes": 1429774,
+      "page_count": 18,
+      "mappings": [
+        {
+          "code": "ME376",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1A1XwdmMSQhuli6wzfWT_4BMIIEly2RXf",
+      "url": "https://drive.google.com/file/d/1A1XwdmMSQhuli6wzfWT_4BMIIEly2RXf/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GCEST104/module-1/1A1XwdmMSQhuli6wzfWT_4BMIIEly2RXf.pdf",
+      "sha256": "c3c4fa159754a24b254800139ee3f574765095a0891a1d1e4936f7dd84eecd59",
+      "size_bytes": 696287,
+      "page_count": 7,
+      "mappings": [
+        {
+          "code": "GCEST104",
+          "module": 1,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "1AjP8westBCv3_hgkMq-A56ns2wtu567A",
+      "url": "https://drive.google.com/file/d/1AjP8westBCv3_hgkMq-A56ns2wtu567A/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS301/module-1/1AjP8westBCv3_hgkMq-A56ns2wtu567A.pdf",
+      "sha256": "23d176d8b8f14827f55b37a29111bf6f371dcda27341cf4c143cee42cce101f2",
+      "size_bytes": 6605489,
+      "page_count": 22,
+      "mappings": [
+        {
+          "code": "CS301",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1B2XYTeIHj0h-bxA7tNWzHS--PLcSqfv0",
+      "url": "https://drive.google.com/file/d/1B2XYTeIHj0h-bxA7tNWzHS--PLcSqfv0/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS405/module-1/1B2XYTeIHj0h-bxA7tNWzHS--PLcSqfv0.pdf",
+      "sha256": "47fadb7c0e81c476b1c265bab760b607cf47827ce9295f71668bc85f44bd36f3",
+      "size_bytes": 193013,
+      "page_count": 3,
+      "mappings": [
+        {
+          "code": "CS405",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1EZ4UiUDfZbiaPeMNSQkdOojFuHvBRS88",
+      "url": "https://drive.google.com/file/d/1EZ4UiUDfZbiaPeMNSQkdOojFuHvBRS88/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/ME376/module-6/1EZ4UiUDfZbiaPeMNSQkdOojFuHvBRS88.pdf",
+      "sha256": "d7ac1b1db8bcdbfca6e7ed1efe5f04ee40648aa138050b4fdb73d99a5a2cb637",
+      "size_bytes": 625731,
+      "page_count": 27,
+      "mappings": [
+        {
+          "code": "ME376",
+          "module": 6,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1FAo4kr7TTugbrVhgiRTPJSM29CNgnFtw",
+      "url": "https://drive.google.com/file/d/1FAo4kr7TTugbrVhgiRTPJSM29CNgnFtw/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GCEST104/module-3/1FAo4kr7TTugbrVhgiRTPJSM29CNgnFtw.pdf",
+      "sha256": "d86820943a6686f5224661fc49256e863055de8032c37c155997a0c6ae104e77",
+      "size_bytes": 11788690,
+      "page_count": 17,
+      "mappings": [
+        {
+          "code": "GCEST104",
+          "module": 3,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "1Fp10HsMmz2fBBjNCwYLGii1uhNn36Csc",
+      "url": "https://drive.google.com/file/d/1Fp10HsMmz2fBBjNCwYLGii1uhNn36Csc/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS405/module-3/1Fp10HsMmz2fBBjNCwYLGii1uhNn36Csc.pdf",
+      "sha256": "39b41486f169784d0a8385d68e3dc696905a0c4748ed4e01f88ee708a9809148",
+      "size_bytes": 216385,
+      "page_count": 2,
+      "mappings": [
+        {
+          "code": "CS405",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1Hi0Ul9o3K8iU97Uv3p0gONdJRVs-RzUE",
+      "url": "https://drive.google.com/file/d/1Hi0Ul9o3K8iU97Uv3p0gONdJRVs-RzUE/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS307/module-4/1Hi0Ul9o3K8iU97Uv3p0gONdJRVs-RzUE.pdf",
+      "sha256": "b96d3ba9fe76d1cc8359de5a82e45e589d179d283d443589d94952d6c741162f",
+      "size_bytes": 4541514,
+      "page_count": 9,
+      "mappings": [
+        {
+          "code": "CS307",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1IJnGsW8EL_xDGyv8QaEDUZH5gg4VvOk6",
+      "url": "https://drive.google.com/file/d/1IJnGsW8EL_xDGyv8QaEDUZH5gg4VvOk6/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GXEST104/module-2/1IJnGsW8EL_xDGyv8QaEDUZH5gg4VvOk6.pdf",
+      "sha256": "e82ce1be158cb076a4a1323f51422498e0d40f46a3137129cc180ffbcad3be1e",
+      "size_bytes": 2674170,
+      "page_count": 62,
+      "mappings": [
+        {
+          "code": "GXEST104",
+          "module": 2,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "1JZHC02iG_LcCg1EjgKLOO05FcoR-bc8q",
+      "url": "https://drive.google.com/file/d/1JZHC02iG_LcCg1EjgKLOO05FcoR-bc8q/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/ME376/module-1/1JZHC02iG_LcCg1EjgKLOO05FcoR-bc8q.pdf",
+      "sha256": "8e0a999adbc52f3b6451791b37694299c220b17cd5eb566a1cd34c3d830c2de1",
+      "size_bytes": 331479,
+      "page_count": 21,
+      "mappings": [
+        {
+          "code": "ME376",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1KTfOZz8xZkKMPhOLG5Bitt6W21F1YyaS",
+      "url": "https://drive.google.com/file/d/1KTfOZz8xZkKMPhOLG5Bitt6W21F1YyaS/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS306/module-2/1KTfOZz8xZkKMPhOLG5Bitt6W21F1YyaS.pdf",
+      "sha256": "10c215839143d63a95ff2943c6375875cfb65b12ae899b4e22e229087a47fec6",
+      "size_bytes": 2947052,
+      "page_count": 13,
+      "mappings": [
+        {
+          "code": "CS306",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1NxO-aZqhyToucOuNvIbHg_92SPCwfZ1I",
+      "url": "https://drive.google.com/file/d/1NxO-aZqhyToucOuNvIbHg_92SPCwfZ1I/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS364/module-6/1NxO-aZqhyToucOuNvIbHg_92SPCwfZ1I.pdf",
+      "sha256": "7352bbc26aba344953ebc9f2938e3b101bf8b39867c70b477bb2736fc1b6c2b3",
+      "size_bytes": 1565325,
+      "page_count": 6,
+      "mappings": [
+        {
+          "code": "CS364",
+          "module": 6,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1OrNOvQaN6AdMPnHbumVBVjmaTxNyJ3Up",
+      "url": "https://drive.google.com/file/d/1OrNOvQaN6AdMPnHbumVBVjmaTxNyJ3Up/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/ME376/module-1/1OrNOvQaN6AdMPnHbumVBVjmaTxNyJ3Up.pdf",
+      "sha256": "cc263471361c70568fc2360f4d52ded8ef0badd79832bf17ec195c0234162db9",
+      "size_bytes": 55109,
+      "page_count": 4,
+      "mappings": [
+        {
+          "code": "ME376",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1Phm1J9UkK12uMMXF24xm5Y_OzERBGSuw",
+      "url": "https://drive.google.com/file/d/1Phm1J9UkK12uMMXF24xm5Y_OzERBGSuw/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS364/module-1/1Phm1J9UkK12uMMXF24xm5Y_OzERBGSuw.pdf",
+      "sha256": "ff645ac9c8ce66ad5047e78c78337076645e0fe258735a8b96031fe24744730c",
+      "size_bytes": 1966247,
+      "page_count": 5,
+      "mappings": [
+        {
+          "code": "CS364",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1Q_ab7Fk4qaZ2tkNOJbwHL_HzTWVNP3w0",
+      "url": "https://drive.google.com/file/d/1Q_ab7Fk4qaZ2tkNOJbwHL_HzTWVNP3w0/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS361/module-4/1Q_ab7Fk4qaZ2tkNOJbwHL_HzTWVNP3w0.pdf",
+      "sha256": "3ede2091d8268c5051ae5e4586fd305661c116a6ed3f74ec3e2c78352bdba940",
+      "size_bytes": 3234056,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "CS361",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1Vst1pkA_O-Ibl7ot26FlTsnM-Y2qmp8-",
+      "url": "https://drive.google.com/file/d/1Vst1pkA_O-Ibl7ot26FlTsnM-Y2qmp8-/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GCEST104/module-3/1Vst1pkA_O-Ibl7ot26FlTsnM-Y2qmp8-.pdf",
+      "sha256": "95c4382f74f8af4dccb52ab543fbd2513ae445b546061b095bff3c34f217caf2",
+      "size_bytes": 971292,
+      "page_count": 22,
+      "mappings": [
+        {
+          "code": "GCEST104",
+          "module": 3,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "1WkReB2_m3F_cNSVmoPUCiN_280J4pr9L",
+      "url": "https://drive.google.com/file/d/1WkReB2_m3F_cNSVmoPUCiN_280J4pr9L/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GXEST104/module-2/1WkReB2_m3F_cNSVmoPUCiN_280J4pr9L.pdf",
+      "sha256": "65b8e99e3410673ec1f3811b41daceb4af05a876401fbe85d8d23d754bb407fc",
+      "size_bytes": 12246025,
+      "page_count": 39,
+      "mappings": [
+        {
+          "code": "GXEST104",
+          "module": 2,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "1XD1T1ma4J0Pweu0Q3VrANmPTeKPSZ1Y_",
+      "url": "https://drive.google.com/file/d/1XD1T1ma4J0Pweu0Q3VrANmPTeKPSZ1Y_/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS301/module-5/1XD1T1ma4J0Pweu0Q3VrANmPTeKPSZ1Y_.pdf",
+      "sha256": "ef7c09e7977d84f792d9f0cc442b0a81b4be25811e5a0d95207bd5069c4ddbe5",
+      "size_bytes": 3694056,
+      "page_count": 10,
+      "mappings": [
+        {
+          "code": "CS301",
+          "module": 5,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1YXOGNJJFA6cX12CjrnfxXS99y6DJvw_J",
+      "url": "https://drive.google.com/file/d/1YXOGNJJFA6cX12CjrnfxXS99y6DJvw_J/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GXEST104/module-4/1YXOGNJJFA6cX12CjrnfxXS99y6DJvw_J.pdf",
+      "sha256": "60b2d339223955d9e42719a7b2004ac44e19ff3252598b7e232c0dc4234c2268",
+      "size_bytes": 7923084,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "GXEST104",
+          "module": 4,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "1Z92qe4N8M9qXk7mz5bJfHvzOKmoXmfLy",
+      "url": "https://drive.google.com/file/d/1Z92qe4N8M9qXk7mz5bJfHvzOKmoXmfLy/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/ME376/module-3/1Z92qe4N8M9qXk7mz5bJfHvzOKmoXmfLy.pdf",
+      "sha256": "ec7239e1ddaacde2d63f4f8ac6ef0f4c80cc520f267a732a54b5f753a634f056",
+      "size_bytes": 1334255,
+      "page_count": 19,
+      "mappings": [
+        {
+          "code": "ME376",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1ZN4oTrYPp03e-EymZZsI_23SU5QaHIDu",
+      "url": "https://drive.google.com/file/d/1ZN4oTrYPp03e-EymZZsI_23SU5QaHIDu/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS307/module-6/1ZN4oTrYPp03e-EymZZsI_23SU5QaHIDu.pdf",
+      "sha256": "12aea85836b312d3e7190b629954f137505c3cc4aea402a18bb713e53ee7bf50",
+      "size_bytes": 4143417,
+      "page_count": 10,
+      "mappings": [
+        {
+          "code": "CS307",
+          "module": 6,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1_Y1SYHGfEHNdDvReSZ1Rov4jAb5QMNYF",
+      "url": "https://drive.google.com/file/d/1_Y1SYHGfEHNdDvReSZ1Rov4jAb5QMNYF/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS306/module-3/1_Y1SYHGfEHNdDvReSZ1Rov4jAb5QMNYF.pdf",
+      "sha256": "5b35e6af30be5dbad003f670312eaa8f430b74bfb4c58004d2611f0d07d6442c",
+      "size_bytes": 2786185,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "CS306",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1_uS5hJxCz8-AhRWJkJo-FS8jnoVVuRQL",
+      "url": "https://drive.google.com/file/d/1_uS5hJxCz8-AhRWJkJo-FS8jnoVVuRQL/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS301/module-6/1_uS5hJxCz8-AhRWJkJo-FS8jnoVVuRQL.pdf",
+      "sha256": "3b91fe8b7814f3b6adaccf03b07fa546c56222ab682a178c4e73a0048a1c8b36",
+      "size_bytes": 5320124,
+      "page_count": 14,
+      "mappings": [
+        {
+          "code": "CS301",
+          "module": 6,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1aq2O-C04BkszQqDZ3wTJGS4dZ7-2behq",
+      "url": "https://drive.google.com/file/d/1aq2O-C04BkszQqDZ3wTJGS4dZ7-2behq/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/ME376/module-2/1aq2O-C04BkszQqDZ3wTJGS4dZ7-2behq.pdf",
+      "sha256": "910c9d20bb766ada847ba1a316c4be81877fae76d1aa53bbbf07c535fd062b5c",
+      "size_bytes": 455315,
+      "page_count": 22,
+      "mappings": [
+        {
+          "code": "ME376",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1ctaOQjo2U_kCeMK6odKL1AEQ3uNSz5yz",
+      "url": "https://drive.google.com/file/d/1ctaOQjo2U_kCeMK6odKL1AEQ3uNSz5yz/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS361/module-2/1ctaOQjo2U_kCeMK6odKL1AEQ3uNSz5yz.pdf",
+      "sha256": "cac3c1b022f57215b29b413e3c4d695fa792a035823b8bb142601d545e30cb9b",
+      "size_bytes": 2816376,
+      "page_count": 9,
+      "mappings": [
+        {
+          "code": "CS361",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1gbu2CMDqhA2zVy0mg9ytxmm85x4klg6m",
+      "url": "https://drive.google.com/file/d/1gbu2CMDqhA2zVy0mg9ytxmm85x4klg6m/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS361/module-6/1gbu2CMDqhA2zVy0mg9ytxmm85x4klg6m.pdf",
+      "sha256": "68e09f15c8996a49b669365fea28d00a51074b1742531ce86863c073283ff0f5",
+      "size_bytes": 4228722,
+      "page_count": 11,
+      "mappings": [
+        {
+          "code": "CS361",
+          "module": 6,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1kJFG8LM1dLKySdYc69K55hIC52d5q0UT",
+      "url": "https://drive.google.com/file/d/1kJFG8LM1dLKySdYc69K55hIC52d5q0UT/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS361/module-5/1kJFG8LM1dLKySdYc69K55hIC52d5q0UT.pdf",
+      "sha256": "d4d35817d2db35b48b061e8a216371e9c89871a6e77a15d78b80f7c50e851597",
+      "size_bytes": 2612263,
+      "page_count": 8,
+      "mappings": [
+        {
+          "code": "CS361",
+          "module": 5,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1kQCDGRkL8-JivXUkdmhV1CJFrew5evNx",
+      "url": "https://drive.google.com/file/d/1kQCDGRkL8-JivXUkdmhV1CJFrew5evNx/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS364/module-4/1kQCDGRkL8-JivXUkdmhV1CJFrew5evNx.pdf",
+      "sha256": "0ba51d058a05b869743b7539f80618fcf133f24b8e255d86d9e5f38f61d24712",
+      "size_bytes": 3502738,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "CS364",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1lX4FwIhp5nZa8AEg_xYewH7955-_JX4P",
+      "url": "https://drive.google.com/file/d/1lX4FwIhp5nZa8AEg_xYewH7955-_JX4P/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS307/module-5/1lX4FwIhp5nZa8AEg_xYewH7955-_JX4P.pdf",
+      "sha256": "dc5a9675288734c29d700a92b2015fabd912021305969ba1a0f34628e51f3c1a",
+      "size_bytes": 3378347,
+      "page_count": 7,
+      "mappings": [
+        {
+          "code": "CS307",
+          "module": 5,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1lprVPEvp9IHwmw-om0dYl9aesGZ9ju0c",
+      "url": "https://drive.google.com/file/d/1lprVPEvp9IHwmw-om0dYl9aesGZ9ju0c/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS361/module-3/1lprVPEvp9IHwmw-om0dYl9aesGZ9ju0c.pdf",
+      "sha256": "060cf3dccad3df46b00e85bf86884846304887b39f91ae63aff17312493f194b",
+      "size_bytes": 4827529,
+      "page_count": 19,
+      "mappings": [
+        {
+          "code": "CS361",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1mjJ1y45x9AKM2q0Bze0gVx_JPl6ss9bL",
+      "url": "https://drive.google.com/file/d/1mjJ1y45x9AKM2q0Bze0gVx_JPl6ss9bL/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS301/module-4/1mjJ1y45x9AKM2q0Bze0gVx_JPl6ss9bL.pdf",
+      "sha256": "31ec6b98bbfa62d1ebfa168e325030b8bc84e79242b3ec16f627e03e2de19c0b",
+      "size_bytes": 1315319,
+      "page_count": 5,
+      "mappings": [
+        {
+          "code": "CS301",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1mloJ5ImAugZXbJHa1jowUpNjerb3BN9Q",
+      "url": "https://drive.google.com/file/d/1mloJ5ImAugZXbJHa1jowUpNjerb3BN9Q/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GCEST104/module-1/1mloJ5ImAugZXbJHa1jowUpNjerb3BN9Q.pdf",
+      "sha256": "a79203c9494b782e90f50fe47847fc6bf55967f1265728ba7f944186aa111926",
+      "size_bytes": 2286388,
+      "page_count": 28,
+      "mappings": [
+        {
+          "code": "GCEST104",
+          "module": 1,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "1oHoKE0Ftc7x-qFzlR6KKKUfFqb8x6MD1",
+      "url": "https://drive.google.com/file/d/1oHoKE0Ftc7x-qFzlR6KKKUfFqb8x6MD1/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS307/module-2/1oHoKE0Ftc7x-qFzlR6KKKUfFqb8x6MD1.pdf",
+      "sha256": "c09c22bac74f0c978727829aaa6df363ecc7601a46cc890532d7de4b373d0afc",
+      "size_bytes": 2317916,
+      "page_count": 7,
+      "mappings": [
+        {
+          "code": "CS307",
+          "module": 2,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1oYcJQmuSCxST_82ky754NN0QnKS05ARI",
+      "url": "https://drive.google.com/file/d/1oYcJQmuSCxST_82ky754NN0QnKS05ARI/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS306/module-1/1oYcJQmuSCxST_82ky754NN0QnKS05ARI.pdf",
+      "sha256": "757c808bf6441d85971fa582468859655683d731be3d5392201e5d052f56db5b",
+      "size_bytes": 3829980,
+      "page_count": 13,
+      "mappings": [
+        {
+          "code": "CS306",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1qPAwuhac2cSLLMWVaADFovR07KJAvdgq",
+      "url": "https://drive.google.com/file/d/1qPAwuhac2cSLLMWVaADFovR07KJAvdgq/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS306/module-3/1qPAwuhac2cSLLMWVaADFovR07KJAvdgq.pdf",
+      "sha256": "ad32a0a35e20e80ce566942efa88106a47f60264e3ae4f4f790a986fc761bab8",
+      "size_bytes": 3412406,
+      "page_count": 49,
+      "mappings": [
+        {
+          "code": "CS306",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1qgSR8xTgmsxvf5tb4Wm83ySGcMME6Bwr",
+      "url": "https://drive.google.com/file/d/1qgSR8xTgmsxvf5tb4Wm83ySGcMME6Bwr/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS305/module-1/1qgSR8xTgmsxvf5tb4Wm83ySGcMME6Bwr.pdf",
+      "sha256": "23ce5f40b920b98e4f96c44e60af4ef8d096d4b9ef5c25c787fff038412fb7ab",
+      "size_bytes": 3648527,
+      "page_count": 9,
+      "mappings": [
+        {
+          "code": "CS305",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1qrA_ykviMHbRK0K9iffq9VhXqd-IdkQD",
+      "url": "https://drive.google.com/file/d/1qrA_ykviMHbRK0K9iffq9VhXqd-IdkQD/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS304/module-4/1qrA_ykviMHbRK0K9iffq9VhXqd-IdkQD.pdf",
+      "sha256": "9fd24b76dccf36500f75bb25d7484358b7b56b7ab224d4a5fd9777b39e3ef1b9",
+      "size_bytes": 6587273,
+      "page_count": 28,
+      "mappings": [
+        {
+          "code": "CS304",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1rYv8XnXSIYFV21NT53FWgM-55_AqwBZX",
+      "url": "https://drive.google.com/file/d/1rYv8XnXSIYFV21NT53FWgM-55_AqwBZX/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS307/module-3/1rYv8XnXSIYFV21NT53FWgM-55_AqwBZX.pdf",
+      "sha256": "3d111a08967f7dd8639bf753fe94b94800f20d70c0818455ecc56e2216f40189",
+      "size_bytes": 5266587,
+      "page_count": 13,
+      "mappings": [
+        {
+          "code": "CS307",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1sf8Um76MROeH2mgBqedsm1_32fsiPKIf",
+      "url": "https://drive.google.com/file/d/1sf8Um76MROeH2mgBqedsm1_32fsiPKIf/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GXEST104/module-1/1sf8Um76MROeH2mgBqedsm1_32fsiPKIf.pdf",
+      "sha256": "52ffa7bf41a4d3f0049912ab6f8f81e2e1c65c2ace08030c53cc9bdcf37a09df",
+      "size_bytes": 2478492,
+      "page_count": 49,
+      "mappings": [
+        {
+          "code": "GXEST104",
+          "module": 1,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "1u1F0mZDKa2oN0cPudAM4hGSQFFWHXsib",
+      "url": "https://drive.google.com/file/d/1u1F0mZDKa2oN0cPudAM4hGSQFFWHXsib/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2024/GCEST104/module-2/1u1F0mZDKa2oN0cPudAM4hGSQFFWHXsib.pdf",
+      "sha256": "6bd785c323608b8cf1b00b2b744250ac2d1e55caa4016b40da0fefa35975bd55",
+      "size_bytes": 3464935,
+      "page_count": 24,
+      "mappings": [
+        {
+          "code": "GCEST104",
+          "module": 2,
+          "scheme": "2024"
+        }
+      ]
+    },
+    {
+      "file_id": "1uBsQqWAOBjXQT2DViJO-WzO0vfai09FR",
+      "url": "https://drive.google.com/file/d/1uBsQqWAOBjXQT2DViJO-WzO0vfai09FR/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS305/module-5/1uBsQqWAOBjXQT2DViJO-WzO0vfai09FR.pdf",
+      "sha256": "1853cbd00caea38c1d5a8835e46a45f52911ab7d33ba0201254bf71a7e0db972",
+      "size_bytes": 4094335,
+      "page_count": 10,
+      "mappings": [
+        {
+          "code": "CS305",
+          "module": 5,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1uSeZCAd9X013OmGgp3hWcWlKu18z-72X",
+      "url": "https://drive.google.com/file/d/1uSeZCAd9X013OmGgp3hWcWlKu18z-72X/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS364/module-3/1uSeZCAd9X013OmGgp3hWcWlKu18z-72X.pdf",
+      "sha256": "c9141c32b8cd9ddefeca5b5ea3eeab28e6fb8276cbbcb4e2582877a2405eb2a8",
+      "size_bytes": 3164423,
+      "page_count": 10,
+      "mappings": [
+        {
+          "code": "CS364",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1uTMOrw1rly9z8tOU3PWkJMePsJqJXXPr",
+      "url": "https://drive.google.com/file/d/1uTMOrw1rly9z8tOU3PWkJMePsJqJXXPr/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS304/module-5/1uTMOrw1rly9z8tOU3PWkJMePsJqJXXPr.pdf",
+      "sha256": "2db70bafb8929fd9df5eeda307462e9cd4bb62e593977e40342f946cda69dc91",
+      "size_bytes": 473722,
+      "page_count": 3,
+      "mappings": [
+        {
+          "code": "CS304",
+          "module": 5,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1uvEBryT5uKSochWNj1PoLNM-Vgm8v9p3",
+      "url": "https://drive.google.com/file/d/1uvEBryT5uKSochWNj1PoLNM-Vgm8v9p3/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS307/module-1/1uvEBryT5uKSochWNj1PoLNM-Vgm8v9p3.pdf",
+      "sha256": "c9a12ab4ee6e1bea1c1bf45ca55029a68f5e184d37d0a302d191b4bee3ce6377",
+      "size_bytes": 5960576,
+      "page_count": 19,
+      "mappings": [
+        {
+          "code": "CS307",
+          "module": 1,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1y2yt7cVBA8w6OLNGY22kegnz9Unl0WOS",
+      "url": "https://drive.google.com/file/d/1y2yt7cVBA8w6OLNGY22kegnz9Unl0WOS/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS305/module-4/1y2yt7cVBA8w6OLNGY22kegnz9Unl0WOS.pdf",
+      "sha256": "2f0b0fa71ae55fcf44988eebe4ac795e395dc8b21f8766b8e08250d13c2ca6ff",
+      "size_bytes": 7710964,
+      "page_count": 18,
+      "mappings": [
+        {
+          "code": "CS305",
+          "module": 4,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1yT4VZ-uuNDIkV-x7sGEtmjqF5JAOap33",
+      "url": "https://drive.google.com/file/d/1yT4VZ-uuNDIkV-x7sGEtmjqF5JAOap33/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/CS305/module-3/1yT4VZ-uuNDIkV-x7sGEtmjqF5JAOap33.pdf",
+      "sha256": "047b5f999a60453fa1c4f5f5a83c5c5211026153c0e5895520d6beef9daa98a1",
+      "size_bytes": 2995085,
+      "page_count": 7,
+      "mappings": [
+        {
+          "code": "CS305",
+          "module": 3,
+          "scheme": "2016"
+        }
+      ]
+    },
+    {
+      "file_id": "1FxBv80FclxHFoyRV01T-lieaEFc4ItvB",
+      "url": "https://drive.google.com/file/d/1FxBv80FclxHFoyRV01T-lieaEFc4ItvB/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST100/module-1/1FxBv80FclxHFoyRV01T-lieaEFc4ItvB-Module 1.pdf",
+      "sha256": "1ac29d05b61ced4288be9571ddfa1778c16c1cdc88b5951786f338072040cc9c",
+      "size_bytes": 6393601,
+      "page_count": 88,
+      "mappings": [
+        {
+          "code": "EST100",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Eng. Mechanics"
+        }
+      ]
+    },
+    {
+      "file_id": "1Fyfw4E2n0TVGTuuRyaHOELg_lGkT3Z_5",
+      "url": "https://drive.google.com/file/d/1Fyfw4E2n0TVGTuuRyaHOELg_lGkT3Z_5/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST100/module-2/1Fyfw4E2n0TVGTuuRyaHOELg_lGkT3Z_5-Module 2.pdf",
+      "sha256": "2f82ade16af5e5b6c8c46769612ffb00f9d88b92991ac7a8b10d42d13a145abd",
+      "size_bytes": 4666204,
+      "page_count": 67,
+      "mappings": [
+        {
+          "code": "EST100",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Eng. Mechanics"
+        }
+      ]
+    },
+    {
+      "file_id": "1FywrqakE45x6tWB4r37-mOLJrfKeZItB",
+      "url": "https://drive.google.com/file/d/1FywrqakE45x6tWB4r37-mOLJrfKeZItB/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST100/module-3/1FywrqakE45x6tWB4r37-mOLJrfKeZItB-Module 3 PPT1.pdf",
+      "sha256": "af4767eeff7feef0dcafa1cd36ed7cd9525dfb7f32ba9e1cc80639b94d1d208a",
+      "size_bytes": 793681,
+      "page_count": 10,
+      "mappings": [
+        {
+          "code": "EST100",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Eng. Mechanics"
+        }
+      ]
+    },
+    {
+      "file_id": "1G-ylq32lv5wOxtQXoprOlqA2USMcepom",
+      "url": "https://drive.google.com/file/d/1G-ylq32lv5wOxtQXoprOlqA2USMcepom/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST100/module-4/1G-ylq32lv5wOxtQXoprOlqA2USMcepom-Module 4.pdf",
+      "sha256": "0931639841286f479ab1b9603eec1598817ac27e8c809cf0f2d3df34e3370f2a",
+      "size_bytes": 5483817,
+      "page_count": 76,
+      "mappings": [
+        {
+          "code": "EST100",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Eng. Mechanics"
+        }
+      ]
+    },
+    {
+      "file_id": "1GB5EOZOQgH2nJSZFkCTMPmuikMsbPUH1",
+      "url": "https://drive.google.com/file/d/1GB5EOZOQgH2nJSZFkCTMPmuikMsbPUH1/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST100/module-5/1GB5EOZOQgH2nJSZFkCTMPmuikMsbPUH1-Module 5.pdf",
+      "sha256": "76dccd60e0620b40aae59ae385788fdaaf97d8ec08117031aed2c95079acf825",
+      "size_bytes": 3508726,
+      "page_count": 46,
+      "mappings": [
+        {
+          "code": "EST100",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Eng. Mechanics"
+        }
+      ]
+    },
+    {
+      "file_id": "16lA-C_NQ607dN8x6LwJFK_rP1-d3bISm",
+      "url": "https://drive.google.com/file/d/16lA-C_NQ607dN8x6LwJFK_rP1-d3bISm/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/PHT100/module-1/16lA-C_NQ607dN8x6LwJFK_rP1-d3bISm-Phy mod-1-Ktuassist.in.pdf",
+      "sha256": "681066d0be143d7bd6e779a89940dd4024dd9f15ee5106ac05b65962b9c526cd",
+      "size_bytes": 1103924,
+      "page_count": 19,
+      "mappings": [
+        {
+          "code": "PHT100",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Eng. Physics"
+        }
+      ]
+    },
+    {
+      "file_id": "16yoE1qBC0qgGVCxsXKMu7CRQNC67RgeT",
+      "url": "https://drive.google.com/file/d/16yoE1qBC0qgGVCxsXKMu7CRQNC67RgeT/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/PHT100/module-2/16yoE1qBC0qgGVCxsXKMu7CRQNC67RgeT-phy module 2-Ktuassist.in.pdf",
+      "sha256": "76374810292dd0b9fefe0125c56e6f86598e0975d7e7ce84e3591b304fe62b1e",
+      "size_bytes": 1089340,
+      "page_count": 20,
+      "mappings": [
+        {
+          "code": "PHT100",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Eng. Physics"
+        }
+      ]
+    },
+    {
+      "file_id": "17jCrFCCPuHz1p3jWQTCnfxdzt2L82LA_",
+      "url": "https://drive.google.com/file/d/17jCrFCCPuHz1p3jWQTCnfxdzt2L82LA_/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/PHT100/module-3/17jCrFCCPuHz1p3jWQTCnfxdzt2L82LA_-Quantum Mechanics new.pdf",
+      "sha256": "95b4088b5d44bd8ebf92ac9415b7fa1f338098fbd647d6debbc2178d45208d97",
+      "size_bytes": 351440,
+      "page_count": 10,
+      "mappings": [
+        {
+          "code": "PHT100",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Eng. Physics"
+        }
+      ]
+    },
+    {
+      "file_id": "17VAlV3vRmqVZfIbHEhC4o6ofJ2RrVup2",
+      "url": "https://drive.google.com/file/d/17VAlV3vRmqVZfIbHEhC4o6ofJ2RrVup2/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/PHT100/module-4/17VAlV3vRmqVZfIbHEhC4o6ofJ2RrVup2-phy module 4-Ktuassist.in.pdf",
+      "sha256": "7fa4ec45d32b0e699d050472d9646dc9a33d7d78e9b5ed46756c81c3a8ddf3a6",
+      "size_bytes": 2328960,
+      "page_count": 21,
+      "mappings": [
+        {
+          "code": "PHT100",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Eng. Physics"
+        }
+      ]
+    },
+    {
+      "file_id": "1GO4BeoAUmhyGspZfD-yycjB3wbpbHbw1",
+      "url": "https://drive.google.com/file/d/1GO4BeoAUmhyGspZfD-yycjB3wbpbHbw1/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT101/module-1/1GO4BeoAUmhyGspZfD-yycjB3wbpbHbw1-Module 1.pdf",
+      "sha256": "c33c09ab56b74de92f90a4ad49da76ff21674e0e42a78215fd26992f7ddfe812",
+      "size_bytes": 15331998,
+      "page_count": 41,
+      "mappings": [
+        {
+          "code": "MAT101",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "14yNcQ9BvgtL8YM8yFWCwttrDE6lqlAj4",
+      "url": "https://drive.google.com/file/d/14yNcQ9BvgtL8YM8yFWCwttrDE6lqlAj4/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT101/module-2/14yNcQ9BvgtL8YM8yFWCwttrDE6lqlAj4-MODULE 2.pdf",
+      "sha256": "351d56bb32fc57b16fb67a1371d15dab5cef854805594476d3c9c766b3f1b61e",
+      "size_bytes": 10728914,
+      "page_count": 32,
+      "mappings": [
+        {
+          "code": "MAT101",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1502KhqE0cSNIcgumOl_yqXYScd4j6y-Y",
+      "url": "https://drive.google.com/file/d/1502KhqE0cSNIcgumOl_yqXYScd4j6y-Y/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT101/module-3/1502KhqE0cSNIcgumOl_yqXYScd4j6y-Y-Module 3 - Multiple Integral.pdf",
+      "sha256": "58ea8b367c59bb1a275f3da9640f3a24a287ed10a8dbb91a7bf4766708aeb57b",
+      "size_bytes": 17868226,
+      "page_count": 43,
+      "mappings": [
+        {
+          "code": "MAT101",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1564Esr0ogawyaa6N22Z_6dGRw654gzQZ",
+      "url": "https://drive.google.com/file/d/1564Esr0ogawyaa6N22Z_6dGRw654gzQZ/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT101/module-4/1564Esr0ogawyaa6N22Z_6dGRw654gzQZ-Module 4 - Sequences and series.pdf",
+      "sha256": "6bfced98b80b038425dc4cc21f4d6cef9309a75b725fb85c5614842727784ef2",
+      "size_bytes": 12666181,
+      "page_count": 27,
+      "mappings": [
+        {
+          "code": "MAT101",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "15DZIZUYp8-mLkJ2t1P7C3Yjq0Jfg_UHE",
+      "url": "https://drive.google.com/file/d/15DZIZUYp8-mLkJ2t1P7C3Yjq0Jfg_UHE/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT101/module-5/15DZIZUYp8-mLkJ2t1P7C3Yjq0Jfg_UHE-Module 5 - Series representation of functions.pdf",
+      "sha256": "247e58b7334e374044236921ab2ce66e10f12c29a73d7eb5563d9f40725833f1",
+      "size_bytes": 15845425,
+      "page_count": 30,
+      "mappings": [
+        {
+          "code": "MAT101",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1OnlFYUkFV3t41cUhD6ZF2CPOuIkYtJXK",
+      "url": "https://drive.google.com/file/d/1OnlFYUkFV3t41cUhD6ZF2CPOuIkYtJXK/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/module-1/1OnlFYUkFV3t41cUhD6ZF2CPOuIkYtJXK-CP-M1-Ktunotes.im.pdf",
+      "sha256": "39001805c5d464100566d975172b1682264576a86fd0dd42058f726019f579b9",
+      "size_bytes": 474030,
+      "page_count": 27,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1PANwwFpJp5DoPeemcatZo-kxIQOXe0os",
+      "url": "https://drive.google.com/file/d/1PANwwFpJp5DoPeemcatZo-kxIQOXe0os/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/module-2/1PANwwFpJp5DoPeemcatZo-kxIQOXe0os-CP-M2-Ktunotes.in.pdf",
+      "sha256": "93d593c747c83ec9d8d20ac7a66e413b1b7ba1bb16a35518496931eca76e03b9",
+      "size_bytes": 727129,
+      "page_count": 65,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1P9kQ9G2tgUSdV1G3TLrvh15exofsamPH",
+      "url": "https://drive.google.com/file/d/1P9kQ9G2tgUSdV1G3TLrvh15exofsamPH/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/module-2/1P9kQ9G2tgUSdV1G3TLrvh15exofsamPH-Programming in C - Module 2.pdf",
+      "sha256": "7f7c825066c59b5cbcf0c00b106282f1a963ef202fc533fd2bb5a0eaaee64f82",
+      "size_bytes": 1619806,
+      "page_count": 40,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1PE0kHI-J1nxwqa1Fb83mRnExpQabSHDl",
+      "url": "https://drive.google.com/file/d/1PE0kHI-J1nxwqa1Fb83mRnExpQabSHDl/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/module-3/1PE0kHI-J1nxwqa1Fb83mRnExpQabSHDl-CP-M3-Ktunotes.in.pdf",
+      "sha256": "a86f0f318c580ba61e9c91872aa6c610d0ec70eb99dd03718967872fb086e4ef",
+      "size_bytes": 419712,
+      "page_count": 23,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1PBwdeNr2SK_YO2iGdOsDy4lLT2OTrn1x",
+      "url": "https://drive.google.com/file/d/1PBwdeNr2SK_YO2iGdOsDy4lLT2OTrn1x/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/module-3/1PBwdeNr2SK_YO2iGdOsDy4lLT2OTrn1x-Programming in C - Module 3.pdf",
+      "sha256": "d6f56860cbaaf47ea9bbefa5776ffdf98411cbb2c8e21962920bfabc52f6d229",
+      "size_bytes": 1291449,
+      "page_count": 16,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1PGB6sI__gLWDd6ofUQ-IvdHEPOrePp-S",
+      "url": "https://drive.google.com/file/d/1PGB6sI__gLWDd6ofUQ-IvdHEPOrePp-S/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/module-4/1PGB6sI__gLWDd6ofUQ-IvdHEPOrePp-S-CP-M4-Ktunotes.in.pdf",
+      "sha256": "636294f59e4e2fdf9b20586d99aeb0075821b763a59cf10a8611e10e87357ea0",
+      "size_bytes": 356989,
+      "page_count": 18,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1PEv_P4VYj28KYol6XdCCfFCOkw4uYJnW",
+      "url": "https://drive.google.com/file/d/1PEv_P4VYj28KYol6XdCCfFCOkw4uYJnW/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/module-4/1PEv_P4VYj28KYol6XdCCfFCOkw4uYJnW-Programming in C - Module 4.pdf",
+      "sha256": "24c19bae5cb25fe8fdfd266c344ffc9f5edb79cca998692bd6af1a34d541e2b0",
+      "size_bytes": 2076277,
+      "page_count": 21,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1PQhtqnzBO-NefijNB-K9J0kgkLRD91Ir",
+      "url": "https://drive.google.com/file/d/1PQhtqnzBO-NefijNB-K9J0kgkLRD91Ir/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/module-5/1PQhtqnzBO-NefijNB-K9J0kgkLRD91Ir-CP-M5-Ktunotes.in.pdf",
+      "sha256": "6dd0017f0762c5830fe310e77b557091dfc3239603389eb424f4e82e9da70fb1",
+      "size_bytes": 120102,
+      "page_count": 4,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1PLmAh5iA3Abvd0VMPJVd3dxberuzbm9l",
+      "url": "https://drive.google.com/file/d/1PLmAh5iA3Abvd0VMPJVd3dxberuzbm9l/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/module-5/1PLmAh5iA3Abvd0VMPJVd3dxberuzbm9l-Programming in C - Module 5.pdf",
+      "sha256": "3f4eddd5a3c074f43dcbf45abf2152257704f767ead78d6c0c270ebbed7e0b74",
+      "size_bytes": 1723185,
+      "page_count": 20,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1Pg3ywHdOnluzHdlKwnz2ODVefDFlXVI4",
+      "url": "https://drive.google.com/file/d/1Pg3ywHdOnluzHdlKwnz2ODVefDFlXVI4/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST102/all-modules/1Pg3ywHdOnluzHdlKwnz2ODVefDFlXVI4-C P_All module",
+      "sha256": "af00ddc9ad99e54ba34e52e7253b864c135c023fe7bcf4917a3bfe766e674f2f",
+      "size_bytes": 1654883,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EST102",
+          "module": 0,
+          "scheme": "2019",
+          "folder": "C Programming"
+        }
+      ]
+    },
+    {
+      "file_id": "1EEGiI2TxvadbCOuqLxeAfdVj7aJODUnK",
+      "url": "https://drive.google.com/file/d/1EEGiI2TxvadbCOuqLxeAfdVj7aJODUnK/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST110/module-1/1EEGiI2TxvadbCOuqLxeAfdVj7aJODUnK-1. Graphics Module 1 Class Notes KtuQbank_.pdf",
+      "sha256": "d467028dff42914ccb2bc445424df0bd41cc900257e358729c4d557aa225f66d",
+      "size_bytes": 7178269,
+      "page_count": 25,
+      "mappings": [
+        {
+          "code": "EST110",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Eng. Graphics"
+        }
+      ]
+    },
+    {
+      "file_id": "1EPA_YJE-UEBzvpAXsZ2_iqrnlo3tjlMh",
+      "url": "https://drive.google.com/file/d/1EPA_YJE-UEBzvpAXsZ2_iqrnlo3tjlMh/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST110/module-2/1EPA_YJE-UEBzvpAXsZ2_iqrnlo3tjlMh-2. Engineering Graphics KtuQbank Class Notes Module 2.pdf",
+      "sha256": "05d30d7ab5b7320eebb6be5f31a43bbaff7bcdda492509e736badbc2223b72ff",
+      "size_bytes": 2756442,
+      "page_count": 13,
+      "mappings": [
+        {
+          "code": "EST110",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Eng. Graphics"
+        }
+      ]
+    },
+    {
+      "file_id": "1E_Mgfp-HTO0gyPQ_6FRyUtCoQs5m7pod",
+      "url": "https://drive.google.com/file/d/1E_Mgfp-HTO0gyPQ_6FRyUtCoQs5m7pod/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST110/module-3/1E_Mgfp-HTO0gyPQ_6FRyUtCoQs5m7pod-3. Engineering Graphics Module 3 KtuQbank.pdf",
+      "sha256": "4798f4831430a186caa65a1431650b24fd3a1c93f7f8b92c92e3b4cbbf860764",
+      "size_bytes": 4767045,
+      "page_count": 23,
+      "mappings": [
+        {
+          "code": "EST110",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Eng. Graphics"
+        }
+      ]
+    },
+    {
+      "file_id": "1EcQZ8iUrfBj86wCq353EihchxgiXDIsG",
+      "url": "https://drive.google.com/file/d/1EcQZ8iUrfBj86wCq353EihchxgiXDIsG/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST110/module-4/1EcQZ8iUrfBj86wCq353EihchxgiXDIsG-4. Engineering Graphics Module 5 Class notes KtuQbank.pdf",
+      "sha256": "2bf7c2b097bce1f00ec1471ca8fc9512dec042644fee36d15e34e3d2ba6043ab",
+      "size_bytes": 4554626,
+      "page_count": 18,
+      "mappings": [
+        {
+          "code": "EST110",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Eng. Graphics"
+        }
+      ]
+    },
+    {
+      "file_id": "1Ep0Ec8IBNKWk6TwMgOMNGNYHf-hgjza0",
+      "url": "https://drive.google.com/file/d/1Ep0Ec8IBNKWk6TwMgOMNGNYHf-hgjza0/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST110/module-5/1Ep0Ec8IBNKWk6TwMgOMNGNYHf-hgjza0-5. Engineering Graphics Module 6 KtuQbank.pdf",
+      "sha256": "5c8ec94bf58f7305b53a8ab8de0385310bf0b094e4e68522bbf238752ab27d76",
+      "size_bytes": 3674387,
+      "page_count": 16,
+      "mappings": [
+        {
+          "code": "EST110",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Eng. Graphics"
+        }
+      ]
+    },
+    {
+      "file_id": "16Vi-IdISiM0uL-1NFJjNNOVISwbhF48-",
+      "url": "https://drive.google.com/file/d/16Vi-IdISiM0uL-1NFJjNNOVISwbhF48-/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT102/module-1/16Vi-IdISiM0uL-1NFJjNNOVISwbhF48--MAT102  - Module 1.pdf",
+      "sha256": "fbc3bdc1faaa7c80d0875d14f283c8c6eb05e541667f4ed4211fe87de50f54c9",
+      "size_bytes": 23762504,
+      "page_count": 49,
+      "mappings": [
+        {
+          "code": "MAT102",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "16bmGMBUs0Fs2cUvFKyRTUyLPkIDhwkdG",
+      "url": "https://drive.google.com/file/d/16bmGMBUs0Fs2cUvFKyRTUyLPkIDhwkdG/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT102/module-2/16bmGMBUs0Fs2cUvFKyRTUyLPkIDhwkdG-MAT102 -  Module 2.pdf",
+      "sha256": "98c978a5394219b9e0155cad210da77b4af45d38f891f72a90b39dddc119f518",
+      "size_bytes": 14221392,
+      "page_count": 33,
+      "mappings": [
+        {
+          "code": "MAT102",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1be2UJWpuvkD66CHEaSjF0e6TdPAv9olt",
+      "url": "https://drive.google.com/file/d/1be2UJWpuvkD66CHEaSjF0e6TdPAv9olt/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT102/module-3/1be2UJWpuvkD66CHEaSjF0e6TdPAv9olt-MAT102 - Module 3.pdf",
+      "sha256": "c9ccf6f42a36e0831ee9dc8abf5eac17c8961d2f1adec94a566cb350caa929b3",
+      "size_bytes": 13377965,
+      "page_count": 30,
+      "mappings": [
+        {
+          "code": "MAT102",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1bihGcD8IRNG6LNYEKcMAl7aGHDvIPbfD",
+      "url": "https://drive.google.com/file/d/1bihGcD8IRNG6LNYEKcMAl7aGHDvIPbfD/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT102/module-4/1bihGcD8IRNG6LNYEKcMAl7aGHDvIPbfD-MAT102 - Module 4.pdf",
+      "sha256": "a1dc4ea0e8cb106950343b9a453b5f8f4be291fd2961ff6dafbbd21a03fa9560",
+      "size_bytes": 14434520,
+      "page_count": 38,
+      "mappings": [
+        {
+          "code": "MAT102",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1boz8BnLAYINKvsbqOb9NcPNJUG2WW6nz",
+      "url": "https://drive.google.com/file/d/1boz8BnLAYINKvsbqOb9NcPNJUG2WW6nz/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT102/module-5/1boz8BnLAYINKvsbqOb9NcPNJUG2WW6nz-MAT102 - Module 5.pdf",
+      "sha256": "921078bf07c4cfab086b47194fb27f265e87aa35afff0af67bf4fc509577db1b",
+      "size_bytes": 7796667,
+      "page_count": 21,
+      "mappings": [
+        {
+          "code": "MAT102",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "10A84n6dI2yxa1zkxfmcvmZtaxmwRHD5h",
+      "url": "https://drive.google.com/file/d/10A84n6dI2yxa1zkxfmcvmZtaxmwRHD5h/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-1/10A84n6dI2yxa1zkxfmcvmZtaxmwRHD5h-GEC S3 AE - MODULE 1 PART 2.pptx",
+      "sha256": "6fe7651c163f2401054c88dde06bd22d767d478c9ebf11f1042e4277c5b9fcc7",
+      "size_bytes": 3028960,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1VrLjyvmJPlXcQMpoyF6FfXoy-PZIbQCE",
+      "url": "https://drive.google.com/file/d/1VrLjyvmJPlXcQMpoyF6FfXoy-PZIbQCE/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-2/1VrLjyvmJPlXcQMpoyF6FfXoy-PZIbQCE-AE MODULE 2 PART 1.pptx",
+      "sha256": "a2478137455e4ee2c8e57383bf9d69d408003d0a575f3469a19828128216ea37",
+      "size_bytes": 3740659,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1kxlkyrb9hCDAQfuSQODVJRl8M9zC5SnV",
+      "url": "https://drive.google.com/file/d/1kxlkyrb9hCDAQfuSQODVJRl8M9zC5SnV/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-2/1kxlkyrb9hCDAQfuSQODVJRl8M9zC5SnV-AE MODULE 2 PART 2.pptx",
+      "sha256": "ae78e8a6aa636ab9a304d32d9f42c4332c9ba0a2e3f4f494a773d6ede6284bce",
+      "size_bytes": 870338,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1sPPsyw44MNfvCZ7TXBBAURzBo6Bde6Vr",
+      "url": "https://drive.google.com/file/d/1sPPsyw44MNfvCZ7TXBBAURzBo6Bde6Vr/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-3/1sPPsyw44MNfvCZ7TXBBAURzBo6Bde6Vr-MODUL 3 PART 2.pptx",
+      "sha256": "6e30392f24622885c1e55b15d00c82eb0903c25c1c02492e65684a17138cdfd6",
+      "size_bytes": 3749260,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1S0XbUTfh5FxcdUZJvrca-vMor3hQEv_j",
+      "url": "https://drive.google.com/file/d/1S0XbUTfh5FxcdUZJvrca-vMor3hQEv_j/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-3/1S0XbUTfh5FxcdUZJvrca-vMor3hQEv_j-MODULE 3 PART 1.pptx",
+      "sha256": "0e42e35182464bc3e47a3c34105f2cb1bc6f66a7904defd505eac5b31ab1a7fd",
+      "size_bytes": 1796574,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1WfCoQDKNMUWAadMlyww0qtoHBPmYfM0n",
+      "url": "https://drive.google.com/file/d/1WfCoQDKNMUWAadMlyww0qtoHBPmYfM0n/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-4/1WfCoQDKNMUWAadMlyww0qtoHBPmYfM0n-AE MODULE 4.pptx",
+      "sha256": "6eeb5d0f43b15624e4c57e024a08ebe2ec495219a099a86828d7a3810f64befa",
+      "size_bytes": 2745999,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "13Ecu0LsAErTtYozv-T8Z8jjz5MD4Gfa-",
+      "url": "https://drive.google.com/file/d/13Ecu0LsAErTtYozv-T8Z8jjz5MD4Gfa-/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-5/13Ecu0LsAErTtYozv-T8Z8jjz5MD4Gfa--aec_slewrate_mod.5.pdf",
+      "sha256": "f1451ce03e338df942d75c8dbe62851224ddd9b83e8f0a6485e4b919bb12470c",
+      "size_bytes": 1016647,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1d8Ke_cvc6stvRrOetyYGO0d9C31tD68L",
+      "url": "https://drive.google.com/file/d/1d8Ke_cvc6stvRrOetyYGO0d9C31tD68L/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-5/1d8Ke_cvc6stvRrOetyYGO0d9C31tD68L-Mod.5_Op-Amp Signal Generation circuits.pdf",
+      "sha256": "56aadebe30dd9a9865154adca36350d3e6b25198b335e7e3eb053122b3efe2e8",
+      "size_bytes": 3631802,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1yHV5iVoZPDMqRFnoS98EEL-RhRB5HpAA",
+      "url": "https://drive.google.com/file/d/1yHV5iVoZPDMqRFnoS98EEL-RhRB5HpAA/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-5/1yHV5iVoZPDMqRFnoS98EEL-RhRB5HpAA-MODULE 5 PART 2.pptx",
+      "sha256": "5ce46d4cef5b9590ba2c2ba81c423a79b4affa216cd6f42fc33ac9ba8308b0ff",
+      "size_bytes": 443739,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1syDSK2bRHyYxr5Ow1Yh8o8KVC3XBoybT",
+      "url": "https://drive.google.com/file/d/1syDSK2bRHyYxr5Ow1Yh8o8KVC3XBoybT/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET205/module-5/1syDSK2bRHyYxr5Ow1Yh8o8KVC3XBoybT-MODULE 5.pptx",
+      "sha256": "d179139eb75d9af8128978dd5bc7eb51d24cf74eef8cabfbbe75b7afc33cb66b",
+      "size_bytes": 343221,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET205",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Analog Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1shBcEEJkKvsrsNplCwYw2eM8jTz4w0pE",
+      "url": "https://drive.google.com/file/d/1shBcEEJkKvsrsNplCwYw2eM8jTz4w0pE/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET201/module-1/1shBcEEJkKvsrsNplCwYw2eM8jTz4w0pE-5_6122727423797625677.pdf",
+      "sha256": "aa4b074b9cf00ba4ec99ed9a59c0495c303d26f43092fb2d0e075d1007d11e5c",
+      "size_bytes": 16007235,
+      "page_count": 69,
+      "mappings": [
+        {
+          "code": "EET201",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Circuit & Networks"
+        }
+      ]
+    },
+    {
+      "file_id": "1skPMftLe5XXuiP0cf__kOT7hz62AI7EB",
+      "url": "https://drive.google.com/file/d/1skPMftLe5XXuiP0cf__kOT7hz62AI7EB/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET201/module-2/1skPMftLe5XXuiP0cf__kOT7hz62AI7EB-5_6122727423797625679.pdf",
+      "sha256": "0fcf31ee200cd5a60008e999382b831f1611d1a228c0a12d7fb1891b8bc3e57d",
+      "size_bytes": 5454096,
+      "page_count": 33,
+      "mappings": [
+        {
+          "code": "EET201",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Circuit & Networks"
+        }
+      ]
+    },
+    {
+      "file_id": "1sxOrUGldpyva7jG7_JT1PeSfvmwMQzi5",
+      "url": "https://drive.google.com/file/d/1sxOrUGldpyva7jG7_JT1PeSfvmwMQzi5/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET201/module-2/1sxOrUGldpyva7jG7_JT1PeSfvmwMQzi5-5_6122727423797625680.pdf",
+      "sha256": "72f664e8d950cdb5cd6fb3d99556a1272e1751be8b5d750afc5ad30f0d9052c3",
+      "size_bytes": 8662582,
+      "page_count": 69,
+      "mappings": [
+        {
+          "code": "EET201",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Circuit & Networks"
+        }
+      ]
+    },
+    {
+      "file_id": "1tBiQ8J5Xthsjb7-Hpig8GnibdO9EudaW",
+      "url": "https://drive.google.com/file/d/1tBiQ8J5Xthsjb7-Hpig8GnibdO9EudaW/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET201/module-2/1tBiQ8J5Xthsjb7-Hpig8GnibdO9EudaW-CN module 2.pdf",
+      "sha256": "a2e89e8d9da1bd86246bdf15047c6ab689ce3b740ba0b9c9c6d1a5d7b4a53deb",
+      "size_bytes": 23402884,
+      "page_count": 56,
+      "mappings": [
+        {
+          "code": "EET201",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Circuit & Networks"
+        }
+      ]
+    },
+    {
+      "file_id": "1su0hQ_DqCMPv6dLiwQdspIiSZGKI7zyn",
+      "url": "https://drive.google.com/file/d/1su0hQ_DqCMPv6dLiwQdspIiSZGKI7zyn/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET201/module-3/1su0hQ_DqCMPv6dLiwQdspIiSZGKI7zyn-5_6122727423797625681.pdf",
+      "sha256": "f5dee8d91a4454a04b48d9a3a2ce821a4ec569cbbe9cc8b3137d75202aa5335e",
+      "size_bytes": 3017084,
+      "page_count": 16,
+      "mappings": [
+        {
+          "code": "EET201",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Circuit & Networks"
+        }
+      ]
+    },
+    {
+      "file_id": "1t7UO4RLTt5-6vlq74c8rHE04-ikReuaQ",
+      "url": "https://drive.google.com/file/d/1t7UO4RLTt5-6vlq74c8rHE04-ikReuaQ/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET201/module-3/1t7UO4RLTt5-6vlq74c8rHE04-ikReuaQ-5_6122727423797625682.pdf",
+      "sha256": "25d2d1ef58fc79225ab784ee8d971f0cd13ad8a453538ff90a3b4e1b4b5fe496",
+      "size_bytes": 9280016,
+      "page_count": 31,
+      "mappings": [
+        {
+          "code": "EET201",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Circuit & Networks"
+        }
+      ]
+    },
+    {
+      "file_id": "1t659UvllrUZeuY_nOWKandQsvo62Ofvo",
+      "url": "https://drive.google.com/file/d/1t659UvllrUZeuY_nOWKandQsvo62Ofvo/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET201/module-4/1t659UvllrUZeuY_nOWKandQsvo62Ofvo-5_6122727423797625683.pdf",
+      "sha256": "8aa215a4c53052c671daf16aaa52a9d70424898fa0871aba73301ef7d15aae76",
+      "size_bytes": 8629152,
+      "page_count": 57,
+      "mappings": [
+        {
+          "code": "EET201",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Circuit & Networks"
+        }
+      ]
+    },
+    {
+      "file_id": "1tB6SeZjpIzlA93uQ2o3B32uFeDH2E62Q",
+      "url": "https://drive.google.com/file/d/1tB6SeZjpIzlA93uQ2o3B32uFeDH2E62Q/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET201/module-5/1tB6SeZjpIzlA93uQ2o3B32uFeDH2E62Q-CN - Module 5 - KQB KtuQbank.pdf",
+      "sha256": "9d3c47d0bf1e1e0c3edf3608fbb6692104319d9b182f32780e5f4aac4b537d16",
+      "size_bytes": 4904879,
+      "page_count": 42,
+      "mappings": [
+        {
+          "code": "EET201",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Circuit & Networks"
+        }
+      ]
+    },
+    {
+      "file_id": "1PwLxtrS3XrkMSPzgRQX3UYUZOUbms-lj",
+      "url": "https://drive.google.com/file/d/1PwLxtrS3XrkMSPzgRQX3UYUZOUbms-lj/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST200/module-1/1PwLxtrS3XrkMSPzgRQX3UYUZOUbms-lj-D-E Module 1 PPT.pdf",
+      "sha256": "79b84c07d92956b109b3b78ba4c18a04d462c30871ef67ee350e3038d3bf1e31",
+      "size_bytes": 949829,
+      "page_count": 52,
+      "mappings": [
+        {
+          "code": "EST200",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Design & Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1Py5rM84zN5mXuj_iu_vpUwtJ3BeeyRXv",
+      "url": "https://drive.google.com/file/d/1Py5rM84zN5mXuj_iu_vpUwtJ3BeeyRXv/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST200/module-2/1Py5rM84zN5mXuj_iu_vpUwtJ3BeeyRXv-Module2_DE.pdf",
+      "sha256": "ab0fdcd31c59ee67e89293c2cc5010a06ca50b0a7965ed5b9fd74d3826a51c29",
+      "size_bytes": 992788,
+      "page_count": 34,
+      "mappings": [
+        {
+          "code": "EST200",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Design & Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1Q-DKqRnXB5DP9UBrqxmhwo6rngePbZdJ",
+      "url": "https://drive.google.com/file/d/1Q-DKqRnXB5DP9UBrqxmhwo6rngePbZdJ/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST200/module-3/1Q-DKqRnXB5DP9UBrqxmhwo6rngePbZdJ-DE Module 3.pdf",
+      "sha256": "547c6e07f449224fdbeed985b534d39d6b60c53ab550b0aaa68cc42acafb4c5a",
+      "size_bytes": 667287,
+      "page_count": 44,
+      "mappings": [
+        {
+          "code": "EST200",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Design & Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1Q6PvicbV8OBehrhaQlem8pgVFspOE8_o",
+      "url": "https://drive.google.com/file/d/1Q6PvicbV8OBehrhaQlem8pgVFspOE8_o/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST200/module-4/1Q6PvicbV8OBehrhaQlem8pgVFspOE8_o-Module4_DE.pdf",
+      "sha256": "0e564b852c7cae626e3144804b6a0d4b378427b6c8c0fa5f73cff4aa78b5eccb",
+      "size_bytes": 1994211,
+      "page_count": 43,
+      "mappings": [
+        {
+          "code": "EST200",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Design & Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1QGnUp-cL2NjBe6eqCTSTFRY8N3-QO6WG",
+      "url": "https://drive.google.com/file/d/1QGnUp-cL2NjBe6eqCTSTFRY8N3-QO6WG/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EST200/module-5/1QGnUp-cL2NjBe6eqCTSTFRY8N3-QO6WG-Module5_DE.pdf",
+      "sha256": "4894ade45912f4da4557e5acc9d790bfb50cf6a5a5d5c21d71c13e72f9264d8f",
+      "size_bytes": 600262,
+      "page_count": 25,
+      "mappings": [
+        {
+          "code": "EST200",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Design & Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1gAosEjjGXh4Q8QRRI7Qd-7lEz3-Uz074",
+      "url": "https://drive.google.com/file/d/1gAosEjjGXh4Q8QRRI7Qd-7lEz3-Uz074/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT201/module-1/1gAosEjjGXh4Q8QRRI7Qd-7lEz3-Uz074-Module 1",
+      "sha256": "7eefb29c14f71e9e4c419e1d431d64d0d0e7a734ef7aafd21122f99bce98586e",
+      "size_bytes": 8164170,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT201",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1gAzww1XWQfDysXAj2wv66oQEbLI0FDPl",
+      "url": "https://drive.google.com/file/d/1gAzww1XWQfDysXAj2wv66oQEbLI0FDPl/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT201/module-2/1gAzww1XWQfDysXAj2wv66oQEbLI0FDPl-Module 2",
+      "sha256": "b94151a97929207c24f1f8d666b2180314f17ba51247c11a30282a19446b4fb6",
+      "size_bytes": 5334678,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT201",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1gIFRS4H0ebf8YoOPXZOXOoyIz8qid43d",
+      "url": "https://drive.google.com/file/d/1gIFRS4H0ebf8YoOPXZOXOoyIz8qid43d/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT201/module-3/1gIFRS4H0ebf8YoOPXZOXOoyIz8qid43d-Module 3",
+      "sha256": "065eec60d869d4272fdbc45bca57cc5484519f3e7434e9652ee878142d2225e5",
+      "size_bytes": 5779640,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT201",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1gINppi62qyOzTQ5kdqn2k3rkzlxkJ7w5",
+      "url": "https://drive.google.com/file/d/1gINppi62qyOzTQ5kdqn2k3rkzlxkJ7w5/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT201/module-4/1gINppi62qyOzTQ5kdqn2k3rkzlxkJ7w5-Module 4",
+      "sha256": "2c86105b6103a3e571800a3cb5e7efe00487f975bce641dfc8eb81365cbe4e19",
+      "size_bytes": 7652451,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT201",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1gNpKzRhSFL56X8W5OgYKrTq5oRb-akYh",
+      "url": "https://drive.google.com/file/d/1gNpKzRhSFL56X8W5OgYKrTq5oRb-akYh/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT201/module-5/1gNpKzRhSFL56X8W5OgYKrTq5oRb-akYh-Module 5",
+      "sha256": "6fdd3cc6953add680484a7891ff637dd8c873b0e1694af36a5914a0bdfa063ef",
+      "size_bytes": 10794943,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT201",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1_r-z1G6SI_AZcxrrWZjYwRnq5GJ8McLV",
+      "url": "https://drive.google.com/file/d/1_r-z1G6SI_AZcxrrWZjYwRnq5GJ8McLV/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC201/module-1/1_r-z1G6SI_AZcxrrWZjYwRnq5GJ8McLV-SE Mod 1",
+      "sha256": "8a0324808656881ae53c904ea4c6ee1c17e3511ae8999d869c9bf3c4a0653ff3",
+      "size_bytes": 1114519,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC201",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Sustainable Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1_rDVsQN842TvOxI6eXpENJv8_W7IWPnP",
+      "url": "https://drive.google.com/file/d/1_rDVsQN842TvOxI6eXpENJv8_W7IWPnP/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC201/module-2/1_rDVsQN842TvOxI6eXpENJv8_W7IWPnP-SE Mod 2",
+      "sha256": "bbf840a60781ef4d70625a7124c75f9aec5a30ea3c2923b6f18f160a63118274",
+      "size_bytes": 1967282,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC201",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Sustainable Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1_uDPxR0glZakMh2XQRjU016SdhPOcNnX",
+      "url": "https://drive.google.com/file/d/1_uDPxR0glZakMh2XQRjU016SdhPOcNnX/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC201/module-3/1_uDPxR0glZakMh2XQRjU016SdhPOcNnX-SE Mod 3",
+      "sha256": "178dd16b93f5580ca7fb0ba01560efec1cd357015b268807536c84ea28bee800",
+      "size_bytes": 1464725,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC201",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Sustainable Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1_v8eJTyR6_dqcePzIJITrm23FKh7y77W",
+      "url": "https://drive.google.com/file/d/1_v8eJTyR6_dqcePzIJITrm23FKh7y77W/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC201/module-4/1_v8eJTyR6_dqcePzIJITrm23FKh7y77W-SE Mod 4",
+      "sha256": "ec15f01a278b8815844c891284a0bf9c6ebb6e4190e16d312172da858af7d17a",
+      "size_bytes": 5980488,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC201",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Sustainable Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1_ylTZur1snun4qit1Azs8wy04iEcTK-c",
+      "url": "https://drive.google.com/file/d/1_ylTZur1snun4qit1Azs8wy04iEcTK-c/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC201/module-5/1_ylTZur1snun4qit1Azs8wy04iEcTK-c-SE Mod 5",
+      "sha256": "e31e9e201f2112e5068262f67a87824b55919747ee29d9c16108ef6f12bb93d6",
+      "size_bytes": 20504170,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC201",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Sustainable Engineering"
+        }
+      ]
+    },
+    {
+      "file_id": "1beTbO7rJGyexCHNnhiRwlbjjg21BjSZw",
+      "url": "https://drive.google.com/file/d/1beTbO7rJGyexCHNnhiRwlbjjg21BjSZw/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC202/module-1/1beTbO7rJGyexCHNnhiRwlbjjg21BjSZw-Constitution module 1",
+      "sha256": "feed232ff988d1791a5e78fa7ab985d339d6ed21f027cd6d817946cc5c1bceb4",
+      "size_bytes": 14686027,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC202",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Constitution of India"
+        }
+      ]
+    },
+    {
+      "file_id": "1cQ-M3YmB4xN6ZxlVvRTFIcPlKuf-l2ZL",
+      "url": "https://drive.google.com/file/d/1cQ-M3YmB4xN6ZxlVvRTFIcPlKuf-l2ZL/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC202/module-2/1cQ-M3YmB4xN6ZxlVvRTFIcPlKuf-l2ZL-Constitution module 2",
+      "sha256": "aeed58b7e2f71c6f6c7524a0a4f02a6b2c6aacb5781b227f29ba6ba83d60d47d",
+      "size_bytes": 9373830,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC202",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Constitution of India"
+        }
+      ]
+    },
+    {
+      "file_id": "1c_S96VVM5W2Wbvdcahii6VNh-WOEGwpD",
+      "url": "https://drive.google.com/file/d/1c_S96VVM5W2Wbvdcahii6VNh-WOEGwpD/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC202/module-3/1c_S96VVM5W2Wbvdcahii6VNh-WOEGwpD-Constitution module 3",
+      "sha256": "68a5e40d59dcaf415ea8d39894478fe9c60c87b1c3b11c93d39ba9768ab02b1b",
+      "size_bytes": 14143781,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC202",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Constitution of India"
+        }
+      ]
+    },
+    {
+      "file_id": "1cjlWPT0yJWM04Xzex7aEcTLhsrcFkUK_",
+      "url": "https://drive.google.com/file/d/1cjlWPT0yJWM04Xzex7aEcTLhsrcFkUK_/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC202/module-4/1cjlWPT0yJWM04Xzex7aEcTLhsrcFkUK_-Constitution module 4",
+      "sha256": "b07d40c23254af31e5a89d9db3b2f0bd976c3758a3724a54065ee08842974fa3",
+      "size_bytes": 11970868,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC202",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Constitution of India"
+        }
+      ]
+    },
+    {
+      "file_id": "1crNM0DUd5TrzyEUbb-D6N1ssY7ofBCb6",
+      "url": "https://drive.google.com/file/d/1crNM0DUd5TrzyEUbb-D6N1ssY7ofBCb6/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MNC202/module-5/1crNM0DUd5TrzyEUbb-D6N1ssY7ofBCb6-Constitution module 5",
+      "sha256": "b8bcefb48214c06fc3678fa6ee90558dee28daab42f3adee6bdc895f9cdf7032",
+      "size_bytes": 14499175,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MNC202",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Constitution of India"
+        }
+      ]
+    },
+    {
+      "file_id": "1BtJceoHXmVZVLOTbKPimyUo7peOW6s3V",
+      "url": "https://drive.google.com/file/d/1BtJceoHXmVZVLOTbKPimyUo7peOW6s3V/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET202/module-1/1BtJceoHXmVZVLOTbKPimyUo7peOW6s3V-DCMT- Module 1 .pdf",
+      "sha256": "04fe7cab8fc1285127753f24604931679cbf15142d23e5fa85bfad1df7f32e31",
+      "size_bytes": 1890018,
+      "page_count": 43,
+      "mappings": [
+        {
+          "code": "EET202",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "DCMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1Bwk20He9tBGkbgaNUozUfvRgDg50z_Ym",
+      "url": "https://drive.google.com/file/d/1Bwk20He9tBGkbgaNUozUfvRgDg50z_Ym/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET202/module-2/1Bwk20He9tBGkbgaNUozUfvRgDg50z_Ym-DCMT_Module_2 - DC Generator.pdf",
+      "sha256": "912151d754a606e9d9c27c126da9100eed7318cb84bfcc4b487a3cfb3d6569f6",
+      "size_bytes": 3313558,
+      "page_count": 82,
+      "mappings": [
+        {
+          "code": "EET202",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "DCMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1BxPl8NRyPOPCbOByIEpDZ14dHNl6atjh",
+      "url": "https://drive.google.com/file/d/1BxPl8NRyPOPCbOByIEpDZ14dHNl6atjh/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET202/module-3/1BxPl8NRyPOPCbOByIEpDZ14dHNl6atjh-DC Motor module 3.pdf",
+      "sha256": "ff4a6934e5593f896b86b2a91091e75ef8ad53218d99b882a36bf65c3520317c",
+      "size_bytes": 1751003,
+      "page_count": 52,
+      "mappings": [
+        {
+          "code": "EET202",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "DCMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1C-cRgGHlfjObL-JxaLUvV2KJJHW4o27n",
+      "url": "https://drive.google.com/file/d/1C-cRgGHlfjObL-JxaLUvV2KJJHW4o27n/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET202/module-4/1C-cRgGHlfjObL-JxaLUvV2KJJHW4o27n-DCMT_Module_4 .pdf",
+      "sha256": "7aea737716207bdd9ec8a5a7f34778f8a1a662dd2e73c1aff7f7e9a1a8e296ec",
+      "size_bytes": 4017360,
+      "page_count": 77,
+      "mappings": [
+        {
+          "code": "EET202",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "DCMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1C0tuEVUSOmGB_RUiTokSrOKdH5uPrfAe",
+      "url": "https://drive.google.com/file/d/1C0tuEVUSOmGB_RUiTokSrOKdH5uPrfAe/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET202/module-5/1C0tuEVUSOmGB_RUiTokSrOKdH5uPrfAe-Dcmt_module 5 -.pdf",
+      "sha256": "7e5ca41a059d3f269349e4368796f525f8b7cc3883b672b9e0733d09ca2ee63c",
+      "size_bytes": 1808660,
+      "page_count": 34,
+      "mappings": [
+        {
+          "code": "EET202",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "DCMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1zLGx1NyU0wuOfX5Nq1YEsYYC4VgME9ZY",
+      "url": "https://drive.google.com/file/d/1zLGx1NyU0wuOfX5Nq1YEsYYC4VgME9ZY/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET206/module-1/1zLGx1NyU0wuOfX5Nq1YEsYYC4VgME9ZY-MODULE 1.pdf",
+      "sha256": "9faa7144ec08ed74aa34522b7903f3d16d464efa432774337b7e961c1bf80a20",
+      "size_bytes": 6784833,
+      "page_count": 182,
+      "mappings": [
+        {
+          "code": "EET206",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Digital Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1zPGGfwiyuVP28_LyCmvvooj-xrHSzlFz",
+      "url": "https://drive.google.com/file/d/1zPGGfwiyuVP28_LyCmvvooj-xrHSzlFz/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET206/module-2/1zPGGfwiyuVP28_LyCmvvooj-xrHSzlFz-MODULE 2 .pdf",
+      "sha256": "d3af6465e5761a375a1059e39b815b4e7fccd4cd82167fd4fb3784c12dafdbb8",
+      "size_bytes": 5075077,
+      "page_count": 126,
+      "mappings": [
+        {
+          "code": "EET206",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Digital Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1zRSyJUfw-LOebTJRY-Qeba-EFuErlFST",
+      "url": "https://drive.google.com/file/d/1zRSyJUfw-LOebTJRY-Qeba-EFuErlFST/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET206/module-3/1zRSyJUfw-LOebTJRY-Qeba-EFuErlFST-MODULE 3 .pdf",
+      "sha256": "084f5587683d6e065cf20ba8226b169cee6e6ef9bb9c518199b937ecbbc38919",
+      "size_bytes": 6238125,
+      "page_count": 118,
+      "mappings": [
+        {
+          "code": "EET206",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Digital Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1zUb_PMH4pGNsjPWn-dX54zhHHqpw708x",
+      "url": "https://drive.google.com/file/d/1zUb_PMH4pGNsjPWn-dX54zhHHqpw708x/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET206/module-4/1zUb_PMH4pGNsjPWn-dX54zhHHqpw708x-MODULE 4.pdf",
+      "sha256": "1bdb4c210fffdf7a212b67f65e729605fc5a3a5ea9e9d6159e5ef8e88d4824db",
+      "size_bytes": 8233780,
+      "page_count": 194,
+      "mappings": [
+        {
+          "code": "EET206",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Digital Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1zaS6CG2cROnh3NFzBvyNcozk8rbZ9Kez",
+      "url": "https://drive.google.com/file/d/1zaS6CG2cROnh3NFzBvyNcozk8rbZ9Kez/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET206/module-5/1zaS6CG2cROnh3NFzBvyNcozk8rbZ9Kez-MODULE 5.pdf",
+      "sha256": "30cf8341aebbe433b204405b95ad96626959f6e2e650d19b26c15e1785cfce09",
+      "size_bytes": 5416260,
+      "page_count": 114,
+      "mappings": [
+        {
+          "code": "EET206",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Digital Electronics"
+        }
+      ]
+    },
+    {
+      "file_id": "1_QG2dufxaSCfc1L7cDQ120o5PalVw3IY",
+      "url": "https://drive.google.com/file/d/1_QG2dufxaSCfc1L7cDQ120o5PalVw3IY/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET204/module-1/1_QG2dufxaSCfc1L7cDQ120o5PalVw3IY-EMT MODULE 1",
+      "sha256": "af520f661600c6c911073260fff0237b68ba86b9f2ef5d95d98a0c2b7af74251",
+      "size_bytes": 7764666,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET204",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "EMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1_UpuRAHUldlwCPuIu7pcFlAg000BDReq",
+      "url": "https://drive.google.com/file/d/1_UpuRAHUldlwCPuIu7pcFlAg000BDReq/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET204/module-2/1_UpuRAHUldlwCPuIu7pcFlAg000BDReq-EMT MODULE 2",
+      "sha256": "77f35cea31c03c96f4fcd3116dce32ffa43576d15e713bcb67573e2f6225c393",
+      "size_bytes": 12388558,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET204",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "EMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1_X8j6P_VfGn2GZIfx93q6vGRBykIhEY5",
+      "url": "https://drive.google.com/file/d/1_X8j6P_VfGn2GZIfx93q6vGRBykIhEY5/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET204/module-3/1_X8j6P_VfGn2GZIfx93q6vGRBykIhEY5-EMT MODULE 3 (1)",
+      "sha256": "c628346f9622efd5352a318ff9438b72e7effe4edb954d7fd89c5bdbd4537cb0",
+      "size_bytes": 6843649,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET204",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "EMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1_YY1TqSKQqtCUFXTRGBns44Qrab5Ua3g",
+      "url": "https://drive.google.com/file/d/1_YY1TqSKQqtCUFXTRGBns44Qrab5Ua3g/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET204/module-3/1_YY1TqSKQqtCUFXTRGBns44Qrab5Ua3g-EMT MODULE 3(2)",
+      "sha256": "785eb3f122204a2822498f0630e5f8358b015d37b51312c6bd2d3cdd1db511b1",
+      "size_bytes": 4906316,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET204",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "EMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1_gXuTX7WQVWkHunW7D-SFMfDkQU60v5Q",
+      "url": "https://drive.google.com/file/d/1_gXuTX7WQVWkHunW7D-SFMfDkQU60v5Q/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET204/module-4/1_gXuTX7WQVWkHunW7D-SFMfDkQU60v5Q-EMT MODULE 4",
+      "sha256": "b0b824cdd9f187a61de67642f538ed6ce86290c1a0ed61910e96595cae7db3e4",
+      "size_bytes": 18450538,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET204",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "EMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1_m1Brz1fEQUNVUsZIl-aGJ-zaDE16O9j",
+      "url": "https://drive.google.com/file/d/1_m1Brz1fEQUNVUsZIl-aGJ-zaDE16O9j/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET204/module-5/1_m1Brz1fEQUNVUsZIl-aGJ-zaDE16O9j-EMT MODULE 5",
+      "sha256": "34094975eea69f2f51c6f7c2e4a88c290eb700b0fc5692f9c659c8533d5fa2c6",
+      "size_bytes": 2958460,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET204",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "EMT"
+        }
+      ]
+    },
+    {
+      "file_id": "1_EOINWeAmLLn7foUYvuX2YKP6lbYuj4B",
+      "url": "https://drive.google.com/file/d/1_EOINWeAmLLn7foUYvuX2YKP6lbYuj4B/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT204/module-1/1_EOINWeAmLLn7foUYvuX2YKP6lbYuj4B-MATHS MODULE 1",
+      "sha256": "2c4df07b6c4484df9f9ab5ec11f4f092f38627bf7f3458ebd6f146155fe59c15",
+      "size_bytes": 34249328,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT204",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1_Jon3f5v-PkztKQGP7HtWwDQ21jMYwnA",
+      "url": "https://drive.google.com/file/d/1_Jon3f5v-PkztKQGP7HtWwDQ21jMYwnA/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT204/module-2/1_Jon3f5v-PkztKQGP7HtWwDQ21jMYwnA-MATHS MODULE 2",
+      "sha256": "dd5530c1e92f02cb33ffd820d9960c78b8d0494f023741bc4ca142999a127a19",
+      "size_bytes": 26618111,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT204",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1_MotiWwEABQs4ErBU0Farz2WSz_zPSmY",
+      "url": "https://drive.google.com/file/d/1_MotiWwEABQs4ErBU0Farz2WSz_zPSmY/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT204/module-3/1_MotiWwEABQs4ErBU0Farz2WSz_zPSmY-MATHS MODULE 3",
+      "sha256": "a2c49115242d83359a74afb9989a4c2307ac9c013a1a408d96318d8f6e7b023c",
+      "size_bytes": 7298270,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT204",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1_W_dXmTUX9p39D0q8cT4QCCV9hOzy8u1",
+      "url": "https://drive.google.com/file/d/1_W_dXmTUX9p39D0q8cT4QCCV9hOzy8u1/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT204/module-4/1_W_dXmTUX9p39D0q8cT4QCCV9hOzy8u1-MATHS MODULE 4",
+      "sha256": "8ffe2757d2aa29ba4481fa8dd970363abb0730e0b4e8c9718cfc6edc842fd829",
+      "size_bytes": 6921454,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT204",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "1_YA1WeEqoVENb7R8998uU97Ch3fxvnFE",
+      "url": "https://drive.google.com/file/d/1_YA1WeEqoVENb7R8998uU97Ch3fxvnFE/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MAT204/module-5/1_YA1WeEqoVENb7R8998uU97Ch3fxvnFE-MATHS MODULE. 5",
+      "sha256": "180d5eaec35465fe82ee1debb42312039a214186cafb0adfdc37178edfd1a090",
+      "size_bytes": 4602774,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MAT204",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "MATHS"
+        }
+      ]
+    },
+    {
+      "file_id": "10biqHg_jAvQEdmnjDWs_-sV5cELNsEpQ",
+      "url": "https://drive.google.com/file/d/10biqHg_jAvQEdmnjDWs_-sV5cELNsEpQ/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT200/module-1/10biqHg_jAvQEdmnjDWs_-sV5cELNsEpQ-PE MODULE 1-converted-compressed.pdf",
+      "sha256": "026040559cccadb2d98ca8a6e468844b4d8378b7f35bf2053d872ba5f239da70",
+      "size_bytes": 420111,
+      "page_count": 31,
+      "mappings": [
+        {
+          "code": "HUT200",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Professional Ethics"
+        }
+      ]
+    },
+    {
+      "file_id": "10dhUm94EHDl6J-DjbHZmimF1mE908oLd",
+      "url": "https://drive.google.com/file/d/10dhUm94EHDl6J-DjbHZmimF1mE908oLd/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT200/module-2/10dhUm94EHDl6J-DjbHZmimF1mE908oLd-PE MODULE 2-converted.pdf",
+      "sha256": "b90fe61aab6e5cf1362abab770d817592b17a86a2ea26df118144c45bad42cec",
+      "size_bytes": 275644,
+      "page_count": 30,
+      "mappings": [
+        {
+          "code": "HUT200",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Professional Ethics"
+        }
+      ]
+    },
+    {
+      "file_id": "10eq12atwYAUqm3Wki8dkYHAx2T9Wj-wA",
+      "url": "https://drive.google.com/file/d/10eq12atwYAUqm3Wki8dkYHAx2T9Wj-wA/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT200/module-3/10eq12atwYAUqm3Wki8dkYHAx2T9Wj-wA-PE MODULE 3-converted.pdf",
+      "sha256": "8e69b1b7c601e462f89021be478092ecb01459317e5c75d682b17288bac01f6a",
+      "size_bytes": 227946,
+      "page_count": 16,
+      "mappings": [
+        {
+          "code": "HUT200",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Professional Ethics"
+        }
+      ]
+    },
+    {
+      "file_id": "10kG_iUSf2TfW5lj5srW9y0B1AsKqzZYu",
+      "url": "https://drive.google.com/file/d/10kG_iUSf2TfW5lj5srW9y0B1AsKqzZYu/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT200/module-4/10kG_iUSf2TfW5lj5srW9y0B1AsKqzZYu-PE MODULE 4-converted.pdf",
+      "sha256": "cadfe2fb293485503e0707a7b197d0ba7b3afe4e9373060fe1e298de8e0280b4",
+      "size_bytes": 219313,
+      "page_count": 24,
+      "mappings": [
+        {
+          "code": "HUT200",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Professional Ethics"
+        }
+      ]
+    },
+    {
+      "file_id": "10mm8LSN2-hxblLUtynsDsA0sLA0v6RKM",
+      "url": "https://drive.google.com/file/d/10mm8LSN2-hxblLUtynsDsA0sLA0v6RKM/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT200/module-5/10mm8LSN2-hxblLUtynsDsA0sLA0v6RKM-PE MODULE 5-converted.pdf",
+      "sha256": "c43fa22be970074e681ca25ae9338b8611a6323eaab3e0f60215f9e97164e68d",
+      "size_bytes": 241845,
+      "page_count": 19,
+      "mappings": [
+        {
+          "code": "HUT200",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Professional Ethics"
+        }
+      ]
+    },
+    {
+      "file_id": "1nqWnib7B-XrfiXL3uBe6AHetEs386e1e",
+      "url": "https://drive.google.com/file/d/1nqWnib7B-XrfiXL3uBe6AHetEs386e1e/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT200/all-modules/1nqWnib7B-XrfiXL3uBe6AHetEs386e1e-Important Questions - Module wise.pdf",
+      "sha256": "d03d5f75a7cfae51775071f93da6337b75c2b7cb9b8ede0ce935ec067522d413",
+      "size_bytes": 191240,
+      "page_count": 2,
+      "mappings": [
+        {
+          "code": "HUT200",
+          "module": 0,
+          "scheme": "2019",
+          "folder": "Professional Ethics"
+        }
+      ]
+    },
+    {
+      "file_id": "1khzVnq8lbjGvI8FgLAQeVhiojMI2z1-0",
+      "url": "https://drive.google.com/file/d/1khzVnq8lbjGvI8FgLAQeVhiojMI2z1-0/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MCN301/module-1/1khzVnq8lbjGvI8FgLAQeVhiojMI2z1-0-DM M1",
+      "sha256": "ce850a781b6937bcb8a737100e6d9dade6a4b2435b877e4345a2484ca864000b",
+      "size_bytes": 1273374,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MCN301",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Disaster Management"
+        }
+      ]
+    },
+    {
+      "file_id": "1ki0BQyshRNDfIspgYaQUmbiYF4ZU9_hf",
+      "url": "https://drive.google.com/file/d/1ki0BQyshRNDfIspgYaQUmbiYF4ZU9_hf/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MCN301/module-2/1ki0BQyshRNDfIspgYaQUmbiYF4ZU9_hf-DM M2",
+      "sha256": "ad40c1b6bffdb4eb65a2113feb7c7a36be65ba3335e541e8db179ba0fb1cd248",
+      "size_bytes": 1245896,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MCN301",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Disaster Management"
+        }
+      ]
+    },
+    {
+      "file_id": "1knAcvVe0V7O_IyxN-88IO7wKD8UgR7HY",
+      "url": "https://drive.google.com/file/d/1knAcvVe0V7O_IyxN-88IO7wKD8UgR7HY/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MCN301/module-3/1knAcvVe0V7O_IyxN-88IO7wKD8UgR7HY-DM M3",
+      "sha256": "af58a57757820b0484919811d393807ede3ccab019e2728d032fee853e45ce0f",
+      "size_bytes": 878669,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MCN301",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Disaster Management"
+        }
+      ]
+    },
+    {
+      "file_id": "1koGFDA0L_wOrlGuTmY9mF4UxL5rDR-4T",
+      "url": "https://drive.google.com/file/d/1koGFDA0L_wOrlGuTmY9mF4UxL5rDR-4T/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MCN301/module-4/1koGFDA0L_wOrlGuTmY9mF4UxL5rDR-4T-DM M4",
+      "sha256": "c5a439e5466d70bad228ef3e28dcdbda64bbaabcf0a801a829fb1d3f348b5805",
+      "size_bytes": 1207588,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MCN301",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Disaster Management"
+        }
+      ]
+    },
+    {
+      "file_id": "1krv-u4aGW-gOZtwaAnpiqqpTrHvR7NPb",
+      "url": "https://drive.google.com/file/d/1krv-u4aGW-gOZtwaAnpiqqpTrHvR7NPb/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/MCN301/module-5/1krv-u4aGW-gOZtwaAnpiqqpTrHvR7NPb-DM M4",
+      "sha256": "6b6e8a1e5feb6834aab9b0dc131213cd2adcfb1cb80ca9dacb12abae9dd089be",
+      "size_bytes": 859419,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "MCN301",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Disaster Management"
+        }
+      ]
+    },
+    {
+      "file_id": "1Z6_HFhhteY-ZSs0SXwzf7Oi-xAbvy7pY",
+      "url": "https://drive.google.com/file/d/1Z6_HFhhteY-ZSs0SXwzf7Oi-xAbvy7pY/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-1/1Z6_HFhhteY-ZSs0SXwzf7Oi-xAbvy7pY-IEF Mod 1.1.pdf",
+      "sha256": "c55b0236b354dc54876e55bb18c9c32a2057ab2088e7e21f0832b81c65591796",
+      "size_bytes": 557995,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1Z9gCr444PxEsBv0-4Al7-DCM5Pzg8wWO",
+      "url": "https://drive.google.com/file/d/1Z9gCr444PxEsBv0-4Al7-DCM5Pzg8wWO/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-1/1Z9gCr444PxEsBv0-4Al7-DCM5Pzg8wWO-IEF Mod 1.2.pdf",
+      "sha256": "8159651fe8b7a8f0b5acf289e22e0429845213b81dcc3121f4714265e02dfe20",
+      "size_bytes": 1063109,
+      "page_count": 22,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1ZAVueAfCgksiuX1ND45yL8Y_1ClG67d0",
+      "url": "https://drive.google.com/file/d/1ZAVueAfCgksiuX1ND45yL8Y_1ClG67d0/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-1/1ZAVueAfCgksiuX1ND45yL8Y_1ClG67d0-IEF Mod 1.3.pdf",
+      "sha256": "8e24dd259479d00a5d80f5d0b7292567496aa3fefdb13019e26f18a0839fa638",
+      "size_bytes": 638949,
+      "page_count": 9,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1ZD24EDxn3EW9HQvNEcOVPj_yunixHCxx",
+      "url": "https://drive.google.com/file/d/1ZD24EDxn3EW9HQvNEcOVPj_yunixHCxx/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-2/1ZD24EDxn3EW9HQvNEcOVPj_yunixHCxx-IEF Mod 2.1.pdf",
+      "sha256": "43d557628f6c7350dc8b34b2a57950cf86794f7f7b366a6de593dab5d8bd84bc",
+      "size_bytes": 883893,
+      "page_count": 18,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1ZEX896q4Ydl0B4mwpIrfh4nnc0jeugSg",
+      "url": "https://drive.google.com/file/d/1ZEX896q4Ydl0B4mwpIrfh4nnc0jeugSg/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-2/1ZEX896q4Ydl0B4mwpIrfh4nnc0jeugSg-IEF Mod 2.2.pdf",
+      "sha256": "0d3f1505952192246a590e96ccf89b4eed212ad27b114a89c3049ab15eb3b8f1",
+      "size_bytes": 953141,
+      "page_count": 18,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1ZFNBLnT41CQzbvu2cxTyJl_D5J_cktLR",
+      "url": "https://drive.google.com/file/d/1ZFNBLnT41CQzbvu2cxTyJl_D5J_cktLR/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-3/1ZFNBLnT41CQzbvu2cxTyJl_D5J_cktLR-IEF Mod 3.1.pdf",
+      "sha256": "377924749ad8fc4ec94a4c947bf0fca857cbd731994f299e84c93d4d15870e8b",
+      "size_bytes": 617750,
+      "page_count": 13,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1ZGNh4T_SXoP557x1InzX9SS8QuQBMoql",
+      "url": "https://drive.google.com/file/d/1ZGNh4T_SXoP557x1InzX9SS8QuQBMoql/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-3/1ZGNh4T_SXoP557x1InzX9SS8QuQBMoql-IEF Mod 3.2",
+      "sha256": "b4fa59fd079509c5366b8a3e2ab46f45321c0b75182d7ee8e55a5d662f40b775",
+      "size_bytes": 446982,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1ZHbf3YoDaFlYtTKf7Gs8Js0EyxW205GA",
+      "url": "https://drive.google.com/file/d/1ZHbf3YoDaFlYtTKf7Gs8Js0EyxW205GA/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-3/1ZHbf3YoDaFlYtTKf7Gs8Js0EyxW205GA-IEF Mod 3.3",
+      "sha256": "eb68f7b283a30998d9ac5dab3ae35fd620462d5bbe7d39267e644ca8a99f20df",
+      "size_bytes": 491156,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1ZRVjAiGoHJ5pY3qbe3aLesYsdazhc8RU",
+      "url": "https://drive.google.com/file/d/1ZRVjAiGoHJ5pY3qbe3aLesYsdazhc8RU/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-4/1ZRVjAiGoHJ5pY3qbe3aLesYsdazhc8RU-IEF Mod 4.1",
+      "sha256": "6f6f224678413033f447efc8ea8a8224c8f901138a512da09e2b5ef35885d943",
+      "size_bytes": 1205120,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1ZTNGDo7XtwygxfSwOCDMPZpOSXZPA6Fv",
+      "url": "https://drive.google.com/file/d/1ZTNGDo7XtwygxfSwOCDMPZpOSXZPA6Fv/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT300/module-4/1ZTNGDo7XtwygxfSwOCDMPZpOSXZPA6Fv-IEF Mod 4.2",
+      "sha256": "5987989e853239b5458638992e469ec20e7bde7786f41e185a91ca094f3b91c2",
+      "size_bytes": 852642,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT300",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "IEF"
+        }
+      ]
+    },
+    {
+      "file_id": "1nD4Sxqaus1RqoOdhV_EmP1OGLgLFQ99p",
+      "url": "https://drive.google.com/file/d/1nD4Sxqaus1RqoOdhV_EmP1OGLgLFQ99p/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/all-modules/1nD4Sxqaus1RqoOdhV_EmP1OGLgLFQ99p-full note",
+      "sha256": "69bc747c9b13a1fe7bb2ee7da354c64e87af0b25f9a7495a32bfbded7f428805",
+      "size_bytes": 15839888,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 0,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1nPxtItu1c4YG3rPsvA0ogYTB41lP0UGw",
+      "url": "https://drive.google.com/file/d/1nPxtItu1c4YG3rPsvA0ogYTB41lP0UGw/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/all-modules/1nPxtItu1c4YG3rPsvA0ogYTB41lP0UGw-mpmc complete",
+      "sha256": "16a6ceea146a619ecb87e68f834bb47e2866836c2020d5a943b447a37478fab6",
+      "size_bytes": 16284508,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 0,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1loZE599VdWo-rJBpnTGB8I43u82QBDnO",
+      "url": "https://drive.google.com/file/d/1loZE599VdWo-rJBpnTGB8I43u82QBDnO/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-1/1loZE599VdWo-rJBpnTGB8I43u82QBDnO-Mpmc M1 note",
+      "sha256": "6349e847f22ad1bc1f4d06235fa3bdc52166fdd3b251e8dbdda251b2a5cf0d20",
+      "size_bytes": 2912751,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1lqffwlctovtCudDEdAHD2IhSPh1u6QtJ",
+      "url": "https://drive.google.com/file/d/1lqffwlctovtCudDEdAHD2IhSPh1u6QtJ/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-2/1lqffwlctovtCudDEdAHD2IhSPh1u6QtJ-alpprograming",
+      "sha256": "eb4c4e80bec902e6b21c2c2a627b794de1c5ba231e22992cb709515fb743c2c0",
+      "size_bytes": 1295648,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1lpqyilFvPgIXZkovztgaBo85PcwpkdqU",
+      "url": "https://drive.google.com/file/d/1lpqyilFvPgIXZkovztgaBo85PcwpkdqU/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-2/1lpqyilFvPgIXZkovztgaBo85PcwpkdqU-Mpmc M2 part..",
+      "sha256": "c438c20b47ef31a153614a21fabaec8495e993cb4e4a836907fea6a323703ec2",
+      "size_bytes": 1248689,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1lwOyyUSaex-gdeoRtFgnQfxWgSVvq0yJ",
+      "url": "https://drive.google.com/file/d/1lwOyyUSaex-gdeoRtFgnQfxWgSVvq0yJ/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-3/1lwOyyUSaex-gdeoRtFgnQfxWgSVvq0yJ-M3 single note",
+      "sha256": "d31b14a91601efef01e0934b8afb6c5453de96048a14634afd2e8655f96efda7",
+      "size_bytes": 2308701,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1m2NtEZKLglwiisV_emRsVRIDXinW_vj7",
+      "url": "https://drive.google.com/file/d/1m2NtEZKLglwiisV_emRsVRIDXinW_vj7/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-3/1m2NtEZKLglwiisV_emRsVRIDXinW_vj7-embedded system",
+      "sha256": "2e1b21bea06ba76b134e4fbd7c328192abf27526b5bb38c68de421e6e000df97",
+      "size_bytes": 1644044,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1m1IWE3oslRGK2NpRiRBC9Du6i_iL6OOr",
+      "url": "https://drive.google.com/file/d/1m1IWE3oslRGK2NpRiRBC9Du6i_iL6OOr/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-3/1m1IWE3oslRGK2NpRiRBC9Du6i_iL6OOr-interfacing i_o devices",
+      "sha256": "edef4c572bbc57a55096c6a8bba3eb81b76012081b68819ec3290bf8449a4145",
+      "size_bytes": 1303312,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1mBCratyIpBenieMtzXYEkj1YkXTDRcrD",
+      "url": "https://drive.google.com/file/d/1mBCratyIpBenieMtzXYEkj1YkXTDRcrD/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-3/1mBCratyIpBenieMtzXYEkj1YkXTDRcrD-introduction to 8051",
+      "sha256": "e61bbfa1577e798cdd962389d49aa8ee879f99bf996ea04bda2305f93e25a042",
+      "size_bytes": 1859136,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1lweHgUv_aGHR9G1qLyFKqh1F9dSddb8j",
+      "url": "https://drive.google.com/file/d/1lweHgUv_aGHR9G1qLyFKqh1F9dSddb8j/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-3/1lweHgUv_aGHR9G1qLyFKqh1F9dSddb8j-Memory interfacing",
+      "sha256": "6bf29da7ea97a825a3e905be6d8d81ef16092e9e3be0d8c67aae3cbf719b1b3b",
+      "size_bytes": 1854182,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1mH6tY5u9SKzslExM-WwKmSJZeRed4gJX",
+      "url": "https://drive.google.com/file/d/1mH6tY5u9SKzslExM-WwKmSJZeRed4gJX/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-4/1mH6tY5u9SKzslExM-WwKmSJZeRed4gJX-data types and derivatives",
+      "sha256": "9037269aa09d8f0e7a4fc428d7ada185cca6e32b9a4c3b7e7784c7362ca796e8",
+      "size_bytes": 122389,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1mCz2QJ-e8n39AMTA1wxng7bjypo06FTV",
+      "url": "https://drive.google.com/file/d/1mCz2QJ-e8n39AMTA1wxng7bjypo06FTV/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-4/1mCz2QJ-e8n39AMTA1wxng7bjypo06FTV-instruction set",
+      "sha256": "b95a27311f29d876326762d543ebf3800ef234c18fbdd851e5d711e79b2f29d0",
+      "size_bytes": 834706,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1mH06UdqpLHAJsUy036KXd11r-tzM2zvX",
+      "url": "https://drive.google.com/file/d/1mH06UdqpLHAJsUy036KXd11r-tzM2zvX/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET303/module-4/1mH06UdqpLHAJsUy036KXd11r-tzM2zvX-M4 notes",
+      "sha256": "a7f8c92ad4ee753e6de2c9e335f4ccf7b89d18cce9151e3902c2b45ba6f3d5c2",
+      "size_bytes": 1867988,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET303",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "MPMC"
+        }
+      ]
+    },
+    {
+      "file_id": "1gQ-8u_WQPfp6pZwshO1oivZ5ZFjX6NJw",
+      "url": "https://drive.google.com/file/d/1gQ-8u_WQPfp6pZwshO1oivZ5ZFjX6NJw/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET301/module-1/1gQ-8u_WQPfp6pZwshO1oivZ5ZFjX6NJw-Module 1-full notes to print.pdf",
+      "sha256": "ce7f1905f8fc95fa22d943d0f5fd0bed0a137c2443be58dbf0a5ccfacdca9ed2",
+      "size_bytes": 10617331,
+      "page_count": 64,
+      "mappings": [
+        {
+          "code": "EET301",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Power System 1"
+        }
+      ]
+    },
+    {
+      "file_id": "1gQ8p5K4_FGI32yQbhkRoow5CMxh6xQ2Y",
+      "url": "https://drive.google.com/file/d/1gQ8p5K4_FGI32yQbhkRoow5CMxh6xQ2Y/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET301/module-2/1gQ8p5K4_FGI32yQbhkRoow5CMxh6xQ2Y-Module 2 - full notes to print.pdf",
+      "sha256": "236f87a431af6ae61ec19b26d1ac03d01ed69828d10db4d791a50640ada29e10",
+      "size_bytes": 9448691,
+      "page_count": 82,
+      "mappings": [
+        {
+          "code": "EET301",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Power System 1"
+        }
+      ]
+    },
+    {
+      "file_id": "1gQH_fLV78HsezuqMJ7PUtCg3IvKzWKag",
+      "url": "https://drive.google.com/file/d/1gQH_fLV78HsezuqMJ7PUtCg3IvKzWKag/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET301/module-3/1gQH_fLV78HsezuqMJ7PUtCg3IvKzWKag-Module 3 New syllabus 1.pdf",
+      "sha256": "91fdc452829c44a582ebb21a687ee8001e0f491bfd8e82a95ff864517221fe2a",
+      "size_bytes": 5884586,
+      "page_count": 93,
+      "mappings": [
+        {
+          "code": "EET301",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Power System 1"
+        }
+      ]
+    },
+    {
+      "file_id": "1gQfjPrmWqaK3IZ7eDbZxW8e1ltYtOJ0y",
+      "url": "https://drive.google.com/file/d/1gQfjPrmWqaK3IZ7eDbZxW8e1ltYtOJ0y/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET301/module-4/1gQfjPrmWqaK3IZ7eDbZxW8e1ltYtOJ0y-EET 301 MODULE 4.pdf",
+      "sha256": "ffef0e08cbcef1ad182ccd9346ad409ade3e2e762675c9f1c6b9cee3f2aaa7bc",
+      "size_bytes": 3675418,
+      "page_count": 52,
+      "mappings": [
+        {
+          "code": "EET301",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Power System 1"
+        }
+      ]
+    },
+    {
+      "file_id": "1gQxTpc49HiRSDBOTEft_Fb-Ub9lvU7YY",
+      "url": "https://drive.google.com/file/d/1gQxTpc49HiRSDBOTEft_Fb-Ub9lvU7YY/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET301/module-5/1gQxTpc49HiRSDBOTEft_Fb-Ub9lvU7YY-EET 301 PS 1 MODULE 5.pdf",
+      "sha256": "0d97a925a3fba8f0ccddc5a14839bc4555be5836a29d07761d5e0d8a00f48628",
+      "size_bytes": 1392079,
+      "page_count": 32,
+      "mappings": [
+        {
+          "code": "EET301",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Power System 1"
+        }
+      ]
+    },
+    {
+      "file_id": "1nSzKsjg7hDQrh82JJrNgicbABwyqhWSB",
+      "url": "https://drive.google.com/file/d/1nSzKsjg7hDQrh82JJrNgicbABwyqhWSB/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET305/module-1/1nSzKsjg7hDQrh82JJrNgicbABwyqhWSB-mod1 ss.pdf",
+      "sha256": "191d73da06bdd7df351a2ab2a4de142ad90eb10ce714840c129af14c6996b8b0",
+      "size_bytes": 5121522,
+      "page_count": 19,
+      "mappings": [
+        {
+          "code": "EET305",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Signals & Systems"
+        }
+      ]
+    },
+    {
+      "file_id": "1nUdzEPozyUixR1E_QcDvM2TvKdge1isq",
+      "url": "https://drive.google.com/file/d/1nUdzEPozyUixR1E_QcDvM2TvKdge1isq/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET305/module-1/1nUdzEPozyUixR1E_QcDvM2TvKdge1isq-SS Notes 1.pdf",
+      "sha256": "c36fa2e94c1a0346dd5fa742f3cde323927dcb941da000575976b34a55aa6aaa",
+      "size_bytes": 1639891,
+      "page_count": 20,
+      "mappings": [
+        {
+          "code": "EET305",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "Signals & Systems"
+        }
+      ]
+    },
+    {
+      "file_id": "1nYA2sXbsnmk3B3eja-ShLmTDXKAqOuey",
+      "url": "https://drive.google.com/file/d/1nYA2sXbsnmk3B3eja-ShLmTDXKAqOuey/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET305/module-2/1nYA2sXbsnmk3B3eja-ShLmTDXKAqOuey-Fourier series.pdf",
+      "sha256": "48ca2346eb0ef2a9111ad1b8b219d51f75261d0b994cdbfb501e11591449efd4",
+      "size_bytes": 2308540,
+      "page_count": 27,
+      "mappings": [
+        {
+          "code": "EET305",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Signals & Systems"
+        }
+      ]
+    },
+    {
+      "file_id": "1nWGJ2_1YCfX0FCfbwxHhEx6Uq4m9tlnh",
+      "url": "https://drive.google.com/file/d/1nWGJ2_1YCfX0FCfbwxHhEx6Uq4m9tlnh/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET305/module-2/1nWGJ2_1YCfX0FCfbwxHhEx6Uq4m9tlnh-mod 2 Laplace ss.pdf",
+      "sha256": "57ae8a6e278e2e210d44ea6eab29c15111b8d7d17563026b1add3dcbe2c5ef9c",
+      "size_bytes": 4868795,
+      "page_count": 16,
+      "mappings": [
+        {
+          "code": "EET305",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "Signals & Systems"
+        }
+      ]
+    },
+    {
+      "file_id": "1nedek0rOXwx5Y7cgAc73EKlWb9dFMLk2",
+      "url": "https://drive.google.com/file/d/1nedek0rOXwx5Y7cgAc73EKlWb9dFMLk2/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET305/module-3/1nedek0rOXwx5Y7cgAc73EKlWb9dFMLk2-mod 3 ss.pdf",
+      "sha256": "76036c0385aa818ae0eb0b0358704dd7332fbecdc82ea62bbc0f23fc00a99099",
+      "size_bytes": 3572171,
+      "page_count": 11,
+      "mappings": [
+        {
+          "code": "EET305",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Signals & Systems"
+        }
+      ]
+    },
+    {
+      "file_id": "1nfqNyV2eH4nTF9BwI_kRdo0kT7sinH5C",
+      "url": "https://drive.google.com/file/d/1nfqNyV2eH4nTF9BwI_kRdo0kT7sinH5C/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET305/module-3/1nfqNyV2eH4nTF9BwI_kRdo0kT7sinH5C-ss mod 3 prf n hurwitz.pdf",
+      "sha256": "5e8e4c9e084a83fdcf62e4823341c873884fc291b496b1b97eeea549d1cab1f0",
+      "size_bytes": 3320514,
+      "page_count": 21,
+      "mappings": [
+        {
+          "code": "EET305",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Signals & Systems"
+        }
+      ]
+    },
+    {
+      "file_id": "1ng7BK1pJYOznv3mkraky__l4CrbY1fvN",
+      "url": "https://drive.google.com/file/d/1ng7BK1pJYOznv3mkraky__l4CrbY1fvN/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET305/module-3/1ng7BK1pJYOznv3mkraky__l4CrbY1fvN-ss mod 3Mason gain.pdf",
+      "sha256": "82655357eba91054e978587566d7b349fbc738c7080301df2d0fba13b507d93e",
+      "size_bytes": 2723511,
+      "page_count": 28,
+      "mappings": [
+        {
+          "code": "EET305",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "Signals & Systems"
+        }
+      ]
+    },
+    {
+      "file_id": "1ni4JkgiFWA_6Nc1YvqF3WySxUu5kmr7A",
+      "url": "https://drive.google.com/file/d/1ni4JkgiFWA_6Nc1YvqF3WySxUu5kmr7A/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET305/module-4/1ni4JkgiFWA_6Nc1YvqF3WySxUu5kmr7A-ss Mod 4.pdf",
+      "sha256": "fb636c7d754581519bc65730912ce1f0c7aaac7698c355c7d9816b7c3d1e8b60",
+      "size_bytes": 11927946,
+      "page_count": 78,
+      "mappings": [
+        {
+          "code": "EET305",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "Signals & Systems"
+        }
+      ]
+    },
+    {
+      "file_id": "1nk7ph1D-zkVCJHf9FiE07l-hgv9h8qZx",
+      "url": "https://drive.google.com/file/d/1nk7ph1D-zkVCJHf9FiE07l-hgv9h8qZx/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET305/module-5/1nk7ph1D-zkVCJHf9FiE07l-hgv9h8qZx-mod 5 ss.pdf",
+      "sha256": "f289c4643149ca8e67bdd2fb0378d7d609406c88d268c8debcaea67c32b2767c",
+      "size_bytes": 5612449,
+      "page_count": 40,
+      "mappings": [
+        {
+          "code": "EET305",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "Signals & Systems"
+        }
+      ]
+    },
+    {
+      "file_id": "1dj2xIHbuq9FP5yrPZgVRhse6q8cBVuUs",
+      "url": "https://drive.google.com/file/d/1dj2xIHbuq9FP5yrPZgVRhse6q8cBVuUs/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET307/all-modules/1dj2xIHbuq9FP5yrPZgVRhse6q8cBVuUs-SIM Lecture Notes 2021.pdf",
+      "sha256": "881a29e1770ab68419682857d5978329f50e3fe93942535f97c3d22e222fc075",
+      "size_bytes": 4564524,
+      "page_count": 158,
+      "mappings": [
+        {
+          "code": "EET307",
+          "module": 0,
+          "scheme": "2019",
+          "folder": "SIM"
+        }
+      ]
+    },
+    {
+      "file_id": "1dPV4Oq0GzlP6SnsduBYiQlKU1u6XA8JC",
+      "url": "https://drive.google.com/file/d/1dPV4Oq0GzlP6SnsduBYiQlKU1u6XA8JC/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET307/module-1/1dPV4Oq0GzlP6SnsduBYiQlKU1u6XA8JC-Module 1.pdf",
+      "sha256": "bfb0527d18f188decc4469f72bc10e18fe8273f4ff1d1bc9062c86ac1db1d18a",
+      "size_bytes": 1764219,
+      "page_count": 51,
+      "mappings": [
+        {
+          "code": "EET307",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "SIM"
+        }
+      ]
+    },
+    {
+      "file_id": "1dVqa_hJTNhF7fzm-4AjVLFSBz5asagyS",
+      "url": "https://drive.google.com/file/d/1dVqa_hJTNhF7fzm-4AjVLFSBz5asagyS/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET307/module-2/1dVqa_hJTNhF7fzm-4AjVLFSBz5asagyS-Module 2.pdf",
+      "sha256": "e2332e7a62b35dcbea0f5954b3937e298ae791a9f5aeb3c0e740560af9184e99",
+      "size_bytes": 1731378,
+      "page_count": 39,
+      "mappings": [
+        {
+          "code": "EET307",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "SIM"
+        }
+      ]
+    },
+    {
+      "file_id": "1dbcE3xUFRD12vzprYh2mB0tZYAsQHN_E",
+      "url": "https://drive.google.com/file/d/1dbcE3xUFRD12vzprYh2mB0tZYAsQHN_E/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET307/module-3/1dbcE3xUFRD12vzprYh2mB0tZYAsQHN_E-Module 3.pdf",
+      "sha256": "3bd389176dc5fda529168e14bde0d04387983306dd21da1e42bdcf5f42d531f2",
+      "size_bytes": 5573061,
+      "page_count": 91,
+      "mappings": [
+        {
+          "code": "EET307",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "SIM"
+        }
+      ]
+    },
+    {
+      "file_id": "1deCyuME5MYDGH126L2sdOnamsw__FebY",
+      "url": "https://drive.google.com/file/d/1deCyuME5MYDGH126L2sdOnamsw__FebY/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET307/module-4/1deCyuME5MYDGH126L2sdOnamsw__FebY-Mod 4.pdf",
+      "sha256": "f283d56830dc8ede80dc62d0c2edd6765cb34cc1c908f604a5d811be0bfa984b",
+      "size_bytes": 1395663,
+      "page_count": 54,
+      "mappings": [
+        {
+          "code": "EET307",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "SIM"
+        }
+      ]
+    },
+    {
+      "file_id": "1df3o4iShHwtN7v1Tn5EGRUMDwc6hYBFf",
+      "url": "https://drive.google.com/file/d/1df3o4iShHwtN7v1Tn5EGRUMDwc6hYBFf/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET307/module-5/1df3o4iShHwtN7v1Tn5EGRUMDwc6hYBFf-Module 5.pdf",
+      "sha256": "c53eb9adf82aaaa4cf391cda12cfe801e617020e8c8e80d7cf902220c6b35e0f",
+      "size_bytes": 2245237,
+      "page_count": 32,
+      "mappings": [
+        {
+          "code": "EET307",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "SIM"
+        }
+      ]
+    },
+    {
+      "file_id": "1kCRGKeqETTcXhELKer-GY2f-iiMWpCI6",
+      "url": "https://drive.google.com/file/d/1kCRGKeqETTcXhELKer-GY2f-iiMWpCI6/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/EE369/module-1/1kCRGKeqETTcXhELKer-GY2f-iiMWpCI6-HVE M1",
+      "sha256": "7b48065276b946b8ff635e217dc71438007a02aeb5b741dc8082f494b2c34dc0",
+      "size_bytes": 1408709,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EE369",
+          "module": 1,
+          "scheme": "2016",
+          "folder": "HIGH VOLTAGE ENGINEERING"
+        }
+      ]
+    },
+    {
+      "file_id": "1kUDDhZJQelZvY7IQWOdRI3SQadukXpcl",
+      "url": "https://drive.google.com/file/d/1kUDDhZJQelZvY7IQWOdRI3SQadukXpcl/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/EE369/module-1/1kUDDhZJQelZvY7IQWOdRI3SQadukXpcl-HVE M1.2",
+      "sha256": "3c1f9a134840c67eb028542dd1e55b68004eb383140e61d7bd3797da296beaa6",
+      "size_bytes": 4358075,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EE369",
+          "module": 1,
+          "scheme": "2016",
+          "folder": "HIGH VOLTAGE ENGINEERING"
+        }
+      ]
+    },
+    {
+      "file_id": "1kEnmEtLECPAcXv4xpXo7n0y1oBH78KdW",
+      "url": "https://drive.google.com/file/d/1kEnmEtLECPAcXv4xpXo7n0y1oBH78KdW/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/EE369/module-2/1kEnmEtLECPAcXv4xpXo7n0y1oBH78KdW-HVE M2",
+      "sha256": "7819259f0fd79b230d55d2a444f3aaa257f282ae3b3ce1a8fe4472ee0ccd53a2",
+      "size_bytes": 1569344,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EE369",
+          "module": 2,
+          "scheme": "2016",
+          "folder": "HIGH VOLTAGE ENGINEERING"
+        }
+      ]
+    },
+    {
+      "file_id": "1kJbdN5Rn3ko5VgCDnSuA9-nkC54wisK8",
+      "url": "https://drive.google.com/file/d/1kJbdN5Rn3ko5VgCDnSuA9-nkC54wisK8/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/EE369/module-3/1kJbdN5Rn3ko5VgCDnSuA9-nkC54wisK8-HVE M3",
+      "sha256": "d1b0057d9e2f75a7e5e7d1aab487e84d48418a918aebdfd8a6f3575dadb83961",
+      "size_bytes": 1609375,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EE369",
+          "module": 3,
+          "scheme": "2016",
+          "folder": "HIGH VOLTAGE ENGINEERING"
+        }
+      ]
+    },
+    {
+      "file_id": "1kdD6sNJPrCykh4r2LcdBy6heoI3Cu0xJ",
+      "url": "https://drive.google.com/file/d/1kdD6sNJPrCykh4r2LcdBy6heoI3Cu0xJ/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/EE369/module-4/1kdD6sNJPrCykh4r2LcdBy6heoI3Cu0xJ-HVE M4",
+      "sha256": "2c9e928435fb38023757df98984375fb3e3db4f2b4f147009ca86b8984a7ef70",
+      "size_bytes": 2204425,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EE369",
+          "module": 4,
+          "scheme": "2016",
+          "folder": "HIGH VOLTAGE ENGINEERING"
+        }
+      ]
+    },
+    {
+      "file_id": "1kPnKZxqrpbTd6Ryw4ogU6dCObtH0gpOM",
+      "url": "https://drive.google.com/file/d/1kPnKZxqrpbTd6Ryw4ogU6dCObtH0gpOM/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/EE369/module-5/1kPnKZxqrpbTd6Ryw4ogU6dCObtH0gpOM-HVE M5.1",
+      "sha256": "5f33f91ab530ed09064b57eb9f787823a0916683ccc4e74c000387186f92d5fc",
+      "size_bytes": 779495,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EE369",
+          "module": 5,
+          "scheme": "2016",
+          "folder": "HIGH VOLTAGE ENGINEERING"
+        }
+      ]
+    },
+    {
+      "file_id": "1kS68Ed1bRhRDNFRT-O6CrPew-sAnxc00",
+      "url": "https://drive.google.com/file/d/1kS68Ed1bRhRDNFRT-O6CrPew-sAnxc00/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2016/EE369/module-5/1kS68Ed1bRhRDNFRT-O6CrPew-sAnxc00-HVE M5.2",
+      "sha256": "9b66751239d65dc59406f92ce0cfde8939ec2b2274c8c4db831668ab5aec207c",
+      "size_bytes": 1401109,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EE369",
+          "module": 5,
+          "scheme": "2016",
+          "folder": "HIGH VOLTAGE ENGINEERING"
+        }
+      ]
+    },
+    {
+      "file_id": "1LD4k0HI44aMsHqGWRbjIp8JrdWe2TTSI",
+      "url": "https://drive.google.com/file/d/1LD4k0HI44aMsHqGWRbjIp8JrdWe2TTSI/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET302/module-3/1LD4k0HI44aMsHqGWRbjIp8JrdWe2TTSI-LCS MODULE 3.pdf",
+      "sha256": "a1fe608cc5abd632f5d34f03a5a6adc69ec4651989af4b116dbb5f35b0a103cf",
+      "size_bytes": 4943661,
+      "page_count": 22,
+      "mappings": [
+        {
+          "code": "EET302",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "LINEAR CONTROL SYSTEM"
+        }
+      ]
+    },
+    {
+      "file_id": "1LeLQPBKedBB-47CbDgAABoF7ScbnUIzA",
+      "url": "https://drive.google.com/file/d/1LeLQPBKedBB-47CbDgAABoF7ScbnUIzA/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT310/module-1/1LeLQPBKedBB-47CbDgAABoF7ScbnUIzA-Module 1",
+      "sha256": "432b77f7921dedac2b34081938852e2415314eba453cd45070010becfb3d607e",
+      "size_bytes": 2231759,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT310",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "MANAGEMENT FOR ENGINEERS"
+        }
+      ]
+    },
+    {
+      "file_id": "1LlITdu35hOPHjMz-rs0WSCVl5olvz-oR",
+      "url": "https://drive.google.com/file/d/1LlITdu35hOPHjMz-rs0WSCVl5olvz-oR/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT310/module-2/1LlITdu35hOPHjMz-rs0WSCVl5olvz-oR-Module 2 part 1",
+      "sha256": "bc094852b2d9a878bde3a97777d89ad7a4311aef94d7d626adc3b935fee511ce",
+      "size_bytes": 1085756,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT310",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "MANAGEMENT FOR ENGINEERS"
+        }
+      ]
+    },
+    {
+      "file_id": "1LhanluBx5U8RT27DuXwtWgkG2m3wWi6n",
+      "url": "https://drive.google.com/file/d/1LhanluBx5U8RT27DuXwtWgkG2m3wWi6n/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT310/module-2/1LhanluBx5U8RT27DuXwtWgkG2m3wWi6n-Module 2 part2",
+      "sha256": "2da198425721a3dbf1becc196c06314b88c13496c9d462d26fe1d1747988befb",
+      "size_bytes": 1327182,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT310",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "MANAGEMENT FOR ENGINEERS"
+        }
+      ]
+    },
+    {
+      "file_id": "1LrRRMmlsB4BGVrNhCj8zPqpM6IGe9RcN",
+      "url": "https://drive.google.com/file/d/1LrRRMmlsB4BGVrNhCj8zPqpM6IGe9RcN/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT310/module-3/1LrRRMmlsB4BGVrNhCj8zPqpM6IGe9RcN-Module 3",
+      "sha256": "05f1dd883986a8666ae93b4234092c194a62bf6c4b46383b20e827e0d4151edb",
+      "size_bytes": 119530,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT310",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "MANAGEMENT FOR ENGINEERS"
+        }
+      ]
+    },
+    {
+      "file_id": "1MG-KJv2osnQzy4CeDuD-7jw4dLJLRsHy",
+      "url": "https://drive.google.com/file/d/1MG-KJv2osnQzy4CeDuD-7jw4dLJLRsHy/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT310/module-4/1MG-KJv2osnQzy4CeDuD-7jw4dLJLRsHy-Module 4 part 1",
+      "sha256": "d3dbfc58330d55a655467e3b1c37ad57e762122b42138e161840e8e447d57cfa",
+      "size_bytes": 165712,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT310",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "MANAGEMENT FOR ENGINEERS"
+        }
+      ]
+    },
+    {
+      "file_id": "1M1QOM1TI8BpyCBbW6yMsEZyawyC_uyni",
+      "url": "https://drive.google.com/file/d/1M1QOM1TI8BpyCBbW6yMsEZyawyC_uyni/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT310/module-4/1M1QOM1TI8BpyCBbW6yMsEZyawyC_uyni-Module 4 part 2",
+      "sha256": "0cb82654bdf763c8b37647c99aca638e4b4f94eca21f340d0d8d3a431f4a8132",
+      "size_bytes": 6949411,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT310",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "MANAGEMENT FOR ENGINEERS"
+        }
+      ]
+    },
+    {
+      "file_id": "1LsodUMxglOCmBX8IRAg3fPohU_GzxK4L",
+      "url": "https://drive.google.com/file/d/1LsodUMxglOCmBX8IRAg3fPohU_GzxK4L/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/HUT310/module-5/1LsodUMxglOCmBX8IRAg3fPohU_GzxK4L-Module 5",
+      "sha256": "16338b4823e31e0e2acae98ddb51aa9478f0cb8103fa66ddbbbb7ded60b2afc3",
+      "size_bytes": 1069251,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "HUT310",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "MANAGEMENT FOR ENGINEERS"
+        }
+      ]
+    },
+    {
+      "file_id": "1MMZt6y9H2n4O04ppqItPnA-UNZ0zetMD",
+      "url": "https://drive.google.com/file/d/1MMZt6y9H2n4O04ppqItPnA-UNZ0zetMD/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-1/1MMZt6y9H2n4O04ppqItPnA-UNZ0zetMD-Fault analysis problems.pdf",
+      "sha256": "9e0b687638b2d4a9b0d01d689bf66f80312800d14286f41a9c34d435feec82cc",
+      "size_bytes": 1726327,
+      "page_count": 10,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1MOMfxamswpANkU5VFy49CQ00U8vCaHaC",
+      "url": "https://drive.google.com/file/d/1MOMfxamswpANkU5VFy49CQ00U8vCaHaC/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-1/1MOMfxamswpANkU5VFy49CQ00U8vCaHaC-FAULT ANALYSIS.pdf",
+      "sha256": "72530ae4c8968ba479c7c2b8f9c72a8756d42f9337e9da33d26c308916b4637c",
+      "size_bytes": 1070439,
+      "page_count": 43,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1MIUdMTVMo-kwDSZPHNmUG_G-VNgezPrZ",
+      "url": "https://drive.google.com/file/d/1MIUdMTVMo-kwDSZPHNmUG_G-VNgezPrZ/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-1/1MIUdMTVMo-kwDSZPHNmUG_G-VNgezPrZ-mod 1 part 1.pdf",
+      "sha256": "ae8005acf130254fc5367001fb544ff6d43551a02a46b0ed4a780c0c5cd0e6fd",
+      "size_bytes": 203227,
+      "page_count": 11,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1MIX7cRFf4OlKiR3a-5WHPPWCe97a8p57",
+      "url": "https://drive.google.com/file/d/1MIX7cRFf4OlKiR3a-5WHPPWCe97a8p57/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-1/1MIX7cRFf4OlKiR3a-5WHPPWCe97a8p57-Module 1 Part 2-1.pdf",
+      "sha256": "4ea83ca93dbc7ad180e223a3433041bba31138b3971c25ccb805456d071a3690",
+      "size_bytes": 163911,
+      "page_count": 3,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1MxTJGtFdYibELqOJAHnOZ4HmLuwHNUX2",
+      "url": "https://drive.google.com/file/d/1MxTJGtFdYibELqOJAHnOZ4HmLuwHNUX2/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-2/1MxTJGtFdYibELqOJAHnOZ4HmLuwHNUX2-LOAD FLOW STUDIES1.pdf",
+      "sha256": "05b72ea3bb5242b1b82542a946e88a6781142098ded73178d74007a0f7a5758f",
+      "size_bytes": 1064094,
+      "page_count": 64,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1N5pvdVaGZTETeaoGub2HjggJ-lTnonBW",
+      "url": "https://drive.google.com/file/d/1N5pvdVaGZTETeaoGub2HjggJ-lTnonBW/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-3/1N5pvdVaGZTETeaoGub2HjggJ-lTnonBW-Module 6 Part 1.pdf",
+      "sha256": "52738a2e64a91ae5f934dfc28add0408e4bd70fe67a0cb70ec7a50e3d2470eeb",
+      "size_bytes": 86957,
+      "page_count": 6,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1N7p2pWoDKxNpxFPjw83dKcjM3pa8bMrV",
+      "url": "https://drive.google.com/file/d/1N7p2pWoDKxNpxFPjw83dKcjM3pa8bMrV/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-3/1N7p2pWoDKxNpxFPjw83dKcjM3pa8bMrV-Module 6 Part 2.pdf",
+      "sha256": "3c4d3a902869fb475c55df0a744cfc69e8cc8866e3fc62d31a18d0b8ecbc64b7",
+      "size_bytes": 123927,
+      "page_count": 8,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1NUFuFsGVvIjQo6iRjZJvshfX1x7SnTFz",
+      "url": "https://drive.google.com/file/d/1NUFuFsGVvIjQo6iRjZJvshfX1x7SnTFz/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-3/1NUFuFsGVvIjQo6iRjZJvshfX1x7SnTFz-Module 6 Part 3.pdf",
+      "sha256": "510014259476638e742348733a9d470730aeeaa47e6677834cc39cc016c9c609",
+      "size_bytes": 213903,
+      "page_count": 8,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1NVAcECHMiRbEKxaTSEC6yDG8AOafvF9V",
+      "url": "https://drive.google.com/file/d/1NVAcECHMiRbEKxaTSEC6yDG8AOafvF9V/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-3/1NVAcECHMiRbEKxaTSEC6yDG8AOafvF9V-Module 6 Part4.pdf",
+      "sha256": "11fcb09722ebd81f69e07b790c13f3d68db27471b0012380ccdbc1d8c18f8b64",
+      "size_bytes": 152757,
+      "page_count": 6,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1NZzAWqLOxH3k49gl_ek4iUwLAlPRp1Vk",
+      "url": "https://drive.google.com/file/d/1NZzAWqLOxH3k49gl_ek4iUwLAlPRp1Vk/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-3/1NZzAWqLOxH3k49gl_ek4iUwLAlPRp1Vk-Module 6 Part5.pdf",
+      "sha256": "cb85f85c6413f574de9c1bfeb39eaeeee3a5be9afb4fe140c52adaceecc1ced6",
+      "size_bytes": 601459,
+      "page_count": 8,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1NcoEP0NY3Dvs6j_a_kLqpL0lrR1I9jnG",
+      "url": "https://drive.google.com/file/d/1NcoEP0NY3Dvs6j_a_kLqpL0lrR1I9jnG/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-3/1NcoEP0NY3Dvs6j_a_kLqpL0lrR1I9jnG-Module 6 Part6.pdf",
+      "sha256": "6d76b1109e654a1c729d2df3c08d9d9bd13602b5f6a854803147c79197e9735c",
+      "size_bytes": 266749,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1Og3AGGdtKeSuDJKrvhFiWen1AL1lgri0",
+      "url": "https://drive.google.com/file/d/1Og3AGGdtKeSuDJKrvhFiWen1AL1lgri0/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-3/1Og3AGGdtKeSuDJKrvhFiWen1AL1lgri0-PSA-PROBLEMS MODULE 3.pdf",
+      "sha256": "654cc345b678ba17ceb4eebf2b4c8f7b37fe8ef6b15ac04a8fb991471c095ea3",
+      "size_bytes": 185470,
+      "page_count": 9,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1NvzRoppqvHloRf7A-6mfvN9W2HUq80GF",
+      "url": "https://drive.google.com/file/d/1NvzRoppqvHloRf7A-6mfvN9W2HUq80GF/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-4/1NvzRoppqvHloRf7A-6mfvN9W2HUq80GF-Module 4 Part 1.pdf",
+      "sha256": "0a2b77efaf6301eaaefedcae17f4682a2dce37bab829934b2a5cec49951e29ca",
+      "size_bytes": 418176,
+      "page_count": 12,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1Ntsy2yMp2KpQ_LMz8XmmbP2Pi4wRiORy",
+      "url": "https://drive.google.com/file/d/1Ntsy2yMp2KpQ_LMz8XmmbP2Pi4wRiORy/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-4/1Ntsy2yMp2KpQ_LMz8XmmbP2Pi4wRiORy-Module 4 Part 2.pdf",
+      "sha256": "3f979ac5b70ed06f38cd105dff074e397984ef44addfd86e08730a4d39f38a20",
+      "size_bytes": 149283,
+      "page_count": 8,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1NsV1Mu1xUq9AMEKf5K9odNQvK_Sb19aH",
+      "url": "https://drive.google.com/file/d/1NsV1Mu1xUq9AMEKf5K9odNQvK_Sb19aH/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-4/1NsV1Mu1xUq9AMEKf5K9odNQvK_Sb19aH-Module 4 Part 3.pdf",
+      "sha256": "f35804f0fac1ce3a1ac77e395f42019c544006686901a60bfe9147e6db23edcb",
+      "size_bytes": 114634,
+      "page_count": 10,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1O6VNSLbGk_J2SWXzFMzPADkD6AQhS8-2",
+      "url": "https://drive.google.com/file/d/1O6VNSLbGk_J2SWXzFMzPADkD6AQhS8-2/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-4/1O6VNSLbGk_J2SWXzFMzPADkD6AQhS8-2-Module 4 Part 4.pdf",
+      "sha256": "809967ac123b78139e8e6f7ce95dae603f6c446622ea46d03e11b9731072fb1a",
+      "size_bytes": 112896,
+      "page_count": 6,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1NrYyhS1m5lXFyVCHwKoz3NecXWSRblAK",
+      "url": "https://drive.google.com/file/d/1NrYyhS1m5lXFyVCHwKoz3NecXWSRblAK/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-4/1NrYyhS1m5lXFyVCHwKoz3NecXWSRblAK-Module 4 Part 5.pdf",
+      "sha256": "a5aa6e8e06eaacab08cb9eb093334ebab0297e9c4dd507c6c219b178a7342da1",
+      "size_bytes": 172648,
+      "page_count": 14,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1NhG3q4faeFAbgaRLY8ZlZxt0ogah1ozR",
+      "url": "https://drive.google.com/file/d/1NhG3q4faeFAbgaRLY8ZlZxt0ogah1ozR/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-4/1NhG3q4faeFAbgaRLY8ZlZxt0ogah1ozR-Module 4 Part 6.pdf",
+      "sha256": "788acbf473e9cc0993fd562d62974de93deee0e65e4a09387bea8729245d807c",
+      "size_bytes": 111558,
+      "page_count": 7,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1O3_FLCsPP6wN1MPOojJ9q7_eRQphFB__",
+      "url": "https://drive.google.com/file/d/1O3_FLCsPP6wN1MPOojJ9q7_eRQphFB__/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-4/1O3_FLCsPP6wN1MPOojJ9q7_eRQphFB__-Module 4 Part 7.pdf",
+      "sha256": "7a3c06412a43f12132ac4f2945cd2af15a5be44e20d7e42ad10c47fd5350b38b",
+      "size_bytes": 1034988,
+      "page_count": 16,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1OejKF32KQZx2LY1-_6yuLZCydqERRD8L",
+      "url": "https://drive.google.com/file/d/1OejKF32KQZx2LY1-_6yuLZCydqERRD8L/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-4/1OejKF32KQZx2LY1-_6yuLZCydqERRD8L-PSA-PROBLEMS MODULE 4.pdf",
+      "sha256": "e3b029f0ecfd02347d24c235f26ca99a073f8f0edd244d4fc84c29c2a3918325",
+      "size_bytes": 373235,
+      "page_count": 16,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1OSATZjvj4I6dRdkD9ZnvUmiH3EvEWcPn",
+      "url": "https://drive.google.com/file/d/1OSATZjvj4I6dRdkD9ZnvUmiH3EvEWcPn/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-5/1OSATZjvj4I6dRdkD9ZnvUmiH3EvEWcPn-Module 5 Part 1-1.pdf",
+      "sha256": "0f25adfa2d2af784432766a40bd8ac712dc5c109c9cee787f71a2ea75f3a8158",
+      "size_bytes": 172111,
+      "page_count": 16,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1OCkSIvI4etjHAd6C5mwt0b727aJok2nl",
+      "url": "https://drive.google.com/file/d/1OCkSIvI4etjHAd6C5mwt0b727aJok2nl/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-5/1OCkSIvI4etjHAd6C5mwt0b727aJok2nl-Module 5 Part 2.pdf",
+      "sha256": "d1b63d122d39a50ea4868b36d4271147e0949404fe9382a73d13b828225b15c7",
+      "size_bytes": 186179,
+      "page_count": 7,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1OMd34GAmZ6J4nsoxLnH8zb5sJimxbP0S",
+      "url": "https://drive.google.com/file/d/1OMd34GAmZ6J4nsoxLnH8zb5sJimxbP0S/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-5/1OMd34GAmZ6J4nsoxLnH8zb5sJimxbP0S-Module 5 Part 3-1.pdf",
+      "sha256": "2e4310df909a82697331b4f94563fa7a23080d47646214e37c24cd37515823d6",
+      "size_bytes": 162757,
+      "page_count": 8,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1OZuROuH2iWMPVZWr5wqAaz_Cw1P8t3Zk",
+      "url": "https://drive.google.com/file/d/1OZuROuH2iWMPVZWr5wqAaz_Cw1P8t3Zk/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-5/1OZuROuH2iWMPVZWr5wqAaz_Cw1P8t3Zk-PSA-PROBLEMS MODULE 5-set 2.pdf",
+      "sha256": "4721db66d3f38ae97ba5602b892c7d6c196887f0c295daa299aae9bf2ba74ef8",
+      "size_bytes": 1551853,
+      "page_count": 25,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1OVAk58rqOqI9uWwpmBfubUXdlEla1RgS",
+      "url": "https://drive.google.com/file/d/1OVAk58rqOqI9uWwpmBfubUXdlEla1RgS/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET304/module-5/1OVAk58rqOqI9uWwpmBfubUXdlEla1RgS-PSA-PROBLEMS MODULE 5.pdf",
+      "sha256": "b9849442bb3470e17b55a01c256eaf28c8cc09f5b4a7c4bf4c3a198e387d1ab0",
+      "size_bytes": 308372,
+      "page_count": 13,
+      "mappings": [
+        {
+          "code": "EET304",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "POWER SYSTEM 2"
+        }
+      ]
+    },
+    {
+      "file_id": "1l3yVSQLDfpe3ijSslMfe7aaSzqRmrdH-",
+      "url": "https://drive.google.com/file/d/1l3yVSQLDfpe3ijSslMfe7aaSzqRmrdH-/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET401/module-1/1l3yVSQLDfpe3ijSslMfe7aaSzqRmrdH--ACS M1",
+      "sha256": "55f2c0944997a201c723e22b10ea7d277063d1481912204c3f04f8c1645d89d5",
+      "size_bytes": 8845001,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET401",
+          "module": 1,
+          "scheme": "2019",
+          "folder": "ACS"
+        }
+      ]
+    },
+    {
+      "file_id": "1lBXzp8Us-UFbxzhBw0U_8dpVeuE9-51K",
+      "url": "https://drive.google.com/file/d/1lBXzp8Us-UFbxzhBw0U_8dpVeuE9-51K/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET401/module-2/1lBXzp8Us-UFbxzhBw0U_8dpVeuE9-51K-ACS M2.1",
+      "sha256": "9e04ee31d0aaecc8bd97de133723bd34029c0e2aa68aefbc347af7b2d30c72dd",
+      "size_bytes": 3594259,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET401",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "ACS"
+        }
+      ]
+    },
+    {
+      "file_id": "1lBjabZcJtTDZ3PzmQ-w2dRdTwd3S8PaY",
+      "url": "https://drive.google.com/file/d/1lBjabZcJtTDZ3PzmQ-w2dRdTwd3S8PaY/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET401/module-2/1lBjabZcJtTDZ3PzmQ-w2dRdTwd3S8PaY-ACS M2.2",
+      "sha256": "d03c602d075b9d3accb008e417acaaeb1130642aaf3a59ec97231620f135a13d",
+      "size_bytes": 4647212,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET401",
+          "module": 2,
+          "scheme": "2019",
+          "folder": "ACS"
+        }
+      ]
+    },
+    {
+      "file_id": "1lLO33zfjiSGNhbHBpZJet6tmnEY1WBiK",
+      "url": "https://drive.google.com/file/d/1lLO33zfjiSGNhbHBpZJet6tmnEY1WBiK/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET401/module-3/1lLO33zfjiSGNhbHBpZJet6tmnEY1WBiK-ACS M3.1",
+      "sha256": "c8d258eb52ffec4d5515734ab75fc0bc94c226a33b794cf417289839fd0d1b88",
+      "size_bytes": 5697378,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET401",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "ACS"
+        }
+      ]
+    },
+    {
+      "file_id": "1lND9BbwNwz7GrFCRYJsgPIQS0g0MwCsv",
+      "url": "https://drive.google.com/file/d/1lND9BbwNwz7GrFCRYJsgPIQS0g0MwCsv/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET401/module-3/1lND9BbwNwz7GrFCRYJsgPIQS0g0MwCsv-ACS M3.2",
+      "sha256": "0b90033d9a946df424b5c1c1c22f5cc06542f0a9cb35450b66aece94c7b5cc13",
+      "size_bytes": 1907732,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET401",
+          "module": 3,
+          "scheme": "2019",
+          "folder": "ACS"
+        }
+      ]
+    },
+    {
+      "file_id": "1lYORSwyFJVquYSPGS1rTwn-iAJQlTvA1",
+      "url": "https://drive.google.com/file/d/1lYORSwyFJVquYSPGS1rTwn-iAJQlTvA1/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET401/module-4/1lYORSwyFJVquYSPGS1rTwn-iAJQlTvA1-ACS M4",
+      "sha256": "dfd0d81f392bf5635fe9a76c0d3c7906167855f5d0dd108ce77b70e16f365519",
+      "size_bytes": 5431548,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET401",
+          "module": 4,
+          "scheme": "2019",
+          "folder": "ACS"
+        }
+      ]
+    },
+    {
+      "file_id": "1lVDiy6nEOgwBfjcgMgtw0AwF5LievfGb",
+      "url": "https://drive.google.com/file/d/1lVDiy6nEOgwBfjcgMgtw0AwF5LievfGb/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET401/module-5/1lVDiy6nEOgwBfjcgMgtw0AwF5LievfGb-ACS M5.1",
+      "sha256": "dceb5d56125ea10d4be1fe45413ebf50a976ab67215885a1a74b204f8c86f2c0",
+      "size_bytes": 3554349,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET401",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "ACS"
+        }
+      ]
+    },
+    {
+      "file_id": "1lXgYTkIzEfXLdqddEg1D-c82SalleP4M",
+      "url": "https://drive.google.com/file/d/1lXgYTkIzEfXLdqddEg1D-c82SalleP4M/view",
+      "path": "/home/arun/projects/KTU_Supply_Assist/KTU-SupplyPrep/data/raw/notes/2019/EET401/module-5/1lXgYTkIzEfXLdqddEg1D-c82SalleP4M-ACS M5.2",
+      "sha256": "3a3da000ef734525a690f3633d0583990b9de0a6d589ee0812f4d16f5966a649",
+      "size_bytes": 2560740,
+      "page_count": null,
+      "mappings": [
+        {
+          "code": "EET401",
+          "module": 5,
+          "scheme": "2019",
+          "folder": "ACS"
+        }
+      ]
+    }
+  ]
+}

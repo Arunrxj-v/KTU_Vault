@@ -115,8 +115,13 @@ def _unanswered_by_subject(db, include_short: bool = False) -> list[tuple[int, s
     )
     if not include_short:
         stmt = stmt.where(func.length(Question.question_text) > 30)
+    reviewed = set(db.scalars(
+        select(ContentReviewJob.entity_id).where(ContentReviewJob.entity_type == "question")
+    ).all()) if include_short else set()
     grouped: dict[int, tuple[str, str, list[int]]] = {}
     for sid, code, name, qid, text in db.execute(stmt).all():
+        if qid in reviewed:
+            continue
         if not include_short and len(text or "") <= 30:
             continue
         if include_short and len(text or "") <= 30 and _classify_short(text) != "usable":
@@ -212,6 +217,7 @@ def cmd_rebuild(args) -> None:
             remaining = [q for q in item["question_ids"] if q in unanswered]
             if not remaining:
                 item["question_ids"] = []
+                item["unanswered"] = 0
                 item["status"] = "completed"
                 item["assigned_worker"] = None
                 continue
@@ -554,7 +560,11 @@ def _load_unit(unit_id: str) -> dict:
     mark_unit(unit_id, "loaded", batches=[
         p.name for p in sorted((OUT_DIR / unit_id).glob("batch-*.json"))
     ])
+    # Record the completed unit id explicitly; update_checkpoint reads queue state
+    # under its own lock, so set last_completed_batch after recomputation.
     checkpoint = update_checkpoint()
+    checkpoint["last_completed_batch"] = unit_id
+    write_json(CHECKPOINT, checkpoint)
     return {"unit": unit_id, "status": "loaded", "loaded": loaded,
             "flagged": flagged, "remaining": checkpoint["remaining"]}
 
@@ -601,6 +611,8 @@ def update_checkpoint() -> dict:
             .join(Question, Question.id == Answer.question_id)
             .where(func.length(Question.question_text) > 30)
         ) or 0
+        answer_rows = db.scalar(select(func.count(Answer.id))) or 0
+        answered_all = db.scalar(select(func.count(func.distinct(Answer.question_id)))) or 0
         eligible = db.scalar(
             select(func.count(Question.id)).where(func.length(Question.question_text) > 30)
         ) or 0
@@ -614,6 +626,9 @@ def update_checkpoint() -> dict:
         "updated_at": now(),
         "last_completed_batch": loaded_units[-1]["unit_id"] if loaded_units else None,
         "loaded_answers": answered,
+        "loaded_answers_note": "distinct eligible questions (>30 chars) with a stored answer",
+        "answer_rows": answer_rows,
+        "answered_questions_all": answered_all,
         "remaining": eligible - answered,
         "predicted_total": predicted_total,
         "predicted_linked": predicted_done,

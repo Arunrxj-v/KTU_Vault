@@ -1,0 +1,54 @@
+{
+ "batch": 171,
+ "date": "2026-12-23",
+ "question": {
+  "id": 26793,
+  "paper_id": 1646,
+  "section": "Part B",
+  "question_number": "14",
+  "subquestion": null,
+  "choice_group": null,
+  "question_text": "Derive Maxwell's first and second equations from Fundamental laws. Derive the boundary conditions for electric field components that are tangential and normal at the interface between two dissimilar dielectric materials Module Ill Find the skin depth, at a frequency of 1.6 MHz in aluminium, where =38.2MS/m and \u03bcr = 1. Also find the propagation constant, and the wave velocity v. Derive the expression for refraction and reflection coefficient of plane electromagnetic waves that undergoing oblique incidence with vertical polarization (considering boundary separation) Derive Brewster angle. A parallel-polarized plane wave is incident from air onto a dielectric medium with r=9 at the Brewster angle. What is the refraction angle? Derive the expression for refraction and reflection coefficient of an electromagnetic wave incident normally on the boundary between two different regions.",
+  "marks": null,
+  "module_number": null,
+  "topic": null,
+  "question_type": "theory",
+  "has_figure": false,
+  "source_page": 2,
+  "verification_status": "auto_extracted",
+  "review_flags": null,
+  "question_hash": "5a3922754595dedcf1f8449aca59b3be295511b73fac86954b9423be00b80f00",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-18T10:11:54.48595+00:00",
+  "answer_id": 15617,
+  "content_md": "## (a) Maxwell's equations from the fundamental laws\n\n**Faraday's law:** the emf around a closed loop equals minus the rate of change of magnetic flux: \u222e E \u00b7 dl = -d/dt \u222b B \u00b7 dS. Applying Stokes' theorem, \u222b (\u2207 \u00d7 E) \u00b7 dS = -\u222b \u2202B/\u2202t \u00b7 dS. Since this holds for any surface,\n\n**\u2207 \u00d7 E = -\u2202B/\u2202t.**\n\n**Ampere-Maxwell law:** \u222e H \u00b7 dl = I_enc + d/dt \u222b D \u00b7 dS = \u222b (J + \u2202D/\u2202t) \u00b7 dS, so\n\n**\u2207 \u00d7 H = J + \u2202D/\u2202t.**\n\nThe divergence equations follow from Gauss's law for electricity and the absence of magnetic monopoles:\n\n\u2207 \u00b7 D = \u03c1v,  \u2207 \u00b7 B = 0.\n\nThey are consistent with the curl equations because \u2207 \u00b7 (\u2207 \u00d7 E) = 0 forces \u2207 \u00b7 B = const, and \u2207 \u00b7 (\u2207 \u00d7 H) = 0 forces the continuity equation \u2207 \u00b7 J + \u2202\u03c1v/\u2202t = 0.\n\n## (b) Boundary conditions at a dielectric interface\n\nWith n from medium 2 to medium 1:\n- Tangential E (loop, zero area): n \u00d7 (E1 - E2) = 0 \u2192 E1t = E2t.\n- Normal D (pillbox): n \u00b7 (D1 - D2) = \u03c1s \u2192 \u03b51E1n = \u03b52E2n when \u03c1s = 0.\n- Tangential H: H1t = H2t (no surface current).\n- Normal B: B1n = B2n.\n\nHence the normal E is discontinuous, E1n/E2n = \u03b52/\u03b51, and field lines refract as tan\u03b81/tan\u03b82 = \u03b51/\u03b52.\n\n## (c) Skin depth in aluminium at 1.6 MHz\n\n\u03b4 = 1/sqrt(\u03c0f\u00b5\u03c3) = 1/sqrt(\u03c0 \u00d7 1.6 \u00d7 10^6 \u00d7 4\u03c0 \u00d7 10^-7 \u00d7 38.2 \u00d7 10^6)\n\n= 1/sqrt(2.414 \u00d7 10^8) = **6.44 \u00d7 10^-5 m = 64.4 \u00b5m**.\n\nPropagation constant: \u03b1 = \u03b2 = 1/\u03b4 = **1.553 \u00d7 10^4 m^-1**, \u03b3 = (1.553 + j1.553) \u00d7 10^4 m^-1.\n\nWave velocity: v = \u03c9/\u03b2 = 2\u03c0 \u00d7 1.6 \u00d7 10^6/1.553 \u00d7 10^4 = **647 m/s**.\n\n## (d) Oblique incidence - reflection and refraction coefficients\n\nLet medium 1 (n1) and medium 2 (n2) be separated by z = 0, with the plane of incidence x-z and Snell's law n1 sin\u03b8i = n2 sin\u03b8t.\n\n**Perpendicular (s) polarisation, E along y:**\n\nEi + Er = Et,\n(Ei - Er) cos\u03b8i/\u03b71 = Et cos\u03b8t/\u03b72.\n\nSolving:\n\nrs = (n1 cos\u03b8i - n2 cos\u03b8t)/(n1 cos\u03b8i + n2 cos\u03b8t),\nts = 2n1 cos\u03b8i/(n1 cos\u03b8i + n2 cos\u03b8t).\n\n**Parallel (p) polarisation, E in the plane of incidence:**\n\n(Ei + Er) cos\u03b8i = Et cos\u03b8t,\n(Ei - Er)/\u03b71 = Et/\u03b72.\n\nSolving:\n\nrp = (n2 cos\u03b8i - n1 cos\u03b8t)/(n2 cos\u03b8i + n1 cos\u03b8t),\ntp = 2n1 cos\u03b8i/(n2 cos\u03b8i + n1 cos\u03b8t).\n\n## (e) Brewster angle\n\nFor p polarisation, rp = 0 when n2 cos\u03b8i = n1 cos\u03b8t. Combining with Snell's law gives\n\ntan \u03b8B = n2/n1.\n\n(Derivation: put \u03b8t = \u03c0/2 - \u03b8B; then cos\u03b8t = sin\u03b8B and Snell gives n1 sin\u03b8B = n2 cos\u03b8B, hence tan\u03b8B = n2/n1. The same result follows algebraically from the two equations by squaring and adding.)\n\nAt the Brewster angle the reflected wave is fully s-polarised, which is used for polarising optics and low-reflection windows.\n\n## (f) Numerical example\n\nAir to dielectric with \u03b5r = 9, n1 = 1, n2 = 3:\n\n\u03b8B = arctan(3) = **71.565\u00b0**.\n\nRefraction angle from Snell: sin\u03b8t = sin\u03b8B/3 = 0.94868/3 = 0.31623 \u2192\n\n\u03b8t = **18.435\u00b0**.\n\nNote \u03b8B + \u03b8t = 90\u00b0, as required at Brewster incidence.\n\n## (g) Normal incidence\n\nAt normal incidence \u03b8i = \u03b8t = 0:\n\n\u0393 = (\u03b72 - \u03b71)/(\u03b72 + \u03b71) = (n1 - n2)/(n1 + n2),\n\u03c4 = 2\u03b72/(\u03b71 + \u03b72) = 2n1/(n1 + n2).\n\nFor air to \u03b5r = 9: \u0393 = -2/4 = -0.5, \u03c4 = 0.5. Power conservation: |\u0393|\u00b2 + (\u03b71/\u03b72)|\u03c4|\u00b2 = 0.25 + (3)(0.25) = 1. The reflected E is inverted because the wave enters a denser medium.",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "references": [],
+  "generation_ms": null,
+  "generated_at": "2026-12-18T19:52:54.343748+00:00"
+ },
+ "keep": {
+  "text": "a) Derive Maxwell's first and second equations from fundamental laws. b) Derive the boundary conditions for electric field components that are tangential and normal at the interface between two dissimilar dielectric materials.",
+  "marks": 14,
+  "num": "14",
+  "part": "## (a) Maxwell's equations from the fundamental laws\n\n**Faraday's law:** the emf around a closed loop equals minus the rate of change of magnetic flux: \u222e E \u00b7 dl = -d/dt \u222b B \u00b7 dS. Applying Stokes' theorem, \u222b (\u2207 \u00d7 E) \u00b7 dS = -\u222b \u2202B/\u2202t \u00b7 dS. Since this holds for any surface,\n\n**\u2207 \u00d7 E = -\u2202B/\u2202t.**\n\n**Ampere-Maxwell law:** \u222e H \u00b7 dl = I_enc + d/dt \u222b D \u00b7 dS = \u222b (J + \u2202D/\u2202t) \u00b7 dS, so\n\n**\u2207 \u00d7 H = J + \u2202D/\u2202t.**\n\nThe divergence equations follow from Gauss's law for electricity and the absence of magnetic monopoles:\n\n\u2207 \u00b7 D = \u03c1v,  \u2207 \u00b7 B = 0.\n\nThey are consistent with the curl equations because \u2207 \u00b7 (\u2207 \u00d7 E) = 0 forces \u2207 \u00b7 B = const, and \u2207 \u00b7 (\u2207 \u00d7 H) = 0 forces the continuity equation \u2207 \u00b7 J + \u2202\u03c1v/\u2202t = 0.\n\n## (b) Boundary conditions at a dielectric interface\n\nWith n from medium 2 to medium 1:\n- Tangential E (loop, zero area): n \u00d7 (E1 - E2) = 0 \u2192 E1t = E2t.\n- Normal D (pillbox): n \u00b7 (D1 - D2) = \u03c1s \u2192 \u03b51E1n = \u03b52E2n when \u03c1s = 0.\n- Tangential H: H1t = H2t (no surface current).\n- Normal B: B1n = B2n.\n\nHence the normal E is discontinuous, E1n/E2n = \u03b52/\u03b51, and field lines refract as tan\u03b81/tan\u03b82 = \u03b51/\u03b52."
+ },
+ "new": [
+  {
+   "num": "15",
+   "marks": 14,
+   "text": "a) Find the skin depth \u03b4 at a frequency of 1.6 MHz in aluminium, where \u03c3 = 38.2 MS/m and \u03bcr = 1. Also find the propagation constant \u03b3 and the wave velocity v. b) Derive the expression for refraction and reflection coefficient of plane electromagnetic waves undergoing oblique incidence with vertical polarization (considering boundary separation).",
+   "part": "## (c) Skin depth in aluminium at 1.6 MHz\n\n\u03b4 = 1/sqrt(\u03c0f\u00b5\u03c3) = 1/sqrt(\u03c0 \u00d7 1.6 \u00d7 10^6 \u00d7 4\u03c0 \u00d7 10^-7 \u00d7 38.2 \u00d7 10^6)\n\n= 1/sqrt(2.414 \u00d7 10^8) = **6.44 \u00d7 10^-5 m = 64.4 \u00b5m**.\n\nPropagation constant: \u03b1 = \u03b2 = 1/\u03b4 = **1.553 \u00d7 10^4 m^-1**, \u03b3 = (1.553 + j1.553) \u00d7 10^4 m^-1.\n\nWave velocity: v = \u03c9/\u03b2 = 2\u03c0 \u00d7 1.6 \u00d7 10^6/1.553 \u00d7 10^4 = **647 m/s**.\n\n## (d) Oblique incidence - reflection and refraction coefficients\n\nLet medium 1 (n1) and medium 2 (n2) be separated by z = 0, with the plane of incidence x-z and Snell's law n1 sin\u03b8i = n2 sin\u03b8t.\n\n**Perpendicular (s) polarisation, E along y:**\n\nEi + Er = Et,\n(Ei - Er) cos\u03b8i/\u03b71 = Et cos\u03b8t/\u03b72.\n\nSolving:\n\nrs = (n1 cos\u03b8i - n2 cos\u03b8t)/(n1 cos\u03b8i + n2 cos\u03b8t),\nts = 2n1 cos\u03b8i/(n1 cos\u03b8i + n2 cos\u03b8t).\n\n**Parallel (p) polarisation, E in the plane of incidence:**\n\n(Ei + Er) cos\u03b8i = Et cos\u03b8t,\n(Ei - Er)/\u03b71 = Et/\u03b72.\n\nSolving:\n\nrp = (n2 cos\u03b8i - n1 cos\u03b8t)/(n2 cos\u03b8i + n1 cos\u03b8t),\ntp = 2n1 cos\u03b8i/(n2 cos\u03b8i + n1 cos\u03b8t)."
+  },
+  {
+   "num": "16",
+   "marks": 14,
+   "text": "a) Derive Brewster angle. A parallel-polarized plane wave is incident from air onto a dielectric medium with \u03b5r=9 at the Brewster angle. What is the refraction angle? b) Derive the expression for refraction and reflection coefficient of an electromagnetic wave incident normally on the boundary between two different regions.",
+   "part": "## (e) Brewster angle\n\nFor p polarisation, rp = 0 when n2 cos\u03b8i = n1 cos\u03b8t. Combining with Snell's law gives\n\ntan \u03b8B = n2/n1.\n\n(Derivation: put \u03b8t = \u03c0/2 - \u03b8B; then cos\u03b8t = sin\u03b8B and Snell gives n1 sin\u03b8B = n2 cos\u03b8B, hence tan\u03b8B = n2/n1. The same result follows algebraically from the two equations by squaring and adding.)\n\nAt the Brewster angle the reflected wave is fully s-polarised, which is used for polarising optics and low-reflection windows.\n\n## (f) Numerical example\n\nAir to dielectric with \u03b5r = 9, n1 = 1, n2 = 3:\n\n\u03b8B = arctan(3) = **71.565\u00b0**.\n\nRefraction angle from Snell: sin\u03b8t = sin\u03b8B/3 = 0.94868/3 = 0.31623 \u2192\n\n\u03b8t = **18.435\u00b0**.\n\nNote \u03b8B + \u03b8t = 90\u00b0, as required at Brewster incidence.\n\n## (g) Normal incidence\n\nAt normal incidence \u03b8i = \u03b8t = 0:\n\n\u0393 = (\u03b72 - \u03b71)/(\u03b72 + \u03b71) = (n1 - n2)/(n1 + n2),\n\u03c4 = 2\u03b72/(\u03b71 + \u03b72) = 2n1/(n1 + n2).\n\nFor air to \u03b5r = 9: \u0393 = -2/4 = -0.5, \u03c4 = 0.5. Power conservation: |\u0393|\u00b2 + (\u03b71/\u03b72)|\u03c4|\u00b2 = 0.25 + (3)(0.25) = 1. The reflected E is inverted because the wave enters a denser medium."
+  }
+ ]
+}

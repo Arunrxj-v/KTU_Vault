@@ -1,0 +1,547 @@
+Page | 11  
+ 
+ 
+ 
+SEMESTER 4 
+INDUSTRIAL ROBOTICS 
+Course Code 
+MNRUT409 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L:T:P) 
+3:1:0 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+ 
+Course Type 
+Theory 
+ 
+Course Objectives: 
+1.  To develop in students, the ability to apply mathematical modelling to 
+kinematics, motion planning, dynamics and control of robotic manipulators 
+2. To  give students the ability to select suitable robotic manipulators for various 
+industrial applications 
+ 
+ 
+SYLLABUS 
+Module 
+No.
+Syllabus Description 
+Contact 
+Hours
+1 
+Types of Robots: Manipulators, Mobile Robots - Wheeled, Legged Robots, 
+Aerial Robots 
+Anatomy of a robotic manipulator: links, joints, actuators, sensors, 
+controller, open kinematic vs closed kinematic chain, degrees of freedom 
+Robot considerations for an application: number of axes, work volume, 
+capacity & speed, stroke & reach, Repeatability, Precision and Accuracy, 
+operating environment, point to point control or continuous path control 
+End Effectors:  Mechanical, Magnetic and Vacuum Grippers, Active and 
+Passive Grippers 
+Robot configurations: PPP, RPP, RRP, RRR, features of SCARA, PUMA 
+Robots 
+11 
+2 
+Kinematics 
+of 
+Robots: 
+Fundamental 
+and 
+composite 
+rotations, 
+homogeneous co-ordinates and transformations, Kinematic parameters, D-
+11 
+Downloaded from KTUNOTES.LIVE
+
+Page | 12  
+ 
+H representation, Direct Kinematics - The Arm equation. forward 
+kinematic analysis of typical robots upto 3 DOF, Difference between 
+Forward and Inverse Kinematics 
+Motion Planning: Joint space trajectory planning - cubic polynomial, linear 
+trajectory with parabolic blends; Cartesian space planning 
+3 
+Dynamic Analysis:  Lagrangian Mechanics – Overview, Dynamic 
+Analysis Examples – 1 DOF spring cart system, 2 DOF cart pendulum 
+system, 2 DOF Polar Robot Arm only, dynamic modelling of 1DOF robot 
+including motor and gearbox 
+Robot Control: The control problem, Single axis PID control - Control 
+Law, Block Diagram, Derivation of Closed Loop Transfer Function, 
+advantages and disadvantages 
+11 
+4 
+Industrial applications of Robots: Material handling - general 
+considerations in robot material handling, material transfer applications, 
+Machine loading and unloading, Processing operations – robots in spot 
+welding, continuous arc welding, Features of the Welding Robot, Spray 
+coating, robots in spray coating, Assembly – part presentation methods, 
+assembly methods, Inspection Automation  
+11 
+ 
+ 
+Course Assessment Method 
+(CIE: 40 marks,  ESE: 60 marks) 
+ 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 13  
+ 
+ 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total
+ 2 Questions from each 
+module.  
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks.  
+ Two questions will be given from each module, out 
+of which 1 question should be answered.  
+ Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowle
+dge 
+Level 
+(KL) 
+CO1 
+Describe various robotic manipulator configurations and end effectors 
+K2 
+CO2 
+Perform kinematics and motion planning for robotic manipulators
+K3 
+CO3 
+Analyse dynamics and control schemes of robotic manipulators
+K4 
+CO4 
+Select suitable robots for various industrial applications
+K3 
+ 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+CO-PO Mapping Table: 
+ 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+3 
+3 
+3 
+- 
+3 
+- 
+- 
+- 
+- 
+- 
+- 
+3 
+CO2 
+3 
+3 
+3 
+- 
+3 
+- 
+- 
+- 
+- 
+- 
+- 
+3 
+CO3 
+3 
+3 
+3 
+- 
+3 
+- 
+- 
+- 
+- 
+- 
+- 
+3 
+CO4 
+3 
+3 
+3 
+- 
+3 
+- 
+- 
+- 
+- 
+- 
+- 
+3 
+Downloaded from KTUNOTES.LIVE
+
+Page | 14  
+ 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+Introduction to Robotics 
+S K Saha  
+McGraw-Hill 
+ 2008 
+2 
+Fundamentals of Robotics – 
+Analysis and control 
+Robert. J. Schilling 
+Prentice Hall of India 
+1996 
+3 
+Introduction to Robotics - 
+Analysis, Control, Applications 
+Saeed Benjamin Niku 
+John Wiley & Sons 
+2nd edition, 
+2010 
+4 
+Industrial Robotics – Technology, 
+Programming and Applications 
+Mikell P. Groover, Mitchel 
+Weiss, Roger N. Nagel, 
+Nicholas G. Odrey, Ashish 
+Dutta 
+Tata McGraw Hill 
+2nd edition, 
+2012 
+ 
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year 
+1 
+Robot Dynamics and Control  
+Mark W. Spong, Seth 
+Hutchinson, and M. 
+Vidyasagar
+Wiley  
+2nd edition, 
+2020 
+2 
+Robotics and Control
+R K Mittal and I J Nagrath
+Tata McGraw Hill
+2003
+3 
+Introduction to Robotics – 
+Mechanics and Control
+John J. Craig 
+Pearson 
+4th edition, 
+2017
+4 
+Robotics-Fundamental concepts 
+and analysis
+Ashitava Ghosal 
+Oxford University Press 
+2006 
+ 
+ 
+Video Links (NPTEL, SWAYAM…) 
+Module No. 
+Link ID  
+1 
+https://archive.nptel.ac.in/courses/112/105/112105249/
+2 
+https://archive.nptel.ac.in/courses/107/106/107106090/
+3 
+https://archive.nptel.ac.in/courses/112/107/112107289/
+4
+https://archive.nptel.ac.in/courses/112/105/112105249/
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 15  
+ 
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+FORTH  SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND 
+YEAR 
+Course Code: MNRUT409
+Course Name: INDUSTRIAL INSTRUMENTATION  
+Max. Marks: 60
+  Duration:      2 hours 30 minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks
+1 
+ 
+Distinguish between point to point control and continuous path control. 
+CO1
+(3) 
+2 
+ 
+Outline the features of a SCARA robot. 
+CO1
+(3) 
+3 
+ 
+Explain any 3 kinematic parameters used in the DH Algorithm. 
+CO2
+(3) 
+4 
+ 
+Determine the (i) fundamental rotation matrix and (ii) the homogeneous 
+rotation matrix for rotation by π about the f3 axis. 
+ 
+CO2
+(3) 
+5 
+ 
+Explain the control problem in robotics. 
+CO3
+(3) 
+6 
+ 
+Describe the use of Lagrangian Mechanics to perform dynamic analysis 
+of robotic manipulators. 
+CO3
+(3) 
+7 
+ 
+Explain the characteristics of a spot welding robot.. 
+CO4
+(3) 
+8 
+ 
+Summarize any two part presentation methods. 
+CO4
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+a)
+Describe the four basic configurations of robotic manipulators with neat 
+diagrams of structure and workspace.
+CO1 
+(9) 
+b)
+ 
+ 
+ 
+10
+a)
+Describe with necessary diagrams the various types of grippers for 
+robotic manipulators.
+CO1
+(6) 
+b)
+Explain Repeatability, Precision and Accuracy with reference to robots.
+ 
+ 
+CO1 
+(3) 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+a)
+Obtain the D-H Parameters and the forward kinematic equation of a 
+two-link planar elbow manipulator.
+CO2
+(6) 
+b)
+Distinguish between joint space and cartesian space trajectory planning. 
+CO2
+(3) 
+12
+a)
+Explain the linear trajectory with parabolic blends technique of 
+trajectory planning for robots. 
+CO2
+(6) 
+Downloaded from KTUNOTES.LIVE
+
+Page | 16  
+ 
+b)
+Find the new location of the point P = [3 0 −1 1]𝑇, if it is rotated by 𝜋 
+about z-axis of fixed frame and then translated by 3 units along y axis. 
+CO2
+(3) 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+13
+a)
+Derive the closed loop transfer function of a single axis PID controller 
+with necessary block diagram. 
+CO3
+(9) 
+b)
+ 
+ 
+ 
+14
+a)
+Derive the dynamic model of a 1DOF robot including motor and 
+gearbox. 
+CO3
+(6) 
+b)
+Give the advantages and disadvantages of single axis PID control. 
+CO3
+(3) 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+15
+a)
+Outline the general considerations in robot material handling. 
+CO4
+(6) 
+b)
+Describe the  application of robots in spray coating. 
+CO4
+(3) 
+16
+a)
+Explain in detail how robots can be applied in inspection automation. 
+CO4
+(9) 
+b)
+ 
+ 
+ 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 17  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SEMESTER 5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

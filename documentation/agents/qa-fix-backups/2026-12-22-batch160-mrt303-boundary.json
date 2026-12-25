@@ -1,0 +1,10 @@
+{
+  "26051": {
+    "question_text": "Distinguish between ductile and brittle materials using stress strain curve. Give example for each. Draw the true stress true strain for a ductile material Formulate the generalised Hook's law for a 3-D isotropic material. Write the stress and strain tensor for a state of plane stress A steel rod of 20 mm diameter passes centrally through a copper tube of",
+    "question_hash": "9196d7e3485e0a4690b33f3d1e15464ee56fe2b18592b90df72b8c467c2ebfe6"
+  },
+  "26052": {
+    "question_text": "mm external diameter and 40 mm internal diameter. The tube is closed at each end by rigid plates of negligible thickness. The nuts are tightened lightly home on the projecting parts of the rod Calculate the stresses induced in the copper and steel if the temperature of the combination is raised by 50°C. Take, Es = 200 GN/m²; Ec = 100 GN/m²; αs = 12 × 10-6 per °C; per °C.",
+    "question_hash": "cee41a643ae0f90091ca5353811becf1726e749901bf659df3a1449b4617ef5c"
+  }
+}

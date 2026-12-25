@@ -52,6 +52,11 @@ def important_questions(subject_id: int, db: Session = Depends(get_db)):
             "label": cluster.label,
             "question_id": representative.id,
             "question_text": representative.question_text,
+            "figures": [
+                {"id": f.id, "file_path": f.file_path, "caption": f.caption,
+                 "kind": f.kind}
+                for f in representative.figures
+            ],
             "marks": representative.marks,
             "module": representative.module_number,
             "topic": representative.topic,

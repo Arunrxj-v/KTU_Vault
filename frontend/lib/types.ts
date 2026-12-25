@@ -14,6 +14,7 @@ export interface Branch {
   name: string;
   short_name?: string | null;
   verification_status: string;
+  subject_count?: number;
 }
 
 export interface Semester {
@@ -36,6 +37,7 @@ export interface SubjectSummary {
   supplementary_paper_count: number;
   question_count: number;
   syllabus_available: boolean;
+  note_count?: number;
 }
 
 export interface User {
@@ -78,6 +80,7 @@ export interface QuestionItem {
   module?: number | null;
   topic?: string | null;
   question_type?: string | null;
+  figures?: QuestionFigure[];
   verification_status: string;
   review_flags: string[];
   answer_available: boolean;
@@ -92,6 +95,13 @@ export interface QuestionItem {
     years?: number[];
     evidence?: Record<string, unknown>;
   } | null;
+}
+
+export interface QuestionFigure {
+  id: number;
+  file_path: string;
+  caption?: string | null;
+  kind: string;
 }
 
 export interface QuestionPage {
@@ -119,12 +129,17 @@ export interface Dashboard {
   scheme?: { id: number; code: string; name: string } | null;
   branch_id?: number | null;
   semester?: number | null;
+  scope?: "backlog" | "regular";
   overall: { completed_unique: number; total_unique: number; percentage: number };
   subjects: {
     id: number;
     code: string;
     name: string;
+    semester?: number | null;
+    in_backlog?: boolean;
     progress: { completed_unique: number; total_unique: number; percentage: number };
+    note_count?: number;
+    class_count?: number;
     has_predicted: boolean;
     continue_question_id?: number | null;
   }[];
@@ -145,6 +160,47 @@ export interface PaperSummary {
   question_count: number;
   verification_status: string;
   source_document_id: number;
+  pdf_available?: boolean;
+}
+
+export interface ModuleNote {
+  id: number;
+  module?: number | null;
+  kind: "generated" | "collected";
+  resource_kind: "module_notes" | "module_notes_combined" | "previous_year_questions" | "unclassified";
+  modules_covered?: number[];
+  source_organization: string;
+  verification_status: string;
+  page_count?: number | null;
+  size_bytes?: number | null;
+  downloaded_at?: string | null;
+  filename: string;
+  mime_type?: string;
+  viewable?: boolean;
+  view_url: string;
+  download_url: string;
+}
+
+export interface SubjectClassVideo {
+  title: string;
+  url: string;
+  channel?: string;
+  score?: number;
+}
+
+export interface SubjectClassModule {
+  module: number;
+  videos: SubjectClassVideo[];
+}
+
+export interface SubjectClasses {
+  code: string;
+  url?: string | null;
+  title?: string | null;
+  channel?: string | null;
+  confidence: string;
+  modules?: SubjectClassModule[];
+  fallback_url: string;
 }
 
 export interface RecentPaper {
@@ -159,6 +215,7 @@ export interface RecentPaper {
   duration_minutes?: number | null;
   question_count: number;
   verification_status: string;
+  pdf_available?: boolean;
 }
 
 export interface ModuleItem {
@@ -189,6 +246,7 @@ export interface ImportantItem {
   label: string;
   question_id: number;
   question_text: string;
+  figures?: QuestionFigure[];
   marks?: number | null;
   module?: number | null;
   topic?: string | null;

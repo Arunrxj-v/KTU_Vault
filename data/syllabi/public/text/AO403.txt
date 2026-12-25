@@ -1,0 +1,261 @@
+SEMESTER S8 
+AIRCRAFT SYSTEMS AND INSTRUMENTS 
+Course Code 
+OEAOT837 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L: T:P: R) 
+3:0:0:0 
+ESE Marks 
+60 
+Credits 
+3 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+NIL 
+Course Type 
+Theory 
+ 
+Course Objectives: 
+To describe the principle and working of aircraft systems and instruments.  
+SYLLABUS 
+Module 
+No. 
+Syllabus Description 
+Contact 
+Hours 
+1 
+Hydraulic systems – Study of typical workable systems – components – 
+hydraulic systems controllers-modes of operation; pneumatic systems – 
+working principles – typical pneumatic power system brake system – 
+components, landing gear systems – classification-shock absorbers – 
+retractive mechanism. 
+Conventional Systems – power assisted and fully powered flight controls-
+power actuated systems; -engine control systems-push pull rod system – 
+operating principles. 
+9 
+2 
+Modern control systems-Digital fly by wire systems-auto pilot system-active 
+control technology 
+Fuel systems – piston and jet engines – components-multi-engine fuel 
+systems, lubricating systems piston, and jet engines-starting and ignition 
+systems 
+9 
+3 
+Flight Instruments and Navigation Instruments – Pitot-Static system, 
+Altimeters, Airspeed Indicator, Vertical Speed Indicator 
+Gyroscope- Gyroscopic Properties; Gyro Horizon Turn and Bank Indicator& 
+Directional Gyroscope 
+Accelerometer, Mach Meters, Direct Reading Magnetic Compass, Remote 
+Reading Magnetic Compass. 
+9 
+4 
+Study of various types of engine instruments - Tachometers - Temperature 
+gauges – Pressure gauges – Types of Pressure, Pressure sensing Elements, Oil 
+9 
+Downloaded from KTUNOTES.LIVE
+
+pressure gauge, Manifold pressure gauge, Engine Pressure Ratio, 
+Synchroscope. 
+ 
+ 
+ 
+Course Assessment Method 
+(CIE: 40 marks, ESE: 60 marks) 
+ 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Micro project 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can choose any one 
+full question out of two questions 
+Part A 
+Part B 
+Total
+ 2 Questions from each 
+module.  
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks.  
+ Two questions will be given from each module, out of 
+which 1 question should be answered.  
+ Each question can have a maximum of 3 sub divisions. 
+(4x9 = 36 marks) 
+60 
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1 
+Understand about the hydraulic and pneumatic system 
+K2 
+CO2 
+Know about various control systems. 
+K1 
+CO3 
+Also understands about the fuel systems in aircraft 
+K2 
+CO4 
+Able to handle the various aircraft instruments. 
+K3 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+Downloaded from KTUNOTES.LIVE
+
+CO-PO Mapping Table (Mapping of Course Outcomes to Program Outcomes) 
+Note: 1: Slight (Low), 2: Moderate (Medium), 3: Substantial (High), -: No Correlation 
+ 
+Text Books 
+Sl. No
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition 
+and Year 
+1. 
+Aircraft Power Plants 
+Mekinley, J.L. and 
+Bent, R.D 
+McGraw-Hill 
+1993 
+2. 
+Aircraft Instruments & 
+Principles 
+Pallet, E.H.J 
+Pitman & Co 
+1993 
+ 
+Reference Books 
+Sl. No
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition 
+and Year 
+1. 
+Aviation Maintenance 
+Technician Hand Book – 
+Power plant Vol. I & II 
+U.S. Dept. of 
+Transportation, Federal 
+Aviation 
+Administration
+The English Book 
+Store 
+ 
+2. 
+Gas Turbine Technology 
+Treager, S 
+McGraw-Hill 
+1997 
+ 
+ 
+ 
+ 
+ 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+3 
+2 
+2 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1 
+CO2 
+3 
+2 
+2 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1 
+CO3 
+3 
+2 
+2 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1 
+CO4 
+3 
+2 
+2 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

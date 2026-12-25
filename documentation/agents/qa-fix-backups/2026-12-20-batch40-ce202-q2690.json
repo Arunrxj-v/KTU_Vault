@@ -1,0 +1,16 @@
+{
+  "created_at": "2026-12-20T10:33:08.543721+00:00",
+  "description": "batch 40 split of CE202 row 2690 into Q4 a, Q4 b, Q5 a, Q5 b",
+  "question": {
+    "id": 2690,
+    "question_text": "Analyse tlrc tnrss in Fig.4 and tabulate the rnember forces. Axial rigidity of all members can be_assumed as AE. 2.5kN/m |q--:- 2m ----->l Explain how the method of consistent deformation can be applied to determine the reaction at the prop in a propped cantilever. A live load of 45kN/m,7m long crosses a simply supported girder of span l0m. Find the maximum bendins moment that can occur at a section 3m from left end. A girder is loaded as shown in Fig.S. Find the shear force at section C using influence line diaeram.",
+    "marks": null,
+    "question_number": "4",
+    "subquestion": "a",
+    "question_hash": "47f738fcdfb95e76569c1c5f2ad31708b24b27089c1f74400f79cd723f24dd5f"
+  },
+  "answer": {
+    "id": 6796,
+    "content_md": "## (a) Truss in Fig. 4 (figure not available)\n\nThe truss figure was not captured, so forces cannot be tabulated for the exact geometry. Procedure with constant AE: check m + r = 2j; find the reactions; start at a joint with at most two unknown member forces and apply the two equilibrium equations; move to adjacent joints; tabulate member, force and nature (T/C). With equal AE for all members, the member forces depend only on equilibrium - AE affects only the displacements.\n\n## (b) Consistent deformation - reaction at the prop of a propped cantilever\n\n1. Take the prop reaction R as redundant and remove it: the primary structure is a cantilever under UDL w.\n2. Downward deflection at the free end B due to w: d_10 = w L^4/(8 EI).\n3. Upward deflection due to R alone: d_11 = R L^3/(3 EI).\n4. Compatibility (the prop does not settle): d_10 = d_11 gives w L^4/(8 EI) = R L^3/(3 EI), so **R = 3 w L/8**.\n5. Remaining reactions: V_A = wL - 3wL/8 = 5wL/8 and M_A = wL^2/2 - (3wL/8)L = **w L^2/8** (hogging).\n6. SFD: shear 5wL/8 at A, zero at x = 5L/8, then -3wL/8 to the prop. BMD: M_A = -wL^2/8, zero at the prop, sagging maximum at x = 5L/8 of 9wL^2/128.\n\n## (c) Maximum bending moment at 3 m from the left end (span 10 m, UDL 45 kN/m, 7 m long)\n\nILD for BM at the section 3 m from A: triangle with ordinate 0.6x for x <= 3 and 0.4(10 - x) for x >= 3, peak = 3 x 7/10 = 2.1 at the section.\n\nFor a 7 m UDL the maximum occurs when the load covers 0.9 m to 7.9 m (average ordinate is largest there): area under ILD = 9.555 m, so\n**M_max = 45 x 9.555 = 430 kN m**.\n\nCheck by statics: total load 315 kN at 4.4 m from A, R_A = 176.4 kN, M(3) = 176.4 x 3 - 45 x 2.1^2/2 = 529.2 - 99.2 = 430 kN m.\n\n## (d) ILD for shear force at a section C\n\nFor a section at c from the left support of a simply supported span L: with the unit load left of the section, V_C = -x/L; with the load right of the section, V_C = (L - x)/L. The diagram therefore has a jump of 1 at C: -c/L on the left branch and (L - c)/L on the right branch, zero at both supports. For c = 12 m, L = 30 m: -0.4 to +0.6. The shear from a moving load is found by summing (load x ordinate) under each load when the train is placed on the diagram."
+  }
+}

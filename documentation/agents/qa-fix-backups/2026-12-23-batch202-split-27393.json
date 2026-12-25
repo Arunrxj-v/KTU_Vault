@@ -1,0 +1,50 @@
+{
+ "batch": 202,
+ "date": "2026-12-23",
+ "question": {
+  "id": 27393,
+  "paper_id": 1398,
+  "section": "Part B",
+  "question_number": "13",
+  "subquestion": "a",
+  "choice_group": null,
+  "question_text": "Discuss about proportional directional control valve and proportional pressure relief valve. Explain theNeed for automation in the industry. Page lof2 I200MRT30 60s2302",
+  "marks": 14,
+  "module_number": 1,
+  "topic": null,
+  "question_type": "diagram",
+  "has_figure": false,
+  "source_page": 1,
+  "verification_status": "auto_extracted",
+  "review_flags": null,
+  "question_hash": "fb7998a14e959d651cce62fa23c51dd4fbfc59d8dc96d3fd6fb0809f91cbf258",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-21T18:02:35.092218+00:00",
+  "answer_id": 26993,
+  "content_md": "## Proportional Directional Control Valve and Proportional Pressure Relief Valve\n\nA **proportional directional valve** is a DCV whose spool position - and therefore flow - is proportional to the electrical input. The spool is moved by proportional solenoids against springs; the movement is smooth and continuous instead of on/off. It allows controlled speed and direction of actuators, ramps and gentle acceleration.\n\nA **proportional pressure relief valve** limits the pressure to a value set by the solenoid current (force proportional to current). It can follow programmable pressure profiles and is used for pressure control and unloading.\n\nBoth are cheaper than servo valves but have lower accuracy/higher hysteresis, and they are the basis of electro-hydraulic control.\n\n## Need for Automation in Industry\nAutomation increases productivity, gives consistent quality and repeatability, lowers labour cost and human error, improves safety in hazardous work, saves energy and material, and allows flexible production. In fluid power, PLCs, sensors and proportional valves provide programmable, reliable control of machines.",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "references": null,
+  "generation_ms": null,
+  "generated_at": "2026-12-21T18:02:35.09458+00:00"
+ },
+ "keep": {
+  "text": "Discuss about proportional directional control valve and proportional pressure relief valve.",
+  "marks": 14,
+  "num": "13",
+  "sub": "a",
+  "part": "## Proportional Directional Control Valve and Proportional Pressure Relief Valve\n\nA **proportional directional valve** is a DCV whose spool position - and therefore flow - is proportional to the electrical input. The spool is moved by proportional solenoids against springs; the movement is smooth and continuous instead of on/off. It allows controlled speed and direction of actuators, ramps and gentle acceleration.\n\nA **proportional pressure relief valve** limits the pressure to a value set by the solenoid current (force proportional to current). It can follow programmable pressure profiles and is used for pressure control and unloading.\n\nBoth are cheaper than servo valves but have lower accuracy/higher hysteresis, and they are the basis of electro-hydraulic control."
+ },
+ "new": [
+  {
+   "num": "14",
+   "sub": "a",
+   "marks": 7,
+   "text": "Explain the need for automation in the industry.",
+   "part": "## Need for Automation in Industry\nAutomation increases productivity, gives consistent quality and repeatability, lowers labour cost and human error, improves safety in hazardous work, saves energy and material, and allows flexible production. In fluid power, PLCs, sensors and proportional valves provide programmable, reliable control of machines."
+  }
+ ]
+}

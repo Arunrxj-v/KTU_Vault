@@ -1,0 +1,48 @@
+{
+ "question": {
+  "id": 20085,
+  "paper_id": 1284,
+  "section": "Part B",
+  "question_number": "5",
+  "subquestion": "b",
+  "choice_group": null,
+  "question_text": "Differentiate between function call by value and function call by reference. 6 Write a C+r program to declare and initialize two matrices. Add statements in this program to find their product.",
+  "marks": 4,
+  "module_number": null,
+  "topic": null,
+  "question_type": "theory",
+  "has_figure": false,
+  "source_page": 1,
+  "verification_status": "auto_extracted",
+  "review_flags": null,
+  "question_hash": "09d716d577e3b23d397bf163b6df08f79543f1337f11617ec9194470cc1291c0",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-18 07:58:43.533904+00:00"
+ },
+ "answer": {
+  "id": 18879,
+  "question_id": 20085,
+  "content_md": "## Call by value vs call by reference\n\n| Call by value | Call by reference |\n|---|---|\n| A copy of the argument is passed | The address/reference of the argument is passed |\n| Changes inside the function do not affect the caller | Changes are visible to the caller |\n| Extra memory and copying for large objects | No copy; efficient for large objects |\n| Syntax: `void f(int x)` | Syntax: `void f(int &x)` or `void f(int *x)` |\n| Used when the input must be protected | Used when the function must return/modify several values |\n\n```cpp\nvoid byValue(int x) { x = 100; }      // caller's variable unchanged\nvoid byRef(int &x)  { x = 100; }      // caller's variable changed\nint a = 5; byValue(a); // a = 5\nbyRef(a);             // a = 100\n```\n\n## C++ program: product of two matrices\n\n```cpp\n#include <iostream>\nusing namespace std;\nint main() {\n    int a[2][3] = {{1, 2, 3}, {4, 5, 6}};\n    int b[3][2] = {{7, 8}, {9, 10}, {11, 12}};\n    int c[2][2] = {0};\n    for (int i = 0; i < 2; i++)\n        for (int j = 0; j < 2; j++)\n            for (int k = 0; k < 3; k++)\n                c[i][j] += a[i][k] * b[k][j];\n    for (int i = 0; i < 2; i++) {\n        for (int j = 0; j < 2; j++) cout << c[i][j] << \" \";\n        cout << endl;\n    }\n}\n```\nThe number of columns of A must equal the number of rows of B; the result is 2 x 2. Output: 58 64 / 139 154 (checked: 1\u00b77+2\u00b79+3\u00b711 = 58).",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "reviewed_by": null,
+  "references": [],
+  "generation_ms": null,
+  "generated_at": "2026-12-18 21:55:13.578677+00:00"
+ },
+ "figures": [
+  {
+   "id": 20043,
+   "question_id": 20085,
+   "file_path": "/figures/snippets/paper-1284/q20085.png?v=1797663137",
+   "caption": "Original question paper snippet (page 1)",
+   "kind": "snippet",
+   "source_page": 1,
+   "verification_status": "auto_cropped"
+  }
+ ],
+ "answer_versions": []
+}

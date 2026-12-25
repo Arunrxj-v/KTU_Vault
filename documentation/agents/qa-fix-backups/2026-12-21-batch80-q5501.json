@@ -1,0 +1,48 @@
+{
+  "question": {
+    "id": 5501,
+    "paper_id": 375,
+    "section": "Part B",
+    "question_number": "6",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Design the longitudinal reinforcement required for a reinforced concrete beam (10) having breadth 300 mm and total depth 650 mm and effective cover to reinforcement 50 mm to carry a factored torsional moment of 70 kNm, a factored shear force of 120 kN and a factored moment of 100 kNm. Use M30 concrete and Fe 415 steel. PART C Design an RCC slab foraroom 4m x m clear in size istocarry a live load of 3 (20) kN/m2. Use M20 concrete and Fe 415 steel. The edges are simply supported and the corners are held down. Draw top plan and bottom plan to show the 5 .\"inforcement detailing.",
+    "marks": 7,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "3693cdfd4fc809545cd635b01ecece5dc933cf7c2d512a8ecda112b9e2a56016",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:15.029489+00:00"
+  },
+  "answer": {
+    "id": 6750,
+    "question_id": 5501,
+    "content_md": "## (a) Longitudinal reinforcement for 300 mm x 650 mm beam (Tu = 70 kNm, Vu = 120 kN, Mu = 100 kNm, M30, Fe415)\n\nEffective depth d = 600 mm, cover 25 mm, 10 mm stirrups: b1 = 300 \u2212 2(25 + 10) = 230 mm, d1 = 650 \u2212 70 = 580 mm.\n\n**1. Equivalent shear**: Ve = Vu + 1.6\u00b7Tu/b = 120 + 1.6 \u00d7 70/0.3 = 493.3 kN; tau_ve = 493,300/(300 \u00d7 600) = 2.74 MPa < tau_c,max = 3.5 MPa (M30) - section OK.\n\n**2. Equivalent moment**: Mt = Mu + Tu\u00b7(1 + D/b)/1.7 = 100 + 70 \u00d7 (1 + 2.167)/1.7 = 100 + 130.4 = **230.4 kNm**.\n\n**3. Section check**: Mu,lim = 0.138 \u00d7 30 \u00d7 300 \u00d7 600^2 = 447.1 kNm > 230.4 kNm -> singly reinforced.\n\n**4. Steel**:\n\nxu = 0.87 \u00d7 415 \u00d7 Ast/(0.36 \u00d7 30 \u00d7 300) = 0.1113\u00b7Ast\n\n230.4\u00d710^6 = 0.87 \u00d7 415 \u00d7 Ast \u00d7 (600 \u2212 0.42\u00b7xu)  =>  Ast = 1173 mm2\n\n**Provide 4 nos. 20 mm (1257 mm2)**; the shear/torsion stirrups are designed as in the torsion problem above with Asv/sv = Tu/(b1 d1 0.87 fy) + Vu/(2.5 d1 0.87 fy) = 70\u00d710^6/(230 \u00d7 580 \u00d7 360.45) + 120,000/(2.5 \u00d7 580 \u00d7 360.45) = 1.456 + 0.230 = 1.686 mm2/mm -> 10 mm two-legged closed stirrups @ 90 mm c/c.\n\n## (b) Slab for a room 4 m x [missing] m, LL 3 kN/m2, M20, Fe415\n\nThe second dimension is not legible; it does not change the design of a one-way slab spanning 4 m. Adopt D = 170 mm, d = 145 mm, clear span 4 m, leff = 4.145 m.\n\n- Loads: self 0.17 \u00d7 25 = 4.25, finishes 1.0, live 3.0 = 8.25; wu = 12.375 kN/m2.\n- Mu = 12.375 \u00d7 4.145^2/8 = 26.6 kNm/m.\n- Main steel: xu = 0.0501\u00b7Ast; 26.6\u00d710^6 = 360.45\u00b7Ast\u00b7(145 \u2212 0.02103\u00b7Ast) => **Ast = 553 mm2/m -> 10 mm @ 140 mm c/c (561)**.\n- Distribution steel: 0.12% \u00d7 170 \u00d7 1000 = 204 mm2/m -> **8 mm @ 200 mm c/c (251)**.\n- Shear and deflection checks are satisfied (tau_v = 0.18 MPa; l/d = 28.6 with modification factor about 1.6).\n- For a two-way panel, the same steel is distributed in both directions and torsion steel is added at the corners (see the strip question).\n\n**Detailing - top plan**: support bars (10 mm @ 140) over all supports extending 0.3L, torsion mesh at corners. **Bottom plan**: main bars in the short direction at 140 mm and distribution bars at 200 mm, with alternate main bars bent up at 0.2L from the support; typical section through the slab shows 20 mm cover, bottom main layer, distribution layer above it and the top support layer.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18 14:07:30.725923+00:00"
+  },
+  "figures": [
+    {
+      "id": 5459,
+      "question_id": 5501,
+      "file_path": "/figures/snippets/paper-375/q5501.png?v=1797662981",
+      "caption": "Original question paper snippet (page 2)",
+      "kind": "snippet",
+      "source_page": 2,
+      "verification_status": "auto_cropped"
+    }
+  ],
+  "question_versions": []
+}

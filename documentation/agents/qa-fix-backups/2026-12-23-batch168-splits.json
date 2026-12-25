@@ -1,0 +1,367 @@
+{
+ "batch": 168,
+ "date": "2026-12-23",
+ "splits": [
+  {
+   "question": {
+    "id": 26611,
+    "paper_id": 1638,
+    "section": "Part B",
+    "question_number": "10",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Design a suitable cross drainage work, for the following data at the crossing of canal and drainage. Page lof Canal Full supply discharge = 40 cumecs Full supply level = 185.5m Canal bed level =184m Canal bed width = 20 m Trapezoidal canal section with 1.5H:1V slopes Canal water depth = 1.5 m Drainage High flood discharge = 400 cumecs High flood level =182m High flood depth = 2 m General ground level = 184.5 Prepare the following drawings (not to scale) i. Half sectional plan at top and foundation level. ii. Section along the center line of the canal. Design a notch fall for the following data Bed level of the canal above the drop = l0O m Full supply discharge = 4 cumecs No of notches = Full supply depth =1.2 m Half supply depth =0.9 m Bed width - 6.5 m At the proposed site a fall of 1.6m is available. A good foundation is available 1m below the natural surface level. The canal section and flow conditions are the same below the fall. Assume any other data if required. Prepare the following drawings (not to scale) ii. Half sectional plan at top and foundation level. i. Section along the center line of the channel. PART C",
+    "marks": 3,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "fdf28bf5bdb77383ad533983987ba20f40f989228777b07cf66032719aeb152d",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.979654+00:00",
+    "answer_id": 12361,
+    "content_md": "## Part A - Cross-Drainage Work Design\n\nData: canal Q = 40 cumecs, FSL = 185.5 m, bed = 184.0 m, bed width 20 m, side slope 1.5H:1V, depth 1.5 m; drainage HFQ = 400 cumecs, HFL = 182 m, flood depth 2 m (bed \u2248 180 m), GGL = 184.5 m.\n\n**Type.** The drainage HFL (182 m) is 2 m below the canal bed (184 m), so the drainage can flow freely beneath the canal: an **aqueduct** (Type I).\n\n**Vent way.** The drainage discharge 400 cumecs must pass through the barrels below the canal. Assuming a permissible velocity of about 2 m/s through the barrels:\n\n$A_{required} = Q_d/V = 400/2 = 200$ m\u00b2\n\nWith HFL depth 2 m below the soffit, the waterway width needed is about 100 m; provide, for example, 4 spans of 25 m (or 5 of 20 m) with piers, with the soffit kept above HFL + clearance (say soffit at 182.6 m). The afflux must be checked against the permitted value. (The drainage bed slope is not given, so the exact barrel size needs a flood-level check.)\n\n**Canal trough.** Bed 184.0 m, water depth 1.5 m to FSL 185.5 m, freeboard 0.6 m, so the trough walls rise to at least 186.1 m. The trough is carried on the barrels and piers.\n\n**Other components.** U/s and d/s cutoff walls below the drainage bed, u/s and d/s wing walls and aprons with launching aprons and graded filters, a road over the canal banks, and drainage holes with filters for uplift relief.\n\n**Checks.** Uplift and floor thickness by Khosla's key points with the u/s and d/s pile lines, and exit gradient $G_E = H/(d\\pi\\sqrt{\\lambda})$ against 1/6 for fine sand.\n\n## Part B - Drawings (not to scale)\n\n```\n i) Half plan:                       ii) Section along the canal centre line:\n +--------------------------------+        road\n |  canal trough 20 m + slopes    |    ============\n |  +--------------------------+  |     canal FSL 185.5\n |  |  barrels 4 x 25 m        |  |    ---------------- bed 184.0\n |  +--------------------------+  |    [#### trough slab ####]\n |  wing walls  |  cutoffs      |  |     barrel  |  barrel\n +--------------------------------+    ----------+----------  drain bed 180\n        axis = drain centre line         cutoff      cutoff\n```\n\n## Part C - Notch Fall Design\n\nData: u/s bed 100.0 m, Q = 4 cumecs, FSD = 1.2 m, half supply 0.9 m, bed width 6.5 m, fall 1.6 m, foundation 1 m below natural surface.\n\n- **Crest level** = u/s bed = 100.0 m; d/s bed = 98.4 m.\n- **Notch width:** $Q = 1.837\\,L\\,H^{3/2}$ with H = 1.2 m gives L = 4/(1.837 \u00d7 1.314) = 1.66 m total - e.g. two notches of 0.83 m with a 0.4 m pier.\n- At half supply H = 0.9 m: Q = 1.837 \u00d7 1.66 \u00d7 0.854 = 2.6 cumecs.\n- **Cistern:** about 0.5 m below the d/s bed (97.9 m), 3-4 m long, with a concrete apron and end sill.\n- **Floor thickness:** from the uplift head (roughly 1.0-1.2 m) with G = 2.24: about 0.8-1.0 m at the toe, 0.3-0.4 m elsewhere.\n- **Protection:** launching apron about 1.0-1.5 m deep with a filter on both sides, wing walls and cutoff.\n\n## Part D - Drawings\n\n```\n Half plan at top level                  Section along centre line\n +----------------------------+          100.0  ----+------- u/s bed / crest\n |  wing   +----+  +----+     |               |  notch jet\n |  wall   |notch|  |pier|    |           98.4 +------------- d/s bed\n |         +----+  +----+     |               | cistern 97.9\n +----------------------------+          =====+==== apron + end sill\n Foundation half: cutoff, floor, apron      launching apron\n```",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T17:38:04.568816+00:00"
+   },
+   "keep": {
+    "text": "Design a suitable cross drainage work, for the following data at the crossing of canal and drainage. Canal Full supply discharge = 40 cumecs Full supply level = 185.5m Canal bed level =184m Canal bed width = 20 m Trapezoidal canal section with 1.5H:1V slopes Canal water depth = 1.5 m Drainage High flood discharge = 400 cumecs High flood level =182m High flood depth = 2 m General ground level = 184.5 Prepare the following drawings (not to scale) i. Half sectional plan at top and foundation level. ii. Section along the center line of the canal.",
+    "num": "5",
+    "sub": "",
+    "marks": 50
+   },
+   "keep_part": "## Part A - Cross-Drainage Work Design\n\nData: canal Q = 40 cumecs, FSL = 185.5 m, bed = 184.0 m, bed width 20 m, side slope 1.5H:1V, depth 1.5 m; drainage HFQ = 400 cumecs, HFL = 182 m, flood depth 2 m (bed \u2248 180 m), GGL = 184.5 m.\n\n**Type.** The drainage HFL (182 m) is 2 m below the canal bed (184 m), so the drainage can flow freely beneath the canal: an **aqueduct** (Type I).\n\n**Vent way.** The drainage discharge 400 cumecs must pass through the barrels below the canal. Assuming a permissible velocity of about 2 m/s through the barrels:\n\n$A_{required} = Q_d/V = 400/2 = 200$ m\u00b2\n\nWith HFL depth 2 m below the soffit, the waterway width needed is about 100 m; provide, for example, 4 spans of 25 m (or 5 of 20 m) with piers, with the soffit kept above HFL + clearance (say soffit at 182.6 m). The afflux must be checked against the permitted value. (The drainage bed slope is not given, so the exact barrel size needs a flood-level check.)\n\n**Canal trough.** Bed 184.0 m, water depth 1.5 m to FSL 185.5 m, freeboard 0.6 m, so the trough walls rise to at least 186.1 m. The trough is carried on the barrels and piers.\n\n**Other components.** U/s and d/s cutoff walls below the drainage bed, u/s and d/s wing walls and aprons with launching aprons and graded filters, a road over the canal banks, and drainage holes with filters for uplift relief.\n\n**Checks.** Uplift and floor thickness by Khosla's key points with the u/s and d/s pile lines, and exit gradient $G_E = H/(d\\pi\\sqrt{\\lambda})$ against 1/6 for fine sand.\n\n## Part B - Drawings (not to scale)\n\n```\n i) Half plan:                       ii) Section along the canal centre line:\n +--------------------------------+        road\n |  canal trough 20 m + slopes    |    ============\n |  +--------------------------+  |     canal FSL 185.5\n |  |  barrels 4 x 25 m        |  |    ---------------- bed 184.0\n |  +--------------------------+  |    [#### trough slab ####]\n |  wing walls  |  cutoffs      |  |     barrel  |  barrel\n +--------------------------------+    ----------+----------  drain bed 180\n        axis = drain centre line         cutoff      cutoff\n```",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Part C - Notch Fall Design",
+      "num": "6",
+      "sub": "",
+      "marks": 50,
+      "text": "Design a notch fall for the following data Bed level of the canal above the drop = 100 m Full supply discharge = 4 cumecs No of notches = 2 Full supply depth =1.2 m Half supply depth =0.9 m Bed width = 6.5 m At the proposed site a fall of 1.6m is available. A good foundation is available 1m below the natural surface level. The canal section and flow conditions are the same below the fall. Assume any other data if required. Prepare the following drawings (not to scale) i. Half sectional plan at top and foundation level. ii. Section along the center line of the channel."
+     },
+     "content": "## Part C - Notch Fall Design\n\nData: u/s bed 100.0 m, Q = 4 cumecs, FSD = 1.2 m, half supply 0.9 m, bed width 6.5 m, fall 1.6 m, foundation 1 m below natural surface.\n\n- **Crest level** = u/s bed = 100.0 m; d/s bed = 98.4 m.\n- **Notch width:** $Q = 1.837\\,L\\,H^{3/2}$ with H = 1.2 m gives L = 4/(1.837 \u00d7 1.314) = 1.66 m total - e.g. two notches of 0.83 m with a 0.4 m pier.\n- At half supply H = 0.9 m: Q = 1.837 \u00d7 1.66 \u00d7 0.854 = 2.6 cumecs.\n- **Cistern:** about 0.5 m below the d/s bed (97.9 m), 3-4 m long, with a concrete apron and end sill.\n- **Floor thickness:** from the uplift head (roughly 1.0-1.2 m) with G = 2.24: about 0.8-1.0 m at the toe, 0.3-0.4 m elsewhere.\n- **Protection:** launching apron about 1.0-1.5 m deep with a filter on both sides, wing walls and cutoff.\n\n## Part D - Drawings\n\n```\n Half plan at top level                  Section along centre line\n +----------------------------+          100.0  ----+------- u/s bed / crest\n |  wing   +----+  +----+     |               |  notch jet\n |  wall   |notch|  |pier|    |           98.4 +------------- d/s bed\n |         +----+  +----+     |               | cistern 97.9\n +----------------------------+          =====+==== apron + end sill\n Foundation half: cutoff, floor, apron      launching apron\n```\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26628,
+    "paper_id": 1639,
+    "section": "Part B",
+    "question_number": "12",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Demonstrate AND Function Using M-P Neuron Model.Draw the architecture of the output network and threshold conditions. Explain about different types of learning with example. Using the Hebb rule, implement the OR function using bipolar inputs and targets Elaborate about different types of neural network connections with suitable diagrams Module ll Pagelof3 CNFCST444042601",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "c3cb990a0056beaca15c7ea04947dbdf7066d4342726465d535e2f6aea9270f5",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.992301+00:00",
+    "answer_id": 13340,
+    "content_md": "## 1. AND function using the McCulloch-Pitts (M-P) neuron\n\nThe M-P model computes `net = sum(w_i x_i)` and fires when `net >= theta`:\n\n```\nx1 --(w1=1)--+\n             (+)-- net = x1 + x2 --[ theta = 2 ]-- y\nx2 --(w2=1)--+\n```\n\nThreshold conditions for AND: weights `w1 = w2 = 1`, threshold `theta = 2`, `y = 1` if `x1 + x2 >= 2` else 0:\n\n| x1 | x2 | net | net >= 2? | y |\n|---|---|---|---|---|\n| 0 | 0 | 0 | no | 0 |\n| 0 | 1 | 1 | no | 0 |\n| 1 | 0 | 1 | no | 0 |\n| 1 | 1 | 2 | yes | 1 |\n\n## 2. Types of learning (with examples)\n\n- **Supervised learning** - labelled (input, target) pairs; the network minimizes output error. Example: handwritten digit classification with backpropagation.\n- **Unsupervised learning** - no targets; the network discovers structure. Example: customer segmentation with a self-organizing map or k-means.\n- **Reinforcement learning** - an agent learns from rewards/penalties through trial and error. Example: a game-playing agent or robot navigation.\n- **Semi-supervised** - a small labelled set plus a large unlabelled one (e.g., web page classification).\n- **Hebbian learning** - weights strengthen when pre- and post-synaptic units co-activate (`w += t x`); an unsupervised, correlation-based rule.\n- **Competitive learning** - output neurons compete, and the winner updates (e.g., SOM).\n\n## 3. OR function with the Hebb rule (bipolar inputs/targets)\n\nData: (-1,-1)->-1, (-1,1)->+1, (1,-1)->+1, (1,1)->+1. Hebb update: `w_i(new) = w_i(old) + t x_i`, `b(new) = b(old) + t`. Initial `w = (0,0)`, `b = 0`:\n\n| Input (x1,x2) | t | New w | New b |\n|---|---|---|---|\n| (-1,-1) | -1 | (1,1) | -1 |\n| (-1,1) | +1 | (0,2) | 0 |\n| (1,-1) | +1 | (1,1) | 1 |\n| (1,1) | +1 | (2,2) | 2 |\n\nLearned function: `y_in = 2x1 + 2x2 + 2`. Verification: (-1,-1) -> -2 (sign -1, correct); (-1,1) -> 2 (+1); (1,-1) -> 2 (+1); (1,1) -> 6 (+1). All targets reproduced.\n\n## 4. Types of neural network connections\n\n```\nSingle-layer feed-forward       Multi-layer feed-forward\nx1 --> y1                     x1 --> h1 --\\\nx2 --> y2                     x2 --> h2 ----> y1\nx3 --> y3                     x3 --> h3 --/\n\nRecurrent (feedback)          Lateral (intra-layer)\nx ----> y                     x1 <--> x2\n^       |                          <--> x3\n+-------+ (output fed back)\n```\n\n- **Feed-forward** - information flows input -> hidden -> output with no cycles (perceptron, MLP). Simple and stable to train.\n- **Feedback/recurrent** - connections go back to earlier layers (Hopfield, RNN), giving memory and dynamics; used for sequence data and associative memory.\n- **Lateral** - neurons within the same layer inhibit or excite each other (as in competitive/SOM learning).\n- **Fully connected vs sparse** - every neuron connected to all in the next layer, or only a subset (convolutional) to reduce parameters.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T18:12:29.624748+00:00"
+   },
+   "keep": {
+    "text": "Demonstrate AND Function Using M-P Neuron Model. Draw the architecture of the output network and threshold conditions. Explain about different types of learning with example.",
+    "num": "11",
+    "sub": "",
+    "marks": 14
+   },
+   "keep_part": "## 1. AND function using the McCulloch-Pitts (M-P) neuron\n\nThe M-P model computes `net = sum(w_i x_i)` and fires when `net >= theta`:\n\n```\nx1 --(w1=1)--+\n             (+)-- net = x1 + x2 --[ theta = 2 ]-- y\nx2 --(w2=1)--+\n```\n\nThreshold conditions for AND: weights `w1 = w2 = 1`, threshold `theta = 2`, `y = 1` if `x1 + x2 >= 2` else 0:\n\n| x1 | x2 | net | net >= 2? | y |\n|---|---|---|---|---|\n| 0 | 0 | 0 | no | 0 |\n| 0 | 1 | 1 | no | 0 |\n| 1 | 0 | 1 | no | 0 |\n| 1 | 1 | 2 | yes | 1 |\n\n## 2. Types of learning (with examples)\n\n- **Supervised learning** - labelled (input, target) pairs; the network minimizes output error. Example: handwritten digit classification with backpropagation.\n- **Unsupervised learning** - no targets; the network discovers structure. Example: customer segmentation with a self-organizing map or k-means.\n- **Reinforcement learning** - an agent learns from rewards/penalties through trial and error. Example: a game-playing agent or robot navigation.\n- **Semi-supervised** - a small labelled set plus a large unlabelled one (e.g., web page classification).\n- **Hebbian learning** - weights strengthen when pre- and post-synaptic units co-activate (`w += t x`); an unsupervised, correlation-based rule.\n- **Competitive learning** - output neurons compete, and the winner updates (e.g., SOM).",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## 3. OR function with the Hebb rule (bipolar inputs/targets)",
+      "num": "12",
+      "sub": "",
+      "marks": 14,
+      "text": "Using the Hebb rule, implement the OR function using bipolar inputs and targets. Elaborate about different types of neural network connections with suitable diagrams."
+     },
+     "content": "## 3. OR function with the Hebb rule (bipolar inputs/targets)\n\nData: (-1,-1)->-1, (-1,1)->+1, (1,-1)->+1, (1,1)->+1. Hebb update: `w_i(new) = w_i(old) + t x_i`, `b(new) = b(old) + t`. Initial `w = (0,0)`, `b = 0`:\n\n| Input (x1,x2) | t | New w | New b |\n|---|---|---|---|\n| (-1,-1) | -1 | (1,1) | -1 |\n| (-1,1) | +1 | (0,2) | 0 |\n| (1,-1) | +1 | (1,1) | 1 |\n| (1,1) | +1 | (2,2) | 2 |\n\nLearned function: `y_in = 2x1 + 2x2 + 2`. Verification: (-1,-1) -> -2 (sign -1, correct); (-1,1) -> 2 (+1); (1,-1) -> 2 (+1); (1,1) -> 6 (+1). All targets reproduced.\n\n## 4. Types of neural network connections\n\n```\nSingle-layer feed-forward       Multi-layer feed-forward\nx1 --> y1                     x1 --> h1 --\\\nx2 --> y2                     x2 --> h2 ----> y1\nx3 --> y3                     x3 --> h3 --/\n\nRecurrent (feedback)          Lateral (intra-layer)\nx ----> y                     x1 <--> x2\n^       |                          <--> x3\n+-------+ (output fed back)\n```\n\n- **Feed-forward** - information flows input -> hidden -> output with no cycles (perceptron, MLP). Simple and stable to train.\n- **Feedback/recurrent** - connections go back to earlier layers (Hopfield, RNN), giving memory and dynamics; used for sequence data and associative memory.\n- **Lateral** - neurons within the same layer inhibit or excite each other (as in competitive/SOM learning).\n- **Fully connected vs sparse** - every neuron connected to all in the next layer, or only a subset (convolutional) to reduce parameters.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26632,
+    "paper_id": 1639,
+    "section": "Part B",
+    "question_number": "15",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Explain the concept of defuzzification,and discuss the commonly used Define composition operation in fuzzy relations? Two fuzzy relations R and S are given below. Obtain the composition T of these fuzzy relations using i)Max-min composition ii)Max-product composition Consider the following two fuzzy sets'f and R:",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "930e4b03e752f60dc4d24761a38f5b333ad18584c4e56c7428b61db738fb8fbd",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.992303+00:00",
+    "answer_id": 13344,
+    "content_md": "## Part A: Defuzzification\n\nDefuzzification converts the aggregated fuzzy output into a single crisp value.\n\n- **Centroid (centre of area)** - `z* = integral z mu(z) dz / integral mu(z) dz`; the most common method, smooth and representative of the shape.\n- **Bisector** - the vertical line dividing the area into two equal halves.\n- **Middle of maximum (MOM)** - midpoint of the range where `mu` is maximal.\n- **Largest/smallest of maximum (LOM/SOM)** - the extreme values with maximal membership.\n- **Height method** - the value with the highest membership.\n- **Weighted average** - for Sugeno outputs: `z* = sum(w_i z_i) / sum(w_i)` with rule firing strengths `w_i`.\n\nThe choice affects the smoothness and cost: the centroid is accurate but computationally heavier; the max-membership methods are cheap but lose information.\n\n## Part B: Composition operation in fuzzy relations\n\nIf `R` is a fuzzy relation from X to Y and `S` from Y to Z, the composition `T = R o S` is a fuzzy relation from X to Z:\n\n- **Max-min**: `T(x,z) = max_y min( R(x,y), S(y,z) )`\n- **Max-product**: `T(x,z) = max_y ( R(x,y) . S(y,z) )`\n\nIt generalizes matrix multiplication with min/max replacing product/sum, and chains fuzzy inference (relation -> decision).\n\n## Part C: Example composition\n\nThe question's matrices were not extracted. Using the illustrative relations below (clearly illustrative, not the original data):\n\n```\nR = [0.4 0.6]      S = [0.5 0.8]\n    [0.7 0.3]          [0.9 0.2]\n```\n\n**(i) Max-min composition**\n\n```\nT[1][1] = max(min(0.4,0.5), min(0.6,0.9)) = max(0.4, 0.6) = 0.6\nT[1][2] = max(min(0.4,0.8), min(0.6,0.2)) = max(0.4, 0.2) = 0.4\nT[2][1] = max(min(0.7,0.5), min(0.3,0.9)) = max(0.5, 0.3) = 0.5\nT[2][2] = max(min(0.7,0.8), min(0.3,0.2)) = max(0.7, 0.2) = 0.7\nT = [0.6 0.4]\n    [0.5 0.7]\n```\n\n**(ii) Max-product composition**\n\n```\nU[1][1] = max(0.4x0.5, 0.6x0.9) = max(0.20, 0.54) = 0.54\nU[1][2] = max(0.4x0.8, 0.6x0.2) = max(0.32, 0.12) = 0.32\nU[2][1] = max(0.7x0.5, 0.3x0.9) = max(0.35, 0.27) = 0.35\nU[2][2] = max(0.7x0.8, 0.3x0.2) = max(0.56, 0.06) = 0.56\nU = [0.54 0.32]\n    [0.35 0.56]\n```\n\nMax-product gives smaller values when both memberships are low, while max-min is bounded by the strongest chain link; both preserve the relational structure.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T18:12:29.624753+00:00"
+   },
+   "keep": {
+    "text": "Explain the concept of defuzzification and discuss the commonly used defuzzification methods.",
+    "num": "15",
+    "sub": "a",
+    "marks": 9
+   },
+   "keep_part": "## Part A: Defuzzification\n\nDefuzzification converts the aggregated fuzzy output into a single crisp value.\n\n- **Centroid (centre of area)** - `z* = integral z mu(z) dz / integral mu(z) dz`; the most common method, smooth and representative of the shape.\n- **Bisector** - the vertical line dividing the area into two equal halves.\n- **Middle of maximum (MOM)** - midpoint of the range where `mu` is maximal.\n- **Largest/smallest of maximum (LOM/SOM)** - the extreme values with maximal membership.\n- **Height method** - the value with the highest membership.\n- **Weighted average** - for Sugeno outputs: `z* = sum(w_i z_i) / sum(w_i)` with rule firing strengths `w_i`.\n\nThe choice affects the smoothness and cost: the centroid is accurate but computationally heavier; the max-membership methods are cheap but lose information.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Part B: Composition operation in fuzzy relations",
+      "num": "16",
+      "sub": "",
+      "marks": 14,
+      "text": "Define composition operation in fuzzy relations. Two fuzzy relations R and S are given below. Obtain the composition T of these fuzzy relations using i) Max-min composition ii) Max-product composition. Consider the following two fuzzy sets T and R."
+     },
+     "content": "## Part B: Composition operation in fuzzy relations\n\nIf `R` is a fuzzy relation from X to Y and `S` from Y to Z, the composition `T = R o S` is a fuzzy relation from X to Z:\n\n- **Max-min**: `T(x,z) = max_y min( R(x,y), S(y,z) )`\n- **Max-product**: `T(x,z) = max_y ( R(x,y) . S(y,z) )`\n\nIt generalizes matrix multiplication with min/max replacing product/sum, and chains fuzzy inference (relation -> decision).\n\n## Part C: Example composition\n\nThe question's matrices were not extracted. Using the illustrative relations below (clearly illustrative, not the original data):\n\n```\nR = [0.4 0.6]      S = [0.5 0.8]\n    [0.7 0.3]          [0.9 0.2]\n```\n\n**(i) Max-min composition**\n\n```\nT[1][1] = max(min(0.4,0.5), min(0.6,0.9)) = max(0.4, 0.6) = 0.6\nT[1][2] = max(min(0.4,0.8), min(0.6,0.2)) = max(0.4, 0.2) = 0.4\nT[2][1] = max(min(0.7,0.5), min(0.3,0.9)) = max(0.5, 0.3) = 0.5\nT[2][2] = max(min(0.7,0.8), min(0.3,0.2)) = max(0.7, 0.2) = 0.7\nT = [0.6 0.4]\n    [0.5 0.7]\n```\n\n**(ii) Max-product composition**\n\n```\nU[1][1] = max(0.4x0.5, 0.6x0.9) = max(0.20, 0.54) = 0.54\nU[1][2] = max(0.4x0.8, 0.6x0.2) = max(0.32, 0.12) = 0.32\nU[2][1] = max(0.7x0.5, 0.3x0.9) = max(0.35, 0.27) = 0.35\nU[2][2] = max(0.7x0.8, 0.3x0.2) = max(0.56, 0.06) = 0.56\nU = [0.54 0.32]\n    [0.35 0.56]\n```\n\nMax-product gives smaller values when both memberships are low, while max-min is bounded by the strongest chain link; both preserve the relational structure.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26651,
+    "paper_id": 1640,
+    "section": "Part B",
+    "question_number": "11",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Describe the concept of hysteresis and drift in measuring instruments. Describe the working principle of a bevel protractor. What are slip gauges? Explain the process of checking slip gauges for surface quality. Explain the working principle of a micrometer. Give any 2 applications. Module Il",
+    "marks": null,
+    "module_number": 1,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "eb9af3ee5f4097638e066d04e00097f8a1608346f1c7b43203b2e1ce0d91710a",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:38.003713+00:00",
+    "answer_id": 25477,
+    "content_md": "## Hysteresis\n\nHysteresis is the difference between the output readings for the same input when that input is approached from opposite directions - up-scale and down-scale. The calibration curve then forms a loop, and the widest part of the loop is the hysteresis error, usually quoted as a percentage of full-scale output:\n\n$H = (\\Delta O_{max} / O_{FS}) \\times 100\\%$\n\nCauses include elastic deformation and play in the mechanism, friction in bearings and slides, magnetic hysteresis in iron cores, backlash in gears and thermal effects. It limits repeatability and is checked by loading and unloading through the full range.\n\n## Drift\n\nDrift is a slow change in the output for a constant input over time, with the operating conditions otherwise unchanged. *Zero drift* shifts the whole characteristic (the offset changes), while *sensitivity (span) drift* changes its slope:\n\n$O(t) = K(t) I + C(t)$\n\nCauses include thermal expansion, aging and fatigue of materials, wear, humidity and ageing of electronic components. Remedies are temperature compensation, stable materials, adequate warm-up and periodic re-calibration.\n\n## Bevel protractor\n\nConstruction: a stock (base), a graduated circular dial carrying the main scale in degrees, a rotatable blade attached to a vernier plate, a clamp and an acute-angle attachment. The vernier has 12 divisions spanning 23\u00b0 of the main scale, giving a least count of 5 minutes (5').\n\nWorking: the stock is placed against one face of the angle and the blade against the other, then the blade is clamped. The angle is read as the main-scale value plus the vernier division that coincides:\n\n$\\theta = \\theta_{main} + n \\times 5'$\n\nIt measures angles from 0\u00b0 to 360\u00b0, and the acute-angle attachment extends its use to small angles. It is used for checking chamfers, tool angles, V-blocks and machine slides. Accuracy depends on clean, fully seated faces.\n\n## Slip gauges\n\nSlip gauges (gauge blocks) are hardened, stabilised and lapped steel (or carbide/ceramic) blocks whose opposite measuring faces are flat and parallel to high accuracy. They are end standards of length and are supplied in graded sets (e.g. 87 pieces) of nominal sizes, in grades 00, 0, 1 and 2. Several blocks are wrung together - they adhere by molecular attraction through a thin film - to build any required dimension. Uses: calibrating micrometers, callipers and dial gauges, setting comparators and sine bars, and checking other gauges.\n\n## Checking slip gauges for surface quality\n\n- *Visual examination:* look for scratches, burrs, nicks, rust and pits with a magnifier.\n- *Wringing test:* properly lapped surfaces wring and hold firmly; a poor finish or flatness prevents wringing.\n- *Flatness with an optical flat:* viewed in monochromatic light, a good face shows straight, parallel, evenly spaced fringes; curved or irregular fringes indicate a flatness error and dense fringes indicate roughness.\n- *Length comparison:* measure the central length against a master or with an interferometer at 20 \u00b0C to detect wear.\n- *Parallelism:* compare fringe patterns or comparator readings on opposite faces and at several positions.\n\n## Micrometer\n\nPrinciple: a screw-and-nut pair. The spindle screw has a pitch of 0.5 mm, so one turn advances it 0.5 mm; the thimble has 50 divisions, giving a least count of $0.5/50 = 0.01$ mm. Construction: a U-frame, anvil, spindle, barrel with the main (mm and half-mm) scale, thimble with the circular scale, a ratchet stop for constant measuring pressure and a lock.\n\nReading: $L = M + 0.01n$ mm, where M is the main-scale reading and n the thimble division.\n\nTwo applications: (1) measuring the external diameter, thickness or length of small components; (2) screw-thread micrometers for the pitch diameter of threads, and depth or inside micrometers for holes and slots.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T01:23:18.078437+00:00"
+   },
+   "keep": {
+    "text": "Describe the concept of hysteresis and drift in measuring instruments. Describe the working principle of a bevel protractor.",
+    "num": "11",
+    "sub": "",
+    "marks": 14
+   },
+   "keep_part": "## Hysteresis\n\nHysteresis is the difference between the output readings for the same input when that input is approached from opposite directions - up-scale and down-scale. The calibration curve then forms a loop, and the widest part of the loop is the hysteresis error, usually quoted as a percentage of full-scale output:\n\n$H = (\\Delta O_{max} / O_{FS}) \\times 100\\%$\n\nCauses include elastic deformation and play in the mechanism, friction in bearings and slides, magnetic hysteresis in iron cores, backlash in gears and thermal effects. It limits repeatability and is checked by loading and unloading through the full range.\n\n## Drift\n\nDrift is a slow change in the output for a constant input over time, with the operating conditions otherwise unchanged. *Zero drift* shifts the whole characteristic (the offset changes), while *sensitivity (span) drift* changes its slope:\n\n$O(t) = K(t) I + C(t)$\n\nCauses include thermal expansion, aging and fatigue of materials, wear, humidity and ageing of electronic components. Remedies are temperature compensation, stable materials, adequate warm-up and periodic re-calibration.\n\n## Bevel protractor\n\nConstruction: a stock (base), a graduated circular dial carrying the main scale in degrees, a rotatable blade attached to a vernier plate, a clamp and an acute-angle attachment. The vernier has 12 divisions spanning 23\u00b0 of the main scale, giving a least count of 5 minutes (5').\n\nWorking: the stock is placed against one face of the angle and the blade against the other, then the blade is clamped. The angle is read as the main-scale value plus the vernier division that coincides:\n\n$\\theta = \\theta_{main} + n \\times 5'$\n\nIt measures angles from 0\u00b0 to 360\u00b0, and the acute-angle attachment extends its use to small angles. It is used for checking chamfers, tool angles, V-blocks and machine slides. Accuracy depends on clean, fully seated faces.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Slip gauges",
+      "num": "12",
+      "sub": "",
+      "marks": 14,
+      "text": "What are slip gauges? Explain the process of checking slip gauges for surface quality. Explain the working principle of a micrometer. Give any 2 applications."
+     },
+     "content": "## Slip gauges\n\nSlip gauges (gauge blocks) are hardened, stabilised and lapped steel (or carbide/ceramic) blocks whose opposite measuring faces are flat and parallel to high accuracy. They are end standards of length and are supplied in graded sets (e.g. 87 pieces) of nominal sizes, in grades 00, 0, 1 and 2. Several blocks are wrung together - they adhere by molecular attraction through a thin film - to build any required dimension. Uses: calibrating micrometers, callipers and dial gauges, setting comparators and sine bars, and checking other gauges.\n\n## Checking slip gauges for surface quality\n\n- *Visual examination:* look for scratches, burrs, nicks, rust and pits with a magnifier.\n- *Wringing test:* properly lapped surfaces wring and hold firmly; a poor finish or flatness prevents wringing.\n- *Flatness with an optical flat:* viewed in monochromatic light, a good face shows straight, parallel, evenly spaced fringes; curved or irregular fringes indicate a flatness error and dense fringes indicate roughness.\n- *Length comparison:* measure the central length against a master or with an interferometer at 20 \u00b0C to detect wear.\n- *Parallelism:* compare fringe patterns or comparator readings on opposite faces and at several positions.\n\n## Micrometer\n\nPrinciple: a screw-and-nut pair. The spindle screw has a pitch of 0.5 mm, so one turn advances it 0.5 mm; the thimble has 50 divisions, giving a least count of $0.5/50 = 0.01$ mm. Construction: a U-frame, anvil, spindle, barrel with the main (mm and half-mm) scale, thimble with the circular scale, a ratchet stop for constant measuring pressure and a lock.\n\nReading: $L = M + 0.01n$ mm, where M is the main-scale reading and n the thimble division.\n\nTwo applications: (1) measuring the external diameter, thickness or length of small components; (2) screw-thread micrometers for the pitch diameter of threads, and depth or inside micrometers for holes and slots.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26653,
+    "paper_id": 1640,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Explain the working principle of load cells and discuss different types of load cells used for force measurement. Explain how power is measured using a dynamometer. Describe the construction and operation of a torsion bar dynamometer with a neat sketch. Module Ill",
+    "marks": null,
+    "module_number": 1,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "5cc41493dda459045f954acfd84beb419d94e79fdbed3006e60a804e629d42db",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:38.003714+00:00",
+    "answer_id": 25479,
+    "content_md": "## Load cells\n\nA load cell is a force transducer in which an elastic element carries the load and strain gauges (or another sensing principle) convert its deformation into a measurable signal. For a column of area A, $\\varepsilon = F/(AE)$; for a cantilever, $\\varepsilon = 6FL/(Ebt^2)$. The gauges form a Wheatstone bridge whose output is calibrated against dead weights.\n\nTypes of load cells:\n\n1. **Strain-gauge load cell** - the most common; beam, column, ring or shear-web elements; accurate and stable, used in weighing scales and testing machines.\n2. **Hydraulic load cell** - force is applied to oil in a chamber and read as pressure by a gauge; no electrical supply needed; used in heavy weighing and presses.\n3. **Pneumatic load cell** - force is balanced by air pressure acting on a diaphragm; used in process control and hazardous areas.\n4. **Piezoelectric load cell** - a quartz crystal produces charge proportional to force; excellent for dynamic forces, poor for static ones.\n5. **Inductive/capacitive load cells** - force changes an air gap or inductance; used where that sensing circuit is convenient.\n\n## Power measurement with a dynamometer\n\nPower is torque multiplied by angular speed:\n\n$P = 2\\pi N T / 60$\n\nwhere T is in N\u00b7m, N in rpm and P in watts. An absorption dynamometer loads the engine and measures the reaction torque (e.g. prony brake, $T = W L$); a transmission dynamometer measures the torque in the shaft itself.\n\n## Torsion bar dynamometer\n\nConstruction: a torsion bar of known polar moment J and shear modulus G is coupled between the driving shaft and the load. Two measuring stations a distance L apart carry discs (or one carries a mirror and a toothed wheel). The twist \u03b8 between them is read by a stroboscope, an optical lever, or strain gauges bonded at 45\u00b0 to the axis and connected through slip rings.\n\nWorking: the bar transmits the torque, so $T = GJ\\theta/L$. Speed N is measured with a tachometer, and $P = 2\\pi N T / 60$. Because the power passes through to the load, this is a transmission method suitable for large powers. Errors arise from temperature changes in G, shaft bending and the accuracy of \u03b8.\n\nSketch:\n\n```\nengine \u2500\u2500 disc A \u2500\u2500 torsion bar (length L) \u2500\u2500 disc B \u2500\u2500 load\n            \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 twist \u03b8 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n       (read with stroboscope, mirror or strain gauges)\n```\n\nThe torsion-bar method is compact and accurate, but the bar must be calibrated and protected from overload and temperature variation.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T01:23:18.07844+00:00"
+   },
+   "keep": {
+    "text": "Explain the working principle of load cells and discuss different types of load cells used for force measurement.",
+    "num": "13",
+    "sub": "b",
+    "marks": 7
+   },
+   "keep_part": "## Load cells\n\nA load cell is a force transducer in which an elastic element carries the load and strain gauges (or another sensing principle) convert its deformation into a measurable signal. For a column of area A, $\\varepsilon = F/(AE)$; for a cantilever, $\\varepsilon = 6FL/(Ebt^2)$. The gauges form a Wheatstone bridge whose output is calibrated against dead weights.\n\nTypes of load cells:\n\n1. **Strain-gauge load cell** - the most common; beam, column, ring or shear-web elements; accurate and stable, used in weighing scales and testing machines.\n2. **Hydraulic load cell** - force is applied to oil in a chamber and read as pressure by a gauge; no electrical supply needed; used in heavy weighing and presses.\n3. **Pneumatic load cell** - force is balanced by air pressure acting on a diaphragm; used in process control and hazardous areas.\n4. **Piezoelectric load cell** - a quartz crystal produces charge proportional to force; excellent for dynamic forces, poor for static ones.\n5. **Inductive/capacitive load cells** - force changes an air gap or inductance; used where that sensing circuit is convenient.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Power measurement with a dynamometer",
+      "num": "14",
+      "sub": "",
+      "marks": 14,
+      "text": "Explain how power is measured using a dynamometer. Describe the construction and operation of a torsion bar dynamometer with a neat sketch."
+     },
+     "content": "## Power measurement with a dynamometer\n\nPower is torque multiplied by angular speed:\n\n$P = 2\\pi N T / 60$\n\nwhere T is in N\u00b7m, N in rpm and P in watts. An absorption dynamometer loads the engine and measures the reaction torque (e.g. prony brake, $T = W L$); a transmission dynamometer measures the torque in the shaft itself.\n\n## Torsion bar dynamometer\n\nConstruction: a torsion bar of known polar moment J and shear modulus G is coupled between the driving shaft and the load. Two measuring stations a distance L apart carry discs (or one carries a mirror and a toothed wheel). The twist \u03b8 between them is read by a stroboscope, an optical lever, or strain gauges bonded at 45\u00b0 to the axis and connected through slip rings.\n\nWorking: the bar transmits the torque, so $T = GJ\\theta/L$. Speed N is measured with a tachometer, and $P = 2\\pi N T / 60$. Because the power passes through to the load, this is a transmission method suitable for large powers. Errors arise from temperature changes in G, shaft bending and the accuracy of \u03b8.\n\nSketch:\n\n```\nengine \u2500\u2500 disc A \u2500\u2500 torsion bar (length L) \u2500\u2500 disc B \u2500\u2500 load\n            \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 twist \u03b8 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n       (read with stroboscope, mirror or strain gauges)\n```\n\nThe torsion-bar method is compact and accurate, but the bar must be calibrated and protected from overload and temperature variation.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26654,
+    "paper_id": 1640,
+    "section": "Part B",
+    "question_number": "15",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Explain the construction and working principle of a resistive potentiometer. Compare mechanical tachometer with electrical and photoelectric tachometers in terms of accuracy and application. Describe the working principle and construction of a Linear Variable Differential Transformer (LVDT). How does it measure linear displacement, and what are its advantages?",
+    "marks": null,
+    "module_number": 1,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "faf8d5457c7e2a0fb1e4923a72db1dd926d8aab19693b1612b1411c6bd0eee6b",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:38.003715+00:00",
+    "answer_id": 25480,
+    "content_md": "## Resistive potentiometer\n\nConstruction: a resistive track (wire wound on a former, or a resistive film) with a sliding wiper moved by the displacement, and a supply connected across the track. It is connected as a voltage divider.\n\nWorking: if the wiper has moved a fraction x/L of the track length, the open-circuit output is $V_o = V_e x/L$. It measures linear or angular displacement and is widely used in pressure gauges, actuator feedback and position sensors. Advantages: simple, passive, large output, low cost. Limitations: wiper friction and wear, finite resolution (turns of wire), limited life, loading error unless the indicator resistance is very high, and noise from a dirty track.\n\n## Comparison of tachometers\n\n| Type | Principle | Accuracy | Applications |\n|---|---|---|---|\n| Mechanical | Centrifugal masses deflect a pointer against a spring | Typically 1-2 % | Engine and machine test, local indication |\n| Electrical | Tachogenerator EMF proportional to speed | Typically 0.5-1 % | Remote indication, closed-loop speed control |\n| Photoelectric | Slotted disc interrupts a light beam; pulses counted | High, often 0.1 % or better | Small shafts, digital readout, non-contact lab use |\n\nMechanical tachometers are cheap and self-powered but less accurate and only local. Electrical and photoelectric ones are more accurate, allow remote or digital readout and are preferred for control systems.\n\n## LVDT\n\nConstruction: a cylindrical former carries a primary winding at the centre and two identical secondary windings placed symmetrically on either side. A soft-iron core, attached to the member whose displacement is to be measured, slides inside.\n\nWorking: the primary is excited by an AC supply (a few volts, 50 Hz to 10 kHz). The core couples the primary flux into both secondaries. When the core is exactly central, the induced voltages are equal, so the differential output is zero:\n\n$e_o = e_1 - e_2 = 0$\n\nWhen the core moves toward one secondary, that secondary's voltage increases and the other's decreases, giving an output amplitude proportional to displacement and a phase that reverses with direction:\n\n$e_o = K x$ (within the linear range)\n\nA phase-sensitive demodulator converts this into a signed DC output.\n\nAdvantages: high linearity, practically infinite resolution, no contact or wear, rugged and highly sensitive, and it indicates direction. Limitations: it needs AC excitation and demodulation, is temperature-sensitive, has limited core travel, and the core mass affects dynamic response.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T01:23:18.078441+00:00"
+   },
+   "keep": {
+    "text": "Explain the construction and working principle of a resistive potentiometer. Compare mechanical tachometer with electrical and photoelectric tachometers in terms of accuracy and application.",
+    "num": "15",
+    "sub": "",
+    "marks": 14
+   },
+   "keep_part": "## Resistive potentiometer\n\nConstruction: a resistive track (wire wound on a former, or a resistive film) with a sliding wiper moved by the displacement, and a supply connected across the track. It is connected as a voltage divider.\n\nWorking: if the wiper has moved a fraction x/L of the track length, the open-circuit output is $V_o = V_e x/L$. It measures linear or angular displacement and is widely used in pressure gauges, actuator feedback and position sensors. Advantages: simple, passive, large output, low cost. Limitations: wiper friction and wear, finite resolution (turns of wire), limited life, loading error unless the indicator resistance is very high, and noise from a dirty track.\n\n## Comparison of tachometers\n\n| Type | Principle | Accuracy | Applications |\n|---|---|---|---|\n| Mechanical | Centrifugal masses deflect a pointer against a spring | Typically 1-2 % | Engine and machine test, local indication |\n| Electrical | Tachogenerator EMF proportional to speed | Typically 0.5-1 % | Remote indication, closed-loop speed control |\n| Photoelectric | Slotted disc interrupts a light beam; pulses counted | High, often 0.1 % or better | Small shafts, digital readout, non-contact lab use |\n\nMechanical tachometers are cheap and self-powered but less accurate and only local. Electrical and photoelectric ones are more accurate, allow remote or digital readout and are preferred for control systems.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## LVDT",
+      "num": "16",
+      "sub": "a",
+      "marks": 14,
+      "text": "Describe the working principle and construction of a Linear Variable Differential Transformer (LVDT). How does it measure linear displacement, and what are its advantages?"
+     },
+     "content": "## LVDT\n\nConstruction: a cylindrical former carries a primary winding at the centre and two identical secondary windings placed symmetrically on either side. A soft-iron core, attached to the member whose displacement is to be measured, slides inside.\n\nWorking: the primary is excited by an AC supply (a few volts, 50 Hz to 10 kHz). The core couples the primary flux into both secondaries. When the core is exactly central, the induced voltages are equal, so the differential output is zero:\n\n$e_o = e_1 - e_2 = 0$\n\nWhen the core moves toward one secondary, that secondary's voltage increases and the other's decreases, giving an output amplitude proportional to displacement and a phase that reverses with direction:\n\n$e_o = K x$ (within the linear range)\n\nA phase-sensitive demodulator converts this into a signed DC output.\n\nAdvantages: high linearity, practically infinite resolution, no contact or wear, rugged and highly sensitive, and it indicates direction. Limitations: it needs AC excitation and demodulation, is temperature-sensitive, has limited core travel, and the core mass affects dynamic response.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26655,
+    "paper_id": 1640,
+    "section": "Part B",
+    "question_number": "17",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Describe the differences between accuracy and precision with suitable examples. Explain the working principle of a gear tooth vernier calliper. What are its applications. With a neat sketch explain gear tooth terminology. What are the main sources of errors in the manufacturing of gears, and how can they be minimized?",
+    "marks": null,
+    "module_number": 4,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "b7ec80cc9f0f1888ddd037ad96ef88d2cfbcd8791eeec0b2266b26bffe2170d9",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:38.003715+00:00",
+    "answer_id": 25481,
+    "content_md": "## Accuracy and precision\n\n- **Accuracy** is the closeness of a measured value to the true value. It is spoiled by systematic errors, such as a zero error or incorrect calibration.\n- **Precision** is the closeness of repeated measurements to one another - repeatability. It is spoiled by random errors, such as fluctuations in reading or in the environment.\n\nExamples: a vernier calliper with a 0.5 mm zero error may give very consistent repeated readings (precise) that are all wrong (inaccurate). A balance whose reading fluctuates by \u00b12 g around the true mass is accurate on average but imprecise. Target-shooting analogy: a tight group away from the bull's-eye is precise but inaccurate; scattered shots centred on the bull's-eye are accurate but imprecise. A good instrument must be both accurate and precise.\n\n## Gear tooth vernier calliper\n\nConstruction: two perpendicular slides - a vertical one for setting the chordal addendum height and a horizontal one with two measuring jaws for the chordal tooth thickness - each with a main scale and a vernier (least count typically 0.02 mm).\n\nWorking: for a spur gear of module m and z teeth, the chordal tooth thickness at the pitch circle and the corresponding chordal addendum are:\n\n$t_c = m z \\sin(90\u00b0/z)$\n\n$h_c = m [1 + (z/2)(1 - \\cos(90\u00b0/z))]$\n\nThe vertical slide is set to $h_c$, the jaws are placed on opposite flanks of the tooth, and $t_c$ is read on the horizontal scale. Comparing the measured value with the theoretical one gives the tooth-thickness error.\n\nApplications: checking tooth thickness and hence backlash during gear manufacture, and assessing wear in gears in service. It is limited to external spur gears with accessible teeth and gives chordal, not normal, thickness.\n\n## Gear tooth terminology\n\n```\n        addendum a\n      \u2571\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2500\u2500\u256f   face    \u2570\u2500\u2500\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 pitch circle\n      \u2572  flank  \u2571\n       \u2572\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2571\n        dedendum b\n```\n\n| Term | Meaning |\n|---|---|\n| Pitch circle | Reference circle on which the gear is proportioned |\n| Module m | m = d/z, pitch diameter per tooth, the basic size unit |\n| Circular pitch p | Arc between corresponding points of adjacent teeth, p = \u03c0m |\n| Diametral pitch P | Teeth per unit diameter, P = 1/m (inch system) |\n| Addendum a | Radial height of the tooth above the pitch circle, a = m |\n| Dedendum b | Radial depth below the pitch circle, b = 1.25m |\n| Whole depth | a + b = 2.25m |\n| Clearance | b - a = 0.25m |\n| Pressure angle \u03c6 | Angle between the tooth profile and the common tangent, usually 20\u00b0 |\n| Base circle | Circle from which the involute is generated, d_b = d cos \u03c6 |\n| Backlash | Clearance between mating teeth measured along the pitch circle |\n\n## Errors in gear manufacturing and their minimization\n\n1. **Tooth thickness error** - wrong cutter depth or cutter wear. Minimize by accurate setting and by measuring with a gear tooth vernier.\n2. **Pitch errors** - single and cumulative errors from the indexing mechanism. Minimize with an accurate hobbing/shaping machine and a precise master worm wheel.\n3. **Profile (involute) error** - incorrect or worn cutter, wrong pressure angle. Use the correct sharp cutter and inspect with an involute tester.\n4. **Runout and eccentricity** - blank or arbor not truly centred. Check and correct runout before cutting.\n5. **Lead (helix) error** in helical gears - wrong machine gearing or lead setting.\n6. **Heat-treatment distortion** - control quenching and grind after hardening.\n\nInspection with a master gear (rolling test), involute tester, pitch tester and lead tester closes the loop, while post-hardening grinding removes distortion and restores accuracy.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T01:23:18.078442+00:00"
+   },
+   "keep": {
+    "text": "Describe the differences between accuracy and precision with suitable examples. Explain the working principle of a gear tooth vernier calliper. What are its applications.",
+    "num": "17",
+    "sub": "",
+    "marks": 14
+   },
+   "keep_part": "## Accuracy and precision\n\n- **Accuracy** is the closeness of a measured value to the true value. It is spoiled by systematic errors, such as a zero error or incorrect calibration.\n- **Precision** is the closeness of repeated measurements to one another - repeatability. It is spoiled by random errors, such as fluctuations in reading or in the environment.\n\nExamples: a vernier calliper with a 0.5 mm zero error may give very consistent repeated readings (precise) that are all wrong (inaccurate). A balance whose reading fluctuates by \u00b12 g around the true mass is accurate on average but imprecise. Target-shooting analogy: a tight group away from the bull's-eye is precise but inaccurate; scattered shots centred on the bull's-eye are accurate but imprecise. A good instrument must be both accurate and precise.\n\n## Gear tooth vernier calliper\n\nConstruction: two perpendicular slides - a vertical one for setting the chordal addendum height and a horizontal one with two measuring jaws for the chordal tooth thickness - each with a main scale and a vernier (least count typically 0.02 mm).\n\nWorking: for a spur gear of module m and z teeth, the chordal tooth thickness at the pitch circle and the corresponding chordal addendum are:\n\n$t_c = m z \\sin(90\u00b0/z)$\n\n$h_c = m [1 + (z/2)(1 - \\cos(90\u00b0/z))]$\n\nThe vertical slide is set to $h_c$, the jaws are placed on opposite flanks of the tooth, and $t_c$ is read on the horizontal scale. Comparing the measured value with the theoretical one gives the tooth-thickness error.\n\nApplications: checking tooth thickness and hence backlash during gear manufacture, and assessing wear in gears in service. It is limited to external spur gears with accessible teeth and gives chordal, not normal, thickness.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Gear tooth terminology",
+      "num": "18",
+      "sub": "",
+      "marks": 14,
+      "text": "With a neat sketch explain gear tooth terminology. What are the main sources of errors in the manufacturing of gears, and how can they be minimized?"
+     },
+     "content": "## Gear tooth terminology\n\n```\n        addendum a\n      \u2571\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2500\u2500\u256f   face    \u2570\u2500\u2500\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 pitch circle\n      \u2572  flank  \u2571\n       \u2572\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2571\n        dedendum b\n```\n\n| Term | Meaning |\n|---|---|\n| Pitch circle | Reference circle on which the gear is proportioned |\n| Module m | m = d/z, pitch diameter per tooth, the basic size unit |\n| Circular pitch p | Arc between corresponding points of adjacent teeth, p = \u03c0m |\n| Diametral pitch P | Teeth per unit diameter, P = 1/m (inch system) |\n| Addendum a | Radial height of the tooth above the pitch circle, a = m |\n| Dedendum b | Radial depth below the pitch circle, b = 1.25m |\n| Whole depth | a + b = 2.25m |\n| Clearance | b - a = 0.25m |\n| Pressure angle \u03c6 | Angle between the tooth profile and the common tangent, usually 20\u00b0 |\n| Base circle | Circle from which the involute is generated, d_b = d cos \u03c6 |\n| Backlash | Clearance between mating teeth measured along the pitch circle |\n\n## Errors in gear manufacturing and their minimization\n\n1. **Tooth thickness error** - wrong cutter depth or cutter wear. Minimize by accurate setting and by measuring with a gear tooth vernier.\n2. **Pitch errors** - single and cumulative errors from the indexing mechanism. Minimize with an accurate hobbing/shaping machine and a precise master worm wheel.\n3. **Profile (involute) error** - incorrect or worn cutter, wrong pressure angle. Use the correct sharp cutter and inspect with an involute tester.\n4. **Runout and eccentricity** - blank or arbor not truly centred. Check and correct runout before cutting.\n5. **Lead (helix) error** in helical gears - wrong machine gearing or lead setting.\n6. **Heat-treatment distortion** - control quenching and grind after hardening.\n\nInspection with a master gear (rolling test), involute tester, pitch tester and lead tester closes the loop, while post-hardening grinding removes distortion and restores accuracy.\n"
+    }
+   ]
+  }
+ ]
+}

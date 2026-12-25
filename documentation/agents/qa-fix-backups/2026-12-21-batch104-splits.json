@@ -1,0 +1,80 @@
+[
+  {
+    "question": {
+      "id": 21964,
+      "paper_id": 1405,
+      "section": "Part B",
+      "question_number": "12",
+      "subquestion": "b",
+      "choice_group": null,
+      "question_text": "What is a glare? How it is classified Module ll l3 a) With neat diagram explain the measurement of M.S.C.P by integrating sphere (7)",
+      "marks": null,
+      "module_number": 1,
+      "topic": null,
+      "question_type": "theory",
+      "has_figure": false,
+      "source_page": 1,
+      "verification_status": "needs_review",
+      "question_hash": "62145f6b474b7a0975b1017a87a50f773f4fa10d0aa8850a877e95ac71cf57ea"
+    },
+    "answer": {
+      "id": 23160,
+      "content_md": "## Glare\n\n**Definition:** glare is the sensation produced by luminance in the visual field that is greater than the luminance to which the eyes are adapted, causing discomfort, annoyance or loss of visibility. It depends on the luminance of the source, its size and position in the field of view, and the background luminance.\n\n**Classification:**\n\n- **Discomfort glare:** causes annoyance or discomfort without necessarily reducing visibility (a bright window); rated by UGR or glare index.\n- **Disability glare:** reduces the ability to see detail (oncoming headlights) through scattered light in the eye.\n- **Direct glare:** from a luminous source directly in the field of view.\n- **Reflected glare:** light reflected from a glossy surface into the eye (veiling reflections).\n\n## Measurement of MSCP with an integrating sphere\n\n```\n      +----------------------------------+\n      |        integrating sphere        |\n      |   (inner surface: white, matte)  |\n      |                                  |\n      |   O  lamp at the centre          |\n      |      |                           |\n      |      [] baffle                   |\n      |                                  |\n      +---------[ window ]---------------+\n                    | photocell -> meter\n```\n\n**Working:** the hollow Ulbricht sphere is coated inside with a highly reflecting, perfectly diffusing white paint (magnesium oxide or barium sulphate). The lamp is mounted at its centre, and baffles prevent direct light from reaching the window. Because of the many reflections, the illuminance at the window is proportional to the total flux emitted by the lamp in all directions.\n\nThe total flux is obtained by comparison with a standard lamp (substitution method), and the mean spherical candle power follows from\n\nMSCP = Phi / (4 pi)\n\nThe sphere therefore gives MSCP from a single measurement, whereas a photometric bench measures one direction at a time.",
+      "provider": "opencode",
+      "model": "SubQ Savant 1.4",
+      "prompt_version": "authored-v1",
+      "quality_status": "ai_generated",
+      "review_status": "not_reviewed",
+      "references": []
+    },
+    "figures": [
+      {
+        "id": 21922,
+        "file_path": "/figures/snippets/paper-1405/q21964.png?v=1797663159",
+        "caption": "Original question paper snippet (page 1)",
+        "kind": "snippet",
+        "source_page": 1,
+        "verification_status": "auto_cropped"
+      }
+    ]
+  },
+  {
+    "question": {
+      "id": 21995,
+      "paper_id": 1406,
+      "section": "Part B",
+      "question_number": "15",
+      "subquestion": "a",
+      "choice_group": null,
+      "question_text": "Explain in detail the, disk-type and plunger-type solenoid actuator configurations. ]6 a) Describe the construction and working ofa long-stroke solenoid fuel pump. 7",
+      "marks": 14,
+      "module_number": 3,
+      "topic": null,
+      "question_type": "theory",
+      "has_figure": false,
+      "source_page": 2,
+      "verification_status": "auto_extracted",
+      "question_hash": "c21918ffd8898a6a9c62466e594a5c83ee44fbf203bbad965f019ab7c6eb1b9c"
+    },
+    "answer": {
+      "id": 24081,
+      "content_md": "## Disk-type and plunger-type solenoid actuators, and the long-stroke solenoid fuel pump\n\n### Solenoid basics\n\nA solenoid converts coil current into a magnetic pull on a ferromagnetic armature. Its static force is\n\n$$F = \\frac{1}{2}\\,B^2\\,\\frac{A}{\\mu_0}\\,\\ \\text{(attractive force on the pole face)}$$\n\nso the force rises with flux density and pole area, and falls steeply as the air gap grows. This force-gap behaviour explains the different geometries.\n\n### Plunger-type solenoid\n\n```\n coil ====    ====\n ====  |||||||||||  ====  <- coil\n ====  |||||||||||  ====\n        [plunger] -->  axial motion\n         |     |\n        spring stop\n```\n\nThe armature is a solid cylinder (plunger) that slides axially inside or beside the coil. Advantages: long usable stroke (several mm to cm), simple construction, high pull force at the closed position. Disadvantages: force falls roughly as $1/g^2$ with gap $g$, side-pull and friction if the plunger is not guided, and the mass limits speed. Used in valves, starters, locks and fuel pumps.\n\n### Disk-type solenoid\n\n```\n     [ coil: flat annular winding ]\n       ////////////////////////\n      [ disk armature ]  <- flat plate attracted axially\n       ////////////////////////\n            short air gap\n```\n\nThe armature is a flat disc attracted to the pole face of a short, large-diameter coil. Advantages: large pole area for the same volume gives high force with a very short stroke (0.1-2 mm), fast response because of small moving mass, compact flat shape. Disadvantages: very short stroke, hence often combined with a lever or inclined ball race to convert pull into rotation (disk rotary actuator). Used in injectors, small valves, relays and rotary solenoids.\n\n### Long-stroke solenoid fuel pump\n\n```\n fuel in --> [ check valve ] --> [ pump chamber ] --> [ check valve ] --> fuel out\n                                   |  plunger (long stroke)\n                                   v\n                              [ solenoid coil ]  <-- [ return spring ]\n```\n\nA long-stroke solenoid pump uses the solenoid to pull a plunger over a long distance against a spring, then releases it, so the spring drives the plunger back and pressurises the fuel. Inlet and outlet check valves (one-way) let fuel enter on the suction stroke and leave pressurised on the delivery stroke. The coil is driven by pulses (often from a relay or electronic unit) synchronised with the engine. The long stroke gives a useful displaced volume per pulse, while the spring controls the delivery pressure. Limitations: the pull force at long gaps is small, so the pump is best suited to low pressures (lift pumps, carburettor feed), and it can be noisy and wear-prone. Modern vehicles often replace it with a rotary electric pump, but the same principle survives in dosing solenoids and injector actuators.\n\n**Comparison:** plunger = long stroke, moderate force; disk = short stroke, high force, fast; long-stroke pump = plunger geometry optimised for volume per pulse rather than high pressure.",
+      "provider": "opencode",
+      "model": "SubQ Savant 1.4",
+      "prompt_version": "authored-v1",
+      "quality_status": "ai_generated",
+      "review_status": "not_reviewed",
+      "references": []
+    },
+    "figures": [
+      {
+        "id": 21953,
+        "file_path": "/figures/snippets/paper-1406/q21995.png?v=1797663159",
+        "caption": "Original question paper snippet (page 2)",
+        "kind": "snippet",
+        "source_page": 2,
+        "verification_status": "auto_cropped"
+      }
+    ]
+  }
+]

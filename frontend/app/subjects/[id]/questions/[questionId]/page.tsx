@@ -5,13 +5,14 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import {
   AlertTriangle, ArrowLeft, ArrowRight, Bookmark, BookmarkCheck, Check, CheckCircle2,
-  ChevronLeft, ChevronRight,
+  ChevronLeft, ChevronRight, Youtube,
 } from "lucide-react";
 import { api } from "@/lib/api";
 import { useAuth } from "@/components/providers";
 import type { QuestionItem, QuestionPage } from "@/lib/types";
 import { Badge, Button, LoadingBlock, cn } from "@/components/ui";
 import { Markdown } from "@/components/markdown";
+import { QuestionSnippet } from "@/components/question-snippet";
 
 interface SubjectDetail {
   id: number;
@@ -31,6 +32,7 @@ export default function QuestionAnswerPage() {
   const [question, setQuestion] = useState<QuestionItem | null>(null);
   const [paperQuestions, setPaperQuestions] = useState<QuestionItem[]>([]);
   const [subject, setSubject] = useState<SubjectDetail | null>(null);
+  const [topicVideo, setTopicVideo] = useState<{ title: string; url: string; channel?: string } | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
 
@@ -38,6 +40,9 @@ export default function QuestionAnswerPage() {
     if (!questionId) return;
     api<QuestionItem>(`/api/questions/${questionId}`).then(setQuestion).catch(() => {});
     api<SubjectDetail>(`/api/subjects/${subjectId}`).then(setSubject).catch(() => {});
+    api<{ video: { title: string; url: string; channel?: string } | null }>(
+      `/api/questions/${questionId}/topic-video`
+    ).then((d) => setTopicVideo(d.video)).catch(() => setTopicVideo(null));
   }, [questionId, subjectId]);
 
   useEffect(() => {
@@ -94,12 +99,12 @@ export default function QuestionAnswerPage() {
     return Array.from(map.entries());
   }, [paperQuestions]);
 
-  if (!question) return <div className="mx-auto max-w-6xl px-4 py-8"><LoadingBlock /></div>;
+  if (!question) return <div className="mx-auto min-w-0 max-w-6xl px-3 py-8"><LoadingBlock /></div>;
 
   const session = `${question.exam_month} ${question.exam_year}`;
 
   return (
-    <div className="mx-auto max-w-[1180px] px-4 py-5 sm:px-6">
+    <div className="mx-auto min-w-0 max-w-[1180px] px-3 py-5 sm:px-6">
       <nav className="text-[12px] text-ink-muted" aria-label="Breadcrumb">
         <Link href="/subjects" className="text-link hover:underline">Subjects</Link>
         <span className="mx-1.5">/</span>
@@ -116,7 +121,7 @@ export default function QuestionAnswerPage() {
         {/* Main reading card */}
         <article className="rounded-card border border-line bg-paper p-5 sm:p-7">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line-subtle pb-3">
-            <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-ink-muted">
+            <div className="flex flex-wrap items-center gap-1.5 text-[12px] text-ink-muted">
               <span className="rounded bg-brand-info px-1.5 py-0.5 font-semibold text-brand">
                 Q{question.question_number}{question.subquestion || ""}
               </span>
@@ -134,10 +139,25 @@ export default function QuestionAnswerPage() {
           </h1>
 
           <section className="mt-3" aria-label="Original question">
-            <Markdown>{question.question_text}</Markdown>
+            <QuestionSnippet text={question.question_text} figures={question.figures} />
           </section>
 
           <div className="my-6 border-t border-line" />
+
+          {topicVideo && (
+            <div className="mb-5">
+              <a
+                href={topicVideo.url}
+                target="_blank"
+                rel="noreferrer"
+                title={topicVideo.title}
+                className="inline-flex max-w-full items-center gap-1.5 rounded-md border border-line bg-paper px-2.5 py-1.5 text-[12px] font-medium text-ink transition-colors hover:bg-surface"
+              >
+                <Youtube className="h-3.5 w-3.5 shrink-0 text-red-500" />
+                <span className="min-w-0 truncate">Watch topic class: {topicVideo.title}</span>
+              </a>
+            </div>
+          )}
 
           <section aria-label="Model answer">
             <h2 className="text-[18px] font-semibold text-ink">Model answer</h2>
@@ -146,14 +166,14 @@ export default function QuestionAnswerPage() {
                 <div className="mt-2">
                   <Markdown>{question.answer.content_md}</Markdown>
                 </div>
-                <p className="mt-4 rounded-md bg-surface px-3 py-2 text-[11px] leading-5 text-ink-muted">
+                <p className="mt-4 rounded-md bg-surface px-3 py-2 text-[12px] leading-5 text-ink-muted">
                   {question.answer.notice}
                   {question.answer.quality_status === "requires_review" && " This answer is flagged for review."}
                 </p>
               </>
             ) : (
               <p className="mt-2 rounded-md bg-warn-bg px-3 py-2 text-[13px] text-warn-text">
-                Answer is currently being prepared.
+                No answer is available for this question yet.
               </p>
             )}
           </section>
@@ -193,9 +213,9 @@ export default function QuestionAnswerPage() {
         {/* Paper navigator */}
         <aside className="lg:sticky lg:top-20 lg:self-start">
           <div className="rounded-card border border-line bg-paper p-4">
-            <p className="text-[11px] text-ink-muted">{subject?.code} · {session}</p>
+            <p className="text-[12px] text-ink-muted">{subject?.code} · {session}</p>
             <h2 className="mt-0.5 text-[16px] font-semibold text-ink">Paper navigator</h2>
-            <div className="mt-2 flex items-center justify-between border-b border-line-subtle pb-2 text-[11px]">
+            <div className="mt-2 flex items-center justify-between border-b border-line-subtle pb-2 text-[12px]">
               {prev ? (
                 <Link href={`/subjects/${subjectId}/questions/${prev.id}`}
                   className="flex items-center gap-0.5 text-link hover:underline">
@@ -214,7 +234,7 @@ export default function QuestionAnswerPage() {
               {groups.map(([section, items], groupIndex) => (
                 <div key={section}>
                   {groupIndex > 0 && <div className="mb-2 border-t border-line-subtle" />}
-                  <p className="py-1 text-[10px] font-semibold uppercase tracking-wide text-ink-muted">
+                  <p className="py-1 text-[11px] font-semibold uppercase tracking-wide text-ink-muted">
                     {section}{items[0]?.marks != null ? ` · ${items[0].marks} marks` : ""}
                   </p>
                   <ul className="space-y-0.5">
@@ -229,7 +249,7 @@ export default function QuestionAnswerPage() {
                                 ? "bg-brand-selected font-medium text-brand"
                                 : "text-ink-body hover:bg-surface"
                             )}>
-                            <span className={cn("min-w-[26px] text-[11px]", active ? "text-brand" : "text-ink-muted")}>
+                            <span className={cn("min-w-[26px] text-[12px]", active ? "text-brand" : "text-ink-muted")}>
                               Q{q.question_number}{q.subquestion || ""}
                             </span>
                             <span className="truncate">{topicOf(q)}</span>

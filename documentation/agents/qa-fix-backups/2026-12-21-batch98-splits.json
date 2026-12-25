@@ -1,0 +1,86 @@
+{
+ "batch": 98,
+ "date": "2026-12-21",
+ "splits": [
+  {
+   "question": {
+    "id": 21375,
+    "paper_id": 1368,
+    "section": "Part B",
+    "question_number": "16",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Write a short note on regenerative braking control of choppers. Module lV l7 a) Explain the working of 3-phase bridge inverter with R load and 1200 conductisn (12) mode using circuit diagram and waveforms.",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "semantic_cluster_id": null,
+    "answer_id": 25263,
+    "content_md": "## (a) Regenerative braking control of choppers\n\nWhen a DC motor is braked, it runs as a generator with emf $E$; the kinetic energy can be returned to the source instead of being wasted in a resistor. A **Type B (step-up) chopper** is used:\n\n- The chopper switch $CH$ is connected across the armature. When $CH$ is ON, the generator is short-circuited and the armature current (and the energy stored in the armature inductance) rises.\n- When $CH$ is OFF, the inductive current is forced through diode $D$ into the supply, provided the boosted voltage $E/(1-\\alpha)$ exceeds $V_s$.\n- The average current, and hence the braking torque, is controlled by the duty cycle $\\alpha$; braking stops as the motor slows and $E$ falls below $V_s(1-\\alpha)$.\n\nThe chopper therefore controls the braking torque while recovering energy \u2013 used in battery vehicles and traction. With a braking resistor instead of the supply, the same circuit is a dynamic braking regulator.\n\n## (b) Three-phase bridge inverter with R load in 120\u00b0 conduction mode\n\nThe bridge has six SCRs ($T_1$\u2013$T_6$), each conducting for 120\u00b0, so exactly two devices conduct at any instant. The firing sequence is $T_6T_1$, $T_1T_2$, $T_2T_3$, $T_3T_4$, $T_4T_5$, $T_5T_6$, each pair for 60\u00b0.\n\n**Waveforms**\n\n- Each phase terminal is connected to the positive rail for 120\u00b0, to the negative rail for 120\u00b0, and floats for 120\u00b0.\n- With a star-connected R load, each phase (line-to-neutral) voltage is $+V_s/2$ for 120\u00b0, $-V_s/2$ for 120\u00b0 and 0 for 120\u00b0; its RMS value is $V_s\\sqrt{1/6} \\approx 0.408V_s$.\n- The line voltage is a six-step waveform with levels $\\pm V_s$ and $\\pm V_s/2$; its RMS value is $V_s/\\sqrt{2} \\approx 0.707V_s$.\n- The output frequency is set by the firing rate; six commutations occur per cycle.\n\n**Merits and demerits**: only two devices conduct at a time, so the risk of a short circuit through one leg is lower than in the 180\u00b0 mode, but the voltage utilisation is lower and the harmonic distortion is higher. It is used where safe commutation matters, e.g. in thyristor inverters.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 21333,
+     "question_id": 21375,
+     "file_path": "/figures/snippets/paper-1368/q21375.png?v=1797663155",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## (a) Regenerative braking control of choppers\n\nWhen a DC motor is braked, it runs as a generator with emf $E$; the kinetic energy can be returned to the source instead of being wasted in a resistor. A **Type B (step-up) chopper** is used:\n\n- The chopper switch $CH$ is connected across the armature. When $CH$ is ON, the generator is short-circuited and the armature current (and the energy stored in the armature inductance) rises.\n- When $CH$ is OFF, the inductive current is forced through diode $D$ into the supply, provided the boosted voltage $E/(1-\\alpha)$ exceeds $V_s$.\n- The average current, and hence the braking torque, is controlled by the duty cycle $\\alpha$; braking stops as the motor slows and $E$ falls below $V_s(1-\\alpha)$.\n\nThe chopper therefore controls the braking torque while recovering energy \u2013 used in battery vehicles and traction. With a braking resistor instead of the supply, the same circuit is a dynamic braking regulator.\n",
+   "answer_part2": "## Three-phase bridge inverter with R load in 120\u00b0 conduction mode\n\nThe bridge has six SCRs ($T_1$\u2013$T_6$), each conducting for 120\u00b0, so exactly two devices conduct at any instant. The firing sequence is $T_6T_1$, $T_1T_2$, $T_2T_3$, $T_3T_4$, $T_4T_5$, $T_5T_6$, each pair for 60\u00b0.\n\n**Waveforms**\n\n- Each phase terminal is connected to the positive rail for 120\u00b0, to the negative rail for 120\u00b0, and floats for 120\u00b0.\n- With a star-connected R load, each phase (line-to-neutral) voltage is $+V_s/2$ for 120\u00b0, $-V_s/2$ for 120\u00b0 and 0 for 120\u00b0; its RMS value is $V_s\\sqrt{1/6} \\approx 0.408V_s$.\n- The line voltage is a six-step waveform with levels $\\pm V_s$ and $\\pm V_s/2$; its RMS value is $V_s/\\sqrt{2} \\approx 0.707V_s$.\n- The output frequency is set by the firing rate; six commutations occur per cycle.\n\n**Merits and demerits**: only two devices conduct at a time, so the risk of a short circuit through one leg is lower than in the 180\u00b0 mode, but the voltage utilisation is lower and the harmonic distortion is higher. It is used where safe commutation matters, e.g. in thyristor inverters.\n"
+  },
+  {
+   "question": {
+    "id": 21391,
+    "paper_id": 1370,
+    "section": "Part A",
+    "question_number": "1",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Explain inverting and non-inverting amplifier in terms of gain, circuit waveform. l0 a) Design a Schmitt trigger of threshold voltage value * 3v.",
+    "marks": 5,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "semantic_cluster_id": null,
+    "answer_id": 10549,
+    "content_md": "## Inverting and non-inverting amplifiers\n\n### Inverting amplifier\n\n```text\n        Rf\n   \u250c\u2500\u2500/\\/\\/\u2500\u2500\u2510\n   \u2502         \u2502\n   \u2502  \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2510\n Vin\u2500\u2500 R1 \u2500\u2500\u2500\u2500\u2524 (\u2212)     \u2502\n              \u2502  op-amp \u251c\u2500\u2500 Vout\n      gnd \u2500\u2500\u2500\u2500\u2524 (+)     \u2502\n              \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n- Gain: Av = -Rf/R1 (the minus sign shows phase inversion).\n- Input impedance = R1.\n- Example: Rf = 10 k\u03a9, R1 = 1 k\u03a9 \u2192 Av = -10.\n- Waveform: output is an amplified input shifted by 180 degrees.\n\n### Non-inverting amplifier\n\n```text\n             \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n Vin \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 (+)     \u2502\n             \u2502  op-amp \u251c\u2500\u2500 Vout\n        \u250c\u2500\u2500\u2500\u2500\u2524 (\u2212)     \u2502\n        \u2502    \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n       R1\n        \u2502\n       gnd   (Rf from Vout to (\u2212))\n```\n\n- Gain: Av = 1 + Rf/R1 (always at least 1, no inversion).\n- Input impedance is very high (input goes straight to the op-amp).\n- Example: Rf = 10 k\u03a9, R1 = 1 k\u03a9 \u2192 Av = 11.\n\n## Design of a Schmitt trigger with thresholds \u00b13 V\n\nUse the inverting Schmitt trigger: Vin through R1 to the (\u2212) input, R2 from the output to (\u2212), (+) grounded. The thresholds are Vth = \u00b1(R1/R2) Vsat.\n\nChoose Vsat \u2248 13 V. For \u00b13 V: R1/R2 = 3/13 = 0.2308.\n\nSelect R1 = 10 k\u03a9 and R2 = 43 k\u03a9: R1/R2 = 0.2326, giving Vth = \u00b10.2326 x 13 = \u00b13.02 V \u2248 \u00b13 V.\n\n```text\n        R2 = 43k\n   \u250c\u2500\u2500/\\/\\/\u2500\u2500\u2510\n   \u2502         \u2502\n Vin \u2500\u2500 R1 10k \u2500\u2500\u2524 (\u2212)\n                 \u2502 op-amp \u2500\u2500 Vout\n          gnd \u2500\u2500\u2500\u2524 (+)\n```\n\n```text\n Vin            /\\      /\\\n            /\\ /  \\    /  \\\n   ----------/----\\--/----\\---------> thresholds \u00b13 V\n                 \\  /  \\  /\n                  \\/    \\/\n\n Vout    \u250c\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\n         \u2502    \u2502   \u2502    \u2502   \u2502\n   \u2500\u2500\u2500\u2500\u2500\u2500\u2518    \u2514\u2500\u2500\u2500\u2518    \u2514\u2500\u2500\u2500\u2518\n```\n\nThe hysteresis loop (3.02 V wide on each side) makes the circuit immune to noise and converts a slow analog input into a clean square wave.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 21349,
+     "question_id": 21391,
+     "file_path": "/figures/snippets/paper-1370/q21391.png?v=1797663154",
+     "caption": "Original question paper snippet (page 1)",
+     "kind": "snippet",
+     "source_page": 1,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## Inverting and non-inverting amplifiers\n\n### Inverting amplifier\n\n```text\n        Rf\n   \u250c\u2500\u2500/\\/\\/\u2500\u2500\u2510\n   \u2502         \u2502\n   \u2502  \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2510\n Vin\u2500\u2500 R1 \u2500\u2500\u2500\u2500\u2524 (\u2212)     \u2502\n              \u2502  op-amp \u251c\u2500\u2500 Vout\n      gnd \u2500\u2500\u2500\u2500\u2524 (+)     \u2502\n              \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n- Gain: Av = -Rf/R1 (the minus sign shows phase inversion).\n- Input impedance = R1.\n- Example: Rf = 10 k\u03a9, R1 = 1 k\u03a9 \u2192 Av = -10.\n- Waveform: output is an amplified input shifted by 180 degrees.\n\n### Non-inverting amplifier\n\n```text\n             \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n Vin \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 (+)     \u2502\n             \u2502  op-amp \u251c\u2500\u2500 Vout\n        \u250c\u2500\u2500\u2500\u2500\u2524 (\u2212)     \u2502\n        \u2502    \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n       R1\n        \u2502\n       gnd   (Rf from Vout to (\u2212))\n```\n\n- Gain: Av = 1 + Rf/R1 (always at least 1, no inversion).\n- Input impedance is very high (input goes straight to the op-amp).\n- Example: Rf = 10 k\u03a9, R1 = 1 k\u03a9 \u2192 Av = 11.\n",
+   "answer_part2": "## Design of a Schmitt trigger with thresholds \u00b13 V\n\nUse the inverting Schmitt trigger: Vin through R1 to the (\u2212) input, R2 from the output to (\u2212), (+) grounded. The thresholds are Vth = \u00b1(R1/R2) Vsat.\n\nChoose Vsat \u2248 13 V. For \u00b13 V: R1/R2 = 3/13 = 0.2308.\n\nSelect R1 = 10 k\u03a9 and R2 = 43 k\u03a9: R1/R2 = 0.2326, giving Vth = \u00b10.2326 x 13 = \u00b13.02 V \u2248 \u00b13 V.\n\n```text\n        R2 = 43k\n   \u250c\u2500\u2500/\\/\\/\u2500\u2500\u2510\n   \u2502         \u2502\n Vin \u2500\u2500 R1 10k \u2500\u2500\u2524 (\u2212)\n                 \u2502 op-amp \u2500\u2500 Vout\n          gnd \u2500\u2500\u2500\u2524 (+)\n```\n\n```text\n Vin            /\\      /\\\n            /\\ /  \\    /  \\\n   ----------/----\\--/----\\---------> thresholds \u00b13 V\n                 \\  /  \\  /\n                  \\/    \\/\n\n Vout    \u250c\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\n         \u2502    \u2502   \u2502    \u2502   \u2502\n   \u2500\u2500\u2500\u2500\u2500\u2500\u2518    \u2514\u2500\u2500\u2500\u2518    \u2514\u2500\u2500\u2500\u2518\n```\n\nThe hysteresis loop (3.02 V wide on each side) makes the circuit immune to noise and converts a slow analog input into a clean square wave.\n"
+  }
+ ]
+}

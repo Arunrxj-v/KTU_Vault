@@ -1,0 +1,50 @@
+{
+ "created_at": "2026-12-20T17:33:56.705350+00:00",
+ "question": {
+  "id": 3553,
+  "paper_id": 237,
+  "section": "Part B",
+  "question_number": "13",
+  "subquestion": "a",
+  "choice_group": null,
+  "question_text": "Find the orthogonal projection of \ud835\udc66= (1, 2, 3) into the subspace spanned by \ud835\udc621 = (2, 5, \u22121) and \ud835\udc622 = (\u22122, 1, 1). Find the singular value decomposition of [ 0 1 1 2 0 0 1 1 10 Compute the following determinant efficiently 2 0 1 2 0 0 1 2 2 0 1 1 1 2 0 2 2 0 0 2 1 7",
+  "marks": 4,
+  "module_number": 2,
+  "topic": null,
+  "question_type": "numerical",
+  "has_figure": false,
+  "source_page": 2,
+  "verification_status": "auto_extracted",
+  "review_flags": "None",
+  "question_hash": "a8326d0656338cff0bf6f7dd0d332f13af265eef1281ec71093efceabb30fea4"
+ },
+ "answer": {
+  "id": 14530,
+  "content_md": "## Orthogonal projection\n\nFor $\\mathbf{y} = (1,2,3)$, $\\mathbf{u}_1 = (2,5,-1)$ and $\\mathbf{u}_2 = (-2,1,1)$:\n\n$$\\mathbf{u}_1 \\cdot \\mathbf{u}_2 = -4 + 5 - 1 = 0,$$\n\nso $\\{\\mathbf{u}_1, \\mathbf{u}_2\\}$ is an orthogonal basis of the subspace $W$ and the projection is\n\n$$\\operatorname{proj}_W \\mathbf{y} = \\frac{\\mathbf{y}\\cdot\\mathbf{u}_1}{\\mathbf{u}_1\\cdot\\mathbf{u}_1}\\,\\mathbf{u}_1 + \\frac{\\mathbf{y}\\cdot\\mathbf{u}_2}{\\mathbf{u}_2\\cdot\\mathbf{u}_2}\\,\\mathbf{u}_2.$$\n\nWith $\\mathbf{y}\\cdot\\mathbf{u}_1 = 2 + 10 - 3 = 9$, $\\|\\mathbf{u}_1\\|^2 = 30$, $\\mathbf{y}\\cdot\\mathbf{u}_2 = -2 + 2 + 3 = 3$ and $\\|\\mathbf{u}_2\\|^2 = 6$:\n\n$$\\operatorname{proj}_W \\mathbf{y} = \\frac{9}{30}(2,5,-1) + \\frac{3}{6}(-2,1,1) = \\left(-\\frac{2}{5},\\ 2,\\ \\frac{1}{5}\\right).$$\n\nCheck: $\\mathbf{y} - \\operatorname{proj}_W\\mathbf{y} = (7/5, 0, 14/5)$ is orthogonal to both $\\mathbf{u}_1$ and $\\mathbf{u}_2$. (If the spanning vectors were not orthogonal, one would solve the normal equations $U(U^{\\top}U)^{-1}U^{\\top}\\mathbf{y}$ instead.)\n\n## Singular value decomposition\n\nThe matrix entries are not fully given in the question, so here is the method. For $A \\in \\mathbb{R}^{m\\times n}$: form $A^{\\top}A$; its eigenvalues $\\lambda_1 \\ge \\dots \\ge \\lambda_n \\ge 0$ give the singular values $\\sigma_i = \\sqrt{\\lambda_i}$; the orthonormal eigenvectors $\\mathbf{v}_i$ form $V$; then $\\mathbf{u}_i = A\\mathbf{v}_i/\\sigma_i$ (for $\\sigma_i > 0$) form $U$, and $A = U\\Sigma V^{\\top}$.\n\nLabelled illustrative example (not the missing matrix): for $A = \\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$, $A^{\\top}A = \\begin{pmatrix}5&4\\\\4&5\\end{pmatrix}$ has eigenvalues $9$ and $1$, so $\\sigma_1 = 3$, $\\sigma_2 = 1$, $V = \\frac{1}{\\sqrt2}\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$, $U = \\frac{1}{\\sqrt2}\\begin{pmatrix}1&-1\\\\1&1\\end{pmatrix}$ and $A = U\\begin{pmatrix}3&0\\\\0&1\\end{pmatrix}V^{\\top}$.\n\n## Determinant\n\nThe matrix for the determinant is also only partially given in the question. Efficient methods are: (i) expand along the row or column containing the most zeros; (ii) use row operations to reach triangular form - adding a multiple of one row to another leaves the determinant unchanged, a row swap changes its sign, and the determinant of a triangular matrix is the product of its diagonal entries.\n\nLabelled illustrative example: for the tridiagonal matrix\n\n$$D_4 = \\begin{vmatrix}2&1&0&0\\\\1&2&1&0\\\\0&1&2&1\\\\0&0&1&2\\end{vmatrix},$$\n\nexpanding along the first row gives the recurrence $D_n = 2D_{n-1} - D_{n-2}$ with $D_1 = 2$ and $D_2 = 3$, hence $D_3 = 4$ and $D_4 = 5$.",
+  "prompt_version": "authored-v1"
+ },
+ "figures": [
+  {
+   "id": 3511,
+   "question_id": 3553,
+   "file_path": "/figures/snippets/paper-237/q3553.png?v=1797662957",
+   "caption": "Original question paper snippet (page 2)",
+   "kind": "snippet",
+   "source_page": 2,
+   "verification_status": "auto_cropped"
+  }
+ ],
+ "created_question_ids": [
+  27332,
+  27333
+ ],
+ "created_answer_ids": [
+  26936,
+  26937
+ ],
+ "created_figure_ids": [
+  29480,
+  29481
+ ],
+ "answer_version_ids": []
+}

@@ -1,0 +1,47 @@
+{
+  "question": {
+    "id": 4758,
+    "paper_id": 323,
+    "section": "Part A",
+    "question_number": "1",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "a) Explain in detail about various ITS user services. b) Discuss in detail about various traffic management techniques. a) Enumerate the regulations conceming the driver rules of road enforcement. b) What are conflict points?",
+    "marks": 20,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "question_number_inferred",
+      "marks_inferred_from_instructions"
+    ],
+    "question_hash": "01b811d41f2be36db29f8c4de37c753fc18e0263d5294fa774c5abd684cda2b6",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:14.466185+00:00"
+  },
+  "answer": {
+    "id": 7306,
+    "question_id": 4758,
+    "content_md": "## (a) ITS user services\n\nIntelligent Transportation Systems group the user services as follows:\n1. **Traveller information (ATIS)**: pre-trip and en-route information, travel times, route guidance, parking availability.\n2. **Traffic management and operations (ATMS)**: signal control, incident detection and response, ramp metering, lane and speed management, variable message signs.\n3. **Public transport (APTS)**: bus arrival prediction, automatic vehicle location, electronic ticketing, priority at signals.\n4. **Commercial vehicle operations (CVO)**: electronic toll collection, weigh-in-motion, fleet tracking, electronic clearance at checkposts.\n5. **Emergency management (EMS)**: emergency notification, dispatch, ambulance routing and signal pre-emption.\n6. **Advanced vehicle safety and control (AVCS)**: collision warning, adaptive cruise control, lane keeping, automatic braking.\n7. **Electronic payment services**: toll collection, parking, transit fare payment.\n8. **Intermodal and freight services** and **data archiving**: coordination between road, rail and ports, and traffic data storage for planning.\n\n## (b) Traffic management techniques\n\n- **Supply-side**: one-way streets, tidal/reversible flow, turning restrictions, median control, channelization, roundabouts, grade separators, signal coordination (green wave), ramp metering, intersection improvements, parking management, traffic calming, speed limits.\n- **Demand-side**: congestion pricing, HOV/bus priority, park-and-ride, public transport improvements, land-use planning, ride sharing, staggered working hours.\n- **Technology**: ITS (adaptive signals, cameras, incident management), electronic tolling, traveller information.\n- **Enforcement and education**: police enforcement, cameras, driver licensing and training.\n- **Incident and emergency management**: quick clearance, alternate routes.\n\n## (c) Regulations on vehicles and drivers for road enforcement\n\nThe Motor Vehicles Act 1988 and Rules, plus state rules, cover: valid driving licence for the vehicle class, age limits, vehicle registration and fitness certificate, insurance, Pollution Under Control certificate, speed limits, wearing helmets (two-wheelers) and seat belts, no driving under the influence of alcohol or drugs, no mobile-phone use, no overloading (passengers/axles), lane discipline, parking restrictions, signal obedience, hours of service for commercial drivers, and the documents to be carried. Penalties are prescribed (compounding, fines, disqualification) and enforced by the police and transport departments (with the 2019 amendment increasing many penalties).\n\n## (d) Conflict points\n\nA conflict point is a location at an intersection where the paths of two traffic streams cross (crossing), merge (merging) or separate (diverging), giving a potential collision. A four-leg two-way intersection has 32 conflict points: **16 crossing + 8 merging + 8 diverging**. Reducing conflict points (channelization, one-way operation, roundabouts, grade separation) is a basic aim of intersection design.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "generation_ms": null,
+    "generated_at": "2026-12-18 14:31:39.445745+00:00"
+  },
+  "figure": {
+    "id": 4716,
+    "question_id": 4758,
+    "file_path": "/figures/snippets/paper-323/q4758.png?v=1797662972",
+    "caption": "Original question paper snippet (page 1)",
+    "kind": "snippet",
+    "source_page": 1,
+    "verification_status": "auto_cropped"
+  }
+}

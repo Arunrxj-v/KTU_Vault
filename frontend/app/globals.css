@@ -21,6 +21,19 @@
   --link: #2453A5;
   --brand-selected: #E5EDFC;
   --brand-info: #EDF1FC;
+  --lp-bg: #F5F2EA;
+  --lp-panel: #FBF9F4;
+  --lp-panel-foot: #F1EDE2;
+  --lp-ink: #16181D;
+  --lp-body: #4C4E55;
+  --lp-muted: #6C6E75;
+  --lp-faint: #7A7465;
+  --lp-line: #DCD6C8;
+  --lp-grid: #E4DFD2;
+  --lp-accent: #1D4ED8;
+  --lp-btn-bg: #16181D;
+  --lp-btn-text: #F5F2EA;
+  --lp-shadow: #E4DFD2;
 }
 
 .dark {
@@ -30,20 +43,52 @@
   --surface: #1E293B;
   --code: #111827;
   --tablehead: #111827;
-  --ink: #E5E7EB;
-  --ink-body: #CBD5E1;
-  --ink-secondary: #94A3B8;
-  --ink-muted: #64748B;
+  --ink: #F8FAFC;
+  --ink-body: #DDE5EF;
+  --ink-secondary: #B6C2D4;
+  --ink-muted: #94A3B8;
   --line: #1F2937;
   --line-subtle: #172033;
   --line-strong: #334155;
   --link: #93B4F5;
-  --brand-selected: #1E3A6E;
-  --brand-info: #172554;
+  --brand-selected: #244478;
+  --brand-info: #1E3A6E;
+  --lp-bg: #0E1117;
+  --lp-panel: #151A23;
+  --lp-panel-foot: #1A202B;
+  --lp-ink: #F2F3F5;
+  --lp-body: #B8C0CC;
+  --lp-muted: #9AA3B2;
+  --lp-faint: #8B93A2;
+  --lp-line: #262D3A;
+  --lp-grid: #1E2531;
+  --lp-accent: #6D9DFB;
+  --lp-btn-bg: #EDEFF4;
+  --lp-btn-text: #11141B;
+  --lp-shadow: #1B222E;
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+/* Prevent any descendant from forcing page-level horizontal scrolling on phones. */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  min-width: 0;
+}
+
+main, header, footer, section, article, aside, div {
+  min-width: 0;
+}
+
+.prose-exam,
+.prose-exam * {
+  overflow-wrap: anywhere;
 }
 
 body {
@@ -62,7 +107,7 @@ h1, h2, h3, h4 {
 
 /* ---------- Academic answer typography ---------- */
 .prose-exam {
-  @apply text-[15px] leading-[1.7] text-ink-body;
+  @apply min-w-0 max-w-full break-words text-[15px] leading-[1.7] text-ink-body;
 }
 .prose-exam h1,
 .prose-exam h2,
@@ -82,13 +127,15 @@ h1, h2, h3, h4 {
   @apply rounded bg-code px-1.5 py-0.5 font-mono text-[13px] text-brand;
 }
 .prose-exam pre {
-  @apply my-3 overflow-x-auto rounded-md border border-line bg-code p-4 font-mono text-[13px] text-ink;
+  @apply my-3 max-w-full overflow-x-auto rounded-md border border-line bg-code p-4 font-mono text-[13px] text-ink;
 }
 .prose-exam pre code { @apply bg-transparent p-0 text-inherit; }
 .prose-exam blockquote {
   @apply my-3 border-l-2 border-brand/40 pl-4 italic text-ink-secondary;
 }
-.prose-exam table { @apply my-3 w-full border-collapse text-sm; }
+.prose-exam table {
+  @apply my-3 block w-full max-w-full overflow-x-auto border-collapse text-sm;
+}
 .prose-exam th, .prose-exam td {
   @apply border border-line px-2.5 py-1.5 text-left align-top;
 }
@@ -104,6 +151,10 @@ h1, h2, h3, h4 {
 .focus-ring {
   @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2;
 }
+
+/* Text-brand is a dark blue that loses contrast on dark surfaces. */
+.dark .text-brand { color: var(--link); }
+.dark .text-brand-hover { color: #BFDBFE; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

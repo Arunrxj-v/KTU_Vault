@@ -1,0 +1,50 @@
+{
+ "question": {
+  "id": 20108,
+  "paper_id": 1286,
+  "section": "Part B",
+  "question_number": "15",
+  "subquestion": "a",
+  "choice_group": "M2-OR",
+  "question_text": "What is the Betz limit? Derive an expression for the Betz limit. I a) With a neat sketch/block diagram, describe in detail the various components of a (10) horizontal axis wind turbine (HAWT).",
+  "marks": 6,
+  "module_number": 2,
+  "topic": null,
+  "question_type": "theory",
+  "has_figure": false,
+  "source_page": 2,
+  "verification_status": "needs_review",
+  "review_flags": [
+   "marks_position_uncertain"
+  ],
+  "question_hash": "fba0356d660db5678780c35651dcfc3e1d70f55872cb749123f14c486cb1d27f",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-18 07:58:43.560078+00:00"
+ },
+ "answer": {
+  "id": 23716,
+  "question_id": 20108,
+  "content_md": "## Betz limit and its derivation\n\nThe Betz limit is the maximum theoretical power coefficient of a wind rotor.\n\n**Model.** Treat the rotor as an infinitely thin **actuator disc** that extracts energy from the wind. The air slows from $v_1$ far upstream to $v_2$ far downstream, and by continuity the velocity at the disc is the average $\\frac{v_1+v_2}{2}$.\n\n**Derivation**\n\n1. Mass flow through the disc: $\\dot m = \\rho A \\frac{v_1+v_2}{2}$.\n2. Force on the disc (rate of momentum change): $F = \\dot m (v_1 - v_2) = \\rho A \\frac{v_1+v_2}{2}(v_1 - v_2)$.\n3. Power extracted: $P = F \\cdot \\frac{v_1+v_2}{2} = \\frac{1}{2}\\rho A (v_1^2 - v_2^2)\\frac{v_1+v_2}{2}$.\n4. With $x = v_2/v_1$ and the undisturbed wind power $P_0 = \\frac{1}{2}\\rho A v_1^3$:\n\n$$C_p(x) = \\frac{P}{P_0} = \\frac{1}{2}(1 - x^2)(1 + x)$$\n\n5. Differentiating, $\\frac{dC_p}{dx} = \\frac{1}{2}\\left[(1+x)(-2x) + (1-x^2)\\right] = 0$ gives $3x^2 + 2x - 1 = 0$, so $x = 1/3$.\n6. Hence $C_{p,max} = \\frac{1}{2}\\left(1 - \\frac{1}{9}\\right)\\left(1 + \\frac{1}{3}\\right) = \\frac{16}{27} \\approx 0.593$.\n\nReal rotors reach $C_p \\approx 0.35-0.5$ because of tip losses, profile drag, finite blade number and wake rotation. The limit shows a turbine cannot take all the wind's energy - the air must keep moving for continuity.\n\n## Components of a horizontal-axis wind turbine (HAWT)\n\n```\n                        blades\n                     \\\\  |  //\n                      \\\\ | //\n                       [hub + pitch bearings]\n    ____________________|____________________\n   | nacelle: main shaft | gearbox | brake | generator |\n   |________________________|________________________|\n              yaw bearing / yaw drives     anemometer\n                        ||                 wind vane\n                        || tower (tubular steel)\n                        ||\n                     [ foundation ]\n```\n\n- **Rotor and blades** - three aerofoil blades convert wind into torque; pitch bearings allow feathering.\n- **Hub** - connects the blades to the main shaft, usually with a spinner.\n- **Drive train** - main shaft, bearings, gearbox (or direct drive) and coupling.\n- **Brake** - mechanical and aerodynamic stopping systems.\n- **Generator** - induction or permanent-magnet synchronous machine.\n- **Converter and transformer** - grid-compliant power electronics.\n- **Nacelle** - frame and housing for the machinery.\n- **Yaw system** - bearing and motorised drives to face the wind.\n- **Meteorological sensors and controller** - measure wind speed and direction and supervise power and safety.\n- **Tower and foundation** - support structure, from tubular steel towers to monopile, jacket or floating foundations offshore.\n\nModern turbines often use direct drive and individual pitch control, and are increasingly installed offshore where the wind is stronger and steadier.",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "reviewed_by": null,
+  "references": [],
+  "generation_ms": null,
+  "generated_at": "2026-12-19 00:21:05.067406+00:00"
+ },
+ "figures": [
+  {
+   "id": 20066,
+   "question_id": 20108,
+   "file_path": "/figures/snippets/paper-1286/q20108.png?v=1797663137",
+   "caption": "Original question paper snippet (page 2)",
+   "kind": "snippet",
+   "source_page": 2,
+   "verification_status": "auto_cropped"
+  }
+ ],
+ "answer_versions": []
+}

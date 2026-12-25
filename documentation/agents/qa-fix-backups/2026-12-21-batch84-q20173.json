@@ -1,0 +1,50 @@
+{
+ "question": {
+  "id": 20173,
+  "paper_id": 1289,
+  "section": "Part B",
+  "question_number": "16",
+  "subquestion": "b",
+  "choice_group": "M1-OR",
+  "question_text": "Illustrate at least four fixtures used for interior lighting? Module lV l7. a) Explain the two basic principles employed jg street lighting?",
+  "marks": null,
+  "module_number": 1,
+  "topic": null,
+  "question_type": "diagram",
+  "has_figure": false,
+  "source_page": 2,
+  "verification_status": "needs_review",
+  "review_flags": [
+   "marks_missing"
+  ],
+  "question_hash": "0dd10abfcfc7c6ab5c23a651d6d0a8f9c0f35877d705bafa7e5f22a1e0ac6c05",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-18 07:58:43.604555+00:00"
+ },
+ "answer": {
+  "id": 22182,
+  "question_id": 20173,
+  "content_md": "## (a) Four fixtures used for interior lighting\n\n1. **Recessed downlight:** a ceiling-recessed cone with a lamp and reflector, giving a controlled downward pool of light; used in homes, offices, corridors and retail.\n2. **Pendant luminaire:** suspended from the ceiling, often decorative, with direct or combined direct/indirect distribution; used over dining tables, counters and open offices.\n3. **Recessed troffer / linear batten:** a rectangular fluorescent or LED fixture flush with the ceiling, giving general diffuse illumination; used in offices, schools and hospitals.\n4. **Wall sconce (wall washer):** mounted on walls to give local or decorative light and to wash the wall surface; used in corridors, hotel rooms and accent applications.\n\nOther common types are track spotlights, cove lighting, chandeliers and task lamps. The choice depends on the required distribution, glare control, d\u00e9cor and maintenance.\n\n## (b) Two basic principles employed in street lighting\n\n1. **Silhouette (negative contrast) principle:** objects appear as dark silhouettes against a bright road background. The driver recognizes obstacles by their outline, so the road surface must be bright and uniform while glare is controlled.\n2. **Reverse-silhouette (positive contrast) principle:** objects are brighter than the background, e.g., when vertical surfaces, bollards or pedestrians are lit by side-mounted or high-mounted sources.\n\nGood street lighting combines both: bright, uniform road luminance for silhouette vision, plus enough vertical illuminance to make pedestrians, signs and kerbs visible by positive contrast. Additional principles include glare limitation (TI), visual guidance, and adaptation along the road.",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "reviewed_by": null,
+  "references": [],
+  "generation_ms": null,
+  "generated_at": "2026-12-18 23:44:00.122691+00:00"
+ },
+ "figures": [
+  {
+   "id": 20131,
+   "question_id": 20173,
+   "file_path": "/figures/snippets/paper-1289/q20173.png?v=1797663139",
+   "caption": "Original question paper snippet (page 2)",
+   "kind": "snippet",
+   "source_page": 2,
+   "verification_status": "auto_cropped"
+  }
+ ],
+ "answer_versions": []
+}

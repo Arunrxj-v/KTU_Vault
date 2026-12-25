@@ -1,0 +1,46 @@
+{
+ "batch": 144,
+ "date": "2026-12-22",
+ "splits": [
+  {
+   "question": {
+    "id": 24929,
+    "paper_id": 1560,
+    "section": "Part B",
+    "question_number": "19",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Describe sustainable urbanisation. Write any six methods for increasing energy efficiency in buildings. Narrate the framework for sustainable cities.",
+    "marks": null,
+    "module_number": 5,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "semantic_cluster_id": null,
+    "answer_id": 14574,
+    "content_md": "## Sustainable urbanisation, building energy efficiency and the framework for sustainable cities\n\n### Sustainable urbanisation\n\nSustainable urbanisation is city growth and management that balances economic development, social equity and environmental protection, so cities remain liveable, efficient and resilient without exhausting resources or the climate. Rapid urbanisation (over half of humanity, with Indian cities growing fastest) brings congestion, slums, pollution, waste and water stress, so planning must limit sprawl, use land efficiently and provide clean infrastructure and affordable housing (SDG 11).\n\n### Six methods for increasing energy efficiency in buildings\n\n1. **Efficient building envelope** - thermal insulation, double/low-e glazing, cool roofs, shading and proper orientation to reduce heat gain and loss.\n2. **Passive design** - natural ventilation, daylighting, courtyards and thermal mass to cut the need for air-conditioning and lighting.\n3. **Efficient HVAC systems** - high-COP chillers, variable-speed drives, heat pumps, proper sizing and regular maintenance, with optimised set-points.\n4. **Efficient lighting** - LED lamps with occupancy and daylight sensors and task lighting.\n5. **Energy-efficient appliances and controls** - BEE/Energy Star-rated appliances, power-factor correction, building automation and sub-metering to monitor and manage demand.\n6. **On-site renewable energy and solar thermal** - rooftop PV and solar water heaters, plus energy audits and retrofits of existing buildings.\n\n### Framework for sustainable cities\n\nA practical framework has these layers:\n\n- **Policy and governance** - national urban policy, climate action plans, standards (energy codes such as ECBC, building bye-laws), municipal capacity and inclusive decision-making.\n- **Planning and form** - compact, mixed-use, transit-oriented development, green and blue infrastructure, affordable housing, resilient land use (flood plains, heat plans).\n- **Infrastructure and services** - clean water and sanitation, solid-waste management, renewable energy, efficient public transport, digital services.\n- **Economy and finance** - municipal bonds, public-private partnerships, green finance, local job creation.\n- **Society and equity** - participation of residents, health and safety, protection of informal settlements.\n- **Monitoring** - indicators (SDG 11 and city-level KPIs), audits and continual improvement.\n\nThe layers are interdependent: energy-efficient buildings are only sustainable in a city with clean grid power, good transit and proper waste services.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 24887,
+     "question_id": 24929,
+     "file_path": "/figures/snippets/paper-1560/q24929.png?v=1797663197",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## Sustainable urbanisation, building energy efficiency and the framework for sustainable cities\n\n### Sustainable urbanisation\n\nSustainable urbanisation is city growth and management that balances economic development, social equity and environmental protection, so cities remain liveable, efficient and resilient without exhausting resources or the climate. Rapid urbanisation (over half of humanity, with Indian cities growing fastest) brings congestion, slums, pollution, waste and water stress, so planning must limit sprawl, use land efficiently and provide clean infrastructure and affordable housing (SDG 11).\n\n### Six methods for increasing energy efficiency in buildings\n\n1. **Efficient building envelope** - thermal insulation, double/low-e glazing, cool roofs, shading and proper orientation to reduce heat gain and loss.\n2. **Passive design** - natural ventilation, daylighting, courtyards and thermal mass to cut the need for air-conditioning and lighting.\n3. **Efficient HVAC systems** - high-COP chillers, variable-speed drives, heat pumps, proper sizing and regular maintenance, with optimised set-points.\n4. **Efficient lighting** - LED lamps with occupancy and daylight sensors and task lighting.\n5. **Energy-efficient appliances and controls** - BEE/Energy Star-rated appliances, power-factor correction, building automation and sub-metering to monitor and manage demand.\n6. **On-site renewable energy and solar thermal** - rooftop PV and solar water heaters, plus energy audits and retrofits of existing buildings.\n",
+   "answer_part2": "### Framework for sustainable cities\n\nA practical framework has these layers:\n\n- **Policy and governance** - national urban policy, climate action plans, standards (energy codes such as ECBC, building bye-laws), municipal capacity and inclusive decision-making.\n- **Planning and form** - compact, mixed-use, transit-oriented development, green and blue infrastructure, affordable housing, resilient land use (flood plains, heat plans).\n- **Infrastructure and services** - clean water and sanitation, solid-waste management, renewable energy, efficient public transport, digital services.\n- **Economy and finance** - municipal bonds, public-private partnerships, green finance, local job creation.\n- **Society and equity** - participation of residents, health and safety, protection of informal settlements.\n- **Monitoring** - indicators (SDG 11 and city-level KPIs), audits and continual improvement.\n\nThe layers are interdependent: energy-efficient buildings are only sustainable in a city with clean grid power, good transit and proper waste services.\n"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "batch": 179,
+ "date": "2026-12-23",
+ "rows": [
+  {
+   "question": {
+    "id": 26932,
+    "paper_id": 1653,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Design and implement a 2-bit magnitude comparator using 4 X 16 decoder. With the help of a logic diagram explain 3-bit BCD to binary code converter. How can the principle of look- ahead carry reduce the carry propagation time in a binary parallel adder? Derive the Boolean functions for the carry outputs at different stages of a look-ahead carry generator. Design and implement full adder by using only NAND gates.",
+    "marks": null,
+    "module_number": 3,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "bd22791fa20e398d72a8495a2ed056554015134d3ed1b43607bd77388258b404",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.787245+00:00",
+    "answer_id": 5869,
+    "content_md": "## 1) 2-bit magnitude comparator using a 4\u00d716 decoder\n\nA 2-bit comparator compares A = A1A0 and B = B1B0. Feed the 4\u00d716 decoder with A1 A0 B1 B0 (I3 I2 I1 I0 = A1 A0 B1 B0). Each output Yk is high for exactly one input combination.\n\nMinterm sets (decimal index = 8\u00b7A1 + 4\u00b7A0 + 2\u00b7B1 + B0):\n\n- A = B: A1A0 = B1B0 -> 0000(0), 0101(5), 1010(10), 1111(15)\n- A > B: 0100(4), 1000(8), 1001(9), 1100(12), 1101(13), 1110(14)\n- A < B: 0001(1), 0010(2), 0011(3), 0110(6), 0111(7), 1011(11)\n\nUse three OR gates on the decoder outputs:\n\n```\nA>B = Y4 + Y8 + Y9 + Y12 + Y13 + Y14\nA=B = Y0 + Y5 + Y10 + Y15\nA<B = Y1 + Y2 + Y3 + Y6 + Y7 + Y11\n```\n\n(4 + 6 + 6 = 16 combinations, all covered exactly once.)\n\n## 2) BCD to binary code converter\n\n(The extracted text is garbled around \"3-bit BCD\". A single BCD digit is already a 4-bit binary code, so the meaningful converter turns a multi-digit BCD number into pure binary.)\n\nPrinciple: for an n-digit BCD number the binary value is V = \u03a3 di \u00d7 10^i. Horner's rule builds it digit by digit:\n\nV = ((d(n-1)) \u00d7 10 + d(n-2)) \u00d7 10 + ... + d0\n\nMultiplication by 10 is cheap: 10\u00b7V + d = (V << 3) + (V << 1) + d, i.e. two shifts and two additions.\n\nLogic diagram (2-digit case, tens T, units U):\n\n```\nT (4 bits) \u2500\u2500\u252c\u2500\u2500\u25ba <<3 \u2500\u2500\u2510\n             \u251c\u2500\u2500\u25ba <<1 \u2500\u2500\u2524\n             \u2502          \u251c\u2500\u2500\u25ba [7-bit adder] \u2500\u2500\u25ba 10T \u2500\u2500\u2510\n             \u2502          \u2502                             \u251c\u2500\u2500\u25ba [7-bit adder] \u2500\u2500\u25ba binary out B6..B0\nU (4 bits) \u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\nEach adder is built from 4-bit binary adders (e.g. 7483) cascaded. Example: BCD 1001 0101 (95) -> 9 \u00d7 10 + 5 = 95 = 1011111. Extend by one adder stage per extra digit.\n\n## 3) Look-ahead carry\n\nIn a ripple-carry adder each carry waits for the previous stage (about two gate delays per bit, roughly 2n for n bits).\n\nDefine, for stage i: Pi = Ai \u2295 Bi (propagate) and Gi = Ai\u00b7Bi (generate). Then Ci+1 = Gi + Pi\u00b7Ci, and all carries can be expanded in terms of G, P and C0:\n\n```\nC1 = G0 + P0\u00b7C0\nC2 = G1 + P1\u00b7G0 + P1\u00b7P0\u00b7C0\nC3 = G2 + P2\u00b7G1 + P2\u00b7P1\u00b7G0 + P2\u00b7P1\u00b7P0\u00b7C0\nC4 = G3 + P3\u00b7G2 + P3\u00b7P2\u00b7G1 + P3\u00b7P2\u00b7P1\u00b7G0 + P3\u00b7P2\u00b7P1\u00b7P0\u00b7C0\n```\n\nSum bit: Si = Pi \u2295 Ci.\n\nExplanation: every carry is a two-level sum-of-products of independent signals G, P and C0, so all carries are computed in parallel (two gate levels) instead of rippling. This removes the dependency of Cn on Cn-1, and the propagation delay becomes nearly independent of n. For more than 4 bits, blocks are cascaded with group propagate P* = P3P2P1P0 and group generate G* = G3 + P3G2 + P3P2G1 + P3P2P1G0.\n\n## 4) Full adder using only NAND gates\n\nA full adder has S = A \u2295 B \u2295 Cin and Cout = AB + Cin(A \u2295 B). Use NAND as the universal gate:\n\n```\nn1 = (A\u00b7B)'            (NAND of A, B)\nx  = A \u2295 B            (4 NAND gates: n1, (A\u00b7n1)', (B\u00b7n1)', then NAND of those)\nu1 = (x\u00b7Cin)'          (NAND of x, Cin)\nS  = x \u2295 Cin          (4 NAND gates, same XOR structure with u1)\nCout = (n1\u00b7u1)'        (NAND of n1 and u1)\n```\n\nTotal: 4 + 4 + 1 = **9 NAND gates**.\n\nVerification: x = A \u2295 B, so S = x \u2295 Cin = A \u2295 B \u2295 Cin, and Cout = ((AB)' \u00b7 (x\u00b7Cin)')' = AB + Cin\u00b7x = AB + Cin(A \u2295 B), which is the correct majority function.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T13:40:57.570615+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1653/q26932.png?v=1797663234",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 2,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1653/q26932.png",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "15",
+     "sub": "a",
+     "marks": 7,
+     "text": "Design and implement a 2-bit magnitude comparator using 4 X 16 decoder.",
+     "answer_md": "## 1) 2-bit magnitude comparator using a 4\u00d716 decoder\n\nA 2-bit comparator compares A = A1A0 and B = B1B0. Feed the 4\u00d716 decoder with A1 A0 B1 B0 (I3 I2 I1 I0 = A1 A0 B1 B0). Each output Yk is high for exactly one input combination.\n\nMinterm sets (decimal index = 8\u00b7A1 + 4\u00b7A0 + 2\u00b7B1 + B0):\n\n- A = B: A1A0 = B1B0 -> 0000(0), 0101(5), 1010(10), 1111(15)\n- A > B: 0100(4), 1000(8), 1001(9), 1100(12), 1101(13), 1110(14)\n- A < B: 0001(1), 0010(2), 0011(3), 0110(6), 0111(7), 1011(11)\n\nUse three OR gates on the decoder outputs:\n\n```\nA>B = Y4 + Y8 + Y9 + Y12 + Y13 + Y14\nA=B = Y0 + Y5 + Y10 + Y15\nA<B = Y1 + Y2 + Y3 + Y6 + Y7 + Y11\n```\n\n(4 + 6 + 6 = 16 combinations, all covered exactly once.)"
+    },
+    {
+     "num": "15",
+     "sub": "b",
+     "marks": 7,
+     "text": "With the help of a logic diagram explain 3-bit BCD to binary code converter.",
+     "answer_md": "## 2) BCD to binary code converter\n\n(The extracted text is garbled around \"3-bit BCD\". A single BCD digit is already a 4-bit binary code, so the meaningful converter turns a multi-digit BCD number into pure binary.)\n\nPrinciple: for an n-digit BCD number the binary value is V = \u03a3 di \u00d7 10^i. Horner's rule builds it digit by digit:\n\nV = ((d(n-1)) \u00d7 10 + d(n-2)) \u00d7 10 + ... + d0\n\nMultiplication by 10 is cheap: 10\u00b7V + d = (V << 3) + (V << 1) + d, i.e. two shifts and two additions.\n\nLogic diagram (2-digit case, tens T, units U):\n\n```\nT (4 bits) \u2500\u2500\u252c\u2500\u2500\u25ba <<3 \u2500\u2500\u2510\n             \u251c\u2500\u2500\u25ba <<1 \u2500\u2500\u2524\n             \u2502          \u251c\u2500\u2500\u25ba [7-bit adder] \u2500\u2500\u25ba 10T \u2500\u2500\u2510\n             \u2502          \u2502                             \u251c\u2500\u2500\u25ba [7-bit adder] \u2500\u2500\u25ba binary out B6..B0\nU (4 bits) \u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\nEach adder is built from 4-bit binary adders (e.g. 7483) cascaded. Example: BCD 1001 0101 (95) -> 9 \u00d7 10 + 5 = 95 = 1011111. Extend by one adder stage per extra digit."
+    },
+    {
+     "num": "16",
+     "sub": "a",
+     "marks": 9,
+     "text": "How can the principle of look-ahead carry reduce the carry propagation time in a binary parallel adder? Derive the Boolean functions for the carry outputs at different stages of a look-ahead carry generator.",
+     "answer_md": "## 3) Look-ahead carry\n\nIn a ripple-carry adder each carry waits for the previous stage (about two gate delays per bit, roughly 2n for n bits).\n\nDefine, for stage i: Pi = Ai \u2295 Bi (propagate) and Gi = Ai\u00b7Bi (generate). Then Ci+1 = Gi + Pi\u00b7Ci, and all carries can be expanded in terms of G, P and C0:\n\n```\nC1 = G0 + P0\u00b7C0\nC2 = G1 + P1\u00b7G0 + P1\u00b7P0\u00b7C0\nC3 = G2 + P2\u00b7G1 + P2\u00b7P1\u00b7G0 + P2\u00b7P1\u00b7P0\u00b7C0\nC4 = G3 + P3\u00b7G2 + P3\u00b7P2\u00b7G1 + P3\u00b7P2\u00b7P1\u00b7G0 + P3\u00b7P2\u00b7P1\u00b7P0\u00b7C0\n```\n\nSum bit: Si = Pi \u2295 Ci.\n\nExplanation: every carry is a two-level sum-of-products of independent signals G, P and C0, so all carries are computed in parallel (two gate levels) instead of rippling. This removes the dependency of Cn on Cn-1, and the propagation delay becomes nearly independent of n. For more than 4 bits, blocks are cascaded with group propagate P* = P3P2P1P0 and group generate G* = G3 + P3G2 + P3P2G1 + P3P2P1G0."
+    },
+    {
+     "num": "16",
+     "sub": "b",
+     "marks": 5,
+     "text": "Design and implement full adder by using only NAND gates.",
+     "answer_md": "## 4) Full adder using only NAND gates\n\nA full adder has S = A \u2295 B \u2295 Cin and Cout = AB + Cin(A \u2295 B). Use NAND as the universal gate:\n\n```\nn1 = (A\u00b7B)'            (NAND of A, B)\nx  = A \u2295 B            (4 NAND gates: n1, (A\u00b7n1)', (B\u00b7n1)', then NAND of those)\nu1 = (x\u00b7Cin)'          (NAND of x, Cin)\nS  = x \u2295 Cin          (4 NAND gates, same XOR structure with u1)\nCout = (n1\u00b7u1)'        (NAND of n1 and u1)\n```\n\nTotal: 4 + 4 + 1 = **9 NAND gates**.\n\nVerification: x = A \u2295 B, so S = x \u2295 Cin = A \u2295 B \u2295 Cin, and Cout = ((AB)' \u00b7 (x\u00b7Cin)')' = AB + Cin\u00b7x = AB + Cin(A \u2295 B), which is the correct majority function."
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26933,
+    "paper_id": 1653,
+    "section": "Part B",
+    "question_number": "14",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Explain race around condition in JK flip-flop. Explain how a master slave flip flop avoids race around condition. Design a counter that goes through states 0, 3,5,6,0 What is a BCD ripple counter? Explain its operation by means of logic and timing diagram. How a D-flip flop can be converted to J-K flip-flop?",
+    "marks": null,
+    "module_number": 4,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "399262579ae7a6d0bd441041c68f1048fa48a46e4e06e44292242e1dc6ede84b",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.787245+00:00",
+    "answer_id": 5870,
+    "content_md": "## 1) Race-around condition and the master-slave JK flip-flop\n\n**Race around:** in a level-triggered JK flip-flop with J = K = 1, the output toggles continuously while the clock is high. Each toggle changes Q, which feeds back to the inputs and causes another toggle after one propagation delay tp. If the clock high time is longer than tp, Q flips several times in one clock pulse and the final state is unpredictable.\n\n**How the master-slave flip-flop avoids it:** two gated latches in series, the master enabled while the clock is high and the slave enabled while it is low. While the clock is high the master may toggle, but the slave is isolated from the output. When the clock goes low the master freezes and the slave copies the settled master value once. So the output changes at most once per clock period - the race is confined behind the slave stage.\n\nTiming idea:\n\n```\nCLK   \u2500\u2500\u2510  \u250c\u2500\u2500\u2510  \u250c\u2500\u2500\n        \u2502  \u2502  \u2502  \u2502\n        \u2514\u2500\u2500\u2518  \u2514\u2500\u2500\u2518\nMaster changes while CLK = 1, output Q changes only on the falling edge.\n```\n\n## 2) Counter with the sequence 0, 3, 5, 6, 0\n\nUse three D flip-flops with states Q2 Q1 Q0.\n\n| Present | Next | D2 | D1 | D0 |\n|---|---|---|---|---|\n| 000 (0) | 011 (3) | 0 | 1 | 1 |\n| 011 (3) | 101 (5) | 1 | 0 | 1 |\n| 101 (5) | 110 (6) | 1 | 1 | 0 |\n| 110 (6) | 000 (0) | 0 | 0 | 0 |\n| 001, 010, 100, 111 | don't care | - | - | - |\n\nK-maps (using the don't cares):\n\n- **D2 = Q0** (group Q0 = 1 with the don't cares m1, m7)\n- **D1 = Q1'** (group Q1 = 0: m0, m1, m4, m5)\n- **D0 = Q2'** (group Q2 = 0: m0, m1, m2, m3)\n\nCircuit: three D flip-flops on a common clock; wire Q0 to D2, pass Q1 through an inverter to D1, and Q2 through an inverter to D0.\n\nSelf-starting check for the unused states:\n\n| State | Next state |\n|---|---|\n| 001 | 101 |\n| 010 | 011 |\n| 100 | 010 |\n| 111 | 100 |\n\nEvery unused state eventually reaches the 0-3-5-6 sequence, so the counter is self-starting.\n\n## 3) BCD ripple counter\n\nA BCD ripple counter counts 0000 to 1001 (0..9) and resets on reaching 1010.\n\nConstruction: four toggle (J = K = 1 / T) flip-flops in ripple chain - Q0 driven by the clock, Q1 by Q0, Q2 by Q1, Q3 by Q2 - plus one NAND gate whose inputs are Q3 and Q1 (1010). The NAND output clears all flip-flops asynchronously.\n\n| Clock | Q3 Q2 Q1 Q0 |\n|---|---|\n| 0 | 0000 |\n| 1 | 0001 |\n| 2 | 0010 |\n| 3 | 0011 |\n| 4 | 0100 |\n| 5 | 0101 |\n| 6 | 0110 |\n| 7 | 0111 |\n| 8 | 1000 |\n| 9 | 1001 |\n| 10 | 1010 -> clear -> 0000 |\n\nTiming behaviour: Q0 is the clock divided by 2, Q1 by 4, Q2 by 8; Q3 would be 16 but is cleared after two counts, so the state 1010 exists only for a short glitch (few gate delays after the Q1 edge). The decade has 10 states and divides the clock by 10.\n\n## 4) Converting a D flip-flop to a JK flip-flop\n\nJK behaviour: J = 1, K = 0 -> set; J = 0, K = 1 -> reset; J = K = 0 -> hold; J = K = 1 -> toggle.\n\nExcitation form: Q(t+1) = JQ' + K'Q, and for a D flip-flop Q(t+1) = D, so\n\n**D = J\u00b7Q' + K'\u00b7Q**\n\nCircuit: one NOT on Q, one NOT on K, two AND gates (J\u00b7Q' and K'\u00b7Q), and one OR gate feeding D.\n\n| J | K | Q | D | Q+ |\n|---|---|---|---|---|\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 | 1 |\n| 0 | 1 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 | 0 |\n| 1 | 0 | 0 | 1 | 1 |\n| 1 | 0 | 1 | 1 | 1 |\n| 1 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 0 | 0 |\n\nThe first four rows show hold and reset, the last four set and toggle - exactly JK behaviour.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T13:40:57.570616+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1653/q26933.png?v=1797663235",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 2,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1653/q26933.png",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "17",
+     "sub": "a",
+     "marks": 7,
+     "text": "Explain race around condition in JK flip-flop. Explain how a master slave flip flop avoids race around condition.",
+     "answer_md": "## 1) Race-around condition and the master-slave JK flip-flop\n\n**Race around:** in a level-triggered JK flip-flop with J = K = 1, the output toggles continuously while the clock is high. Each toggle changes Q, which feeds back to the inputs and causes another toggle after one propagation delay tp. If the clock high time is longer than tp, Q flips several times in one clock pulse and the final state is unpredictable.\n\n**How the master-slave flip-flop avoids it:** two gated latches in series, the master enabled while the clock is high and the slave enabled while it is low. While the clock is high the master may toggle, but the slave is isolated from the output. When the clock goes low the master freezes and the slave copies the settled master value once. So the output changes at most once per clock period - the race is confined behind the slave stage.\n\nTiming idea:\n\n```\nCLK   \u2500\u2500\u2510  \u250c\u2500\u2500\u2510  \u250c\u2500\u2500\n        \u2502  \u2502  \u2502  \u2502\n        \u2514\u2500\u2500\u2518  \u2514\u2500\u2500\u2518\nMaster changes while CLK = 1, output Q changes only on the falling edge.\n```"
+    },
+    {
+     "num": "17",
+     "sub": "b",
+     "marks": 7,
+     "text": "Design a counter that goes through states 0, 3, 5, 6, 0",
+     "answer_md": "## 2) Counter with the sequence 0, 3, 5, 6, 0\n\nUse three D flip-flops with states Q2 Q1 Q0.\n\n| Present | Next | D2 | D1 | D0 |\n|---|---|---|---|---|\n| 000 (0) | 011 (3) | 0 | 1 | 1 |\n| 011 (3) | 101 (5) | 1 | 0 | 1 |\n| 101 (5) | 110 (6) | 1 | 1 | 0 |\n| 110 (6) | 000 (0) | 0 | 0 | 0 |\n| 001, 010, 100, 111 | don't care | - | - | - |\n\nK-maps (using the don't cares):\n\n- **D2 = Q0** (group Q0 = 1 with the don't cares m1, m7)\n- **D1 = Q1'** (group Q1 = 0: m0, m1, m4, m5)\n- **D0 = Q2'** (group Q2 = 0: m0, m1, m2, m3)\n\nCircuit: three D flip-flops on a common clock; wire Q0 to D2, pass Q1 through an inverter to D1, and Q2 through an inverter to D0.\n\nSelf-starting check for the unused states:\n\n| State | Next state |\n|---|---|\n| 001 | 101 |\n| 010 | 011 |\n| 100 | 010 |\n| 111 | 100 |\n\nEvery unused state eventually reaches the 0-3-5-6 sequence, so the counter is self-starting."
+    },
+    {
+     "num": "18",
+     "sub": "a",
+     "marks": 9,
+     "text": "What is a BCD ripple counter? Explain its operation by means of logic and timing diagram.",
+     "answer_md": "## 3) BCD ripple counter\n\nA BCD ripple counter counts 0000 to 1001 (0..9) and resets on reaching 1010.\n\nConstruction: four toggle (J = K = 1 / T) flip-flops in ripple chain - Q0 driven by the clock, Q1 by Q0, Q2 by Q1, Q3 by Q2 - plus one NAND gate whose inputs are Q3 and Q1 (1010). The NAND output clears all flip-flops asynchronously.\n\n| Clock | Q3 Q2 Q1 Q0 |\n|---|---|\n| 0 | 0000 |\n| 1 | 0001 |\n| 2 | 0010 |\n| 3 | 0011 |\n| 4 | 0100 |\n| 5 | 0101 |\n| 6 | 0110 |\n| 7 | 0111 |\n| 8 | 1000 |\n| 9 | 1001 |\n| 10 | 1010 -> clear -> 0000 |\n\nTiming behaviour: Q0 is the clock divided by 2, Q1 by 4, Q2 by 8; Q3 would be 16 but is cleared after two counts, so the state 1010 exists only for a short glitch (few gate delays after the Q1 edge). The decade has 10 states and divides the clock by 10."
+    },
+    {
+     "num": "18",
+     "sub": "b",
+     "marks": 5,
+     "text": "How a D-flip flop can be converted to J-K flip-flop?",
+     "answer_md": "## 4) Converting a D flip-flop to a JK flip-flop\n\nJK behaviour: J = 1, K = 0 -> set; J = 0, K = 1 -> reset; J = K = 0 -> hold; J = K = 1 -> toggle.\n\nExcitation form: Q(t+1) = JQ' + K'Q, and for a D flip-flop Q(t+1) = D, so\n\n**D = J\u00b7Q' + K'\u00b7Q**\n\nCircuit: one NOT on Q, one NOT on K, two AND gates (J\u00b7Q' and K'\u00b7Q), and one OR gate feeding D.\n\n| J | K | Q | D | Q+ |\n|---|---|---|---|---|\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 | 1 |\n| 0 | 1 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 | 0 |\n| 1 | 0 | 0 | 1 | 1 |\n| 1 | 0 | 1 | 1 | 1 |\n| 1 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 0 | 0 |\n\nThe first four rows show hold and reset, the last four set and toggle - exactly JK behaviour."
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26934,
+    "paper_id": 1653,
+    "section": "Part B",
+    "question_number": "15",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Give the IEEE Single precision format for floating point number representation with explanation. Determine the floating-point binary number represented by the following single precision floating point representation. Implement a 4- bit bidirectional shift register with parallel load. Draw a flow chart and explain the addition/ subtraction of signed 2's complement representation. Explain the working of 4-bit Johnson counter with a timing diagram.",
+    "marks": null,
+    "module_number": 5,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "877962a96c791edc45a42fc361b9ed7427bd040d7140ec9734edce5997d7ae82",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.787246+00:00",
+    "answer_id": 5871,
+    "content_md": "## 1) IEEE single-precision floating-point format\n\nA 32-bit word split into three fields:\n\n| Field | Bits | Meaning |\n|---|---|---|\n| S | 1 (bit 31) | Sign: 0 positive, 1 negative |\n| E | 8 (bits 30-23) | Biased exponent, bias = 127 |\n| M | 23 (bits 22-0) | Fraction (mantissa) after the implicit leading 1 |\n\nValue = (-1)^S \u00d7 1.M \u00d7 2^(E-127) for normalized numbers.\n\nSpecial cases: E = 0 -> subnormal (value 0.M \u00d7 2^-126) or zero; E = 255 -> infinity (M = 0) or NaN (M \u2260 0).\n\nExample: 85.125 = 1010101.001 = 1.010101001 \u00d7 2^6 -> S = 0, E = 133 = 10000101, M = 01010100100000000000000, i.e. 0x42AA4000.\n\n## 2) Decoding a single-precision number\n\n(The actual 32-bit pattern was missing from the extracted text, so here is the method with an illustrative example.)\n\nMethod:\n\n1. Split the word into S, E, M.\n2. If 0 < E < 255: value = (-1)^S \u00d7 (1 + M/2^23) \u00d7 2^(E-127).\n3. Handle zero/subnormal (E = 0) and infinity/NaN (E = 255) separately.\n\nIllustrative example: 0xC1A00000 = 1100 0001 1010 0000 ...\n\n- S = 1 -> negative\n- E = 1000 0011 = 131 -> exponent 131 - 127 = 4\n- M = 010 0000... -> fraction = 0.25 -> mantissa 1.25\n\nValue = -1.25 \u00d7 2^4 = **-20.0**\n\n## 3) 4-bit bidirectional shift register with parallel load\n\nFour D flip-flops, each preceded by a 4:1 multiplexer controlled by S1 S0.\n\n| S1 | S0 | Mode | Input to stage i |\n|---|---|---|---|\n| 0 | 0 | Hold | Qi |\n| 0 | 1 | Shift right (towards Q0) | Q(i+1) (Q3 gets SER_R) |\n| 1 | 0 | Shift left (towards Q3) | Q(i-1) (Q0 gets SER_L) |\n| 1 | 1 | Parallel load | Di |\n\n```\nSER_R \u2500\u25ba\u2502        \u2502\nSER_L \u2500\u25ba\u2502 4-bit  \u2502\u2500\u2500\u25ba Q3 Q2 Q1 Q0 (parallel out)\nD3..D0\u25ba\u2502 register\u2502\nS1,S0 \u2500\u25ba\u2502        \u2502\nCLK  \u2500\u2500\u25ba\u2502        \u2502\n```\n\nPer stage: MUX(i) selects among {Qi, Q(i+1) or SER_R, Q(i-1) or SER_L, Di} and drives D of flip-flop i; all flip-flops share the clock.\n\n## 4) Flowchart for addition/subtraction of signed 2's complement numbers\n\n```\nflowchart TD\n    A([Start]) --> B[/Read A, B, operation/]\n    B --> C{Subtract?}\n    C -- yes --> D[B = two's complement of B]\n    C -- no --> E[S = A + B]\n    D --> E\n    E --> F{Carry into sign bit = carry out?}\n    F -- yes --> G[/Output S, overflow = 0/]\n    F -- no --> H[/Output S, overflow = 1/]\n    G --> I([Stop])\n    H --> I\n```\n\nExplanation: both addends use the same n-bit adder - subtraction is just addition of the 2's complement of B. The carry into and out of the sign bit decide overflow: if they differ, the result does not fit (equivalently, operands of the same sign producing a result of opposite sign). The sum bits themselves are always correct modulo 2^n.\n\n## 5) 4-bit Johnson counter\n\nFour D flip-flops in a shift ring with the inverted last output fed back: D0 = Q3' (shifting Q0 -> Q1 -> Q2 -> Q3).\n\nSequence (Q3 Q2 Q1 Q0):\n\n| Clock | Q3 | Q2 | Q1 | Q0 |\n|---|---|---|---|---|\n| 0 | 0 | 0 | 0 | 0 |\n| 1 | 0 | 0 | 0 | 1 |\n| 2 | 0 | 0 | 1 | 1 |\n| 3 | 0 | 1 | 1 | 1 |\n| 4 | 1 | 1 | 1 | 1 |\n| 5 | 1 | 1 | 1 | 0 |\n| 6 | 1 | 1 | 0 | 0 |\n| 7 | 1 | 0 | 0 | 0 |\n| 8 | 0 | 0 | 0 | 0 |\n\nThe timing diagram is just this table against the clock: each output is a square wave at f/8 with 50% duty cycle, and successive outputs are delayed by one clock (8 distinct decoded states, so it is a divide-by-8 counter using only 4 flip-flops). Modulus = 2n = 8. Note that unused states (e.g. 0101) form separate rings, so a reset is needed at power-up.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T13:40:57.570616+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1653/q26934.png?v=1797663236",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 2,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1653/q26934.png",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "19",
+     "sub": "a",
+     "marks": 8,
+     "text": "Give the IEEE Single precision format for floating point number representation with explanation. Determine the floating-point binary number represented by the following single precision floating point representation. \u201c0100 0011 0101 0100 0000 0000 0000 0000\u201d",
+     "answer_md": "## 1) IEEE single-precision floating-point format\n\nA 32-bit word split into three fields:\n\n| Field | Bits | Meaning |\n|---|---|---|\n| S | 1 (bit 31) | Sign: 0 positive, 1 negative |\n| E | 8 (bits 30-23) | Biased exponent, bias = 127 |\n| M | 23 (bits 22-0) | Fraction (mantissa) after the implicit leading 1 |\n\nValue = (-1)^S \u00d7 1.M \u00d7 2^(E-127) for normalized numbers.\n\nSpecial cases: E = 0 -> subnormal (value 0.M \u00d7 2^-126) or zero; E = 255 -> infinity (M = 0) or NaN (M \u2260 0).\n\nExample: 85.125 = 1010101.001 = 1.010101001 \u00d7 2^6 -> S = 0, E = 133 = 10000101, M = 01010100100000000000000, i.e. 0x42AA4000.\n\n## 2) Decoding a single-precision number\n\n(The actual 32-bit pattern was missing from the extracted text, so here is the method with an illustrative example.)\n\nMethod:\n\n1. Split the word into S, E, M.\n2. If 0 < E < 255: value = (-1)^S \u00d7 (1 + M/2^23) \u00d7 2^(E-127).\n3. Handle zero/subnormal (E = 0) and infinity/NaN (E = 255) separately.\n\nIllustrative example: 0xC1A00000 = 1100 0001 1010 0000 ...\n\n- S = 1 -> negative\n- E = 1000 0011 = 131 -> exponent 131 - 127 = 4\n- M = 010 0000... -> fraction = 0.25 -> mantissa 1.25\n\nValue = -1.25 \u00d7 2^4 = **-20.0**"
+    },
+    {
+     "num": "19",
+     "sub": "b",
+     "marks": 6,
+     "text": "Implement a 4- bit bidirectional shift register with parallel load.",
+     "answer_md": "## 3) 4-bit bidirectional shift register with parallel load\n\nFour D flip-flops, each preceded by a 4:1 multiplexer controlled by S1 S0.\n\n| S1 | S0 | Mode | Input to stage i |\n|---|---|---|---|\n| 0 | 0 | Hold | Qi |\n| 0 | 1 | Shift right (towards Q0) | Q(i+1) (Q3 gets SER_R) |\n| 1 | 0 | Shift left (towards Q3) | Q(i-1) (Q0 gets SER_L) |\n| 1 | 1 | Parallel load | Di |\n\n```\nSER_R \u2500\u25ba\u2502        \u2502\nSER_L \u2500\u25ba\u2502 4-bit  \u2502\u2500\u2500\u25ba Q3 Q2 Q1 Q0 (parallel out)\nD3..D0\u25ba\u2502 register\u2502\nS1,S0 \u2500\u25ba\u2502        \u2502\nCLK  \u2500\u2500\u25ba\u2502        \u2502\n```\n\nPer stage: MUX(i) selects among {Qi, Q(i+1) or SER_R, Q(i-1) or SER_L, Di} and drives D of flip-flop i; all flip-flops share the clock."
+    },
+    {
+     "num": "20",
+     "sub": "a",
+     "marks": 7,
+     "text": "Draw a flow chart and explain the addition/ subtraction of signed 2's complement representation.",
+     "answer_md": "## 4) Flowchart for addition/subtraction of signed 2's complement numbers\n\n```\nflowchart TD\n    A([Start]) --> B[/Read A, B, operation/]\n    B --> C{Subtract?}\n    C -- yes --> D[B = two's complement of B]\n    C -- no --> E[S = A + B]\n    D --> E\n    E --> F{Carry into sign bit = carry out?}\n    F -- yes --> G[/Output S, overflow = 0/]\n    F -- no --> H[/Output S, overflow = 1/]\n    G --> I([Stop])\n    H --> I\n```\n\nExplanation: both addends use the same n-bit adder - subtraction is just addition of the 2's complement of B. The carry into and out of the sign bit decide overflow: if they differ, the result does not fit (equivalently, operands of the same sign producing a result of opposite sign). The sum bits themselves are always correct modulo 2^n."
+    },
+    {
+     "num": "20",
+     "sub": "b",
+     "marks": 7,
+     "text": "Explain the working of 4-bit Johnson counter with a timing diagram.",
+     "answer_md": "## 5) 4-bit Johnson counter\n\nFour D flip-flops in a shift ring with the inverted last output fed back: D0 = Q3' (shifting Q0 -> Q1 -> Q2 -> Q3).\n\nSequence (Q3 Q2 Q1 Q0):\n\n| Clock | Q3 | Q2 | Q1 | Q0 |\n|---|---|---|---|---|\n| 0 | 0 | 0 | 0 | 0 |\n| 1 | 0 | 0 | 0 | 1 |\n| 2 | 0 | 0 | 1 | 1 |\n| 3 | 0 | 1 | 1 | 1 |\n| 4 | 1 | 1 | 1 | 1 |\n| 5 | 1 | 1 | 1 | 0 |\n| 6 | 1 | 1 | 0 | 0 |\n| 7 | 1 | 0 | 0 | 0 |\n| 8 | 0 | 0 | 0 | 0 |\n\nThe timing diagram is just this table against the clock: each output is a square wave at f/8 with 50% duty cycle, and successive outputs are delayed by one clock (8 distinct decoded states, so it is a divide-by-8 counter using only 4 flip-flops). Modulus = 2n = 8. Note that unused states (e.g. 0101) form separate rings, so a reset is needed at power-up."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "question": {
+  "id": 20702,
+  "paper_id": 1321,
+  "section": "Part B",
+  "question_number": "13",
+  "subquestion": null,
+  "choice_group": null,
+  "question_text": "Air enters the compressor of an open cycle constant pressure gas turbine at a pressure of I bar and temperatur\u20ac of 30\"C. The pressure of the air after compression is bar. The isentropic efficiencies of compresSor and turbine are \\V/o and 85% respectively. The air-fuel ratioused is 80:1. tf the flow rate of air is 3.0 kg/s, find: (i) Power developed. (ii) Thermal efficiency of the cycle. Take calorific value of fuel as 42000 kJ&g. AssumE cp: 1.005 kJ/kg K and 7 : 1.4 for air and gases. (10 marks) la. (a) Explain three methods for the improvement of efficiency of open cycle gas turbine power plant with necessary T&S diagrams. (b) Derive impression for efficiency of ideal Joule Cycle. (6 marks) (4 marts)",
+  "marks": 5,
+  "module_number": null,
+  "topic": null,
+  "question_type": "theory",
+  "has_figure": false,
+  "source_page": 3,
+  "verification_status": "needs_review",
+  "review_flags": [
+   "marks_position_uncertain"
+  ],
+  "question_hash": "267ff79e7c96bd7005d0b6f870ce46152f557e8027246da5bfe9a4cea66a7c65",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-18 07:58:44.363346+00:00"
+ },
+ "answer": {
+  "id": 20487,
+  "question_id": 20702,
+  "content_md": "## 1. Three methods of improving open-cycle gas turbine efficiency\n\n```text\n T\n \u25b2        3 \u2571\u2572 reheating\n \u2502       \u2571   \u2572\n \u2502     \u2571       \u2572\n \u2502  2 \u2571          4\n \u2502  \u2571  1\n \u2502 \u2571 5 intercooling\n \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25b6 s\n```\n\n- **Intercooling:** cooling the air between compressor stages reduces the compression work (less area under the compression line), so more net work is available.\n- **Reheating:** expanding in two stages and adding heat back to the maximum temperature increases turbine work.\n- **Regeneration:** a heat exchanger uses the hot turbine exhaust to preheat the compressed air; the heat input from the fuel decreases for the same turbine work, so efficiency rises (best at low pressure ratios).\n\nThe ideal efficiency improves because the mean temperature of heat addition rises (regeneration) and losses fall, approaching the Carnot behaviour.\n\n## 2. Derivation of the ideal Joule (Brayton) cycle efficiency\n\nHeat supplied: Q_in = cp(T3 \u2212 T2)\nHeat rejected: Q_out = cp(T4 \u2212 T1)\nEfficiency: \u03b7 = 1 \u2212 Q_out/Q_in = 1 \u2212 (T4 \u2212 T1)/(T3 \u2212 T2)\n\nFor isentropic processes: T2/T1 = T3/T4 = r^(\u03b3\u22121)/\u03b3 = x\nso T3 \u2212 T2 = x(T4 \u2212 T1) and\n\n\u03b7 = 1 \u2212 1/x = **1 \u2212 1/r_p^((\u03b3\u22121)/\u03b3)**\n\n## 3. Numerical (partly missing data)\n\nGiven: T1 = 303 K, m = 3 kg/s, A/F = 80:1, CV = 42000 kJ/kg, \u03b7_t = 0.85, cp = 1.005, \u03b3 = 1.4. The pressure ratio and the compressor isentropic efficiency were not preserved in the question text.\n\nMethod: T2' = T1\u00b7r^((\u03b3\u22121)/\u03b3); T2 = T1 + (T2' \u2212 T1)/\u03b7_c; W_c = cp(T2 \u2212 T1). T4' = T3/r^((\u03b3\u22121)/\u03b3); T4 = T3 \u2212 \u03b7_t(T3 \u2212 T4'); W_t = cp(T3 \u2212 T4).\nPower P = m(W_t \u2212 W_c); heat input per kg air = 42000/80 = 525 kJ/kg; \u03b7 = (W_t \u2212 W_c)/525.\n\nIllustrative check with r = 5, \u03b7_c = 0.85 and T3 = 973 K: T2 = 516 K, T4 = 664 K, W_c = 217.1, W_t = 315.3, W_net = 98.2 kJ/kg  \u2192  P \u2248 295 kW and \u03b7 \u2248 18.7 %. (These numbers are illustrative only - they use assumed values for the missing data.)",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "reviewed_by": null,
+  "references": [],
+  "generation_ms": null,
+  "generated_at": "2026-12-18 22:59:04.480485+00:00"
+ },
+ "figures": [
+  {
+   "id": 20660,
+   "question_id": 20702,
+   "file_path": "/figures/snippets/paper-1321/q20702.png?v=1797663148",
+   "caption": "Original question paper snippet (page 3)",
+   "kind": "snippet",
+   "source_page": 3,
+   "verification_status": "auto_cropped"
+  }
+ ],
+ "answer_versions": []
+}

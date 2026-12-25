@@ -1,0 +1,47 @@
+{
+  "question": {
+    "id": 4319,
+    "paper_id": 290,
+    "section": "Part B",
+    "question_number": "17",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Given input keys {1,3,23,9,4,29,19} and a hash function h(x):x o/otable sizs. (7) The initial hash table contains l0 slots. Show the resulting table after rehashing when the load factor-0.5 using linear probing. Given the values {2341, 4234,2839, 430,22,397,39201 a hash table of size 7 (10) and a hash function h(x) = x mod 7. Show the resulting table after inserting the values in the given order with each of the following collision strategies. (i).separate chaining (ii) linearprobing (iii) double hashing with second hash tunction hl(x) : (2x- 1) mod 7.",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 3,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "marks_missing"
+    ],
+    "question_hash": "2b83e76dda8ed5e04cf362d322d65d1341f425a74d729a768786108a319ed571",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:14.163517+00:00"
+  },
+  "answer": {
+    "id": 740,
+    "question_id": 4319,
+    "content_md": "## Rehashing with linear probing\n\nKeys $\\{1,3,23,9,4,29,19\\}$, initial 10 slots, $h(x)=x \\bmod \\text{size}$, linear probing, rehash when the load factor reaches $0.5$.\n\nInserting into 10 slots: $1\\to1$, $3\\to3$, $23\\to3$ collision $\\to4$, $9\\to9$, $4\\to4$ collision $\\to5$. Now $n=5$, $\\alpha=0.5$: rehash into 20 slots ($h=x\\bmod20$) and reinsert.\n\nFinal 20-slot table after inserting all keys:\n\n| Slot | 1 | 3 | 4 | 5 | 9 | 10 | 19 |\n|---|---|---|---|---|---|---|---|\n| Key | 1 | 3 | 23 | 4 | 9 | 29 | 19 |\n\n($29\\bmod20=9$ occupied -> 10; $19\\bmod20=19$.) All other slots are empty.\n\n## Hash table of size 7, $h(x)=x \\bmod 7$\n\nKeys $\\{2341, 4234, 2839, 430, 22, 397, 3920\\}$ (the OCR's trailing `1` is read as part of the bracket). Home slots:\n\n| Key | 2341 | 4234 | 2839 | 430 | 22 | 397 | 3920 |\n|---|---|---|---|---|---|---|---|\n| $x \\bmod 7$ | 3 | 6 | 4 | 3 | 1 | 5 | 0 |\n\n**(i) Separate chaining:**\n\n```\n0: 3920\n1: 22\n2: -\n3: 2341 -> 430\n4: 2839\n5: 397\n6: 4234\n```\n\n**(ii) Linear probing** (in insertion order):\n\n| Key | Probes | Slot |\n|---|---|---|\n| 2341 | - | 3 |\n| 4234 | - | 6 |\n| 2839 | - | 4 |\n| 430 | 3, 4, 5 | 5 |\n| 22 | - | 1 |\n| 397 | 5, 6, 0 | 0 |\n| 3920 | 0, 1, 2 | 2 |\n\nTable: `[397, 22, 3920, 2341, 2839, 430, 4234]`.\n\n**(iii) Double hashing** with $h_2(x) = (2x-1) \\bmod 7$:\n\n| Key | $h_1$ | $h_2$ | Probes | Slot |\n|---|---|---|---|---|\n| 2341 | 3 | - | - | 3 |\n| 4234 | 6 | - | - | 6 |\n| 2839 | 4 | - | - | 4 |\n| 430 | 3 | 5 | 3, 1 | 1 |\n| 22 | 1 | 1 | 1, 2 | 2 |\n| 397 | 5 | - | - | 5 |\n| 3920 | 0 | - | - | 0 |\n\nTable: `[3920, 430, 22, 2341, 2839, 397, 4234]`.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18 08:46:50.986850+00:00"
+  },
+  "figure": {
+    "id": 4277,
+    "question_id": 4319,
+    "file_path": "/figures/snippets/paper-290/q4319.png?v=1797662966",
+    "caption": "Original question paper snippet (page 3)",
+    "kind": "snippet",
+    "source_page": 3,
+    "verification_status": "auto_cropped"
+  }
+}

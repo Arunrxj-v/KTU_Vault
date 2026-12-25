@@ -1,0 +1,46 @@
+{
+  "question": {
+    "id": 4579,
+    "paper_id": 309,
+    "section": "Part B",
+    "question_number": "17",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Discuss the features of energy efficient buildings based on an institutionalcase (6) study. l9 a) Discuss the components of Building Automation System.",
+    "marks": null,
+    "module_number": 4,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "marks_missing"
+    ],
+    "question_hash": "6b2c4a473b20f09683a5340229f45a9ab91941aa3ba7800556f6e3bcb962bd6f",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:14.343193+00:00"
+  },
+  "answer": {
+    "id": 12818,
+    "question_id": 4579,
+    "content_md": "## Energy-efficient institutional building - case study features\n\nTaking a typical institutional building (college block) as the case, the features that make it energy efficient are:\n\n- **Orientation and massing**: long axis east-west, compact form, shaded south facade.\n- **Envelope**: insulated roof, shaded windows, double glazing where needed, light-coloured surfaces.\n- **Passive design**: cross-ventilation, a courtyard for stack effect, daylight in all rooms.\n- **Efficient services**: LED lighting with occupancy and daylight controls, inverter ACs or VRF, efficient pumps and fans.\n- **Renewables**: rooftop solar PV, solar water heating.\n- **Water**: rainwater harvesting, low-flow fixtures, wastewater reuse for landscaping.\n- **Operation**: energy metering, a building automation system, and user awareness.\n\nMeasured results in such buildings typically show 20-40% lower energy use than conventional campuses. (The specific case study figures are not available in the question text, so these are typical features.)\n\n## Components of a Building Automation System\n\n1. Sensors (temperature, CO2, occupancy, light, meters).\n2. Actuators (valves, dampers, relays).\n3. Controllers (DDCs with control logic).\n4. Communication network (BACnet, Modbus, LonWorks, KNX).\n5. Supervisory computer/HMI with software and database.\n6. Integration with fire, security, access control and lifts.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "generation_ms": null,
+    "generated_at": "2026-12-18 17:48:24.821023+00:00"
+  },
+  "figure": {
+    "id": 4537,
+    "question_id": 4579,
+    "file_path": "/figures/snippets/paper-309/q4579.png?v=1797662969",
+    "caption": "Original question paper snippet (page 2)",
+    "kind": "snippet",
+    "source_page": 2,
+    "verification_status": "auto_cropped"
+  }
+}

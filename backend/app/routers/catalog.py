@@ -1,6 +1,9 @@
 """Catalog APIs: schemes, branches, semesters, subjects, syllabus."""
 
+from pathlib import Path
+
 from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi.responses import FileResponse
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
@@ -13,11 +16,22 @@ from app.models import (
     Question,
     Scheme,
     Semester,
+    SourceDocument,
     Subject,
     Syllabus,
 )
 
 router = APIRouter(tags=["catalog"])
+
+
+def _paper_pdf_path(db: Session, paper: ExaminationPaper) -> Path | None:
+    document = db.get(SourceDocument, paper.source_document_id)
+    if document is None or not document.file_path:
+        return None
+    path = Path(document.file_path)
+    if not path.is_absolute():
+        path = Path(__file__).resolve().parents[3] / path
+    return path if path.is_file() else None
 
 
 def _subject_counts(db: Session, subject_id: int) -> dict:
@@ -40,11 +54,18 @@ def _subject_counts(db: Session, subject_id: int) -> dict:
     syllabus = db.scalar(
         select(func.count(Syllabus.id)).where(Syllabus.subject_id == subject_id)
     ) or 0
+    notes = db.scalar(
+        select(func.count(SourceDocument.id)).where(
+            SourceDocument.subject_id == subject_id,
+            SourceDocument.document_type == "module_notes",
+        )
+    ) or 0
     return {
         "paper_count": papers,
         "supplementary_paper_count": supplementary,
         "question_count": questions,
         "syllabus_available": syllabus > 0,
+        "note_count": notes,
     }
 
 
@@ -71,11 +92,19 @@ def list_branches(scheme_id: int = Query(...), db: Session = Depends(get_db)):
     scheme = db.get(Scheme, scheme_id)
     if scheme is None:
         raise HTTPException(404, "Scheme not found")
-    return [
-        {"id": b.id, "code": b.code, "name": b.name, "short_name": b.short_name,
-         "verification_status": b.verification_status}
-        for b in sorted(scheme.branches, key=lambda b: b.name)
-    ]
+    out = []
+    for b in sorted(scheme.branches, key=lambda b: b.name):
+        subject_count = db.scalar(
+            select(func.count(func.distinct(CurriculumMapping.subject_id)))
+            .join(Subject, Subject.id == CurriculumMapping.subject_id)
+            .where(CurriculumMapping.branch_id == b.id, Subject.scheme_id == scheme.id)
+        ) or 0
+        out.append({
+            "id": b.id, "code": b.code, "name": b.name, "short_name": b.short_name,
+            "verification_status": b.verification_status,
+            "subject_count": subject_count,
+        })
+    return out
 
 
 @router.get("/catalog/semesters")
@@ -228,8 +257,30 @@ def subject_papers(subject_id: int, db: Session = Depends(get_db)):
             "max_marks": p.max_marks, "question_count": q_count,
             "verification_status": p.verification_status,
             "source_document_id": p.source_document_id,
+            "pdf_available": _paper_pdf_path(db, p) is not None,
         })
     return out
+
+
+@router.get("/papers/{paper_id}/pdf")
+def paper_pdf(paper_id: int, inline: bool = False, db: Session = Depends(get_db)):
+    """Download the original question paper PDF for a stored paper."""
+    paper = db.get(ExaminationPaper, paper_id)
+    if paper is None:
+        raise HTTPException(404, "Paper not found")
+    path = _paper_pdf_path(db, paper)
+    if path is None:
+        raise HTTPException(404, "Original PDF is not available for this paper")
+    subject = db.get(Subject, paper.subject_id)
+    parts = [
+        subject.code if subject else "KTU",
+        str(paper.exam_year), paper.exam_month or "", paper.exam_type or "",
+    ]
+    filename = "_".join(part.replace(" ", "-") for part in parts if part) + ".pdf"
+    return FileResponse(
+        path, media_type="application/pdf", filename=filename,
+        content_disposition_type="inline" if inline else "attachment",
+    )
 
 
 @router.get("/papers/recent")
@@ -255,5 +306,6 @@ def recent_papers(limit: int = Query(10, ge=1, le=50), db: Session = Depends(get
             "duration_minutes": paper.duration_minutes,
             "question_count": question_count,
             "verification_status": paper.verification_status,
+            "pdf_available": _paper_pdf_path(db, paper) is not None,
         })
     return out

@@ -1,0 +1,73 @@
+{
+ "batch": 187,
+ "date": "2026-12-23",
+ "rows": [
+  {
+   "question": {
+    "id": 27070,
+    "paper_id": 1659,
+    "section": "Part A",
+    "question_number": "11",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "What are h- parameters? Draw the equivalent circuit of a two port network with h- parameter representation. 10Find the transmission parameters of the given network.",
+    "marks": 3,
+    "module_number": null,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred",
+     "marks_inferred_from_instructions"
+    ],
+    "question_hash": "80b8350ee54e0923521c55b7eb0e814c9018cc6496501f86376931b4c702aa00",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.94666+00:00",
+    "answer_id": 21853,
+    "content_md": "## h-parameters\n\nDefined by `V1 = h11 I1 + h12 V2` and `I2 = h21 I1 + h22 V2`:\n- `h11 = V1/I1` with `V2 = 0` (output shorted) - input impedance\n- `h12 = V1/V2` with `I1 = 0` (input open) - reverse voltage gain\n- `h21 = I2/I1` with `V2 = 0` - forward current gain\n- `h22 = I2/V2` with `I1 = 0` - output admittance\n\n**Equivalent circuit:** at the input, `h11` in series with a dependent voltage source `h12 V2`; at the output, a dependent current source `h21 I1` in parallel with `h22`.\n\n```\nI1 -->--[ h11 ]--+--------+         +--------+----> I2\n                 |        |         |        |\n              ( h12 V2 )           ( h21 I1 )   [ h22 ]\n                 |        |         |        |\n                ---      ---       ---      ---\n                 -        -         -        -\n```\n\n## Transmission parameters of the given network\n\nThe network figure was not extracted. The definitions are: `A = V1/V2` (output open), `B = V1/(-I2)` (output shorted), `C = I1/V2` (output open), `D = I1/(-I2)` (output shorted).\n\n**Illustrative examples:** a series impedance Z has `A = 1, B = Z, C = 0, D = 1`; a shunt admittance Y has `A = 1, B = 0, C = Y, D = 1`.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T23:31:39.044642+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1659/q27070.png?v=1797663245",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 1,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1659/q27070.png",
+     "caption": "Original question paper snippet (page 1)",
+     "kind": "snippet",
+     "source_page": 1,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "9",
+     "sub": null,
+     "marks": 3,
+     "text": "What are h- parameters? Draw the equivalent circuit of a two port network with h- parameter representation.",
+     "answer_md": "## h-parameters\n\nDefined by `V1 = h11 I1 + h12 V2` and `I2 = h21 I1 + h22 V2`:\n- `h11 = V1/I1` with `V2 = 0` (output shorted) - input impedance\n- `h12 = V1/V2` with `I1 = 0` (input open) - reverse voltage gain\n- `h21 = I2/I1` with `V2 = 0` - forward current gain\n- `h22 = I2/V2` with `I1 = 0` - output admittance\n\n**Equivalent circuit:** at the input, `h11` in series with a dependent voltage source `h12 V2`; at the output, a dependent current source `h21 I1` in parallel with `h22`.\n\n```\nI1 -->--[ h11 ]--+--------+         +--------+----> I2\n                 |        |         |        |\n              ( h12 V2 )           ( h21 I1 )   [ h22 ]\n                 |        |         |        |\n                ---      ---       ---      ---\n                 -        -         -        -\n```"
+    },
+    {
+     "num": "10",
+     "sub": null,
+     "marks": 3,
+     "text": "Find the transmission parameters of the given network.",
+     "answer_md": "## Transmission parameters of the given network\n\nThe network figure was not extracted. The definitions are: `A = V1/V2` (output open), `B = V1/(-I2)` (output shorted), `C = I1/V2` (output open), `D = I1/(-I2)` (output shorted).\n\n**Illustrative examples:** a series impedance Z has `A = 1, B = Z, C = 0, D = 1`; a shunt admittance Y has `A = 1, B = 0, C = Y, D = 1`."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "question": {
+      "id": 22157,
+      "paper_id": 1414,
+      "section": "Part B",
+      "question_number": "12",
+      "subquestion": "b",
+      "choice_group": null,
+      "question_text": "State and explain VR sensors with inserted magnets l4 a) Explain dual magnet sensor",
+      "marks": null,
+      "module_number": 2,
+      "topic": null,
+      "question_type": "theory",
+      "has_figure": false,
+      "source_page": 1,
+      "verification_status": "needs_review",
+      "question_hash": "39e651823d752c241086916764f276eb2716242b194f0643c4cf58ed49ed2029"
+    },
+    "answer": {
+      "id": 24752,
+      "content_md": "## VR sensor with inserted magnets\n\nA variable-reluctance sensor uses a permanent magnet embedded (\"inserted\") in the magnetic circuit so that no external bias current is needed. The magnet may sit behind the pole piece, or two magnets may be inserted symmetrically on either side of the coil.\n\n### Construction\n\n```\n        N\n   ┌─────────┐   magnet\n   │  coil   │\n   └────┬────┘\n        │ pole piece\n        │\n     ═══╪═══  air gap g\n      ╭─┴─╮\n      │   │  toothed rotor\n```\n\n### Working\n\n1. A tooth of the rotating ferromagnetic target approaches the pole: the air gap falls, reluctance falls and flux $\\phi$ rises.\n2. As the tooth leaves, the gap increases, reluctance rises and flux falls.\n3. The flux variation induces an emf in the coil:\n\n$$e = -N\\frac{d\\phi}{dt}$$\n\nThe flux is supplied by the inserted magnet, so the sensor is passive (self-generating) and needs no supply. The waveform is approximately sinusoidal, with amplitude proportional to speed; the zero crossings are used for angle/speed measurement (ABS, crankshaft, tachometers).\n\n## Dual magnet sensor\n\nIn the dual-magnet version, two permanent magnets are arranged side by side (or with opposite poles facing the same air gap) around a common pole piece and coil.\n\n- The two magnets drive flux through the pole piece in the same direction, doubling the working flux without increasing sensor height.\n- The magnetic circuit is symmetric, so leakage flux and external-field interference tend to cancel (better common-mode rejection).\n- When a target tooth passes, the flux switches mainly between the two magnet paths, so the change $d\\phi/dt$ - and hence the signal amplitude - is larger than with a single magnet at the same speed.\n- Used in automotive wheel-speed and cam/crank sensing where low-speed signal and immunity to stray fields matter.\n\nAdvantages: no excitation supply, robust and cheap, wide temperature range. Limitations: output falls to zero at standstill (no zero-speed detection), amplitude depends on speed, and the signal needs conditioning.",
+      "provider": "opencode",
+      "model": "SubQ Savant 1.4",
+      "prompt_version": "authored-v1",
+      "quality_status": "ai_generated",
+      "review_status": "not_reviewed",
+      "references": [],
+      "generated_at": "2026-12-19T00:52:50.088549+00:00"
+    },
+    "figures": [
+      {
+        "id": 22115,
+        "file_path": "/figures/snippets/paper-1414/q22157.png?v=1797663161",
+        "caption": "Original question paper snippet (page 1)",
+        "kind": "snippet",
+        "source_page": 1,
+        "verification_status": "auto_cropped"
+      }
+    ]
+  }
+]

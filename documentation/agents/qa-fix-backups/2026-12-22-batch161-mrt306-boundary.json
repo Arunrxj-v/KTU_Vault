@@ -1,0 +1,22 @@
+{
+ "batch": 161,
+ "date": "2026-12-22",
+ "boundary_repair": {
+  "prev": {
+   "id": 26120,
+   "question_text": "Explain how relays, timers, and counters are used in PLC-based control circuits Explain how combinational circuits differ from sequential circuits Explain the use of truth tables and Karnaugh maps in designing control logic for",
+   "question_hash": "506409c6e4c71c4b2cfc866e9aa2fec996785b6e945aea73faa8480906953cf7",
+   "marks": null,
+   "question_number": "17"
+  },
+  "next": {
+   "id": 26121,
+   "question_text": "fluid power systems. How do they help optimize circuit complexity? Construct the ladder logic for the following Boolean Equations",
+   "question_hash": "f2a7c43d932c15e12f8f78c88a919efb67e980b3c1dbd6af24cb9f89b2720704",
+   "marks": null,
+   "question_number": "18"
+  },
+  "new_prev_text": "Explain how relays, timers, and counters are used in PLC-based control circuits Explain how combinational circuits differ from sequential circuits",
+  "new_next_text": "Explain the use of truth tables and Karnaugh maps in designing control logic for fluid power systems. How do they help optimize circuit complexity? Construct the ladder logic for the following Boolean Equations"
+ }
+}

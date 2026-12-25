@@ -1,0 +1,10 @@
+BEGIN;
+UPDATE question_figures SET kind='snippet', verification_status='resolved_manual_crop', file_path='/figures/snippets/paper-1578/q25342.png?v=1798094700' WHERE question_id=25342;
+UPDATE question_figures SET kind='snippet', verification_status='resolved_manual_crop', file_path='/figures/snippets/paper-1581/q25391.png?v=1798094700' WHERE question_id=25391;
+UPDATE question_figures SET kind='snippet', verification_status='resolved_manual_crop', file_path='/figures/snippets/paper-1581/q25394.png?v=1798094700' WHERE question_id=25394;
+UPDATE question_figures SET kind='snippet', verification_status='resolved_manual_crop', file_path='/figures/snippets/paper-1581/q25395.png?v=1798094700' WHERE question_id=25395;
+UPDATE question_figures SET kind='snippet', verification_status='resolved_manual_crop', file_path='/figures/snippets/paper-1581/q25396.png?v=1798094700' WHERE question_id=25396;
+UPDATE question_figures SET kind='snippet', verification_status='resolved_manual_crop', file_path='/figures/snippets/paper-1588/q25519.png?v=1798094700' WHERE question_id=25519;
+UPDATE question_figures SET kind='snippet', verification_status='resolved_manual_crop', file_path='/figures/snippets/paper-1588/q25520.png?v=1798094700' WHERE question_id=25520;
+UPDATE question_figures SET kind='snippet', verification_status='resolved_manual_crop', file_path='/figures/snippets/paper-1588/q25526.png?v=1798094700' WHERE question_id=25526;
+COMMIT;

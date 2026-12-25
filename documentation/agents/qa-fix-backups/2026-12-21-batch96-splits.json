@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-12-21T14:33:32.739767+00:00",
+  "splits": [
+    {
+      "question_id": 21186,
+      "answer_id": 19757,
+      "old_text": "What is polygonal action in roller chain? How will you reduce it? Design a connecting rod for four stroke petrol engine with the following data. (20) Piston bore diameter (D) : 100 mm Stroke (L) : 140 mm - Length of connecting rod (l) : 315 mm Weight of reciprocating parts : 18.2 N Speed : 1500 rpm (with possible over-speed of 2500 rpm) Compression ratio: 4, Possible moc. Explosion pressure:.2.45 MPa. 9 Design a flat belt drive for a fan running at 360 rpm which is driven by a l0 kW, (20) 1440 rpm motor.",
+      "old_marks": 8,
+      "old_question_number": "7",
+      "old_subquestion": "d",
+      "old_prompt_version": "authored-v1",
+      "head_text": "What is polygonal action in roller chain? How will you reduce it?",
+      "head_marks": 6,
+      "head_answer_len": 1031,
+      "new_rows": [
+        {
+          "new_question_id": 27379,
+          "new_answer_id": 26979,
+          "new_figure_id": 29522,
+          "qno": "8",
+          "marks": 20,
+          "answer_len": 651
+        },
+        {
+          "new_question_id": 27380,
+          "new_answer_id": 26980,
+          "new_figure_id": 29523,
+          "qno": "9",
+          "marks": 20,
+          "answer_len": 439
+        }
+      ]
+    }
+  ]
+}

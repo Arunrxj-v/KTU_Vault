@@ -1,0 +1,518 @@
+Page | 11  
+ 
+SEMESTER 4 
+MATHEMATICS FOR MACHINE LEARNING 
+Course Code 
+MNCST419 
+CIE Marks 
+40 
+Teaching Hours/Week (L:T:P) 
+3:1:0 
+ 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+Higher secondary 
+mathematics
+Course Type 
+Theory 
+Course Objectives: 
+1. To lay down the basic concepts and techniques of linear algebra, calculus and basic 
+probability theory needed for subsequent study. 
+SYLLABUS 
+Module 
+No. 
+Syllabus Description 
+Contact 
+Hours 
+1 
+LINEAR ALGEBRA : Systems of Linear Equations – Matrices, Solving 
+Systems of Linear Equations. Vector Spaces - Linear Independence, Basis 
+and Rank, Linear Mappings, Norms, - Inner Products - Lengths and 
+Distances - Angles and Orthogonality - Orthonormal Basis - Orthogonal 
+Complement - Orthogonal Projections. Matrix Decompositions – 
+Determinant and Trace, Eigenvalues and Eigenvectors, Cholesky 
+Decomposition, Eigen decomposition and Diagonalization, Singular Value 
+Decomposition, Matrix Approximation. 
+11 
+2 
+VECTOR CALCULUS : Differentiation of Univariate Functions - Partial 
+Differentiation and Gradients, Gradients of Vector Valued Functions, 
+Gradients of Matrices, Useful Identities for Computing Gradients. Back 
+propagation and Automatic Differentiation – Higher Order Derivatives- 
+Linearization and Multivariate Taylor Series. 
+11 
+3 
+Probability and Distributions: Construction of a Probability Space - 
+Discrete and Continuous Probabilities, Sum Rule, Product Rule, and Bayes’ 
+Theorem. Summary Statistics and Independence – Important Probability 
+distributions - Conjugacy and the Exponential Family - Change of 
+Variables/Inverse Transform 
+11 
+4 
+Optimization: Optimization Using Gradient Descent - Gradient Descent 
+With Momentum, Stochastic Gradient Descent. Constrained Optimization 
+and Lagrange Multipliers – Convex Optimization - Linear Programming - 
+Quadratic Programming. 
+11 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 12  
+ 
+Course Assessment Method 
+(CIE: 40 marks,  ESE: 60 marks) 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal Examination-1 
+(Written) 
+Internal Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A
+Part B
+Total
+ 2 Questions from each module. 
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks. 
+ Two questions will be given from each module, 
+out of which 1 question should be answered. 
+ Each question can have a maximum of 3 sub 
+divisions. 
+(4x9 = 36 marks) 
+60 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL)
+CO1 
+Make use of the concepts, rules and results about linear equations, matrix 
+algebra, vector spaces, eigenvalues & eigenvectors and orthogonality & 
+diagonalization to solve computational problems.
+K3 
+CO2 
+Perform calculus operations on functions of several variables and matrices, 
+including partial derivatives and gradients
+K3 
+CO3 
+Utilize the concepts, rules and results about probability, random variables, 
+additive & multiplicative rules, conditional probability, probability 
+distributions and Bayes’ theorem to find solutions of computational problems
+K3 
+CO4 
+Train Machine Learning Models using unconstrained and constrained 
+optimization methods
+K3 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 13  
+ 
+CO-PO Mapping Table: 
+ 
+Text Books 
+Sl. 
+No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition 
+and 
+Year
+1 
+Mathematics for 
+Machine Learning.
+Deisenroth, M.P., Faisal, A.A., Ong, C. S. 
+Cambridge 
+University Press, UK
+2020 
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year
+1 
+Linear Algebra and Its 
+Applications
+Gilbert Strang 
+Cengage Learning, 
+United States
+4/e,2006 
+2 
+Convex Optimization 
+Stephen Boyd and 
+Lieven Vandenberghe
+Cambridge University 
+Press
+2018 
+ 
+Video Links (NPTEL, SWAYAM…) 
+Module No. 
+Link ID 
+1
+https://nptel.ac.in/courses/111107137
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10 
+PO11 
+PO12 
+CO1 
+3 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+CO2 
+3 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+CO3 
+3 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+CO4 
+3 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+Downloaded from KTUNOTES.LIVE
+
+Page | 14  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+FOURTH SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND YEAR 
+Course Code: MNCST419 
+Course Name: MATHEMATICAL FOUNDATIONS FOR MACHINE LEARNING 
+ 
+Max. Marks: 60
+ 
+  Duration:      2 Hours 30 Minutes
+ 
+ 
+ 
+PART A
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks 
+1 
+ 
+Check the linear independence of the vectors (2,-1,3), (1, 1,-2), (3, 3, -8) 
+1 
+(3) 
+2 
+ 
+Is  (𝑍, . ) a group? Justify your answer 
+1 
+(3) 
+3 
+ 
+For a scalar function 𝑓(𝑥, 𝑦, 𝑧) = 𝑥ଶ+ 3𝑦ଶ+ 𝑧ଶ, find the gradient and its 
+magnitude at the point (1,2,-1). 
+2 
+(3) 
+4 
+ 
+Find the Taylor polynomials 𝑇௡, 𝑛= 0,1,2 of 𝑓(𝑥) = 𝑐𝑜𝑠𝑥−𝑠𝑖𝑛𝑥 
+2 
+(3) 
+5 
+ 
+Let A and B be events such that P(A)=0.35, P(B)=0.40, and 𝑃(𝐴∪𝐵) =
+0.5, find 𝑃(𝐴∨𝐵). 
+3 
+(3) 
+6 
+ 
+What is an exponential family? Why are exponential families useful? 
+3 
+(3) 
+7 
+ 
+Explain the principle of the gradient descent algorithm. 
+4 
+(3) 
+8 
+ 
+Briefly explain the difference between (batch) gradient descent and 
+stochastic gradient descent. Give an example of when you might prefer 
+one over the other 
+4 
+(3) 
+PART B 
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1 
+ 
+ 
+9 
+ 
+Use Gram-Schmidt process to find an orthogonal basis for the column space of 
+the matrix ቌ
+2
+1
+0
+1
+−1
+1
+0
+3
+1
+1
+1
+1
+ቍ 
+1 
+9 
+1
+0 
+ 
+Find the singular value decomposition (SVD) of the matrix  ൭
+0
+1
+1
+√2
+2
+0
+0
+1
+1
+൱ 
+1 
+9 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+1
+1 
+a) Find the critical points of 𝑓(𝑥) = 𝑥ଶ−3𝑥𝑦+ 5𝑥−2𝑦+ 6𝑦ଶ+ 8 
+2 
+4 
+b)
+Find the linear approximation to the function 𝑓(𝑥, 𝑦) = 2 −𝑠𝑖𝑛(−𝑥−3𝑦) at 
+the point (0, π), and then use it to estimate 𝑓(0.001, 𝜋).
+2 
+5 
+1
+2 
+a) Find the maximum and minimum values of the function 𝑓(𝑥) = 4𝑥+ 4𝑦−
+𝑥ଶ−𝑦ଶ subject to the condition 𝑥ଶ+ 𝑦ଶ≤2 
+2 
+4 
+Downloaded from KTUNOTES.LIVE
+
+Page | 15  
+ 
+b)
+Let 𝑓(𝑥, 𝑦) =
+௫మ௬
+௫మା௬మ, (𝑥, 𝑦) ≠0
+0, (𝑥, 𝑦) = 0
+ 
+(a) Find the partial derivatives of 𝑓(𝑥, 𝑦) 
+(b)  Show that 𝑓(𝑥, 𝑦) is not differentiable at (0,0) 
+2 
+5 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+1
+3 
+a) Given a continuous random variable 𝑥, with cumulative distribution 
+function 𝑓௫(𝑥), show that the random variable 𝑦= 𝑓௫(𝑥) is uniformly 
+distributed. 
+3 
+4 
+b)
+There are two bags. The first bag contains four mangos and two apples; 
+the second bag contains four mangos and four apples. We also have a 
+biased coin, which shows “heads” with probability 0.6 and “tails” with 
+probability 0.4. If the coin shows “heads”, we pick a fruit at random from 
+bag 1; otherwise we pick a fruit at random from bag 2. Your friend flips 
+the coin (you cannot see the result), picks a fruit at random from the 
+corresponding bag, and presents you a mango. What is the probability that 
+the mango was picked from bag 2?
+3 
+5 
+1
+4 
+a) Roll a fair dice twice. Let the random variable 𝑋 be the product of the 
+outcomes of the two rolls. 
+(a) What is the probability mass function of 𝑋? . 
+(b) What are the expected value and the standard deviation of 𝑋? 
+3 
+5 
+b)
+A random variable 𝑋 has the following probability distribution. 
+x 
+1 
+2 
+3 
+4 
+5 
+P(X=x) 0.2
+a 
+b 
+0.24
+0.1
+6 
+(i) 
+Given E(X)=0.25, find the values of 𝑎, 𝑏 
+(ii) 
+Find 𝑃(𝑋> 2) 
+3 
+4 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+1
+5 
+ 
+Find the maximum value of 𝑓(𝑥, 𝑦, 𝑧) = 𝑥𝑦+ 𝑧, given that 𝑔(𝑥, 𝑦, 𝑧) = 𝑥+
+𝑦+ 𝑧= 3, 𝑥≥0, 𝑦≥0, 𝑧≥0 
+4 
+9 
+1
+6 
+a) Is the function 𝑓(𝑥, 𝑦) = 2𝑥ଶ+ 𝑦ଶ+ 6𝑥𝑦−𝑥+ 3𝑦−7 convex, concave or 
+neither? Justify. 
+4 
+4 
+b)
+Consider the univariate function 𝑓(𝑥) = 𝑥ଷ+ 6𝑥ଶ−3𝑥−5.  Find its 
+stationary points and indicate whether they are maximum, minimum, or 
+saddle points. 
+4 
+5 
+***** 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 16  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SEMESTER 5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

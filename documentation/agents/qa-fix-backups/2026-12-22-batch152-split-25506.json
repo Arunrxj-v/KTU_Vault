@@ -1,0 +1,47 @@
+{
+  "created_at": "2026-12-22T18:34:17.659553+00:00",
+  "reason": "batch 152 split of merged row 25506 (printed Q13+Q14, paper 1587 EE311)",
+  "question": {
+    "id": 25506,
+    "paper_id": 1587,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Explain the working of Hybrid stepper motor with the help of a neat diagram. Explain programmable logic controllers with neat diagram Explain the working of a digital controller. Write short notes on axis controller and machine tool controller.",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "1dc41913ac909573f11d326b5668ced5a909974f40ef20cbdc69893be84b7265",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.341228+00:00"
+  },
+  "answer": {
+    "id": 17944,
+    "question_id": 25506,
+    "content_md": "This entry bundles several questions; each part is answered below.\n\n## Hybrid stepper motor\n\n```\n   ┌───── stator with 8 poles ─────┐\n   │  N-toothed cap ─ axial magnet ─ S-toothed cap  │\n   │        rotor (toothed)                          │\n   └─────────────────────────────────────────────────┘\n```\n\nThe hybrid motor combines the VR and permanent-magnet types. The rotor consists of an axial permanent magnet with two toothed end caps: one end cap is north, the other south, and their teeth are offset by half a tooth pitch. The stator poles are wound with two phases.\n\nWhen phase A is energised, the rotor aligns its north teeth with the A poles and its south teeth with the opposite poles; energising A then B then A (reversed) then B (reversed) moves the rotor by one step. Step angle β = 360°/(4N_r) for a two-phase motor: 50 rotor teeth give 1.8°, i.e. 200 steps/revolution. Hybrid motors give high torque and small steps, and are the standard choice for printers, CNC drives and 3D printers.\n\n## PLC\n\nA PLC is a rugged industrial computer with a power supply, CPU and memory, input and output modules, and communication ports. It scans the inputs, executes the user program (ladder logic), updates the outputs, and repeats continuously. It provides timers, counters, PID and arithmetic functions, is modular and reprogrammable, and is used to control machines, conveyors, packaging lines, traffic and process plants.\n\n## Digital controller\n\nA digital controller samples the reference and feedback signals, computes the error and evaluates a discrete control law (e.g. PID) in a microprocessor or DSP, then outputs the command through a DAC or PWM. It offers accuracy, flexibility, drift-free operation and diagnostics; its limitations are sampling delay, quantisation and aliasing. It is widely used in motor drives and industrial automation.\n\n## Axis controller\n\nAn axis controller governs the motion of a single machine axis: it receives a position or velocity command from the CNC/interpolator, closes the position loop with an encoder or resolver, and drives a servo or stepper through a current loop. It implements profile generation, feedforward, backlash and pitch-error compensation and safety limits.\n\n## Machine-tool controller\n\nA machine-tool (CNC) controller coordinates the whole machine: it reads the part program (G-code), interpolates the paths for several axes, controls the spindle, tool changer and coolant, and runs a PLC for auxiliary functions and interlocks. It also manages compensation (tool length, cutter radius), display, program storage and communication with the operator and peripheral devices.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T21:19:30.063302+00:00"
+  },
+  "figure": {
+    "id": 25464,
+    "question_id": 25506,
+    "file_path": "/figures/snippets/paper-1587/q25506.png?v=1797663204",
+    "caption": "Original question paper snippet (page 2)",
+    "kind": "snippet",
+    "source_page": 2,
+    "verification_status": "auto_cropped"
+  }
+}

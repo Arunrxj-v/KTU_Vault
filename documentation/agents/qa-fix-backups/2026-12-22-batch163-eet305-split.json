@@ -1,0 +1,52 @@
+{
+ "batch": 163,
+ "date": "2026-12-22",
+ "split": {
+  "question": {
+   "id": 26326,
+   "paper_id": 1624,
+   "section": "Part B",
+   "question_number": "15",
+   "subquestion": null,
+   "choice_group": null,
+   "question_text": "State and explain Hurwitz criterion for analysing the stability of LTI system Find the range of K for a unity feedback system whose open loop transfer function is given by G(s) = s(s+7)(s+11) Determine the transfer function of the given signal flow graph using Masons gain formula",
+   "marks": null,
+   "module_number": 3,
+   "topic": null,
+   "question_type": "theory",
+   "has_figure": false,
+   "source_page": 3,
+   "verification_status": "auto_extracted",
+   "review_flags": null,
+   "question_hash": "d16c7d931bc8e683601bbe10d2875060e66fa8bdec188ee1ef678681309268c7",
+   "semantic_cluster_id": null,
+   "created_at": "2026-12-18T09:30:37.810786+00:00",
+   "answer_id": 21603,
+   "content_md": "## 1) Hurwitz criterion\n\nFor the characteristic polynomial\n$$P(s)=a_0s^n+a_1s^{n-1}+\\dots+a_n,\\qquad a_0>0,$$\nall roots have negative real parts if and only if all Hurwitz determinants are positive:\n\n$$\\Delta_1=a_1,\\quad \\Delta_2=\\begin{vmatrix}a_1&a_3\\\\a_0&a_2\\end{vmatrix},\\quad \\Delta_3=\\begin{vmatrix}a_1&a_3&a_5\\\\a_0&a_2&a_4\\\\0&a_1&a_3\\end{vmatrix},\\ \\dots,\\ \\Delta_n=a_n\\Delta_{n-1}>0$$\n\n(coefficients with negative indices are zero). A necessary condition is that every $a_i>0$; the system is stable iff all $\\Delta_i>0$.\n\n## 2) Range of $K$ for $G(s)=\\dfrac{K}{s(s+7)(s+11)}$, unity feedback\n\n$$1+G(s)=0\\ \\Rightarrow\\ s(s+7)(s+11)+K=0\\ \\Rightarrow\\ s^3+18s^2+77s+K=0$$\n\nRouth array:\n\n```\ns\u00b3 | 1                77\ns\u00b2 | 18               K\ns\u00b9 | (18\u00b777 \u2212 K)/18   0\ns\u2070 | K\n```\n\nFor stability: $K>0$ and $1386-K>0$, i.e.\n\n$$0<K<1386$$\n\nHurwitz check: $\\Delta_1=18>0$, $\\Delta_2=18\\cdot 77-K>0$, $\\Delta_3=K\\Delta_2>0$ - same result.\n\n## 3) Mason's gain formula\n\n$$T=\\frac{Y(s)}{R(s)}=\\frac{1}{\\Delta}\\sum_k P_k\\Delta_k,\\qquad \\Delta=1-\\sum_i L_i+\\sum_{i,j}L_iL_j-\\dots$$\n\n- $P_k$ - gain of the $k$-th forward path;\n- $L_i$ - gain of each individual loop; products only of **non-touching** loops;\n- $\\Delta_k$ - cofactor of path $k$: $\\Delta$ with the loops touching path $k$ removed.\n\nThe signal-flow graph was not extracted, so no numerical $T$ can be computed here; identify paths and loops in the figure and apply the formula.",
+   "provider": "opencode",
+   "model": "SubQ Savant 1.4",
+   "prompt_version": "authored-v1",
+   "quality_status": "ai_generated",
+   "review_status": "not_reviewed",
+   "references": [],
+   "generation_ms": null,
+   "generated_at": "2026-12-18T23:27:18.802049+00:00"
+  },
+  "figures": [
+   {
+    "id": 26284,
+    "question_id": 26326,
+    "file_path": "/figures/snippets/paper-1624/q26326.png?v=1797663211",
+    "caption": "Original question paper snippet (page 3)",
+    "kind": "snippet",
+    "source_page": 3,
+    "verification_status": "auto_cropped"
+   }
+  ],
+  "answer_part1": "## 1) Hurwitz criterion\n\nFor the characteristic polynomial\n$$P(s)=a_0s^n+a_1s^{n-1}+\\dots+a_n,\\qquad a_0>0,$$\nall roots have negative real parts if and only if all Hurwitz determinants are positive:\n\n$$\\Delta_1=a_1,\\quad \\Delta_2=\\begin{vmatrix}a_1&a_3\\\\a_0&a_2\\end{vmatrix},\\quad \\Delta_3=\\begin{vmatrix}a_1&a_3&a_5\\\\a_0&a_2&a_4\\\\0&a_1&a_3\\end{vmatrix},\\ \\dots,\\ \\Delta_n=a_n\\Delta_{n-1}>0$$\n\n(coefficients with negative indices are zero). A necessary condition is that every $a_i>0$; the system is stable iff all $\\Delta_i>0$.\n\n## 2) Range of $K$ for $G(s)=\\dfrac{K}{s(s+7)(s+11)}$, unity feedback\n\n$$1+G(s)=0\\ \\Rightarrow\\ s(s+7)(s+11)+K=0\\ \\Rightarrow\\ s^3+18s^2+77s+K=0$$\n\nRouth array:\n\n```\ns\u00b3 | 1                77\ns\u00b2 | 18               K\ns\u00b9 | (18\u00b777 \u2212 K)/18   0\ns\u2070 | K\n```\n\nFor stability: $K>0$ and $1386-K>0$, i.e.\n\n$$0<K<1386$$\n\nHurwitz check: $\\Delta_1=18>0$, $\\Delta_2=18\\cdot 77-K>0$, $\\Delta_3=K\\Delta_2>0$ - same result.",
+  "answer_part2": "# Mason's Gain Formula\n\n$$T=\\frac{Y(s)}{R(s)}=\\frac{1}{\\Delta}\\sum_k P_k\\Delta_k,\\qquad \\Delta=1-\\sum_i L_i+\\sum_{i,j}L_iL_j-\\dots$$\n\n- $P_k$ - gain of the $k$-th forward path;\n- $L_i$ - gain of each individual loop; products only of **non-touching** loops;\n- $\\Delta_k$ - cofactor of path $k$: $\\Delta$ with the loops touching path $k$ removed.\n\nThe signal-flow graph was not extracted, so no numerical $T$ can be computed here; identify paths and loops in the figure and apply the formula.\n",
+  "new_question_text": "Determine the transfer function of the given signal flow graph using Masons gain formula",
+  "new_question_number": "16",
+  "new_subquestion": "a"
+ }
+}

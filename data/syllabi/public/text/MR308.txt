@@ -1,0 +1,564 @@
+Page | 4  
+ 
+SEMESTER 3 
+DIGITAL MANUFACTURING 
+Course Code 
+MNPET309 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L:T:P) 
+3:1:0  
+ 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+None 
+Course Type 
+Theory 
+Course Objectives: 
+1. To familiarize the fundamentals and applications of digital manufacturing. 
+2. To equip students with the basics of virtual reality technology and digital 
+marketing. 
+  
+Modul
+e No. 
+Syllabus Description 
+Contact 
+Hours 
+1 
+Overview of manufacturing evolution: From traditional to digital   
+manufacturing, introduction to industry 4.0 - concept, principles, and 
+technologies, concepts and common tools for digital manufacturing, 
+conceptual design and CAD, CAE in manufacturing, process planning, CAPP, 
+CNC machines, CNC programming, programming using G and M codes, 
+automated code generation for part machining, product design practices - 
+modelling and analysis. 
+  
+  
+11 
+ 
+2 
+Emerging technologies in industry: Direct digital manufacturing- additive 
+manufacturing technologies for on-demand production – 3D printing, additive 
+manufacturing software, data format in AM, laser engineered shaping. Reverse 
+engineering, self-configuration and self-diagnosis methods based on Internet 
+of things technologies, machine learning and AI for manufacturing processes, 
+reconfigurable manufacturing systems, monitoring and intelligent control of 
+production and logistics/supply chain. 
+  
+11 
+Downloaded from KTUNOTES.LIVE
+
+Page | 5  
+ 
+  
+ 3 
+Industry 4.0: Virtual, augmented reality and collaborative robots-for design, 
+production, and logistics, industry 4.0 components, characteristics, and design 
+principles, building blocks, digitalization, and the networked economy, drivers, 
+enablers, comparison of industry 4.0 factory and today’s factory, trends of 
+industrial big data and predictive analytics for smart business transformation, 
+digital transformation challenges. 
+11 
+  
+4 
+Introduction to digital twinning: Definition, types and key principles, digital 
+analytics and measurement, interoperability, communication systems and 
+standards for Industry 4.0, virtualization, decentralization, modularity, real-
+time capability, information transparency.  
+Industry 5.0: Potential Opportunities and Adaptation challenges-cyber physical 
+cognitive systems, mass customization, and human-machine interface. 
+  
+11 
+ 
+Course Assessment Method (CIE: 40 marks, ESE: 60 marks) 
+Continuous Internal Evaluation Marks (CIE): 
+  
+  
+Attendance 
+  
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examinatio
+n- 2 
+(Written) 
+  
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 6  
+ 
+ End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total 
+● 
+2 Questions from each 
+module. 
+● 
+Total of 8 Questions, 
+each carrying 3 marks 
+  
+(8x3 = 24 marks) 
+● 
+Each question carries 9 marks. 
+● 
+Two questions will be given from each module, 
+out of which 1 question should be answered. 
+● 
+Each question can have a maximum of 3 
+subdivisions. 
+(4x9 = 36 marks) 
+  
+  
+  
+60 
+ 
+ 
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to: 
+ 
+  
+Course Outcomes 
+Bloom’s 
+Knowledge 
+Level (KL) 
+ 
+CO1 
+Explain the principles and technologies of digital manufacturing 
+including industry 4.0 and smart manufacturing. 
+  
+K2 
+ 
+CO2 
+Demonstarate the principles of IoT, machine learning and AI in 
+manufacturing processes.
+K2 
+ 
+CO3 
+Interpret the principles of industry 4.0 and also learn the 
+fundamentals of virtual, augmented reality technologies and their 
+applications in manufacturing.
+  
+K2 
+ 
+CO4 
+Demonstarate the principles of digital twinning and learn the 
+fundamentals of interoperability, communication systems for 
+industry 4.0
+K2 
+ 
+  
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 7  
+ 
+CO-PO Mapping Table (Mapping of Course Outcomes to Program 
+Outcomes) 
+ 
+PO1
+PO2 PO3 
+PO4
+PO5
+PO6
+PO7
+PO8
+PO9
+PO10
+PO11 PO12
+CO1 
+3 
+3 
+3 
+2 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+ 
+2 
+CO2 
+3 
+3 
+3 
+2 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+2 
+CO3 
+3 
+3 
+3 
+2 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+2 
+CO4 
+3 
+3 
+3 
+2 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+2 
+Note: 1: Slight (Low), 2: Moderate (Medium), 3: Substantial (High), -: No Correlation 
+  
+ 
+ 
+Text Books 
+Sl. 
+No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition 
+and 
+Year 
+1 
+Fundamentals of Digital 
+Manufacturing Science 
+Zude Zhou, Shane (Shangquan) 
+Xie , Dejun Chen 
+Springer 
+1st 
+Edition, 
+2012 
+2 
+Advances in Digital 
+Manufacturing systems 
+R. K. Amit, Kulwant S. Pawar, 
+R. P. Sundarraj, Sveta Ratchev 
+Springer  
+1st 
+Edition, 
+2023 
+3 
+Development of Smart 
+Manufacturing System: 
+An Industry 4.0 
+Perspective 
+Santosh Rane, Bhavesh Kumar 
+N. Pasi, Subhash K. Mahajan 
+Book Rivers 
+1st 
+Edition, 
+2024 
+4 
+Digital Manufacturing 
+and Assembly Systems 
+in Industry 4.0 
+ 
+Divya Zindani, J. Paulo Davim, 
+Kaushik Kumar 
+CRC Press 
+1st 
+Edition, 
+2021 
+  
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 8  
+ 
+Reference Books 
+Sl. 
+No
+Title of the Book 
+Name of 
+the 
+Author/s 
+Name of the 
+Publisher 
+Edition and Year 
+1 Computer-Aided Engineering an 
+introduction 
+Yogesh Jaluria 
+CRC press 
+1st Edition 2017 
+2 Automation, Production Systems 
+and computer integrated 
+manufacturing 
+Mikell P Groover 
+Pearson 
+4th Edition 2016 
+3 Industrial Automation and 
+Robotics 
+A K Gupta and S
+K Arora 
+Mercury 
+Learning 
+& 
+Informati
+on
+2nd Edition 2015 
+ 
+ 
+Video Links (NPTEL, SWAYAM…) 
+ 
+Link ID  
+ 
+https://archive.nptel.ac.in/courses/106/105/106105195/ 
+https://archive.nptel.ac.in/courses/112/103/112103306/
+ 
+  
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 9  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+THIRD SEMESTER B. TECH MINOR DEGREE EXAMINATION, MONTH AND YEAR
+Course Code: MNPET309
+Course Name: Digital Manufacturing 
+Max. Marks: 60
+  Duration:      2 Hours 30 Minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks
+1 
+ 
+Differentiate between traditional and digital manufacturing. 
+CO1
+(3) 
+2 
+ 
+Discuss the benefits and challenges of using automated code generation 
+for part machining. 
+CO1
+(3) 
+3 
+ 
+Explain the concept of reverse Engineering. 
+CO2
+(3) 
+4 
+ 
+Describe the use of machine learning and AI for manufacturing process. 
+CO2
+(3) 
+5 
+ 
+Write different component and characteristics of industry 4.0. 
+CO3
+(3) 
+6 
+ 
+Describe the use of collaborative robots for design and production. 
+CO3
+(3) 
+7 
+ 
+Define digital twinning. 
+CO4
+(3) 
+8 
+ 
+Describe the applications of human-machine interphase. 
+CO4
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+a)
+Explain different types Computer aided process planning with generic 
+flow charts. 
+CO1 
+(7) 
+b)
+List common tools for digital manufacturing. 
+CO1 
+(2) 
+10
+a)
+Explain the importance Conceptual design and CAD in manufacturing. 
+CO1
+(7) 
+b)
+Differentiate between G code and M code used in CNC machining. 
+CO1 
+(2) 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+a)
+Explain different software and data format used in additive 
+manufacturing.
+CO2
+(7) 
+b)
+Define additive manufacturing? 
+CO2
+(2) 
+12
+a)
+Explain the use of machine learning and AI for manufacturing processes.
+CO2
+(7) 
+b)
+Describe any two functions of monitoring and intelligent control of supply 
+chain. 
+CO2
+(2) 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+13
+a)
+What are the specific digital transformation challenges. 
+CO3
+(6) 
+b)
+Write three differences between industry 4.0 and conventional factories. 
+CO3
+(3) 
+Downloaded from KTUNOTES.LIVE
+
+Page | 10  
+ 
+14
+a)
+Describe the trends of industrial big data and predictive analytics for 
+smart business transformation. 
+CO3
+(6) 
+b)
+Explain collaborative robots and its functions. 
+CO3
+(3) 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+15
+a)
+Explain the principles of digital twinning and also write the fundamentals 
+of interoperability, communication systems for industry 4.0. 
+CO4
+(7) 
+b)
+Describe any two design principles of industry 4.0. 
+CO4
+(2) 
+16
+a)
+Explain mass customization and cyber physical cognitive systems in       
+industry 5.0.
+CO4
+(7) 
+b)
+Describe digital analytics and measurement. 
+CO4
+(2) 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+Page | 11  
+ 
+ 
+ 
+ 
+ 
+SEMESTER 4 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

@@ -1,0 +1,219 @@
+{
+  "created_at": "2026-12-21T18:02:35.014573+00:00",
+  "splits": [
+    {
+      "question": {
+        "id": 21854,
+        "paper_id": 1396,
+        "section": "Part B",
+        "question_number": "13",
+        "subquestion": "b",
+        "choice_group": null,
+        "question_text": "How can the torsion of thin rectangular section be extended for the analysis of (6) rolled sections under torsion? Explain. A multi-cell aluminum structure made of thin sections as shown in Fig. 5. The uniform wall thickness is mm. If a pure torque (T) of 12 N-m is applied tp the (10) section, determine the shear stresses\"li'the thin webs and angle of twist per unit length. (G = 28 GPa). 3 *rtr*** Fig. 5",
+        "marks": 14,
+        "module_number": null,
+        "topic": null,
+        "question_type": "theory",
+        "has_figure": false,
+        "source_page": 3,
+        "verification_status": "auto_extracted",
+        "review_flags": null,
+        "question_hash": "756b09e042bcc312cba49821461ed6606f979ed84de68933a2bd9fd4edebfef5",
+        "semantic_cluster_id": null,
+        "created_at": "2026-12-18 07:58:45.742362+00:00"
+      },
+      "answer": {
+        "id": 18667,
+        "question_id": 21854,
+        "content_md": "## (a) Torsion of a Thin Rectangle and its Extension to Rolled Sections\n\nFor a thin rectangle of long side a and thickness t (a >> t), with the short sides neglected, the Prandtl stress function gives\n\n- tau_max = T/(alpha a t^2) with alpha -> 1/3, i.e. tau_max = 3T/(a t^2) (at the middle of the long sides),\n- theta = 3T/(G a t^3),\n- J = a t^3/3.\n\nAn I-section, channel or angle (a \"rolled section\") is treated as a set of thin rectangles joined together. Because torsion of an open section is dominated by each thin wall, the contributions add approximately:\n\n**J = (1/3) * sum(a_i t_i^3),  tau_max = T t_max/J,  theta = T/(GJ).**\n\nThis is only an approximation: at re-entrant corners and fillets the stress is concentrated (stress-concentration factors of 1.5-2 or more), and flange/web junctions warp non-uniformly. Warping restraint at the ends stiffens the member (Vlasov torsion), which is why open sections are poor in torsion compared with closed tubes of the same area.\n\n## (b) Multi-Cell Thin-Walled Section (Fig. 5 data lost in OCR)\n\n**Method (Bredt-Batho for n cells).** Each cell i carries a constant shear flow q_i. The conditions are:\n\n1. Torque: T = 2 * sum(A_i q_i).\n2. Equal twist for all cells: theta = (1/(2 G A_i)) [ q_i * oint_i ds/t - sum over adjacent cells j of q_j * (ds/t)_ij ].\n3. Wall shear stress: tau = q/t in each wall (for a shared web, tau = (q_i - q_j)/t if the flows are taken in the same sense).\n\n*Illustrative example* (dimensions assumed since Fig. 5 is missing: two rectangular cells 40 mm x 20 mm and 30 mm x 20 mm, wall thickness 2 mm, T = 12 N m, G = 28 GPa):\n\n- Areas A1 = 800 mm^2, A2 = 600 mm^2.\n- Torque: 2(8e-4 q1 + 6e-4 q2) = 12 -> 4q1 + 3q2 = 30000 N/m.\n- Compatibility theta1 = theta2 gives 44 q1 = 46 q2 -> q2 = 0.9565 q1.\n- Solving: q1 = 4367 N/m, q2 = 4177 N/m.\n- Wall stresses: tau1 = q1/t = 2.18 MPa, tau2 = q2/t = 2.09 MPa, web shear flow = q1 - q2 = 190 N/m -> tau_web = 95 kPa.\n- Twist: theta = (60 q1 - 10 q2)/(2 G A1) = 4.9e-3 rad/m.\n\nThe exact answer requires the actual dimensions and wall thickness of Fig. 5.",
+        "provider": "opencode",
+        "model": "SubQ Savant 1.4",
+        "prompt_version": "authored-v1",
+        "quality_status": "ai_generated",
+        "review_status": "not_reviewed",
+        "reviewed_by": null,
+        "references": [],
+        "generation_ms": null,
+        "generated_at": "2026-12-18 21:48:03.213507+00:00"
+      },
+      "figures": [
+        {
+          "id": 21812,
+          "question_id": 21854,
+          "file_path": "/figures/snippets/paper-1396/q21854.png?v=1797663158",
+          "caption": "Original question paper snippet (page 3)",
+          "kind": "snippet",
+          "source_page": 3,
+          "verification_status": "auto_cropped"
+        }
+      ],
+      "new_question_id": 27392,
+      "new_answer_id": 26992,
+      "created_answer_version_ids": [
+        260
+      ]
+    },
+    {
+      "question": {
+        "id": 21873,
+        "paper_id": 1398,
+        "section": "Part B",
+        "question_number": "12",
+        "subquestion": "b",
+        "choice_group": null,
+        "question_text": "Describe the working and types of vane pump with a neat figure. Module ll Discuss about proportional directional control valve and proportional pressure (14) relief valve. Explain theNeed for automation in the industry. Page lof2 I200MRT30 60s2302",
+        "marks": null,
+        "module_number": 1,
+        "topic": null,
+        "question_type": "diagram",
+        "has_figure": false,
+        "source_page": 1,
+        "verification_status": "needs_review",
+        "review_flags": [
+          "marks_missing"
+        ],
+        "question_hash": "b7b2c00f040090188c7b29d968ec32bf8934f1cc0742f99f2d3da43ab43a5f27",
+        "semantic_cluster_id": null,
+        "created_at": "2026-12-18 07:58:45.765254+00:00"
+      },
+      "answer": {
+        "id": 24600,
+        "question_id": 21873,
+        "content_md": "## Vane Pump - Working and Types\n\nA vane pump has a rotor with radial slots carrying sliding vanes, rotating inside an eccentric cam ring. Centrifugal force (and pressure under the vanes) keeps the vane tips against the ring. As the rotor turns, the space between two vanes increases on the suction side (drawing oil in) and decreases on the discharge side (forcing oil out). A pressure-compensated vane pump varies the eccentricity to adjust delivery to the load.\n\n### Types\n- **Unbalanced vane pump:** rotor offset from the ring, pressure acts on one side - simple, used for low/medium pressure.\n- **Balanced vane pump:** elliptical ring, or two suction and two discharge ports opposite each other, so radial forces balance - high pressure.\n- **Fixed-displacement** and **variable-displacement** (pressure compensated).\n- **Vane motor** as a rotary actuator.\n\n## Proportional Directional Control Valve and Proportional Pressure Relief Valve\n\nA **proportional directional valve** is a DCV whose spool position - and therefore flow - is proportional to the electrical input. The spool is moved by proportional solenoids against springs; the movement is smooth and continuous instead of on/off. It allows controlled speed and direction of actuators, ramps and gentle acceleration.\n\nA **proportional pressure relief valve** limits the pressure to a value set by the solenoid current (force proportional to current). It can follow programmable pressure profiles and is used for pressure control and unloading.\n\nBoth are cheaper than servo valves but have lower accuracy/higher hysteresis, and they are the basis of electro-hydraulic control.\n\n## Need for Automation in Industry\nAutomation increases productivity, gives consistent quality and repeatability, lowers labour cost and human error, improves safety in hazardous work, saves energy and material, and allows flexible production. In fluid power, PLCs, sensors and proportional valves provide programmable, reliable control of machines.",
+        "provider": "opencode",
+        "model": "SubQ Savant 1.4",
+        "prompt_version": "authored-v1",
+        "quality_status": "ai_generated",
+        "review_status": "not_reviewed",
+        "reviewed_by": null,
+        "references": [],
+        "generation_ms": null,
+        "generated_at": "2026-12-19 00:49:27.153061+00:00"
+      },
+      "figures": [
+        {
+          "id": 21831,
+          "question_id": 21873,
+          "file_path": "/figures/snippets/paper-1398/q21873.png?v=1797663158",
+          "caption": "Original question paper snippet (page 1)",
+          "kind": "snippet",
+          "source_page": 1,
+          "verification_status": "auto_cropped"
+        }
+      ],
+      "new_question_id": 27393,
+      "new_answer_id": 26993,
+      "created_answer_version_ids": [
+        261
+      ]
+    },
+    {
+      "question": {
+        "id": 21874,
+        "paper_id": 1398,
+        "section": "Part B",
+        "question_number": "12",
+        "subquestion": "b",
+        "choice_group": null,
+        "question_text": "Give an elaborated comparison between Hydraulics and pneumatics. l5 a) State the advantages of frequency domain analysis. How is phase maigin determined from Bode plots?",
+        "marks": null,
+        "module_number": 1,
+        "topic": null,
+        "question_type": "theory",
+        "has_figure": false,
+        "source_page": 2,
+        "verification_status": "needs_review",
+        "review_flags": [
+          "marks_missing"
+        ],
+        "question_hash": "54fd4072507a350f88272ae0ecd2382bac42da385f823fbbce887ae5c5c00734",
+        "semantic_cluster_id": null,
+        "created_at": "2026-12-18 07:58:45.765255+00:00"
+      },
+      "answer": {
+        "id": 24601,
+        "question_id": 21874,
+        "content_md": "## Hydraulics vs Pneumatics - Elaborated Comparison\n\nHydraulics uses oil, which is virtually incompressible: it can transmit very high pressures (up to 300+ bar), giving large forces from small cylinders, stiff and precise motion, and good speed control. Its drawbacks are oil leakage, the need for a return line, filtration and cooling, higher cost and heavier components.\n\nPneumatics uses air, which is compressible: pressures are low (typically 6-10 bar), so forces are lower, but air is free, clean, leaks harmlessly, can be exhausted locally and gives fast, simple motion. Speed and position control are less accurate because of air compressibility, and a compressor, receiver and air dryer are needed.\n\n```\nhydraulics: high force, precise, oil, expensive, short transmission\npneumatics: fast, light, clean, cheap, long transmission, imprecise\n```\n\nTypical use: hydraulics for presses, excavators and high-force clamps; pneumatics for pick-and-place, packaging and assembly.\n\n## Advantages of Frequency-Domain Analysis\n- The steady-state response to any sinusoidal input is obtained directly from the transfer function `G(jw)`.\n- Stability margins (gain margin, phase margin) can be read from the Bode plot.\n- It handles systems with time delays and experimental data (a frequency response can be measured without a model).\n- Graphical insight into bandwidth, resonance and relative stability; controller compensation (lead/lag) can be designed from the plots.\n\n## Phase Margin from Bode Plots\nFirst find the **gain crossover frequency** `w_gc` where the open-loop magnitude is 0 dB (|G(jw)| = 1). The phase margin is:\n\n```\nPM = 180 deg + phase(G(jw_gc))\n```\n\ni.e. the amount by which the phase lag at the gain crossover frequency falls short of 180 degrees. A positive PM means a stable closed loop; typical designs target 45-60 degrees.",
+        "provider": "opencode",
+        "model": "SubQ Savant 1.4",
+        "prompt_version": "authored-v1",
+        "quality_status": "ai_generated",
+        "review_status": "not_reviewed",
+        "reviewed_by": null,
+        "references": [],
+        "generation_ms": null,
+        "generated_at": "2026-12-19 00:49:27.153062+00:00"
+      },
+      "figures": [
+        {
+          "id": 21832,
+          "question_id": 21874,
+          "file_path": "/figures/snippets/paper-1398/q21874.png?v=1797663158",
+          "caption": "Original question paper snippet (page 2)",
+          "kind": "snippet",
+          "source_page": 2,
+          "verification_status": "auto_cropped"
+        }
+      ],
+      "new_question_id": 27394,
+      "new_answer_id": 26994,
+      "created_answer_version_ids": [
+        262
+      ]
+    },
+    {
+      "question": {
+        "id": 21875,
+        "paper_id": 1398,
+        "section": "Part B",
+        "question_number": "12",
+        "subquestion": "b",
+        "choice_group": null,
+        "question_text": "State and explain open loop and closed loop control systems. Also compare (7) their merits and demerits. l6 a) Explain analog and digital circuits. Give a detailed comparison between them. (10)",
+        "marks": null,
+        "module_number": 1,
+        "topic": null,
+        "question_type": "theory",
+        "has_figure": false,
+        "source_page": 2,
+        "verification_status": "needs_review",
+        "review_flags": [
+          "marks_missing"
+        ],
+        "question_hash": "b8f81a5f79fdd6e6c823ce8e40cfa083570c063ea51ca9cadf9619b6450c86bc",
+        "semantic_cluster_id": null,
+        "created_at": "2026-12-18 07:58:45.765255+00:00"
+      },
+      "answer": {
+        "id": 24602,
+        "question_id": 21875,
+        "content_md": "## Open-Loop and Closed-Loop Control Systems\n\n### Open-loop system\nThe output has no effect on the control action - the controller acts on the input without measuring the result.\n```\n input --> [controller] --> [plant] --> output\n```\nExample: a timer-driven motor, a washing machine cycle.\n\nAdvantages: simple, cheap, no sensor, stable.\nDisadvantages: inaccurate if disturbances or parameter changes occur; no correction of errors.\n\n### Closed-loop system\nThe output is measured and fed back and compared with the reference; the controller acts on the error.\n```\n reference --> (+) --> [controller] --> [plant] --> output\n                 ^-                 feedback <--|\n```\nExample: a thermostat-controlled heater, a position servo.\n\nAdvantages: accurate, rejects disturbances, insensitive to parameter variations, can be unstable if badly designed.\nDisadvantages: complex, costly (sensors), can oscillate/be unstable, needs tuning.\n\n## Analog vs Digital Circuits\n\n| Feature | Analog circuit | Digital circuit |\n|---|---|---|\n| Signal | Continuous voltage/current | Discrete levels (0/1) |\n| Components | Resistors, capacitors, op-amps, transistors in active region | Logic gates, flip-flops, microcontrollers |\n| Processing | Continuous mathematical operations | Boolean logic, arithmetic on binary data |\n| Noise | Accumulates, hard to remove | Robust - regenerated at each stage |\n| Accuracy | Limited by drift and tolerances | High - exact logic levels |\n| Storage | Difficult | Easy (latches, memory) |\n| Design | Circuit theory, tuning | Logic design, truth tables, K-maps |\n| Speed | Very fast for simple functions | Fast; limited by clock |\n| Flexibility | Fixed function | Programmable |\n| Examples | Amplifier, filter, analog PID | PLC, counters, microprocessor |\n\nAnalog circuits handle real-world signals (sensors) and power; digital circuits give reliable computation and control. Modern systems combine both: analog signal conditioning with digital processing (A/D, controller, D/A).",
+        "provider": "opencode",
+        "model": "SubQ Savant 1.4",
+        "prompt_version": "authored-v1",
+        "quality_status": "ai_generated",
+        "review_status": "not_reviewed",
+        "reviewed_by": null,
+        "references": [],
+        "generation_ms": null,
+        "generated_at": "2026-12-19 00:49:27.153062+00:00"
+      },
+      "figures": [
+        {
+          "id": 21833,
+          "question_id": 21875,
+          "file_path": "/figures/snippets/paper-1398/q21875.png?v=1797663158",
+          "caption": "Original question paper snippet (page 2)",
+          "kind": "snippet",
+          "source_page": 2,
+          "verification_status": "auto_cropped"
+        }
+      ],
+      "new_question_id": 27395,
+      "new_answer_id": 26995,
+      "created_answer_version_ids": [
+        263
+      ]
+    }
+  ]
+}

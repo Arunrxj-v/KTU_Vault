@@ -1,0 +1,477 @@
+{
+ "batch": 167,
+ "date": "2026-12-23",
+ "splits": [
+  {
+   "question": {
+    "id": 26563,
+    "paper_id": 1635,
+    "section": "Part B",
+    "question_number": "11",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "A nozzle of 50 mm diameter delivers a stream of water at 20 m/s perpendicular to a plate that moves away from the jet at 5 m/s Find (1) The force on the plate (2) the work done (3) the efficiency of the plate Describe the construction and working of a Francis turbine with neat labeled diagrams.",
+    "marks": 7,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "65fc9e7a2dfdaf67a7799f40194a31c26925d4481db04036da7981503e0887ba",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.946771+00:00",
+    "answer_id": 23698,
+    "content_md": "## Part (a) \u2013 Force, work and efficiency of a jet on a moving flat plate\n\n**Given:** nozzle diameter $d = 50$ mm, jet velocity $V = 20$ m/s, plate velocity $u = 5$ m/s (moving away from the jet), water density $\\rho = 1000$ kg/m\u00b3.\n\n$$a = \\frac{\\pi d^2}{4} = \\frac{\\pi(0.05)^2}{4} = 1.9635\\times10^{-3}\\ \\text{m}^2$$\n\nFor a flat plate moving in the direction of the jet, the relative velocity is $V-u = 15$ m/s:\n\n1. **Force on the plate**\n\n$$F = \\rho a(V-u)^2 = 1000(1.9635\\times10^{-3})(15)^2 = 441.8\\ \\text{N}$$\n\n2. **Work done per second**\n\n$$W = Fu = 441.8(5) = 2209\\ \\text{W} \\approx 2.21\\ \\text{kW}$$\n\n3. **Efficiency**\n\n$$\\eta = \\frac{W}{\\tfrac12\\rho aV^3} = \\frac{2209}{0.5(1000)(1.9635\\times10^{-3})(20)^3} = \\frac{2209}{7854} = 0.281 = 28.1\\%$$\n\n(Equivalently $\\eta = \\dfrac{2u(V-u)^2}{V^3} = 28.1\\%$.)\n\n## Part (b) \u2013 Francis turbine: construction and working\n\nThe Francis turbine is an inward-flow, mixed-flow reaction turbine used for medium heads (roughly 30\u2013300 m).\n\n**Construction**\n\n- **Spiral casing:** a decreasing-area spiral that distributes water uniformly around the runner.\n- **Stay vanes:** fixed vanes in the casing that guide the water and support the guide mechanism.\n- **Guide vanes (wicket gates):** adjustable vanes that direct the water onto the runner at the required angle and regulate the discharge.\n- **Runner:** a wheel with curved blades; water enters radially at the outer circumference and leaves axially at the centre, so it is a mixed-flow runner.\n- **Draft tube:** diverging tube from the runner exit to the tailrace, which recovers the exit kinetic energy.\n- **Shaft:** connects the runner to the generator.\n\n**Working:** high-pressure water from the penstock enters the spiral casing, passes the stay vanes and guide vanes (which give it the correct whirl), and enters the runner radially. As it flows through the curved passages towards the centre, both its pressure and velocity energy are converted into work on the blades (reaction principle). The water leaves the runner at the centre with a small residual velocity, passes through the draft tube where part of that kinetic energy is regained as pressure, and is discharged to the tailrace. The guide vanes are moved to control the flow when the load changes. Modern Francis turbines reach efficiencies of about 90\u201395%.\n",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T00:20:54.959448+00:00"
+   },
+   "keep": {
+    "text": "A nozzle of 50 mm diameter delivers a stream of water at 20 m/s perpendicular to a plate that moves away from the jet at 5 m/s Find (1) The force on the plate (2) the work done (3) the efficiency of the plate",
+    "num": "11",
+    "sub": "b",
+    "marks": 7
+   },
+   "keep_part": "## Part (a) \u2013 Force, work and efficiency of a jet on a moving flat plate\n\n**Given:** nozzle diameter $d = 50$ mm, jet velocity $V = 20$ m/s, plate velocity $u = 5$ m/s (moving away from the jet), water density $\\rho = 1000$ kg/m\u00b3.\n\n$$a = \\frac{\\pi d^2}{4} = \\frac{\\pi(0.05)^2}{4} = 1.9635\\times10^{-3}\\ \\text{m}^2$$\n\nFor a flat plate moving in the direction of the jet, the relative velocity is $V-u = 15$ m/s:\n\n1. **Force on the plate**\n\n$$F = \\rho a(V-u)^2 = 1000(1.9635\\times10^{-3})(15)^2 = 441.8\\ \\text{N}$$\n\n2. **Work done per second**\n\n$$W = Fu = 441.8(5) = 2209\\ \\text{W} \\approx 2.21\\ \\text{kW}$$\n\n3. **Efficiency**\n\n$$\\eta = \\frac{W}{\\tfrac12\\rho aV^3} = \\frac{2209}{0.5(1000)(1.9635\\times10^{-3})(20)^3} = \\frac{2209}{7854} = 0.281 = 28.1\\%$$\n\n(Equivalently $\\eta = \\dfrac{2u(V-u)^2}{V^3} = 28.1\\%$.)",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Part (b) \u2013 Francis turbine: construction and working",
+      "num": "12",
+      "sub": "a",
+      "marks": 7,
+      "text": "Describe the construction and working of a Francis turbine with neat labeled diagrams."
+     },
+     "content": "## Part (b) \u2013 Francis turbine: construction and working\n\nThe Francis turbine is an inward-flow, mixed-flow reaction turbine used for medium heads (roughly 30\u2013300 m).\n\n**Construction**\n\n- **Spiral casing:** a decreasing-area spiral that distributes water uniformly around the runner.\n- **Stay vanes:** fixed vanes in the casing that guide the water and support the guide mechanism.\n- **Guide vanes (wicket gates):** adjustable vanes that direct the water onto the runner at the required angle and regulate the discharge.\n- **Runner:** a wheel with curved blades; water enters radially at the outer circumference and leaves axially at the centre, so it is a mixed-flow runner.\n- **Draft tube:** diverging tube from the runner exit to the tailrace, which recovers the exit kinetic energy.\n- **Shaft:** connects the runner to the generator.\n\n**Working:** high-pressure water from the penstock enters the spiral casing, passes the stay vanes and guide vanes (which give it the correct whirl), and enters the runner radially. As it flows through the curved passages towards the centre, both its pressure and velocity energy are converted into work on the blades (reaction principle). The water leaves the runner at the centre with a small residual velocity, passes through the draft tube where part of that kinetic energy is regained as pressure, and is discharged to the tailrace. The guide vanes are moved to control the flow when the load changes. Modern Francis turbines reach efficiencies of about 90\u201395%.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26565,
+    "paper_id": 1635,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Derive the theory of draft tubes, types of draft tubes, and explain how draft tubes improve turbine performance. Derive the expression for efficiency and degree of reaction of an inward radial flow turbine Draw and explain inlet and outlet velocity triangles of a centrifugal pump and derive work done. Describe the construction and working of a Kaplan turbine with neat sketch.",
+    "marks": null,
+    "module_number": 2,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "a3c0da68d676cc64bddab526de02427c05a614d6d8925e54892e8557c04c1c48",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.946773+00:00",
+    "answer_id": 23700,
+    "content_md": "## 1. Draft tubes \u2013 theory, types and effect on performance\n\n**Theory.** The draft tube connects the runner exit to the tailrace and converts the kinetic energy of the water leaving the runner into pressure. Applying Bernoulli between the runner exit (2) and the tailrace surface (3, taken as datum, $p_3 = p_{atm}$):\n\n$$\\frac{p_2}{\\gamma}+\\frac{V_2^2}{2g}+z_2 = \\frac{p_3}{\\gamma}+\\frac{V_3^2}{2g}+h_f$$\n\nso the vacuum at the runner exit is\n\n$$\\frac{p_3-p_2}{\\gamma} = \\frac{V_2^2-V_3^2}{2g}+z_2-h_f$$\n\nThe useful pressure head recovered (beyond the static height $z_2$) is $\\frac{V_2^2-V_3^2}{2g}-h_f$, and the draft-tube efficiency is\n\n$$\\eta_d = \\frac{\\frac{V_2^2-V_3^2}{2g}-h_f}{\\frac{V_2^2}{2g}} = \\frac{V_2^2-V_3^2-2gh_f}{V_2^2}$$\n\n**Types:** (i) conical (straight divergent) draft tube, with a small divergence angle of 4\u20136\u00b0; (ii) elbow draft tube, for compact layouts; (iii) bell-mouth (hydraulic) draft tube for low heads.\n\n**How it improves performance:**\n\n- It recovers the exit kinetic energy as pressure, which adds to the effective head across the runner and reduces the exit loss, raising the overall efficiency.\n- It allows the runner to be set above the tailrace level without losing the corresponding head (cheaper civil works, easier access).\n- It gives a smooth, decelerating discharge, preventing eddy losses.\n\nAn ill-designed draft tube causes flow separation and can create excessive vacuum at the runner exit (cavitation), so the exit pressure must be kept above the vapour pressure.\n\n## 2. Inward radial flow reaction turbine \u2013 efficiency and degree of reaction\n\n**Velocity triangles.** At inlet (outer radius): $u_1 = \\pi D_1N/60$, absolute velocity $V_1$, whirl $V_{w1} = V_1\\cos\\alpha_1$, flow component $V_{f1} = V_1\\sin\\alpha_1$, relative velocity $V_{r1}$. At outlet (inner radius): $u_2 = \\pi D_2N/60$, $V_{w2}$, $V_{f2}$, $V_{r2}$.\n\n**Work done per unit weight** (Euler turbine equation):\n\n$$W = \\frac{u_1V_{w1}-u_2V_{w2}}{g}$$\n\n**Hydraulic efficiency:**\n\n$$\\eta_h = \\frac{W}{H} = \\frac{u_1V_{w1}-u_2V_{w2}}{gH}$$\n\n**Degree of reaction** $R$ = ratio of the static pressure head drop in the runner to the total head:\n\n$$R = \\frac{p_1-p_2}{\\gamma H}$$\n\nEnergy equation across the runner (losses neglected): $\\left(\\frac{p_1}{\\gamma}+\\frac{V_1^2}{2g}\\right)-\\left(\\frac{p_2}{\\gamma}+\\frac{V_2^2}{2g}\\right) = W$, so\n\n$$\\frac{p_1-p_2}{\\gamma} = W-\\frac{V_1^2-V_2^2}{2g}$$\n\nFrom the velocity triangles $2u_1V_{w1} = u_1^2+V_1^2-V_{r1}^2$ and $2u_2V_{w2} = u_2^2+V_2^2-V_{r2}^2$, hence\n\n$$W = \\frac{(u_1^2-u_2^2)+(V_{r2}^2-V_{r1}^2)}{2g}+\\frac{V_1^2-V_2^2}{2g}$$\n\nand substituting into the pressure equation:\n\n$$R = \\frac{(u_1^2-u_2^2)+(V_{r2}^2-V_{r1}^2)}{2gH}$$\n\nFor equal relative velocities at inlet and outlet, $R = \\dfrac{u_1^2-u_2^2}{2gH}$. If $\\eta_h = 1$ it is also $R = 1-\\dfrac{V_1^2-V_2^2}{2gH}$. $R = 0$ corresponds to pure impulse (e.g. Pelton) and $R = 1$ to pure reaction.\n\n## 3. Centrifugal pump \u2013 velocity triangles and work done\n\n**Inlet (eye):** $u_1 = \\pi D_1N/60$ (tangential), $V_{f1} = Q/(\\pi D_1b_1)$ (radial flow), and normally no whirl is assumed: $V_{w1} = 0$, so $V_1 = V_{f1}$.\n\n**Outlet:** $u_2 = \\pi D_2N/60$, $V_{f2} = Q/(\\pi D_2b_2)$. From the outlet triangle, with blade angle $\\beta_2$:\n\n$$\\tan\\beta_2 = \\frac{V_{f2}}{u_2-V_{w2}} \\;\\Rightarrow\\; V_{w2} = u_2-V_{f2}\\cot\\beta_2$$\n\n```text\nInlet:                 Outlet:\n     Vf1=V1                 P\n      |                     /|\\\n      |                    / | \\  Vr2\n   Vr1|                   /  |Vf2\\\n      |                  /   |    \\\n      Q------ U  u1     O----Q-----U\n                          Vw2    u2\n```\n\nIn the outlet sketch $OP = V_2$, $OQ = V_{w2}$, $QU = u_2-V_{w2}$, $UP = V_{r2}$.\n\n**Work done by the impeller per unit weight** (Euler):\n\n$$\\frac{u_2V_{w2}-u_1V_{w1}}{g} = \\frac{u_2V_{w2}}{g}\\quad(\\text{since }V_{w1}=0)$$\n\nThis is the head developed by the impeller for an ideal fluid; the manometric efficiency is $\\eta_{man} = \\dfrac{gH_m}{u_2V_{w2}}$, where $H_m$ is the actual manometric head. The actual head is smaller than the Euler head because of slip, friction and shock losses.\n\n## 4. Kaplan turbine \u2013 construction and working\n\n```mermaid\nflowchart TD\n    A[Penstock / spiral casing] --> B[Stay vanes]\n    B --> C[Guide vanes - wicket gates]\n    C --> D[Runner - axial flow with adjustable blades]\n    D --> E[Draft tube]\n    E --> F[Tailrace]\n```\n\n**Construction:** a Kaplan turbine is an axial-flow reaction turbine with a propeller-type runner (3\u20136 blades) mounted on a hub, both blades and guide vanes being adjustable. It has a spiral casing, stay vanes, guide vanes, the runner, and a draft tube.\n\n**Working:** water from the penstock enters the spiral casing, passes the stay and guide vanes (which give it the required swirl) and flows axially over the runner blades. Both pressure and velocity energy are converted into work (reaction), and the water leaves axially into the draft tube, which recovers the exit kinetic energy. Because the blades can be turned, the turbine keeps a high efficiency over a wide range of loads. Kaplan turbines are used for low heads (about 5\u201370 m) and very large discharges. Their specific speed is high, so the runner is compact and turns relatively fast.\n",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T00:20:54.959451+00:00"
+   },
+   "keep": {
+    "text": "Derive the theory of draft tubes, types of draft tubes, and explain how draft tubes improve turbine performance.",
+    "num": "13",
+    "sub": "a",
+    "marks": 7
+   },
+   "keep_part": "## 1. Draft tubes \u2013 theory, types and effect on performance\n\n**Theory.** The draft tube connects the runner exit to the tailrace and converts the kinetic energy of the water leaving the runner into pressure. Applying Bernoulli between the runner exit (2) and the tailrace surface (3, taken as datum, $p_3 = p_{atm}$):\n\n$$\\frac{p_2}{\\gamma}+\\frac{V_2^2}{2g}+z_2 = \\frac{p_3}{\\gamma}+\\frac{V_3^2}{2g}+h_f$$\n\nso the vacuum at the runner exit is\n\n$$\\frac{p_3-p_2}{\\gamma} = \\frac{V_2^2-V_3^2}{2g}+z_2-h_f$$\n\nThe useful pressure head recovered (beyond the static height $z_2$) is $\\frac{V_2^2-V_3^2}{2g}-h_f$, and the draft-tube efficiency is\n\n$$\\eta_d = \\frac{\\frac{V_2^2-V_3^2}{2g}-h_f}{\\frac{V_2^2}{2g}} = \\frac{V_2^2-V_3^2-2gh_f}{V_2^2}$$\n\n**Types:** (i) conical (straight divergent) draft tube, with a small divergence angle of 4\u20136\u00b0; (ii) elbow draft tube, for compact layouts; (iii) bell-mouth (hydraulic) draft tube for low heads.\n\n**How it improves performance:**\n\n- It recovers the exit kinetic energy as pressure, which adds to the effective head across the runner and reduces the exit loss, raising the overall efficiency.\n- It allows the runner to be set above the tailrace level without losing the corresponding head (cheaper civil works, easier access).\n- It gives a smooth, decelerating discharge, preventing eddy losses.\n\nAn ill-designed draft tube causes flow separation and can create excessive vacuum at the runner exit (cavitation), so the exit pressure must be kept above the vapour pressure.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## 2. Inward radial flow reaction turbine \u2013 efficiency and degree of reaction",
+      "num": "13",
+      "sub": "b",
+      "marks": 7,
+      "text": "Derive the expression for efficiency and degree of reaction of an inward radial flow turbine"
+     },
+     "content": "## 2. Inward radial flow reaction turbine \u2013 efficiency and degree of reaction\n\n**Velocity triangles.** At inlet (outer radius): $u_1 = \\pi D_1N/60$, absolute velocity $V_1$, whirl $V_{w1} = V_1\\cos\\alpha_1$, flow component $V_{f1} = V_1\\sin\\alpha_1$, relative velocity $V_{r1}$. At outlet (inner radius): $u_2 = \\pi D_2N/60$, $V_{w2}$, $V_{f2}$, $V_{r2}$.\n\n**Work done per unit weight** (Euler turbine equation):\n\n$$W = \\frac{u_1V_{w1}-u_2V_{w2}}{g}$$\n\n**Hydraulic efficiency:**\n\n$$\\eta_h = \\frac{W}{H} = \\frac{u_1V_{w1}-u_2V_{w2}}{gH}$$\n\n**Degree of reaction** $R$ = ratio of the static pressure head drop in the runner to the total head:\n\n$$R = \\frac{p_1-p_2}{\\gamma H}$$\n\nEnergy equation across the runner (losses neglected): $\\left(\\frac{p_1}{\\gamma}+\\frac{V_1^2}{2g}\\right)-\\left(\\frac{p_2}{\\gamma}+\\frac{V_2^2}{2g}\\right) = W$, so\n\n$$\\frac{p_1-p_2}{\\gamma} = W-\\frac{V_1^2-V_2^2}{2g}$$\n\nFrom the velocity triangles $2u_1V_{w1} = u_1^2+V_1^2-V_{r1}^2$ and $2u_2V_{w2} = u_2^2+V_2^2-V_{r2}^2$, hence\n\n$$W = \\frac{(u_1^2-u_2^2)+(V_{r2}^2-V_{r1}^2)}{2g}+\\frac{V_1^2-V_2^2}{2g}$$\n\nand substituting into the pressure equation:\n\n$$R = \\frac{(u_1^2-u_2^2)+(V_{r2}^2-V_{r1}^2)}{2gH}$$\n\nFor equal relative velocities at inlet and outlet, $R = \\dfrac{u_1^2-u_2^2}{2gH}$. If $\\eta_h = 1$ it is also $R = 1-\\dfrac{V_1^2-V_2^2}{2gH}$. $R = 0$ corresponds to pure impulse (e.g. Pelton) and $R = 1$ to pure reaction.\n"
+    },
+    {
+     "meta": {
+      "marker": "## 3. Centrifugal pump \u2013 velocity triangles and work done",
+      "num": "14",
+      "sub": "a",
+      "marks": 7,
+      "text": "Draw and explain inlet and outlet velocity triangles of a centrifugal pump and derive work done."
+     },
+     "content": "## 3. Centrifugal pump \u2013 velocity triangles and work done\n\n**Inlet (eye):** $u_1 = \\pi D_1N/60$ (tangential), $V_{f1} = Q/(\\pi D_1b_1)$ (radial flow), and normally no whirl is assumed: $V_{w1} = 0$, so $V_1 = V_{f1}$.\n\n**Outlet:** $u_2 = \\pi D_2N/60$, $V_{f2} = Q/(\\pi D_2b_2)$. From the outlet triangle, with blade angle $\\beta_2$:\n\n$$\\tan\\beta_2 = \\frac{V_{f2}}{u_2-V_{w2}} \\;\\Rightarrow\\; V_{w2} = u_2-V_{f2}\\cot\\beta_2$$\n\n```text\nInlet:                 Outlet:\n     Vf1=V1                 P\n      |                     /|\\\n      |                    / | \\  Vr2\n   Vr1|                   /  |Vf2\\\n      |                  /   |    \\\n      Q------ U  u1     O----Q-----U\n                          Vw2    u2\n```\n\nIn the outlet sketch $OP = V_2$, $OQ = V_{w2}$, $QU = u_2-V_{w2}$, $UP = V_{r2}$.\n\n**Work done by the impeller per unit weight** (Euler):\n\n$$\\frac{u_2V_{w2}-u_1V_{w1}}{g} = \\frac{u_2V_{w2}}{g}\\quad(\\text{since }V_{w1}=0)$$\n\nThis is the head developed by the impeller for an ideal fluid; the manometric efficiency is $\\eta_{man} = \\dfrac{gH_m}{u_2V_{w2}}$, where $H_m$ is the actual manometric head. The actual head is smaller than the Euler head because of slip, friction and shock losses.\n"
+    },
+    {
+     "meta": {
+      "marker": "## 4. Kaplan turbine \u2013 construction and working",
+      "num": "14",
+      "sub": "b",
+      "marks": 7,
+      "text": "Describe the construction and working of a Kaplan turbine with neat sketch."
+     },
+     "content": "## 4. Kaplan turbine \u2013 construction and working\n\n```mermaid\nflowchart TD\n    A[Penstock / spiral casing] --> B[Stay vanes]\n    B --> C[Guide vanes - wicket gates]\n    C --> D[Runner - axial flow with adjustable blades]\n    D --> E[Draft tube]\n    E --> F[Tailrace]\n```\n\n**Construction:** a Kaplan turbine is an axial-flow reaction turbine with a propeller-type runner (3\u20136 blades) mounted on a hub, both blades and guide vanes being adjustable. It has a spiral casing, stay vanes, guide vanes, the runner, and a draft tube.\n\n**Working:** water from the penstock enters the spiral casing, passes the stay and guide vanes (which give it the required swirl) and flows axially over the runner blades. Both pressure and velocity energy are converted into work (reaction), and the water leaves axially into the draft tube, which recovers the exit kinetic energy. Because the blades can be turned, the turbine keeps a high efficiency over a wide range of loads. Kaplan turbines are used for low heads (about 5\u201370 m) and very large discharges. Their specific speed is high, so the runner is compact and turns relatively fast.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26570,
+    "paper_id": 1635,
+    "section": "Part B",
+    "question_number": "17",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Explain the classification of compressors. With a neat sketch, describe the working of a single-stage reciprocating air compressor. Explain the working of a Roots blower, vane compressor, and screw compressor Derive the expression for work done during compression (a) without clearance volume and (b) with clearance volume.",
+    "marks": 7,
+    "module_number": 4,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "4fc9f4783c498c681fc15cc0ec8958fad9d0c33850c6db6584b8a0df323fe7ad",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.946775+00:00",
+    "answer_id": 23705,
+    "content_md": "## Classification of compressors\n\n- **By principle:** (i) positive displacement \u2013 reciprocating (single/double acting, single/multistage) and rotary (Roots blower, sliding-vane, screw, scroll, lobe); (ii) rotodynamic/dynamic \u2013 centrifugal and axial flow.\n- **By pressure level:** fan (small pressure rise), blower (moderate), compressor (high pressure ratio).\n- **By working fluid:** air compressor, gas compressor, refrigerator compressor, etc.\n- **By drive:** electric motor, engine, turbine driven.\n\n## Single-stage reciprocating air compressor \u2013 construction and working\n\n```text\n         suction valve        delivery valve\n              |                   ^\n       _______|___________________|_______\n      |                                   |\n      |        Cylinder                   |\n      |              Piston               |\n      |                |                  |\n      |             Piston rod            |\n      |            Connecting rod         |\n      |               /                   |\n      |            Crank                  |\n      |___________________________________|\n```\n\nThe main parts are the cylinder, piston with rings, piston rod, connecting rod, crank, crankshaft (with flywheel) and the spring-loaded suction and delivery valves.\n\n**Working:** on the downward stroke (suction stroke) the pressure in the cylinder falls below atmospheric, the suction valve opens and air is drawn in. On the upward stroke both valves close and the air is compressed polytropically until its pressure exceeds the delivery pressure, when the delivery valve opens and the air is pushed into the receiver. The diagram is 1-2 compression, 2-3 delivery, and the clearance gas expands 3-4 before suction can begin again.\n\n## Rotary compressors\n\n- **Roots blower:** two figure-eight (three-lobe) rotors rotate in a casing, trapping air between the lobes and the casing and pushing it to the delivery side. There is no internal compression \u2013 the air is merely displaced \u2013 so the pressure rise comes from the back pressure of the system. Used for low pressure, large flows (diesel supercharging, ventilation).\n- **Vane compressor:** sliding vanes in slots of a rotor mounted eccentrically in the casing. As the rotor turns, the space between adjacent vanes decreases, so the trapped air is compressed before discharge. Smooth and compact.\n- **Screw compressor:** two meshing helical rotors (male and female) rotate in a casing. Air is trapped between the lobes and moves axially while the volume between them decreases, giving continuous internal compression. It is oil-injected in most machines, runs at high speed, and is widely used in industry.\n\n## Work done without clearance volume\n\n$$W = \\frac{n}{n-1}p_1V_1\\left[\\left(\\frac{p_2}{p_1}\\right)^{\\frac{n-1}{n}}-1\\right]\\ \\text{per cycle}$$\n\n## Work done with clearance volume\n\n$$W = \\frac{n}{n-1}p_1V_a\\left[\\left(\\frac{p_2}{p_1}\\right)^{\\frac{n-1}{n}}-1\\right], \\qquad V_a = V_s\\left[1+C-C\\left(\\frac{p_2}{p_1}\\right)^{1/n}\\right]$$\n\nThe clearance does not change the work per kg of gas, but it reduces the mass delivered per stroke (lower volumetric efficiency). For the same pressure ratio, the diagram area with clearance is smaller, but the work per unit volume actually sucked is the same.\n",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T00:20:54.959457+00:00"
+   },
+   "keep": {
+    "text": "Explain the classification of compressors. With a neat sketch, describe the working of a single-stage reciprocating air compressor.",
+    "num": "17",
+    "sub": "b",
+    "marks": 7
+   },
+   "keep_part": "## Classification of compressors\n\n- **By principle:** (i) positive displacement \u2013 reciprocating (single/double acting, single/multistage) and rotary (Roots blower, sliding-vane, screw, scroll, lobe); (ii) rotodynamic/dynamic \u2013 centrifugal and axial flow.\n- **By pressure level:** fan (small pressure rise), blower (moderate), compressor (high pressure ratio).\n- **By working fluid:** air compressor, gas compressor, refrigerator compressor, etc.\n- **By drive:** electric motor, engine, turbine driven.\n\n## Single-stage reciprocating air compressor \u2013 construction and working\n\n```text\n         suction valve        delivery valve\n              |                   ^\n       _______|___________________|_______\n      |                                   |\n      |        Cylinder                   |\n      |              Piston               |\n      |                |                  |\n      |             Piston rod            |\n      |            Connecting rod         |\n      |               /                   |\n      |            Crank                  |\n      |___________________________________|\n```\n\nThe main parts are the cylinder, piston with rings, piston rod, connecting rod, crank, crankshaft (with flywheel) and the spring-loaded suction and delivery valves.\n\n**Working:** on the downward stroke (suction stroke) the pressure in the cylinder falls below atmospheric, the suction valve opens and air is drawn in. On the upward stroke both valves close and the air is compressed polytropically until its pressure exceeds the delivery pressure, when the delivery valve opens and the air is pushed into the receiver. The diagram is 1-2 compression, 2-3 delivery, and the clearance gas expands 3-4 before suction can begin again.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Rotary compressors",
+      "num": "18",
+      "sub": "a",
+      "marks": 7,
+      "text": "Explain the working of a Roots blower, vane compressor, and screw compressor"
+     },
+     "content": "## Rotary compressors\n\n- **Roots blower:** two figure-eight (three-lobe) rotors rotate in a casing, trapping air between the lobes and the casing and pushing it to the delivery side. There is no internal compression \u2013 the air is merely displaced \u2013 so the pressure rise comes from the back pressure of the system. Used for low pressure, large flows (diesel supercharging, ventilation).\n- **Vane compressor:** sliding vanes in slots of a rotor mounted eccentrically in the casing. As the rotor turns, the space between adjacent vanes decreases, so the trapped air is compressed before discharge. Smooth and compact.\n- **Screw compressor:** two meshing helical rotors (male and female) rotate in a casing. Air is trapped between the lobes and moves axially while the volume between them decreases, giving continuous internal compression. It is oil-injected in most machines, runs at high speed, and is widely used in industry.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Work done without clearance volume",
+      "num": "18",
+      "sub": "b",
+      "marks": 7,
+      "text": "Derive the expression for work done during compression (a) without clearance volume and (b) with clearance volume."
+     },
+     "content": "## Work done without clearance volume\n\n$$W = \\frac{n}{n-1}p_1V_1\\left[\\left(\\frac{p_2}{p_1}\\right)^{\\frac{n-1}{n}}-1\\right]\\ \\text{per cycle}$$\n\n## Work done with clearance volume\n\n$$W = \\frac{n}{n-1}p_1V_a\\left[\\left(\\frac{p_2}{p_1}\\right)^{\\frac{n-1}{n}}-1\\right], \\qquad V_a = V_s\\left[1+C-C\\left(\\frac{p_2}{p_1}\\right)^{1/n}\\right]$$\n\nThe clearance does not change the work per kg of gas, but it reduces the mass delivered per stroke (lower volumetric efficiency). For the same pressure ratio, the diagram area with clearance is smaller, but the work per unit volume actually sucked is the same.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26578,
+    "paper_id": 1636,
+    "section": "Part B",
+    "question_number": "5",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "What is oximetry? Explain the working of an oximeter with a diagram. Explain the 10-20 system for EEG electrodes? Define nerve conduction velocity and describe its significance in EMG measurements. What is diathermy? With a neat block diagram. explain the working of surgical diathermy. With a suitable block diagram, explain the working of dialyzers. State the (10) applications of dialyzers.",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "ec252e1921f077f53fdf0ec0ec9cc9df204bf1e5fcd7d156f88ae9d283070f83",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.957882+00:00",
+    "answer_id": 11184,
+    "content_md": "## Oximetry and the pulse oximeter\n\n**Oximetry** measures the oxygen saturation of haemoglobin in blood. Oxyhaemoglobin and deoxyhaemoglobin absorb red and infrared light differently.\n\n```\n red LED (660 nm) --.\n                    +--> finger --> photodiode --> amplifiers --> ratio calculation --> SpO2 display\n IR  LED (940 nm) --+\n```\n\n- The two LEDs are switched alternately; the photodiode measures transmitted light for each wavelength.\n- The pulsatile (AC) component comes from arterial blood; the non-pulsatile (DC) component from tissue, bone and venous blood. The ratio R = (AC/DC)_red / (AC/DC)_infrared maps to SpO2 via an empirical calibration curve.\n- Limitations: motion artefact, poor perfusion, ambient light, nail polish and dyshaemoglobins (carboxy/methaemoglobin) cause false readings.\n\n## EEG electrode placement - 10-20 system\n\nElectrodes are placed at 10% or 20% of measured distances across the skull: reference points are the nasion and inion (front-back) and the preauricular points (left-right). Names combine region (Fp frontal pole, F frontal, C central, P parietal, O occipital, T temporal) with a number: odd = left hemisphere, even = right, z = midline (Fz, Cz, Pz). The standard covers 19 channels plus references (linked ears or average). This standardisation allows reproducible montages and comparison across laboratories.\n\n## Nerve conduction velocity (NCV)\n\nNCV = distance between stimulation and recording sites / conduction latency.\n\n```\n# motor NCV:\nncv <- 200 / (latency_proximal - latency_distal)   # mm / ms = m/s\n```\n\nMeasured by stimulating a nerve and recording the compound muscle action potential (motor) or sensory nerve action potential. **Significance in EMG**: reduced velocity indicates demyelination, whereas reduced amplitude indicates axonal loss; it localises nerve lesions and quantifies neuropathy severity.\n\n## Diathermy (surgical)\n\nHigh-frequency current (300 kHz - several MHz) heats tissue. Monopolar: active electrode + dispersive pad; bipolar: forceps with both poles. Block diagram: power supply -> RF oscillator -> amplifier -> output transformer -> electrodes -> patient. Cutting vaporises cells at high current density; coagulation denatures protein at lower density. Hazards: pad burns, pacemaker interference, fire risk; use the lowest effective power.\n\n## Dialysers\n\n```\n arterial blood --> blood pump --> dialyser (semipermeable membrane) --> air trap --> return to patient\n dialysate supply --> dialysate circuit --> dialyser --> waste\n```\n\nBlood and dialysate are separated by a semipermeable membrane (hollow-fibre or flat-sheet). Solutes diffuse along their concentration gradient (urea, creatinine, potassium out; bicarbonate in); hydrostatic pressure drives ultrafiltration to remove excess fluid. Modern machines control conductivity, temperature, flow and UF rate with alarms for air and leaks.\n\n**Applications**: end-stage renal disease, acute kidney injury, drug poisoning (with appropriate membranes), hyperkalaemia, fluid overload and electrolyte correction.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T16:54:17.933901+00:00"
+   },
+   "keep": {
+    "text": "What is oximetry? Explain the working of an oximeter with a diagram.",
+    "num": "4",
+    "sub": "a",
+    "marks": 8
+   },
+   "keep_part": "## Oximetry and the pulse oximeter\n\n**Oximetry** measures the oxygen saturation of haemoglobin in blood. Oxyhaemoglobin and deoxyhaemoglobin absorb red and infrared light differently.\n\n```\n red LED (660 nm) --.\n                    +--> finger --> photodiode --> amplifiers --> ratio calculation --> SpO2 display\n IR  LED (940 nm) --+\n```\n\n- The two LEDs are switched alternately; the photodiode measures transmitted light for each wavelength.\n- The pulsatile (AC) component comes from arterial blood; the non-pulsatile (DC) component from tissue, bone and venous blood. The ratio R = (AC/DC)_red / (AC/DC)_infrared maps to SpO2 via an empirical calibration curve.\n- Limitations: motion artefact, poor perfusion, ambient light, nail polish and dyshaemoglobins (carboxy/methaemoglobin) cause false readings.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## EEG electrode placement - 10-20 system",
+      "num": "4",
+      "sub": "b",
+      "marks": 7,
+      "text": "Explain the 10-20 system for EEG electrodes?"
+     },
+     "content": "## EEG electrode placement - 10-20 system\n\nElectrodes are placed at 10% or 20% of measured distances across the skull: reference points are the nasion and inion (front-back) and the preauricular points (left-right). Names combine region (Fp frontal pole, F frontal, C central, P parietal, O occipital, T temporal) with a number: odd = left hemisphere, even = right, z = midline (Fz, Cz, Pz). The standard covers 19 channels plus references (linked ears or average). This standardisation allows reproducible montages and comparison across laboratories.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Nerve conduction velocity (NCV)",
+      "num": "5",
+      "sub": "a",
+      "marks": 7,
+      "text": "Define nerve conduction velocity and describe its significance in EMG measurements."
+     },
+     "content": "## Nerve conduction velocity (NCV)\n\nNCV = distance between stimulation and recording sites / conduction latency.\n\n```\n# motor NCV:\nncv <- 200 / (latency_proximal - latency_distal)   # mm / ms = m/s\n```\n\nMeasured by stimulating a nerve and recording the compound muscle action potential (motor) or sensory nerve action potential. **Significance in EMG**: reduced velocity indicates demyelination, whereas reduced amplitude indicates axonal loss; it localises nerve lesions and quantifies neuropathy severity.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Diathermy (surgical)",
+      "num": "5",
+      "sub": "b",
+      "marks": 8,
+      "text": "What is diathermy? With a neat block diagram, explain the working of surgical diathermy."
+     },
+     "content": "## Diathermy (surgical)\n\nHigh-frequency current (300 kHz - several MHz) heats tissue. Monopolar: active electrode + dispersive pad; bipolar: forceps with both poles. Block diagram: power supply -> RF oscillator -> amplifier -> output transformer -> electrodes -> patient. Cutting vaporises cells at high current density; coagulation denatures protein at lower density. Hazards: pad burns, pacemaker interference, fire risk; use the lowest effective power.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Dialysers",
+      "num": "6",
+      "sub": "a",
+      "marks": 10,
+      "text": "With a suitable block diagram, explain the working of dialyzers. State the applications of dialyzers."
+     },
+     "content": "## Dialysers\n\n```\n arterial blood --> blood pump --> dialyser (semipermeable membrane) --> air trap --> return to patient\n dialysate supply --> dialysate circuit --> dialyser --> waste\n```\n\nBlood and dialysate are separated by a semipermeable membrane (hollow-fibre or flat-sheet). Solutes diffuse along their concentration gradient (urea, creatinine, potassium out; bicarbonate in); hydrostatic pressure drives ultrafiltration to remove excess fluid. Modern machines control conductivity, temperature, flow and UF rate with alarms for air and leaks.\n\n**Applications**: end-stage renal disease, acute kidney injury, drug poisoning (with appropriate membranes), hyperkalaemia, fluid overload and electrolyte correction.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26579,
+    "paper_id": 1636,
+    "section": "Part B",
+    "question_number": "5",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Explain the working principle of cardiac defibrillator. PART C Explain the image reconstruction process in computed tomography (CT). State the(10) advantages of CT over X-ray imaging.",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "118725a8d7a48ea1535014af0f71c698e6d54b29d016be7bc16bd35971db8c31",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.957883+00:00",
+    "answer_id": 11185,
+    "content_md": "## Working principle of the cardiac defibrillator\n\nA defibrillator stores electrical energy in a capacitor and discharges it through the heart to terminate ventricular fibrillation (VF) or pulseless ventricular tachycardia, allowing the natural pacemaker to resume.\n\n```\n power supply --> charging circuit --> capacitor C --> discharge switch --> paddles --> patient\n                                                        ^\n                                                  ECG detector / synchroniser\n```\n\n- The capacitor charges to voltage V, storing E = 1/2 C V^2.\n- To treat VF, the shock is delivered asynchronously after the operator (or AED algorithm) confirms a shockable rhythm.\n- For cardioversion of organised rhythms, discharge is synchronised to the R wave to avoid delivering energy during the vulnerable T wave.\n- Modern devices use biphasic waveforms (reversing polarity mid-pulse), achieving comparable success at lower energy.\n\nQuality checks include correct paddle placement (right sternal border - apex), conductive gel, all personnel clear, and energy selection (e.g., 150-200 J biphasic).\n\n## Image reconstruction process in CT\n\n1. **Acquisition**: the X-ray tube and detector array rotate; for each angle the transmitted intensity I is measured along many rays.\n2. **Preprocessing**: I is converted to attenuation line integrals via p = ln(I0/I); corrections for beam hardening, scatter and detector gain.\n3. **Projection data**: the collection over angles forms a sinogram.\n4. **Reconstruction**: filtered back projection - each projection is convolved with a ramp filter (to counteract blurring) and back-projected across the image grid; or iterative methods (ART, SART, model-based) that alternately project and compare with measurements.\n5. **Post-processing**: conversion to Hounsfield units (HU = 1000 (mu - mu_water)/mu_water), windowing, noise reduction and multi-planar/3-D rendering.\n\n## Advantages of CT over X-ray imaging\n\n- Cross-sectional images without superimposition of structures.\n- Much better contrast resolution - soft-tissue differences are visible.\n- Quantitative, calibrated attenuation (Hounsfield units).\n- Three-dimensional and multi-planar reformatting.\n- Higher diagnostic accuracy for many conditions (trauma, tumours, haemorrhage, pulmonary embolism).\n- Fast scanning, ideal for emergency and trauma settings.\n- Enables image-guided procedures and CT angiography with contrast.\n\nDisadvantages remain: higher radiation dose, contrast risk and cost.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T16:54:17.933902+00:00"
+   },
+   "keep": {
+    "text": "Explain the working principle of cardiac defibrillator.",
+    "num": "6",
+    "sub": "b",
+    "marks": 5
+   },
+   "keep_part": "## Working principle of the cardiac defibrillator\n\nA defibrillator stores electrical energy in a capacitor and discharges it through the heart to terminate ventricular fibrillation (VF) or pulseless ventricular tachycardia, allowing the natural pacemaker to resume.\n\n```\n power supply --> charging circuit --> capacitor C --> discharge switch --> paddles --> patient\n                                                        ^\n                                                  ECG detector / synchroniser\n```\n\n- The capacitor charges to voltage V, storing E = 1/2 C V^2.\n- To treat VF, the shock is delivered asynchronously after the operator (or AED algorithm) confirms a shockable rhythm.\n- For cardioversion of organised rhythms, discharge is synchronised to the R wave to avoid delivering energy during the vulnerable T wave.\n- Modern devices use biphasic waveforms (reversing polarity mid-pulse), achieving comparable success at lower energy.\n\nQuality checks include correct paddle placement (right sternal border - apex), conductive gel, all personnel clear, and energy selection (e.g., 150-200 J biphasic).",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Image reconstruction process in CT",
+      "num": "7",
+      "sub": "a",
+      "marks": 10,
+      "text": "Explain the image reconstruction process in computed tomography (CT). State the advantages of CT over X-ray imaging."
+     },
+     "content": "## Image reconstruction process in CT\n\n1. **Acquisition**: the X-ray tube and detector array rotate; for each angle the transmitted intensity I is measured along many rays.\n2. **Preprocessing**: I is converted to attenuation line integrals via p = ln(I0/I); corrections for beam hardening, scatter and detector gain.\n3. **Projection data**: the collection over angles forms a sinogram.\n4. **Reconstruction**: filtered back projection - each projection is convolved with a ramp filter (to counteract blurring) and back-projected across the image grid; or iterative methods (ART, SART, model-based) that alternately project and compare with measurements.\n5. **Post-processing**: conversion to Hounsfield units (HU = 1000 (mu - mu_water)/mu_water), windowing, noise reduction and multi-planar/3-D rendering.\n\n## Advantages of CT over X-ray imaging\n\n- Cross-sectional images without superimposition of structures.\n- Much better contrast resolution - soft-tissue differences are visible.\n- Quantitative, calibrated attenuation (Hounsfield units).\n- Three-dimensional and multi-planar reformatting.\n- Higher diagnostic accuracy for many conditions (trauma, tumours, haemorrhage, pulmonary embolism).\n- Fast scanning, ideal for emergency and trauma settings.\n- Enables image-guided procedures and CT angiography with contrast.\n\nDisadvantages remain: higher radiation dose, contrast risk and cost.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26580,
+    "paper_id": 1636,
+    "section": "Part B",
+    "question_number": "5",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Explain the pulse-echo system in ultrasonic imaging. List the applications of ultrasonic imaging Describe the working of X-ray machine. List the applications of X-ray imaging in (10) medicine. Explain the components of a biotelemetry system. List any three applications of (10) telemetryinmedicine. Suggest the most suited medical imaging technique for analysing human brain. (10) Explainitsworkingprinciple Define electric shock hazard. List the safety codes for electro medical equipment.",
+    "marks": 10,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "fc704647ccd87fdf864235b01127ba001bf986422ceb5f708bc12d6974be58d4",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.957883+00:00",
+    "answer_id": 11186,
+    "content_md": "## Pulse-echo system in ultrasonic imaging\n\nThe transducer emits a short acoustic pulse and then listens for echoes returning from interfaces where acoustic impedance changes. The echo time t gives depth: d = c t / 2 (c about 1540 m/s). Echo amplitude gives reflectivity; display modes are A (amplitude), B (brightness 2-D) and M (motion versus time).\n\n**Applications of ultrasonic imaging**: obstetric imaging, echocardiography, abdominal and pelvic scanning, breast and thyroid imaging, vascular Doppler, image-guided biopsy and urology.\n\n## X-ray machine - working and applications\n\n```\n mains --> HT transformer --> rectifier --> X-ray tube (filament cathode, tungsten anode)\n                                              |\n                                   collimator --> patient --> detector/film\n console: kV, mA, time\n```\n\nThermionic electrons from the cathode are accelerated by the high voltage and strike the anode; deceleration (bremsstrahlung) and orbital transitions produce X-rays. The beam is attenuated differently by tissues (bone absorbs strongly), forming a shadow image.\n\n**Applications in medicine**: fracture and trauma radiography, chest imaging, dental radiography, mammography, angiography/fluoroscopy, radiotherapy guidance and CT.\n\n## Components of a biotelemetry system\n\n```\n sensor -> signal conditioner -> multiplexer -> modulator -> transmitter -> antenna\n                                                                            (radio link)\n antenna -> receiver -> demodulator -> demultiplexer -> display/recorder\n```\n\nComponents: transducers, amplifiers/filters, multiplexer, modulator (FM/PCM), RF oscillator/transmitter, antenna, receiver, demodulator, demultiplexer and display. **Three applications in medicine**: ambulatory ECG (Holter) telemetry, remote ICU monitoring of vital signs, capsule endoscopy, implantable pacemaker telemetry and wearable glucose monitors.\n\n## Most suited technique for analysing the human brain\n\n**MRI** is usually the most suited: excellent soft-tissue contrast, arbitrary planes, no ionising radiation, plus functional mapping (fMRI) and white-matter tractography (DTI). Principle: protons in a strong field B0 precess at the Larmor frequency; gradients encode position; RF-excited signals fill k-space, and the image is reconstructed by inverse Fourier transform, with contrast set by T1, T2 and proton density. CT remains preferable in acute trauma or when MRI is contraindicated (metal implants, pacemakers).\n\n## Electric shock hazard and safety codes\n\n**Electric shock hazard**: the danger of physiological injury - from burns to ventricular fibrillation - when electric current passes through the body. Severity depends on current magnitude, path, frequency and duration; fibrillation thresholds are far lower for intracardiac paths.\n\n**Safety codes for electro-medical equipment** (IEC 60601 family) prescribe:\n\n- classification by protection class (I earthed, II double insulated, III low voltage) and patient-applied type (B, BF, CF);\n- limits on earth, enclosure, patient leakage and auxiliary currents in normal and single-fault conditions;\n- means of protection (double insulation, grounding, isolation);\n- requirements for defibrillation protection, alarms, radiation and MRI safety;\n- routine testing: earth continuity, insulation resistance, leakage-current measurement and performance verification.\n\nTogether with installation codes (equipotential grounding, RCDs) and training, these minimise hazard.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T16:54:17.933902+00:00"
+   },
+   "keep": {
+    "text": "Explain the pulse-echo system in ultrasonic imaging. List the applications of ultrasonic imaging",
+    "num": "7",
+    "sub": "b",
+    "marks": 10
+   },
+   "keep_part": "## Pulse-echo system in ultrasonic imaging\n\nThe transducer emits a short acoustic pulse and then listens for echoes returning from interfaces where acoustic impedance changes. The echo time t gives depth: d = c t / 2 (c about 1540 m/s). Echo amplitude gives reflectivity; display modes are A (amplitude), B (brightness 2-D) and M (motion versus time).\n\n**Applications of ultrasonic imaging**: obstetric imaging, echocardiography, abdominal and pelvic scanning, breast and thyroid imaging, vascular Doppler, image-guided biopsy and urology.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## X-ray machine - working and applications",
+      "num": "8",
+      "sub": "a",
+      "marks": 10,
+      "text": "Describe the working of X-ray machine. List the applications of X-ray imaging in medicine."
+     },
+     "content": "## X-ray machine - working and applications\n\n```\n mains --> HT transformer --> rectifier --> X-ray tube (filament cathode, tungsten anode)\n                                              |\n                                   collimator --> patient --> detector/film\n console: kV, mA, time\n```\n\nThermionic electrons from the cathode are accelerated by the high voltage and strike the anode; deceleration (bremsstrahlung) and orbital transitions produce X-rays. The beam is attenuated differently by tissues (bone absorbs strongly), forming a shadow image.\n\n**Applications in medicine**: fracture and trauma radiography, chest imaging, dental radiography, mammography, angiography/fluoroscopy, radiotherapy guidance and CT.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Components of a biotelemetry system",
+      "num": "8",
+      "sub": "b",
+      "marks": 10,
+      "text": "Explain the components of a biotelemetry system. List any three applications of telemetry in medicine."
+     },
+     "content": "## Components of a biotelemetry system\n\n```\n sensor -> signal conditioner -> multiplexer -> modulator -> transmitter -> antenna\n                                                                            (radio link)\n antenna -> receiver -> demodulator -> demultiplexer -> display/recorder\n```\n\nComponents: transducers, amplifiers/filters, multiplexer, modulator (FM/PCM), RF oscillator/transmitter, antenna, receiver, demodulator, demultiplexer and display. **Three applications in medicine**: ambulatory ECG (Holter) telemetry, remote ICU monitoring of vital signs, capsule endoscopy, implantable pacemaker telemetry and wearable glucose monitors.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Most suited technique for analysing the human brain",
+      "num": "9",
+      "sub": "a",
+      "marks": 10,
+      "text": "Suggest the most suited medical imaging technique for analysing human brain. Explain its working principle."
+     },
+     "content": "## Most suited technique for analysing the human brain\n\n**MRI** is usually the most suited: excellent soft-tissue contrast, arbitrary planes, no ionising radiation, plus functional mapping (fMRI) and white-matter tractography (DTI). Principle: protons in a strong field B0 precess at the Larmor frequency; gradients encode position; RF-excited signals fill k-space, and the image is reconstructed by inverse Fourier transform, with contrast set by T1, T2 and proton density. CT remains preferable in acute trauma or when MRI is contraindicated (metal implants, pacemakers).\n"
+    },
+    {
+     "meta": {
+      "marker": "## Electric shock hazard and safety codes",
+      "num": "9",
+      "sub": "b",
+      "marks": 10,
+      "text": "Define electric shock hazard. List the safety codes for electro medical equipment."
+     },
+     "content": "## Electric shock hazard and safety codes\n\n**Electric shock hazard**: the danger of physiological injury - from burns to ventricular fibrillation - when electric current passes through the body. Severity depends on current magnitude, path, frequency and duration; fibrillation thresholds are far lower for intracardiac paths.\n\n**Safety codes for electro-medical equipment** (IEC 60601 family) prescribe:\n\n- classification by protection class (I earthed, II double insulated, III low voltage) and patient-applied type (B, BF, CF);\n- limits on earth, enclosure, patient leakage and auxiliary currents in normal and single-fault conditions;\n- means of protection (double insulation, grounding, isolation);\n- requirements for defibrillation protection, alarms, radiation and MRI safety;\n- routine testing: earth continuity, insulation resistance, leakage-current measurement and performance verification.\n\nTogether with installation codes (equipotential grounding, RCDs) and training, these minimise hazard.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26593,
+    "paper_id": 1637,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Explain the principle of diffusion welding List the different steps in adhesive bonding Explain the types of adhesives and bonding method used in adhesive welding Write four application of cold pressure welding",
+    "marks": null,
+    "module_number": 2,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "5518ce5c56892a3431ab0c7996e7c9cd17f771e0a3dc8e83e19327b3c163017a",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.967574+00:00",
+    "answer_id": 24335,
+    "content_md": "## Principle of diffusion welding\n\nDiffusion welding (diffusion bonding) joins materials in the solid state by applying temperature (typically 0.5-0.8 of the melting temperature), pressure and time, usually in vacuum or an inert atmosphere. The pressure brings the surfaces into intimate contact, closing microscopic asperities; atomic diffusion then occurs across the interface, and grain growth removes the original boundary. The stages are interfacial contact and yielding, micro-void shrinkage by diffusion, and grain-boundary migration producing a homogeneous joint. No liquid phase forms, so dissimilar metals, ceramics and composites can be joined with the parent properties preserved.\n\n## Steps in adhesive bonding\n\n1. **Surface preparation** - degreasing, abrasion or chemical etching to remove contaminants and create a reactive surface.\n2. **Adhesive selection and mixing** - matching the adhesive to the adherends, loads and environment; mixing two-part systems.\n3. **Application** - spreading a controlled thickness by brush, roller, spray or bead.\n4. **Assembly** - positioning the parts and applying pressure with clamps or fixtures.\n5. **Curing** - polymerisation or solvent evaporation at the specified time, temperature and pressure.\n6. **Inspection and finishing** - visual or non-destructive checks and trimming of excess adhesive.\n\n## Types of adhesives and bonding methods\n\n**Types**: thermosetting (epoxy, phenolic, polyurethane), thermoplastic (hot melts, acrylics), elastomeric (rubber-based, silicone), cyanoacrylates (instant) and anaerobic adhesives.\n**Bonding methods**: one-part or two-part reactive bonding, hot-melt application, solvent-based evaporation, pressure-sensitive tapes, anaerobic curing in confined joints and heat-cured structural film adhesives.\n\n## Four applications of cold pressure welding\n\n1. Aluminium-to-copper electrical conductors and busbars.\n2. Aluminium-to-copper tube connections in refrigeration.\n3. Bimetal strip and contact materials.\n4. Sealing of packaging foils and joining of thin sheets in heat exchangers and aerospace parts.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T00:44:52.718156+00:00"
+   },
+   "keep": {
+    "text": "Explain the principle of diffusion welding",
+    "num": "13",
+    "sub": "a",
+    "marks": 8
+   },
+   "keep_part": "## Principle of diffusion welding\n\nDiffusion welding (diffusion bonding) joins materials in the solid state by applying temperature (typically 0.5-0.8 of the melting temperature), pressure and time, usually in vacuum or an inert atmosphere. The pressure brings the surfaces into intimate contact, closing microscopic asperities; atomic diffusion then occurs across the interface, and grain growth removes the original boundary. The stages are interfacial contact and yielding, micro-void shrinkage by diffusion, and grain-boundary migration producing a homogeneous joint. No liquid phase forms, so dissimilar metals, ceramics and composites can be joined with the parent properties preserved.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Steps in adhesive bonding",
+      "num": "13",
+      "sub": "b",
+      "marks": 6,
+      "text": "List the different steps in adhesive bonding"
+     },
+     "content": "## Steps in adhesive bonding\n\n1. **Surface preparation** - degreasing, abrasion or chemical etching to remove contaminants and create a reactive surface.\n2. **Adhesive selection and mixing** - matching the adhesive to the adherends, loads and environment; mixing two-part systems.\n3. **Application** - spreading a controlled thickness by brush, roller, spray or bead.\n4. **Assembly** - positioning the parts and applying pressure with clamps or fixtures.\n5. **Curing** - polymerisation or solvent evaporation at the specified time, temperature and pressure.\n6. **Inspection and finishing** - visual or non-destructive checks and trimming of excess adhesive.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Types of adhesives and bonding methods",
+      "num": "14",
+      "sub": "a",
+      "marks": 10,
+      "text": "Explain the types of adhesives and bonding method used in adhesive welding"
+     },
+     "content": "## Types of adhesives and bonding methods\n\n**Types**: thermosetting (epoxy, phenolic, polyurethane), thermoplastic (hot melts, acrylics), elastomeric (rubber-based, silicone), cyanoacrylates (instant) and anaerobic adhesives.\n**Bonding methods**: one-part or two-part reactive bonding, hot-melt application, solvent-based evaporation, pressure-sensitive tapes, anaerobic curing in confined joints and heat-cured structural film adhesives.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Four applications of cold pressure welding",
+      "num": "14",
+      "sub": "b",
+      "marks": 4,
+      "text": "Write four application of cold pressure welding"
+     },
+     "content": "## Four applications of cold pressure welding\n\n1. Aluminium-to-copper electrical conductors and busbars.\n2. Aluminium-to-copper tube connections in refrigeration.\n3. Bimetal strip and contact materials.\n4. Sealing of packaging foils and joining of thin sheets in heat exchangers and aerospace parts.\n"
+    }
+   ]
+  }
+ ]
+}

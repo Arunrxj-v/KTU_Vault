@@ -1,0 +1,48 @@
+{
+  "question": {
+    "id": 2903,
+    "paper_id": 196,
+    "section": "Part B",
+    "question_number": "5",
+    "subquestion": "a",
+    "choice_group": null,
+    "question_text": "The joint density function of two continuous random variables .f, Y is given by f{*,y): {\",t -:,- rr, t Find (i) the varue orff (ii) the marginal distributions of X, f (iiifheck whether X,Y areindependent. ii'd^ t'tz+g 8 ' lhe power spectral density of a WSS process is dr+s_z+4 Find the autocorrelation function and power of the process. PART C",
+    "marks": 7,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "1ea39aaa12012ecfa2406f92383cacae3ff93e6c323e8905647eaa7c80e37ddb",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:13.142628+00:00"
+  },
+  "answer": {
+    "id": 5271,
+    "question_id": 2903,
+    "content_md": "## Joint density (illegible) and power spectral density\n\n**Joint density part:** the printed density is corrupted. General method: (i) the constant from $\\int\\int f=1$; (ii) marginals $f_X(x)=\\int f(x,y)dy$, $f_Y(y)=\\int f(x,y)dx$; (iii) independence iff $f=f_Xf_Y$.\n\n**Power spectral density part:** reading the OCR as\n$$S(\\omega)=\\frac{\\omega^2+9}{\\omega^4+5\\omega^2+4}=\\frac{\\omega^2+9}{(\\omega^2+1)(\\omega^2+4)}.$$\nPartial fractions:\n$$S(\\omega)=\\frac{8/3}{\\omega^2+1}-\\frac{5/3}{\\omega^2+4}.$$\nUsing the pair $e^{-a|\\tau|}\\leftrightarrow\\frac{2a}{a^2+\\omega^2}$, i.e. $\\frac{1}{\\omega^2+a^2}\\leftrightarrow\\frac{1}{2a}e^{-a|\\tau|}$:\n$$R(\\tau)=\\frac43e^{-|\\tau|}-\\frac{5}{12}e^{-2|\\tau|}.$$\nThe power is $R(0)=\\frac43-\\frac{5}{12}=\\frac{11}{12}$.\n\n**Check:** $S$ is even, positive, decays like $\\omega^{-2}$, and $S(0)=\\frac94$; the inverse transform of each partial fraction uses $\\frac{1}{\\omega^2+a^2}\\leftrightarrow\\frac{1}{2a}e^{-a|\\tau|}$, and $R(0)=\\frac{1}{2\\pi}\\int S(\\omega)d\\omega$ reproduces the power $\\frac{11}{12}$.\n\n**Result:** $R(\\tau)=\\frac43e^{-|\\tau|}-\\frac{5}{12}e^{-2|\\tau|}$ and the power is $\\frac{11}{12}$.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18 13:32:15.851350+00:00"
+  },
+  "figures": [
+    {
+      "id": 2861,
+      "question_id": 2903,
+      "file_path": "/figures/snippets/paper-196/q2903.png?v=1797662951",
+      "caption": "Original question paper snippet (page 2)",
+      "kind": "snippet",
+      "source_page": 2,
+      "verification_status": "auto_cropped"
+    }
+  ],
+  "answer_versions": []
+}

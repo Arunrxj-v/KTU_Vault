@@ -62,13 +62,20 @@ def db_session(engine):
 
 @pytest.fixture()
 def client(db_session):
+    settings = get_settings()
+    previous_dev_auth = settings.dev_auth_enabled
+    settings.dev_auth_enabled = True
+
     def override():
         yield db_session
 
     fastapi_app.dependency_overrides[get_db] = override
-    with TestClient(fastapi_app) as c:
-        yield c
-    fastapi_app.dependency_overrides.clear()
+    try:
+        with TestClient(fastapi_app) as c:
+            yield c
+    finally:
+        settings.dev_auth_enabled = previous_dev_auth
+        fastapi_app.dependency_overrides.clear()
 
 
 @pytest.fixture()

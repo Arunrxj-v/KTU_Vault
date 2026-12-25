@@ -1,0 +1,48 @@
+{
+  "question": {
+    "id": 5374,
+    "paper_id": 364,
+    "section": "Part A",
+    "question_number": "3",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Find the (10) weight of the body and its metacentric height if the depth of immersion is 0.75m. The specific gravity of the wooden block is 0.6.State whether the body is stable or not. b) Show that the streamlines and equipotential lines form a net of mutually perpendicular (5) lines a) The velocity vector in a fluid flow is given V= 4x3i-10x2y1+2tk.Find the velocity and (8) acc\u20acleration of a fluid particle at (2,1,3) at time t=1",
+    "marks": 15,
+    "module_number": null,
+    "topic": null,
+    "question_type": "numerical",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "question_number_inferred",
+      "split_from_merged_ocr_line",
+      "marks_inferred_from_instructions"
+    ],
+    "question_hash": "0ef367310cc8765c1fcb58f0897434ba0406acd6421631c058b97eea5f58ecdc",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:14.893543+00:00"
+  },
+  "answer": {
+    "id": 5646,
+    "question_id": 5374,
+    "content_md": "## Wooden block - weight and metacentric height\n\n**Data:** block 2 m x 1 m x 1 m, depth of immersion 0.75 m, sp. gr. of the wood 0.6.\n\n**Note on the data:** with sp. gr. 0.6 the immersed depth of a freely floating block would be 0.60 m, not 0.75 m (0.75 corresponds to sp. gr. 0.75). The two statements are inconsistent; the calculation below uses the given immersion, as required, and quotes the weight both ways.\n\n- Displaced volume: V = 2 x 1 x 0.75 = 1.5 m3\n- Buoyancy = weight for floating: W = 9810 x 1.5 = 14,715 N = 14.72 kN\n- Weight from the specific gravity: W = 0.6 x 9810 x (2 x 1 x 1) = 11,772 N = 11.77 kN\n\n**Metacentric height about the long axis** (waterplane 2 m x 1 m):\n\nI = 2 x 1^3/12 = 0.1667 m4;  BM = I/V = 0.1111 m\nKB = 0.75/2 = 0.375 m;  KG = 0.5 m (centre of the 1 m deep block)\nGM = KB + BM - KG = 0.375 + 0.1111 - 0.5 = -0.0139 m\n\n**The body is unstable** about the long axis (GM negative). About the other axis I = 1 x 2^3/12 = 0.6667 m4, BM = 0.4444 m and GM = +0.3194 m (stable). Since it can roll about the long axis, the block is effectively unstable. With V = 1.2 m3 (from sp. gr. 0.6) the result is GM = -0.0611 m - still unstable.\n\n## Streamlines and equipotential lines are perpendicular\n\nu = d(phi)/dx = d(psi)/dy and v = d(phi)/dy = -d(psi)/dx. Slope of an equipotential: -u/v; slope of a streamline: v/u. Their product is -1, so they intersect at right angles everywhere.\n\n## Velocity and acceleration at (2, 1, 3), t = 1\n\nV = 4x^3 i - 10x^2 y j + 2t k: u = 32, v = -40, w = 2 m/s; V = (32, -40, 2), |V| = 51.3 m/s.\na_x = u du/dx = 32 x 48 = 1536 m/s2; a_y = u dv/dx + v dv/dy = -1280 + 1600 = 320 m/s2; a_z = dw/dt = 2 m/s2. a = (1536, 320, 2) m/s2.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "generation_ms": null,
+    "generated_at": "2026-12-18 13:35:12.824443+00:00"
+  },
+  "figure": {
+    "id": 5332,
+    "question_id": 5374,
+    "file_path": "/figures/snippets/paper-364/q5374.png?v=1797662980",
+    "caption": "Original question paper snippet (page 1)",
+    "kind": "snippet",
+    "source_page": 1,
+    "verification_status": "auto_cropped"
+  }
+}

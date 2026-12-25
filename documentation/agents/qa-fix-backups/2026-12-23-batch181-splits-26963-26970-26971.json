@@ -1,0 +1,224 @@
+{
+ "batch": 181,
+ "date": "2026-12-23",
+ "rows": [
+  {
+   "question": {
+    "id": 26963,
+    "paper_id": 1655,
+    "section": "Part A",
+    "question_number": "3",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "How overcompensation for friction affect Energymeter. Is it possible to overcome this issue? \"Never open the secondary winding circuit of a current transformer while its primary is energized\"Justify",
+    "marks": 3,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred",
+     "marks_inferred_from_instructions"
+    ],
+    "question_hash": "8ab91be46a85ad6d82202992af60b4f1568d6a7de392f55faf86e09f3cb3013e",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.849461+00:00",
+    "answer_id": 21297,
+    "content_md": "## Overcompensation for friction in an energy meter\n\nAn induction energy meter has a small friction torque (bearings, register) that makes it read low at low loads. It is compensated by a small extra driving torque (a copper shading loop, or a vane in the brake-magnet field) adjusted to equal the friction torque.\n\nIf the compensation **overcorrects**, the meter runs fast: it over-registers, particularly at low loads and light load, and may even **creep** (rotate slowly at no load with voltage applied). The error is positive instead of zero.\n\n**Remedy**: adjust the friction compensator (move the shading loop or the compensation vane) until the meter just stops creeping and registers correctly at low load; then recheck at full load. Worn bearings should be replaced, and the brake magnet adjusted for the overall calibration. Electronic energy meters avoid the problem entirely, since there is no mechanical friction.\n\n## Opening the secondary of a current transformer\n\nWith the primary energised, the secondary must never be opened:\n\n- The primary current is fixed by the load; the secondary's demagnetising ampere-turns normally almost cancel the primary ampere-turns.\n- With the secondary open, there is no demagnetising mmf, so the whole primary current acts as magnetising current - the core saturates on every half cycle.\n- The rapidly changing flux induces a very high secondary voltage (often several kV, dangerous to life and to insulation), and the core overheats due to the increased loss.\n- It is therefore essential to short the secondary before removing any instrument connected to it.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T23:19:54.746463+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1655/q26963.png?v=1797663233",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 1,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1655/q26963.png",
+     "caption": "Original question paper snippet (page 1)",
+     "kind": "snippet",
+     "source_page": 1,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "3",
+     "sub": "",
+     "marks": 3,
+     "text": "How overcompensation for friction affect Energymeter. Is it possible to overcome this issue?",
+     "answer_md": "## Overcompensation for friction in an energy meter\n\nAn induction energy meter has a small friction torque (bearings, register) that makes it read low at low loads. It is compensated by a small extra driving torque (a copper shading loop, or a vane in the brake-magnet field) adjusted to equal the friction torque.\n\nIf the compensation **overcorrects**, the meter runs fast: it over-registers, particularly at low loads and light load, and may even **creep** (rotate slowly at no load with voltage applied). The error is positive instead of zero.\n\n**Remedy**: adjust the friction compensator (move the shading loop or the compensation vane) until the meter just stops creeping and registers correctly at low load; then recheck at full load. Worn bearings should be replaced, and the brake magnet adjusted for the overall calibration. Electronic energy meters avoid the problem entirely, since there is no mechanical friction."
+    },
+    {
+     "num": "4",
+     "sub": "",
+     "marks": 3,
+     "text": "\"Never open the secondary winding circuit of a current transformer while its primary is energized\" Justify",
+     "answer_md": "## Opening the secondary of a current transformer\n\nWith the primary energised, the secondary must never be opened:\n\n- The primary current is fixed by the load; the secondary's demagnetising ampere-turns normally almost cancel the primary ampere-turns.\n- With the secondary open, there is no demagnetising mmf, so the whole primary current acts as magnetising current - the core saturates on every half cycle.\n- The rapidly changing flux induces a very high secondary voltage (often several kV, dangerous to life and to insulation), and the core overheats due to the increased loss.\n- It is therefore essential to short the secondary before removing any instrument connected to it."
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26970,
+    "paper_id": 1655,
+    "section": "Part B",
+    "question_number": "10",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "With neat figures explain the construction and working of repulsion type moving iron instrument. Explain how the voltage range of moving iron instruments can beextended. 1l(b) Derive the torque equation and show that the scale of a moving iron instrumentisnon-uniform. Compare gravity control and spring control with neat figure.Explain the Page lof3 effect of these controls on shape of the scale. 12(b) A gravity controlled ammeter shows a deflection of 90\u00b0 corresponding to current of 5A. Plot the shape of scale of the ammeter whose deflecting torque varies as the square of the current passing through it.",
+    "marks": null,
+    "module_number": 1,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "bb04a35d8fec7580c84aac7558e3480e34756616d458d53a5765df94c30a3944",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.849465+00:00",
+    "answer_id": 21304,
+    "content_md": "## Repulsion-type moving-iron instrument\n\n```\n     \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n     \u2502  fixed vane \u2502  \u2190 fixed iron vane inside coil\n     \u2502   \u25b2         \u2502\n     \u2502   \u2502 moving  \u2502  \u2190 moving iron vane mounted on spindle\n     \u2502   \u25bc vane    \u2502\n     \u2502  [coil]     \u2502\n     \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n           \u2195 pointer, spring control\n```\n\n**Construction and working**: a fixed iron vane and a moving iron vane are placed inside a stationary coil. When current flows, both vanes are magnetised with the same polarity and **repel** each other, so the moving vane turns the pointer against the controlling torque. It works on AC and DC, is cheap and robust, but has iron losses and non-uniform scales.\n\n**Voltage range extension**: add a high-value series multiplier resistance to the moving coil so a small current flows at the rated voltage (or use a potential divider / voltage transformer for AC).\n\n## Torque equation and non-uniform scale\n\nThe coil inductance L depends on the vane position \u03b8, so the energy stored is $\\frac{1}{2}LI^2$, and the deflecting torque is\n\n$$T_d = \\frac{\\partial}{\\partial\\theta}\\left(\\frac{1}{2}LI^2\\right) = \\frac{1}{2}I^2\\frac{dL}{d\\theta}$$\n\nAt balance $T_d = T_c$:\n\n- Spring control ($T_c = K\\theta$): $\\theta = \\frac{I^2}{2K}\\frac{dL}{d\\theta}$ - deflection grows as $I^2$, so the scale is **crowded at the beginning** and non-uniform.\n- Gravity control ($T_c = W l \\sin\\theta$): $\\sin\\theta = \\frac{I^2}{2Wl}\\frac{dL}{d\\theta}$ - even more non-uniform, compressed at the low end.\n\n## Gravity versus spring control\n\n| Aspect | Gravity control | Spring control |\n|---|---|---|\n| Torque | $T_c = Wl\\sin\\theta$ | $T_c = K\\theta$ |\n| Scale shape | Very non-uniform (sin\u03b8) | More uniform (linear in \u03b8) |\n| Level required | Must be levelled | Not level-sensitive |\n| Wear | Weights on pointer - limited to large instruments | Hairsprings, fine for small meters |\n| Cost | Simple, cheap | Slightly costlier |\n\nSpring control gives a more even scale because the controlling torque is directly proportional to \u03b8.\n\n## Numerical 12(b) - gravity-controlled ammeter\n\nGiven: \u03b8 = 90\u00b0 at I = 5 A, with $T_d \\propto I^2$ and $T_c \\propto \\sin\\theta$. At balance $kI^2 = Wl\\sin\\theta$; at the given point $\\sin 90\u00b0 = 1$, so $k = Wl/25$ and\n\n$$\\sin\\theta = \\left(\\frac{I}{5}\\right)^2$$\n\n| I (A) | $\\sin\\theta$ | \u03b8 |\n|---|---|---|\n| 1 | 0.04 | 2.3\u00b0 |\n| 2 | 0.16 | 9.2\u00b0 |\n| 3 | 0.36 | 21.1\u00b0 |\n| 4 | 0.64 | 39.8\u00b0 |\n| 5 | 1.00 | 90\u00b0 |\n\nThe scale is crowded at low currents and opens out dramatically near full scale - a highly non-uniform scale, as expected for gravity control with a square-law torque.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T23:20:07.692831+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1655/q26970.png?v=1797663240",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 1,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1655/q26970.png",
+     "caption": "Original question paper snippet (page 1)",
+     "kind": "snippet",
+     "source_page": 1,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "11",
+     "sub": "a",
+     "marks": 9,
+     "text": "With neat figures explain the construction and working of repulsion type moving iron instrument. Explain how the voltage range of moving iron instruments can be extended.",
+     "answer_md": "## Repulsion-type moving-iron instrument\n\n```\n     \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n     \u2502  fixed vane \u2502  \u2190 fixed iron vane inside coil\n     \u2502   \u25b2         \u2502\n     \u2502   \u2502 moving  \u2502  \u2190 moving iron vane mounted on spindle\n     \u2502   \u25bc vane    \u2502\n     \u2502  [coil]     \u2502\n     \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n           \u2195 pointer, spring control\n```\n\n**Construction and working**: a fixed iron vane and a moving iron vane are placed inside a stationary coil. When current flows, both vanes are magnetised with the same polarity and **repel** each other, so the moving vane turns the pointer against the controlling torque. It works on AC and DC, is cheap and robust, but has iron losses and non-uniform scales.\n\n**Voltage range extension**: add a high-value series multiplier resistance to the moving coil so a small current flows at the rated voltage (or use a potential divider / voltage transformer for AC)."
+    },
+    {
+     "num": "11",
+     "sub": "b",
+     "marks": 5,
+     "text": "Derive the torque equation and show that the scale of a moving iron instrument is non-uniform.",
+     "answer_md": "## Torque equation and non-uniform scale\n\nThe coil inductance L depends on the vane position \u03b8, so the energy stored is $\\frac{1}{2}LI^2$, and the deflecting torque is\n\n$$T_d = \\frac{\\partial}{\\partial\\theta}\\left(\\frac{1}{2}LI^2\\right) = \\frac{1}{2}I^2\\frac{dL}{d\\theta}$$\n\nAt balance $T_d = T_c$:\n\n- Spring control ($T_c = K\\theta$): $\\theta = \\frac{I^2}{2K}\\frac{dL}{d\\theta}$ - deflection grows as $I^2$, so the scale is **crowded at the beginning** and non-uniform.\n- Gravity control ($T_c = W l \\sin\\theta$): $\\sin\\theta = \\frac{I^2}{2Wl}\\frac{dL}{d\\theta}$ - even more non-uniform, compressed at the low end."
+    },
+    {
+     "num": "12",
+     "sub": "a",
+     "marks": 10,
+     "text": "Compare gravity control and spring control with neat figure. Explain the effect of these controls on shape of the scale.",
+     "answer_md": "## Gravity versus spring control\n\n| Aspect | Gravity control | Spring control |\n|---|---|---|\n| Torque | $T_c = Wl\\sin\\theta$ | $T_c = K\\theta$ |\n| Scale shape | Very non-uniform (sin\u03b8) | More uniform (linear in \u03b8) |\n| Level required | Must be levelled | Not level-sensitive |\n| Wear | Weights on pointer - limited to large instruments | Hairsprings, fine for small meters |\n| Cost | Simple, cheap | Slightly costlier |\n\nSpring control gives a more even scale because the controlling torque is directly proportional to \u03b8."
+    },
+    {
+     "num": "12",
+     "sub": "b",
+     "marks": 4,
+     "text": "A gravity controlled ammeter shows a deflection of 90\u00b0 corresponding to current of 5A. Plot the shape of scale of the ammeter whose deflecting torque varies as the square of the current passing through it.",
+     "answer_md": "## Numerical 12(b) - gravity-controlled ammeter\n\nGiven: \u03b8 = 90\u00b0 at I = 5 A, with $T_d \\propto I^2$ and $T_c \\propto \\sin\\theta$. At balance $kI^2 = Wl\\sin\\theta$; at the given point $\\sin 90\u00b0 = 1$, so $k = Wl/25$ and\n\n$$\\sin\\theta = \\left(\\frac{I}{5}\\right)^2$$\n\n| I (A) | $\\sin\\theta$ | \u03b8 |\n|---|---|---|\n| 1 | 0.04 | 2.3\u00b0 |\n| 2 | 0.16 | 9.2\u00b0 |\n| 3 | 0.36 | 21.1\u00b0 |\n| 4 | 0.64 | 39.8\u00b0 |\n| 5 | 1.00 | 90\u00b0 |\n\nThe scale is crowded at low currents and opens out dramatically near full scale - a highly non-uniform scale, as expected for gravity control with a square-law torque."
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26971,
+    "paper_id": 1655,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Derive the expression for transformation ratio and phase angle error of a current transformer using its equivalent circuit and phasor diagram With neat figure explain the construction of single phase Energymeter. With neat phasor diagram show that the number of revolutions made by an energymeter is proportional to the energy consumed. Explain any one lag adjustment device used in energymeter with neat figure.",
+    "marks": null,
+    "module_number": 2,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "caa91c3ed09502b9b6eedffce42e6ea42d1103bda2d0eeed832371963fb239e6",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T10:11:54.849465+00:00",
+    "answer_id": 21305,
+    "content_md": "## Current transformer - ratio and phase-angle error\n\n**Equivalent circuit (referred to secondary)**: the primary current referred to the secondary is $I_p' = I_s + I_0$, where $I_0$ is the excitation current drawn by the magnetising branch (magnetising component $I_m$ in phase with the flux, loss component $I_w$ in phase with the induced emf). The secondary current $I_s$ flows through the burden $Z_b$, with burden phase angle \u03b4 (the angle between $V_s$ and $I_s$).\n\n**Phasor treatment**: taking $I_s$ as reference, the burden voltage $V_s$ leads it by \u03b4. $I_w$ is in phase with $V_s$ and $I_m$ lags $V_s$ by 90\u00b0. Then\n\n$$I_p' = I_s + I_w\\angle\\delta + I_m\\angle(\\delta - 90\u00b0)$$\n\nResolving along and perpendicular to $I_s$:\n\n- In-phase: $I_s + I_w\\cos\\delta + I_m\\sin\\delta$\n- Quadrature: $I_w\\sin\\delta - I_m\\cos\\delta$\n\nHence:\n\n$$\\text{Ratio error } \\varepsilon = \\frac{|I_p'| - I_s}{I_s} \\times 100\\% \\approx \\frac{I_w\\cos\\delta + I_m\\sin\\delta}{I_s}\\times 100\\%$$\n\n$$\\text{Phase-angle error } \\theta \\approx \\frac{I_w\\sin\\delta - I_m\\cos\\delta}{I_s}\\ \\text{radians} = 3438\\,\\frac{I_w\\sin\\delta - I_m\\cos\\delta}{I_s}\\ \\text{minutes}$$\n\nThe **nominal ratio** is $K_n = N_s/N_p$ (or the marked ratio), the **actual ratio** is $R = I_p/I_s$, and the ratio error is often quoted as $(K_n - R)/R$. Errors are reduced by minimising $I_0$ (low-loss core, high permeability), by keeping the burden small, and by turn compensation.\n\n## Single-phase energy meter\n\n```\n   pressure coil \u2500\u2500\u2510  shunt magnet\n                   \u25bc \u250c\u2500\u2500\u2500\u2500\u2510\n                     \u2502    \u2502  disc (Al)\n   series magnet \u2500\u2500\u2500\u2500\u2518    \u2502\n   (current coil)        \u2502 spindle \u2192 worm gear \u2192 register\n                         \u2502\n             brake magnet\u2518 (permanent magnet)\n```\n\n**Construction**: shunt magnet with pressure coil across the supply, series magnet with current coil in the load circuit, aluminium disc on a spindle, brake (permanent) magnet, and a register. A copper shading band on the shunt magnet makes the pressure-coil flux lag by 90\u00b0 (phase adjustment).\n\n**Phasor proof that revolutions \u221d energy**: the driving torque is $T_d \\propto \\Phi_p\\Phi_s\\sin\\alpha = K\\,VI\\cos\\varphi = K P$ (\u03b1 is the phase angle between the fluxes, arranged so that sin \u03b1 = cos \u03c6). The brake torque $T_b = D\\omega$ where D is the damping constant, so at steady speed $\\omega = KP/D \\propto P$. The number of revolutions in time t is\n\n$$N = \\int \\omega\\,dt = \\frac{K}{D}\\int P\\,dt = k\\,\\times\\,\\text{energy}$$\n\nso the register reading is proportional to the energy consumed (meter constant in rev/kWh).\n\n**Lag adjustment**: the pressure-coil flux must lag the applied voltage by exactly 90\u00b0 for correct torque at all power factors. This is adjusted by a copper shading band on the shunt magnet, or by a variable resistance in the pressure-coil circuit (with a capacitor or lag coil) - the \"lag loop\" - tuned until the meter reads correctly at zero power factor (or on a purely inductive load).",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T23:20:07.692831+00:00"
+   },
+   "figures": [
+    {
+     "file_path": "/figures/snippets/paper-1655/q26971.png?v=1797663240",
+     "caption": "Full page fallback - question could not be isolated",
+     "kind": "page_fallback",
+     "source_page": 2,
+     "verification_status": "fallback_needs_manual_crop"
+    },
+    {
+     "file_path": "/figures/snippets/paper-1655/q26971.png",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "parts": [
+    {
+     "num": "13",
+     "sub": "",
+     "marks": 14,
+     "text": "Derive the expression for transformation ratio and phase angle error of a current transformer using its equivalent circuit and phasor diagram",
+     "answer_md": "## Current transformer - ratio and phase-angle error\n\n**Equivalent circuit (referred to secondary)**: the primary current referred to the secondary is $I_p' = I_s + I_0$, where $I_0$ is the excitation current drawn by the magnetising branch (magnetising component $I_m$ in phase with the flux, loss component $I_w$ in phase with the induced emf). The secondary current $I_s$ flows through the burden $Z_b$, with burden phase angle \u03b4 (the angle between $V_s$ and $I_s$).\n\n**Phasor treatment**: taking $I_s$ as reference, the burden voltage $V_s$ leads it by \u03b4. $I_w$ is in phase with $V_s$ and $I_m$ lags $V_s$ by 90\u00b0. Then\n\n$$I_p' = I_s + I_w\\angle\\delta + I_m\\angle(\\delta - 90\u00b0)$$\n\nResolving along and perpendicular to $I_s$:\n\n- In-phase: $I_s + I_w\\cos\\delta + I_m\\sin\\delta$\n- Quadrature: $I_w\\sin\\delta - I_m\\cos\\delta$\n\nHence:\n\n$$\\text{Ratio error } \\varepsilon = \\frac{|I_p'| - I_s}{I_s} \\times 100\\% \\approx \\frac{I_w\\cos\\delta + I_m\\sin\\delta}{I_s}\\times 100\\%$$\n\n$$\\text{Phase-angle error } \\theta \\approx \\frac{I_w\\sin\\delta - I_m\\cos\\delta}{I_s}\\ \\text{radians} = 3438\\,\\frac{I_w\\sin\\delta - I_m\\cos\\delta}{I_s}\\ \\text{minutes}$$\n\nThe **nominal ratio** is $K_n = N_s/N_p$ (or the marked ratio), the **actual ratio** is $R = I_p/I_s$, and the ratio error is often quoted as $(K_n - R)/R$. Errors are reduced by minimising $I_0$ (low-loss core, high permeability), by keeping the burden small, and by turn compensation."
+    },
+    {
+     "num": "14",
+     "sub": "a",
+     "marks": 6,
+     "text": "With neat figure explain the construction of single phase Energymeter.",
+     "answer_md": "## Single-phase energy meter\n\n```\n   pressure coil \u2500\u2500\u2510  shunt magnet\n                   \u25bc \u250c\u2500\u2500\u2500\u2500\u2510\n                     \u2502    \u2502  disc (Al)\n   series magnet \u2500\u2500\u2500\u2500\u2518    \u2502\n   (current coil)        \u2502 spindle \u2192 worm gear \u2192 register\n                         \u2502\n             brake magnet\u2518 (permanent magnet)\n```\n\n**Construction**: shunt magnet with pressure coil across the supply, series magnet with current coil in the load circuit, aluminium disc on a spindle, brake (permanent) magnet, and a register. A copper shading band on the shunt magnet makes the pressure-coil flux lag by 90\u00b0 (phase adjustment)."
+    },
+    {
+     "num": "14",
+     "sub": "b",
+     "marks": 8,
+     "text": "With neat phasor diagram show that the number of revolutions made by an energymeter is proportional to the energy consumed. Explain any one lag adjustment device used in energymeter with neat figure.",
+     "answer_md": "**Phasor proof that revolutions \u221d energy**: the driving torque is $T_d \\propto \\Phi_p\\Phi_s\\sin\\alpha = K\\,VI\\cos\\varphi = K P$ (\u03b1 is the phase angle between the fluxes, arranged so that sin \u03b1 = cos \u03c6). The brake torque $T_b = D\\omega$ where D is the damping constant, so at steady speed $\\omega = KP/D \\propto P$. The number of revolutions in time t is\n\n$$N = \\int \\omega\\,dt = \\frac{K}{D}\\int P\\,dt = k\\,\\times\\,\\text{energy}$$\n\nso the register reading is proportional to the energy consumed (meter constant in rev/kWh).\n\n**Lag adjustment**: the pressure-coil flux must lag the applied voltage by exactly 90\u00b0 for correct torque at all power factors. This is adjusted by a copper shading band on the shunt magnet, or by a variable resistance in the pressure-coil circuit (with a capacitor or lag coil) - the \"lag loop\" - tuned until the meter reads correctly at zero power factor (or on a purely inductive load)."
+    }
+   ]
+  }
+ ]
+}

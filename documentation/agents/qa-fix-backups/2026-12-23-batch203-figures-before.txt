@@ -1,0 +1,4 @@
+22534|22576|page_fallback|fallback_needs_manual_crop|1|/figures/snippets/paper-1448/q22576.png?v=1797663165
+23126|23168|page_fallback|fallback_needs_manual_crop|3|/figures/snippets/paper-1480/q23168.png?v=1797663170
+23144|23186|page_fallback|fallback_needs_manual_crop|1|/figures/snippets/paper-1481/q23186.png?v=1797663171
+23452|23494|page_fallback|fallback_needs_manual_crop|4|/figures/snippets/paper-1495/q23494.png?v=1797663175

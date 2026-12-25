@@ -1,0 +1,50 @@
+{
+ "batch": 196,
+ "date": "2026-12-23",
+ "question": {
+  "id": 27221,
+  "paper_id": 1667,
+  "section": "Part B",
+  "question_number": "11",
+  "subquestion": null,
+  "choice_group": null,
+  "question_text": "A rectangular bar 200 mm long is subjected to an impact load of 2 KN that falls from a height of 20 mm. Determine the dimensions of the bar if the allowable stress is 125 MPa. Assume the thickness as twice the width. Take E = 200 GPa. A transmission shaft carries a pulley midway between two bearings. The bending moment at the pulley varies from 200 Nm to 600 Nm, as the torsional moment of the shaft varies from 70 N-m to 200 N-m. The frequencies of variation of bending and torsional moments are equal to the shaft speed. The shaft is made of steel Fe 400 (ou = 540 MPa, oyt = 400 MPa). The corrected endurance strength of the shaft is 200 MPa. Determine the diameter of the shaft using a factor of safety of 2.",
+  "marks": null,
+  "module_number": 1,
+  "topic": null,
+  "question_type": "theory",
+  "has_figure": false,
+  "source_page": 1,
+  "verification_status": "auto_extracted",
+  "review_flags": null,
+  "question_hash": "b8a6ee0ba95fdc1647edd0f5b6284b5774bc9215d8e7468b7847667591894c0c",
+  "semantic_cluster_id": null,
+  "created_at": "2026-12-18T10:11:55.199296+00:00",
+  "answer_id": 25194,
+  "content_md": "## Impact-loaded Bar and Fatigue-loaded Shaft\n\n### (a) Rectangular bar under impact\nL = 200 mm, impact load P = 2 kN falling through h = 20 mm, \u03c3_allow = 125 MPa, thickness t = 2 \u00d7 width b, E = 200 GPa.\n\nEquating the work of the falling load to the strain energy:\n\nP(h + \u03b4) = \u03c3\u00b2AL/(2E), with \u03b4 = \u03c3L/E and A = 2b\u00b2:\n\n2000(20 + 125 \u00d7 200/200 000) = 125\u00b2 \u00d7 2b\u00b2 \u00d7 200/(2 \u00d7 200 000)\n\n40 250 = 15.625 b\u00b2 \u21d2 b\u00b2 = 2576 \u21d2 **b = 50.8 mm, t = 101.5 mm** (adopt 51 \u00d7 102 mm).\n\n### (b) Shaft under fluctuating bending and torsion\nBending 200-600 N\u00b7m \u21d2 M_m = 400 N\u00b7m, M_a = 200 N\u00b7m. Torsion 70-200 N\u00b7m \u21d2 T_m = 135, T_a = 65 N\u00b7m. S_e = 200 MPa (corrected), S_ut = 540 MPa, S_yt = 400 MPa, FoS = 2.\n\nVon Mises amplitudes with \u03c3 = 32M/(\u03c0d\u00b3) and \u03c4 = 16T/(\u03c0d\u00b3):\n\n\u03c3'_a = \u221a(\u03c3_a\u00b2 + 3\u03c4_a\u00b2) = 2.116\u00d710\u2076/d\u00b3; \u03c3'_m = \u221a(\u03c3_m\u00b2 + 3\u03c4_m\u00b2) = 4.245\u00d710\u2076/d\u00b3.\n\nGoodman: 1/2 = 2.116\u00d710\u2076/(200d\u00b3) + 4.245\u00d710\u2076/(540d\u00b3) = 18 443/d\u00b3\n\nd\u00b3 = 36 886 \u21d2 **d = 33.3 mm \u2192 adopt 35 mm**.\n\nYield check at maximum load: \u03c3_max \u2248 6.36\u00d710\u2076/d\u00b3 = 172 MPa; \u00d72 = 344 MPa < 400 MPa \u2713",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed",
+  "references": [],
+  "generation_ms": null,
+  "generated_at": "2026-12-19T01:12:58.073257+00:00"
+ },
+ "keep": {
+  "text": "A rectangular bar 200 mm long is subjected to an impact load of 2 KN that falls from a height of 20 mm. Determine the dimensions of the bar if the allowable stress is 125 MPa. Assume the thickness as twice the width. Take E = 200 GPa.",
+  "marks": 4,
+  "num": "11",
+  "sub": "a",
+  "part": "## Impact-loaded Bar and Fatigue-loaded Shaft\n\n### (a) Rectangular bar under impact\nL = 200 mm, impact load P = 2 kN falling through h = 20 mm, \u03c3_allow = 125 MPa, thickness t = 2 \u00d7 width b, E = 200 GPa.\n\nEquating the work of the falling load to the strain energy:\n\nP(h + \u03b4) = \u03c3\u00b2AL/(2E), with \u03b4 = \u03c3L/E and A = 2b\u00b2:\n\n2000(20 + 125 \u00d7 200/200 000) = 125\u00b2 \u00d7 2b\u00b2 \u00d7 200/(2 \u00d7 200 000)\n\n40 250 = 15.625 b\u00b2 \u21d2 b\u00b2 = 2576 \u21d2 **b = 50.8 mm, t = 101.5 mm** (adopt 51 \u00d7 102 mm)."
+ },
+ "new": [
+  {
+   "num": "11",
+   "sub": "b",
+   "marks": 10,
+   "text": "A transmission shaft carries a pulley midway between two bearings. The bending moment at the pulley varies from 200 Nm to 600 Nm, as the torsional moment of the shaft varies from 70 N-m to 200 N-m. The frequencies of variation of bending and torsional moments are equal to the shaft speed. The shaft is made of steel Fe 400 (ou = 540 MPa, oyt = 400 MPa). The corrected endurance strength of the shaft is 200 MPa. Determine the diameter of the shaft using a factor of safety of 2.",
+   "part": "### (b) Shaft under fluctuating bending and torsion\nBending 200-600 N\u00b7m \u21d2 M_m = 400 N\u00b7m, M_a = 200 N\u00b7m. Torsion 70-200 N\u00b7m \u21d2 T_m = 135, T_a = 65 N\u00b7m. S_e = 200 MPa (corrected), S_ut = 540 MPa, S_yt = 400 MPa, FoS = 2.\n\nVon Mises amplitudes with \u03c3 = 32M/(\u03c0d\u00b3) and \u03c4 = 16T/(\u03c0d\u00b3):\n\n\u03c3'_a = \u221a(\u03c3_a\u00b2 + 3\u03c4_a\u00b2) = 2.116\u00d710\u2076/d\u00b3; \u03c3'_m = \u221a(\u03c3_m\u00b2 + 3\u03c4_m\u00b2) = 4.245\u00d710\u2076/d\u00b3.\n\nGoodman: 1/2 = 2.116\u00d710\u2076/(200d\u00b3) + 4.245\u00d710\u2076/(540d\u00b3) = 18 443/d\u00b3\n\nd\u00b3 = 36 886 \u21d2 **d = 33.3 mm \u2192 adopt 35 mm**.\n\nYield check at maximum load: \u03c3_max \u2248 6.36\u00d710\u2076/d\u00b3 = 172 MPa; \u00d72 = 344 MPa < 400 MPa \u2713"
+  }
+ ]
+}

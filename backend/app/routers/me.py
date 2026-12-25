@@ -1,8 +1,10 @@
 """Student account APIs: onboarding, backlog subjects, dashboard, revision."""
 
+import json
 from datetime import UTC, datetime
+from pathlib import Path
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
@@ -18,6 +20,7 @@ from app.models import (
     RevisionSchedule,
     Scheme,
     Semester,
+    SourceDocument,
     Subject,
     User,
     UserProfile,
@@ -49,7 +52,7 @@ def subject_progress(db: Session, user_id: int, subject_id: int) -> dict:
     return {
         "completed_unique": completed,
         "total_unique": total,
-        "percentage": round(completed / total * 100, 1) if total else 0.0,
+        "percentage": min(100.0, round(completed / total * 100, 1)) if total else 0.0,
     }
 
 
@@ -83,6 +86,28 @@ def complete_onboarding(
 
 class SubjectSelection(BaseModel):
     subject_ids: list[int]
+
+
+class ProfileUpdate(BaseModel):
+    name: str
+
+
+@router.patch("/me/profile")
+def update_profile(
+    payload: ProfileUpdate,
+    db: Session = Depends(get_db),
+    user: User = Depends(get_current_user),
+):
+    name = payload.name.strip()
+    if not name:
+        raise HTTPException(422, "Name cannot be empty")
+    if len(name) > 120:
+        raise HTTPException(422, "Name is too long")
+    user.name = name
+    db.add(user)
+    db.commit()
+    db.refresh(user)
+    return {"id": user.id, "name": user.name, "email": user.email}
 
 
 @router.get("/me/subjects")
@@ -129,16 +154,62 @@ def set_my_subjects(
 
 
 @router.get("/me/dashboard")
-def dashboard(db: Session = Depends(get_db), user: User = Depends(get_current_user)):
+def dashboard(
+    scope: str = Query("backlog", pattern="^(backlog|regular)$"),
+    db: Session = Depends(get_db),
+    user: User = Depends(get_current_user),
+):
     profile = user.profile
     scheme = db.get(Scheme, profile.scheme_id) if profile and profile.scheme_id else None
-    selected = db.scalars(select(UserSubject).where(UserSubject.user_id == user.id)).all()
+    backlog_ids = set(db.scalars(
+        select(UserSubject.subject_id).where(UserSubject.user_id == user.id)
+    ).all())
+    if scope == "regular":
+        subject_rows = []
+        if profile and profile.scheme_id and profile.branch_id:
+            stmt = (
+                select(Subject, Semester.number)
+                .join(CurriculumMapping, CurriculumMapping.subject_id == Subject.id)
+                .join(Semester, Semester.id == CurriculumMapping.semester_id)
+                .where(
+                    Subject.scheme_id == profile.scheme_id,
+                    CurriculumMapping.branch_id == profile.branch_id,
+                )
+            )
+            if profile.semester_number:
+                stmt = stmt.where(Semester.number == profile.semester_number)
+            subject_rows = db.execute(
+                stmt.distinct().order_by(Semester.number, Subject.code)
+            ).all()
+    else:
+        subject_ids = sorted(backlog_ids)
+        semester_map = {}
+        if subject_ids:
+            semester_stmt = (
+                select(CurriculumMapping.subject_id, Semester.number)
+                .join(Semester, Semester.id == CurriculumMapping.semester_id)
+                .where(CurriculumMapping.subject_id.in_(subject_ids))
+            )
+            if profile and profile.branch_id:
+                semester_stmt = semester_stmt.where(
+                    CurriculumMapping.branch_id == profile.branch_id
+                )
+            semester_map = dict(db.execute(semester_stmt).all())
+        subject_rows = [
+            (subject, semester_map.get(subject_id))
+            for subject_id in subject_ids
+            if (subject := db.get(Subject, subject_id)) is not None
+        ]
     subjects = []
+    class_store = {}
+    classes_path = Path(__file__).resolve().parents[3] / "data" / "youtube-classes.json"
+    if classes_path.exists():
+        try:
+            class_store = json.loads(classes_path.read_text())
+        except Exception:  # noqa: BLE001
+            class_store = {}
     totals = {"completed_unique": 0, "total_unique": 0}
-    for row in selected:
-        subj = db.get(Subject, row.subject_id)
-        if not subj:
-            continue
+    for subj, subject_semester in subject_rows:
         prog = subject_progress(db, user.id, subj.id)
         totals["completed_unique"] += prog["completed_unique"]
         totals["total_unique"] += prog["total_unique"]
@@ -157,16 +228,30 @@ def dashboard(db: Session = Depends(get_db), user: User = Depends(get_current_us
             )
             .order_by(ExaminationPaper.exam_year.desc(), Question.id)
         )
+        note_count = db.scalar(
+            select(func.count(SourceDocument.id)).where(
+                SourceDocument.subject_id == subj.id,
+                SourceDocument.document_type == "module_notes",
+            )
+        ) or 0
+        class_count = sum(
+            len(videos) for videos in
+            ((class_store.get(subj.code) or {}).get("modules") or {}).values()
+        )
         subjects.append({
             "id": subj.id, "code": subj.code, "name": subj.name,
+            "semester": subject_semester,
+            "in_backlog": subj.id in backlog_ids,
             "progress": prog,
+            "note_count": note_count,
+            "class_count": class_count,
             "has_predicted": db.scalar(
                 select(func.count(PredictedPaper.id)).where(PredictedPaper.subject_id == subj.id)
             ) > 0,
             "continue_question_id": next_q.id if next_q else None,
         })
     overall = (
-        round(totals["completed_unique"] / totals["total_unique"] * 100, 1)
+        min(100.0, round(totals["completed_unique"] / totals["total_unique"] * 100, 1))
         if totals["total_unique"] else 0.0
     )
     recent = db.execute(
@@ -190,6 +275,7 @@ def dashboard(db: Session = Depends(get_db), user: User = Depends(get_current_us
         "scheme": {"id": scheme.id, "code": scheme.code, "name": scheme.name} if scheme else None,
         "branch_id": profile.branch_id if profile else None,
         "semester": profile.semester_number if profile else None,
+        "scope": scope,
         "overall": {**totals, "percentage": overall},
         "subjects": subjects,
         "recently_studied": [

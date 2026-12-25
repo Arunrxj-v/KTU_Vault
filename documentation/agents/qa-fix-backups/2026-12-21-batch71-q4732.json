@@ -1,0 +1,46 @@
+{
+  "question": {
+    "id": 4732,
+    "paper_id": 321,
+    "section": "Part B",
+    "question_number": "14",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Show the equivaluice of a strtemcrf ard its confia positive stabinent. Zfl a) Discus indirwt metlrd of Prroof. Show that the following premises re incmist\u20acnt. .(t) IfJack misses many classes through illncss, tlpn hc fails high school. (iillfJack fails high Sehool, then he is uneducafed. (iii) f Jack reads a lot ofbooks, then hc is not unedrrcated. (iv) hcknisses mary fu\u20acs through illness and rcads a lot of books",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 3,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "marks_missing"
+    ],
+    "question_hash": "f4fde4f5ec9e4f5a4501166a19526c68e67f7dbf71a98120d512f063fbdefc8e",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:27:14.445261+00:00"
+  },
+  "answer": {
+    "id": 1073,
+    "question_id": 4732,
+    "content_md": "## Equivalence of a statement and its contrapositive\n\nFor $p\\to q$ the contrapositive is $\\neg q\\to\\neg p$. Algebraically\n$$\\neg q\\to\\neg p\\ \\equiv\\ q\\vee\\neg p\\ \\equiv\\ \\neg p\\vee q\\ \\equiv\\ p\\to q.$$\nSo they are logically equivalent (and a statement is true iff its contrapositive is).\n\n## Indirect methods of proof\n\n- **Proof by contraposition:** to prove $p\\to q$, prove $\\neg q\\to\\neg p$ instead (equivalent, often easier). Example: \"if $n^2$ is even then $n$ even\" is proved by \"if $n$ odd then $n^2$ odd\".\n- **Proof by contradiction:** assume the negation of what is to be proved and derive a contradiction. Example: $\\sqrt2$ irrational: if $\\sqrt2=p/q$ in lowest terms, then $p,q$ are both even - contradiction.\n\n## The Jack premises are inconsistent\n\nLet $M$: Jack misses many classes through illness; $F$: he fails high school; $U$: he is uneducated; $B$: he reads a lot of books.\n\nPremises: $M\\to F$, $F\\to U$, $B\\to\\neg U$, $M\\wedge B$.\n\n1. $M\\wedge B$ gives $M$ and $B$.\n2. $M\\to F$ gives $F$; $F\\to U$ gives $U$.\n3. $B\\to\\neg U$ gives $\\neg U$.\n4. $U\\wedge\\neg U$ - contradiction.\n\nHence the premises are inconsistent. $\\blacksquare$",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "generation_ms": null,
+    "generated_at": "2026-12-18 08:53:14.622665+00:00"
+  },
+  "figure": {
+    "id": 4690,
+    "question_id": 4732,
+    "file_path": "/figures/snippets/paper-321/q4732.png?v=1797662971",
+    "caption": "Original question paper snippet (page 3)",
+    "kind": "snippet",
+    "source_page": 3,
+    "verification_status": "auto_cropped"
+  }
+}

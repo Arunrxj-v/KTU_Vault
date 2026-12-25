@@ -1,0 +1,41 @@
+{
+ "created_at": "2026-12-22T19:03:53+00:00",
+ "reason": "batch 153 split of merged row 25564 (printed Q15 + Q16, paper 1590 ECT202)",
+ "question": {
+  "id": 25564,
+  "paper_id": 1590,
+  "section": "Part B",
+  "question_number": "15",
+  "subquestion": null,
+  "choice_group": null,
+  "question_text": "Draw and explain the Common Source MOSFET amplifier and derive the expressions for the voltage gain, input impedance and output impedance. With a neat circuit diagram of a Cascode amplifier, derive the expression for mid- band gain Calculate the drain current and drain-to-source voltage of the following common source circuit. Given R1 = 10K\u03a9, R2 =15K\u03a9, RD = 1K\u03a9, VDD=10V, Vr=1 V,Kn=0.2mA/V2",
+  "marks": 14,
+  "module_number": 3,
+  "topic": null,
+  "question_type": "diagram",
+  "has_figure": false,
+  "source_page": 2,
+  "verification_status": "auto_extracted",
+  "semantic_cluster_id": null,
+  "question_hash": "0637a17d8e71d42b1e72a408135fb27e1d76c362548d58dbc89438b9ebd2aa69",
+  "answer_id": 13964,
+  "content_md": "## Part (a): Common-source MOSFET amplifier\n\n```\n        V_DD\n         \u2502\n        R_D\n         \u2502\n         \u2534\u2500\u2500 V_o\n         \u2502\n V_in \u2500\u2500\u2524 G\n        Q1\n  R_G \u2500\u2500\u2524\n  GND \u2500\u2500\u2534\u2500\u2500 S \u2500\u2500 GND\n```\n\nSmall-signal (source grounded, v_gs = v_in):\n\nv_o = \u2212g_m\u00b7v_gs\u00b7(R_D \u2225 R_L \u2225 r_o)\n\n**Voltage gain: A_v = \u2212g_m\u00b7(R_D \u2225 R_L \u2225 r_o) \u2248 \u2212g_m\u00b7R_D**\n\n**Input impedance: Z_in = R1 \u2225 R2** (gate bias network; the gate itself draws no current)\n\n**Output impedance: Z_out = R_D \u2225 r_o** (with v_in = 0 the dependent source is open)\n\n## Part (b): Cascode amplifier mid-band gain\n\n```\n        V_DD\n         \u2502\n        R_D\n         \u2502\n         \u251c\u2500\u2500 V_o\n        Q2 (CG)\n         \u2502\n        Q1 (CS) \u25c4\u2500\u2500 V_in\n         \u2502\n        GND\n```\n\nQ1 is a CS stage whose drain feeds the source of Q2, which is a CG stage. Small-signal:\n\n- Q2 (CG) presents R_in2 \u2248 1/g_m2 at the drain of Q1.\n- Gain of Q1: A_v1 = \u2212g_m1\u00b7(1/g_m2) \u2248 \u22121 (for matched devices).\n- Q2 sees the current g_m1\u00b7v_gs1 at its source and delivers it to R_D:\n\n**A_v(cascode) = g_m1\u00b7(R_D \u2225 R_L) \u2248 g_m\u00b7R_D**\n\nwhich is the same as the CS stage, but Q1's Miller-multiplied C_gd sees only |A_v1| \u2248 1, so the input bandwidth is much larger.\n\n## Part (c): Numerical CS circuit\n\n**Given**: R1 = 10 k\u03a9, R2 = 15 k\u03a9, R_D = 1 k\u03a9, V_DD = 10 V, V_T = 1 V, K_n = 0.2 mA/V\u00b2.\n\nV_G = V_DD\u00b7R2/(R1+R2) = 10 \u00d7 15/25 = 6 V \u2192 V_GS = 6 V (source grounded)\n\nV_OV = V_GS \u2212 V_T = 5 V\n\nI_D = K_n\u00b7V_OV\u00b2 = 0.2 mA/V\u00b2 \u00d7 25 V\u00b2 = **5 mA**\n\nV_DS = V_DD \u2212 I_D\u00b7R_D = 10 \u2212 5m \u00d7 1k = **5 V**\n\n**Saturation check**: V_DS = 5 V equals V_OV = 5 V - the device is exactly at the edge of saturation (pinch-off boundary), so the current equation is just valid. Power dissipated: P = V_DS\u00b7I_D = 25 mW.\n\n(With the convention I_D = \u00bdK_n\u00b7V_OV\u00b2: I_D = 2.5 mA, V_DS = 7.5 V > V_OV = 5 V - clearly saturated, P = 18.75 mW.)",
+  "provider": "opencode",
+  "model": "SubQ Savant 1.4",
+  "prompt_version": "authored-v1",
+  "quality_status": "ai_generated",
+  "review_status": "not_reviewed"
+ },
+ "figure": {
+  "id": 25522,
+  "question_id": 25564,
+  "file_path": "/figures/snippets/paper-1590/q25564.png?v=1797663204",
+  "caption": "Original question paper snippet (page 2)",
+  "kind": "snippet",
+  "source_page": 2,
+  "verification_status": "auto_cropped"
+ },
+ "answer_versions": [],
+ "answer_part1": "## Part (a): Common-source MOSFET amplifier\n\n```\n        V_DD\n         \u2502\n        R_D\n         \u2502\n         \u2534\u2500\u2500 V_o\n         \u2502\n V_in \u2500\u2500\u2524 G\n        Q1\n  R_G \u2500\u2500\u2524\n  GND \u2500\u2500\u2534\u2500\u2500 S \u2500\u2500 GND\n```\n\nSmall-signal (source grounded, v_gs = v_in):\n\nv_o = \u2212g_m\u00b7v_gs\u00b7(R_D \u2225 R_L \u2225 r_o)\n\n**Voltage gain: A_v = \u2212g_m\u00b7(R_D \u2225 R_L \u2225 r_o) \u2248 \u2212g_m\u00b7R_D**\n\n**Input impedance: Z_in = R1 \u2225 R2** (gate bias network; the gate itself draws no current)\n\n**Output impedance: Z_out = R_D \u2225 r_o** (with v_in = 0 the dependent source is open)\n",
+ "answer_part2": "## Cascode amplifier mid-band gain\n\n```\n        V_DD\n         \u2502\n        R_D\n         \u2502\n         \u251c\u2500\u2500 V_o\n        Q2 (CG)\n         \u2502\n        Q1 (CS) \u25c4\u2500\u2500 V_in\n         \u2502\n        GND\n```\n\nQ1 is a CS stage whose drain feeds the source of Q2, which is a CG stage. Small-signal:\n\n- Q2 (CG) presents R_in2 \u2248 1/g_m2 at the drain of Q1.\n- Gain of Q1: A_v1 = \u2212g_m1\u00b7(1/g_m2) \u2248 \u22121 (for matched devices).\n- Q2 sees the current g_m1\u00b7v_gs1 at its source and delivers it to R_D:\n\n**A_v(cascode) = g_m1\u00b7(R_D \u2225 R_L) \u2248 g_m\u00b7R_D**\n\nwhich is the same as the CS stage, but Q1's Miller-multiplied C_gd sees only |A_v1| \u2248 1, so the input bandwidth is much larger.\n\n## Numerical CS circuit\n\n**Given**: R1 = 10 k\u03a9, R2 = 15 k\u03a9, R_D = 1 k\u03a9, V_DD = 10 V, V_T = 1 V, K_n = 0.2 mA/V\u00b2.\n\nV_G = V_DD\u00b7R2/(R1+R2) = 10 \u00d7 15/25 = 6 V \u2192 V_GS = 6 V (source grounded)\n\nV_OV = V_GS \u2212 V_T = 5 V\n\nI_D = K_n\u00b7V_OV\u00b2 = 0.2 mA/V\u00b2 \u00d7 25 V\u00b2 = **5 mA**\n\nV_DS = V_DD \u2212 I_D\u00b7R_D = 10 \u2212 5m \u00d7 1k = **5 V**\n\n**Saturation check**: V_DS = 5 V equals V_OV = 5 V - the device is exactly at the edge of saturation (pinch-off boundary), so the current equation is just valid. Power dissipated: P = V_DS\u00b7I_D = 25 mW.\n\n(With the convention I_D = \u00bdK_n\u00b7V_OV\u00b2: I_D = 2.5 mA, V_DS = 7.5 V > V_OV = 5 V - clearly saturated, P = 18.75 mW.)\n"
+}

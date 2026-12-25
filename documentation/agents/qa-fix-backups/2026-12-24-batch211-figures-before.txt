@@ -1,0 +1,8 @@
+  id   |                      file_path                       |     kind      |    verification_status     | source_page 
+-------+------------------------------------------------------+---------------+----------------------------+-------------
+ 25522 | /figures/snippets/paper-1590/q25564.png?v=1797663204 | snippet       | auto_cropped               |           2
+ 25718 | /figures/snippets/paper-1599/q25760.png?v=1797663207 | page_fallback | fallback_needs_manual_crop |           2
+ 25720 | /figures/snippets/paper-1599/q25762.png?v=1797663208 | page_fallback | fallback_needs_manual_crop |           2
+ 25723 | /figures/snippets/paper-1599/q25765.png?v=1797663207 | page_fallback | fallback_needs_manual_crop |           3
+(4 rows)
+

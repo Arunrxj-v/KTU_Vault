@@ -1,0 +1,502 @@
+Page | 11  
+ 
+SEMESTER 4 
+ENERGY STORAGE DEVICES 
+Course Code 
+MNMUT409 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L:T:P) 
+3:1:0 
+ESE Marks 
+60 
+Credits 
+4 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+ 
+Course Type 
+Theory 
+ 
+Course Objectives: 
+1. Understand the principles, types, and characteristics of energy storage systems 
+used in electric vehicles 
+2. To study the working, integration, and performance analysis of ultracapacitors, 
+supercapacitors and hydrogen fuel cells in electric and hybrid electric vehicle 
+ 
+SYLLABUS 
+Module 
+No.
+Syllabus Description 
+Contact 
+Hours
+1 
+Energy Storage Devices: Introduction to Energy Storage devices in 
+EV and HEV, Requirements in Hybrid and Electric Vehicles, Battery 
+based energy storage and its analysis, Super Capacitor-based energy 
+storage, Ultra capacitors, Flywheel-based energy storage and its 
+analysis, Flywheel Accumulators, Superconducting magnetic energy 
+storage; Hydraulic Accumulators; Hydraulic Pumps/Motors - 
+Pneumatic Hybrid Engine Systems.  
+09 
+2 
+EV Batteries: - Introduction, overview, Types of Batteries, Battey 
+rating, range, and recycling. Battery Parameters and Comparisons, 
+Battery Pack Discharge Curves and Aging. Constructional features of 
+Nickle based battery, Graphene battery, Lead acid battery, Lithium-
+Ion battery, and Lithium-Phosphate battery. Common battery testing 
+methods. Battery Models, SOC, SOD, SOH, and DOD. High energy 
+and power density batteries. Energy management strategies used in 
+hybrid and electric vehicles: types, comparison, and implementation 
+issues, Hybridization of different energy storage devices.  
+13 
+3 
+Super and Ultra-capacitors  
+Features, basic working principle, fundamentals of Electrochemical 
+super-capacitors, 
+Electrodes, 
+and 
+electrolyte 
+interfaces 
+and 
+capacitances, charge discharge characteristics, Energy/ power 
+13 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 12  
+ 
+density, Design, fabrication, Ultra-capacitor technologies, graphene 
+based Ultra capacitors, Introduction to Flywheel, Hybridization of 
+different energy storage devices.  
+Battery Charging  
+Basic Requirements for Charging System, Charger types and 
+Architectures, Grid Voltages, Frequencies, and Wiring, Charger 
+Functions, Real Power, Apparent Power, and Power Factor, Charging 
+Standards and Technologies, Wireless Charging.  
+4 
+Fuel Cell Vehicles - Layout of a Fuel Cell vehicle, Fuel Cell based 
+energy storage and its analysis, characteristics, Fuel cell types - 
+alkaline fuel cell. Proton exchange Membrane; direct methanol fuel 
+cell. Phosphoric acid fuel cell, molten carbonate fuel cell, solid oxide 
+fuel cell, electrode materials, electrolytes, and other components, 
+working principles power rating and performance. 
+Hydrogen Fuels – Sources of hydrogen, Production methods, 
+Storage and handling, Performance and emission characteristics of 
+hydrogen engines, Safety aspects.    
+09 
+ 
+Course Assessment Method 
+(CIE: 40 marks,  ESE: 60 marks) 
+ 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can 
+choose any one full question out of two questions 
+Part A 
+Part B 
+Total
+ 2 Questions from each 
+module.  
+ Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24marks) 
+ Each question carries 9 marks.  
+ Two questions will be given from each module, out 
+of which 1 question should be answered.  
+ Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 13  
+ 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL)
+CO1 
+Understand the working principles, types, and characteristics of 
+electric energy storage devices used in electric vehicles.
+K2 
+CO2 
+Compare the performance and applications of supercapacitors 
+and ultracapacitors in hybrid and electric vehicle systems.
+K2 
+CO3 
+Understand the working principle, operation, and integration of 
+fuel cell systems in electric mobility.
+K2 
+CO4 
+Understand the production, and storage of hydrogen fuel and 
+study the impact of hydrogen-powered vehicles as a sustainable 
+transport solution.
+K2 
+ 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+CO-PO Mapping Table: 
+ 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition and 
+Year 
+1 
+Electric 
+Powertrain 
+Energy 
+Systems, Power Electronics and 
+Drives for Hybrid, Electric and 
+Fuel Cell Vehicles.  
+John G. Hayes, G. Abas 
+Goodarzi 
+Wiley 
+2017 
+2 
+Advanced Battery Management 
+Technologies for Electric 
+Vehicles
+Rui Xiong, Weixiang 
+Shen 
+Wiley 
+2018 
+3 
+Electric and Hybrid Vehicles
+Tom Denton
+Routledge
+2016
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the Publisher 
+Edition and 
+Year 
+1 
+Hybrid Electric Vehicles, 
+Principles and Applications 
+Chris Mi, M. Abul 
+Masrur
+Wiley 
+2017 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+CO2 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+CO3 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+CO4 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 14  
+ 
+with Practical Perspectives
+2 
+Advanced Battery Management 
+Technologies 
+for 
+Electric 
+Vehicles
+Rui Xiong, Weixiang 
+Shen 
+Wiley 
+2019 
+3 
+Advances 
+in 
+Battery 
+Technologies 
+for 
+Electric 
+Vehicles
+Bruno Scrosati, Jürgen 
+Garche, Werner Tillmetz 
+Woodhead Publishing 
+2015 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 15  
+ 
+MODEL QUESTION PAPER 
+APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY 
+FOURTH SEMESTER B. TECH MINOR DEGREE EXAMINATION 
+Course Code: MNMUT409
+Course Name: Energy Storage Devices 
+Max. Marks: 60
+  Duration:      2 Hours 30 Minutes
+ 
+PART A 
+ 
+ 
+Answer all questions. Each question carries 3 marks 
+CO 
+Marks
+1 
+ 
+Define charge density. How it is important in case of an electric vehicle? 
+1 
+(3) 
+2 
+ 
+What is the use of flywheel accumulators in electric vehicles. 
+1 
+(3) 
+3 
+ 
+How Battery Aging is being determined? 
+2 
+(3) 
+4 
+ 
+List the types of Energy management strategies used in Electric vehicles. 
+2 
+(3) 
+5 
+ 
+Write the fundamental uses of Ultra capacitors. 
+3 
+(3) 
+6 
+ 
+What do you mean by hybridisation of batteries? 
+3 
+(3) 
+7 
+ 
+List the characteristics of fuel cell-based energy storage devices.  
+4 
+(3) 
+8 
+ 
+What are the limitations in handling and storing hydrogen fuels? 
+4 
+(3) 
+PART B
+Answer any one full question from each module. Each question carries 9 marks 
+ 
+ 
+                                                        Module 1  
+ 
+ 
+9 
+a)
+Discuss the energy requirements in Electric and Hybrid vehicles.  
+1 
+3 
+b)
+Explain the working principle of Flywheel based energy storage device 
+1 
+6 
+10
+ 
+With the help of block diagrams, explain the working principle of Pneumatic 
+hybrid system. 
+1 
+9 
+ 
+ 
+                                                        Module 2 
+ 
+ 
+11
+ 
+With the help of neat sketches, explain the constructional features of 
+Nickel based battery.  
+2 
+9 
+12
+ 
+Explain the hybridisation techniques used in Electric and Hybrid 
+vehicles.  
+2 
+9 
+ 
+ 
+                                                        Module 3 
+ 
+ 
+13
+ 
+Discuss the electrode – electrolyte interfacing in Super capacitors.  
+3 
+9 
+14
+a)
+Discuss the basic requirements for a charging system.  
+3 
+4 
+b)
+Write short on the wireless charging systems.  
+3 
+5 
+ 
+ 
+                                                        Module 4 
+ 
+ 
+15
+ 
+With the help of neat sketches, explain the working principle of alkaline 
+4 
+9 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 16  
+ 
+based fuel cell.  
+16
+ 
+Discuss various hydrogen production techniques with the help of 
+diagrams.
+4 
+9 
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+  
+Page | 17  
+ 
+ 
+ 
+ 
+ 
+SEMESTER 5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

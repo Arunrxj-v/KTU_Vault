@@ -1,0 +1,83 @@
+{
+ "batch": 164,
+ "date": "2026-12-23",
+ "splits": [
+  {
+   "question": {
+    "id": 26474,
+    "paper_id": 1630,
+    "section": "Part B",
+    "question_number": "15",
+    "subquestion": "a",
+    "choice_group": null,
+    "question_text": "Discuss the working and advantages of ABS over conventional systems. Also explain the types of ABS Explain about pneumatic operated disc brakes. Explain about regenerative braking system.",
+    "marks": 14,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "606fda717b88b0e66687afe9d76497f75e17ba67f7844d6c4f8c82cd2bdcbcfe",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.886323+00:00",
+    "answer_id": 24821,
+    "content_md": "## 1. Anti-lock braking system (ABS)\n\n**Construction**: wheel-speed sensors at each wheel, an electronic control unit (ECU), and a hydraulic modulator with a pump, accumulators and solenoid valves (one inlet and one outlet per controlled channel), plus a brake-pedal sensor.\n\n**Working**: the ECU compares wheel speeds and estimates vehicle speed and slip ratio:\n\ns = (v - omega * r) / v\n\nA locked wheel has s = 1 and loses most of its grip. ABS keeps the slip near its peak (around 0.1-0.2) by cycling:\n1. **Hold** - close the inlet valve when a wheel decelerates too fast.\n2. **Release** - open the outlet valve and let the pump return fluid to the accumulator so the wheel can spin up again.\n3. **Re-apply** - reopen the inlet valve and raise the pressure gradually.\n\nThe cycle repeats several times a second.\n\n**Advantages over conventional brakes**\n- Prevents wheel lock-up, so the driver can steer while braking hard.\n- Keeps braking near the peak of the friction curve, often shortening the stopping distance on wet, loose or mixed surfaces.\n- Improves directional stability on split-friction surfaces because wheels are controlled separately.\n- Reduces flat-spotting of tyres.\n\n**Types of ABS**: by channel arrangement - two-channel (rear only or front diagonal), three-channel (front wheels individually, rear axle together) and four-channel (each wheel individually). Early systems were rear-wheel-only mechanical ABS; modern ones are four-wheel electronic systems integrated with ESP.\n\n## 2. Pneumatic disc brakes\n\n**Construction**: air compressor, reservoir, brake valve operated by the pedal, brake chambers with diaphragms, slack adjusters, and disc brake calipers with pads. Compressed air does the work instead of hydraulic fluid.\n\n**Working**: pressing the pedal opens the brake valve and admits compressed air into the brake chamber. The diaphragm pushes a push rod, and the slack adjuster multiplies the force through a lever into the caliper, which clamps the pads against the rotating disc. Releasing the pedal exhausts the air and a return spring releases the brake. An emergency spring-brake chamber applies the parking brake if air pressure is lost.\n\n**Merits**: air is freely available, a leak is less dangerous than a hydraulic leak, and the system suits large heavy vehicles. **Demerits**: longer response time, a compressor and drier are needed, and the components are bulky.\n\n## 3. Regenerative braking\n\n**Principle**: the traction motor is switched to generator mode during braking, so the kinetic energy of the vehicle is converted into electrical energy stored in the battery, ultracapacitor or flywheel instead of being lost as heat.\n\n**Working**: during deceleration the motor controller reverses the torque and charges the battery. A brake-blending unit decides how much braking is regenerative and how much is done by friction brakes, because the motor can absorb only limited power (battery charge limits) and cannot hold the vehicle at rest. Friction brakes take over at high deceleration or when the battery is full.\n\n**Advantages**: recovers energy, raising efficiency and range in stop-and-go traffic, and reduces brake wear and emissions. **Limitations**: depends on battery state of charge and charge acceptance, adds control complexity, and cannot replace friction brakes completely.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T01:01:42.573483+00:00"
+   },
+   "keep_part": "## 1. Anti-lock braking system (ABS)\n\n**Construction**: wheel-speed sensors at each wheel, an electronic control unit (ECU), and a hydraulic modulator with a pump, accumulators and solenoid valves (one inlet and one outlet per controlled channel), plus a brake-pedal sensor.\n\n**Working**: the ECU compares wheel speeds and estimates vehicle speed and slip ratio:\n\ns = (v - omega * r) / v\n\nA locked wheel has s = 1 and loses most of its grip. ABS keeps the slip near its peak (around 0.1-0.2) by cycling:\n1. **Hold** - close the inlet valve when a wheel decelerates too fast.\n2. **Release** - open the outlet valve and let the pump return fluid to the accumulator so the wheel can spin up again.\n3. **Re-apply** - reopen the inlet valve and raise the pressure gradually.\n\nThe cycle repeats several times a second.\n\n**Advantages over conventional brakes**\n- Prevents wheel lock-up, so the driver can steer while braking hard.\n- Keeps braking near the peak of the friction curve, often shortening the stopping distance on wet, loose or mixed surfaces.\n- Improves directional stability on split-friction surfaces because wheels are controlled separately.\n- Reduces flat-spotting of tyres.\n\n**Types of ABS**: by channel arrangement - two-channel (rear only or front diagonal), three-channel (front wheels individually, rear axle together) and four-channel (each wheel individually). Early systems were rear-wheel-only mechanical ABS; modern ones are four-wheel electronic systems integrated with ESP.",
+   "split_parts": [
+    "# Pneumatic disc brakes\n\n**Construction**: air compressor, reservoir, brake valve operated by the pedal, brake chambers with diaphragms, slack adjusters, and disc brake calipers with pads. Compressed air does the work instead of hydraulic fluid.\n\n**Working**: pressing the pedal opens the brake valve and admits compressed air into the brake chamber. The diaphragm pushes a push rod, and the slack adjuster multiplies the force through a lever into the caliper, which clamps the pads against the rotating disc. Releasing the pedal exhausts the air and a return spring releases the brake. An emergency spring-brake chamber applies the parking brake if air pressure is lost.\n\n**Merits**: air is freely available, a leak is less dangerous than a hydraulic leak, and the system suits large heavy vehicles. **Demerits**: longer response time, a compressor and drier are needed, and the components are bulky.\n",
+    "# Regenerative braking\n\n**Principle**: the traction motor is switched to generator mode during braking, so the kinetic energy of the vehicle is converted into electrical energy stored in the battery, ultracapacitor or flywheel instead of being lost as heat.\n\n**Working**: during deceleration the motor controller reverses the torque and charges the battery. A brake-blending unit decides how much braking is regenerative and how much is done by friction brakes, because the motor can absorb only limited power (battery charge limits) and cannot hold the vehicle at rest. Friction brakes take over at high deceleration or when the battery is full.\n\n**Advantages**: recovers energy, raising efficiency and range in stop-and-go traffic, and reduces brake wear and emissions. **Limitations**: depends on battery state of charge and charge acceptance, adds control complexity, and cannot replace friction brakes completely.\n"
+   ]
+  },
+  {
+   "question": {
+    "id": 26475,
+    "paper_id": 1630,
+    "section": "Part B",
+    "question_number": "18",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "What is CRDI? Also explain the working of CRDI with suitable diagram. Note down its advantages. What is caster, camber, toe in and toe out ? With the help of neat diagram explain worm and roller type steering gear box. Explain the Ackermann steering principle",
+    "marks": null,
+    "module_number": 4,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "c3fbd64a625690cf0a4fe4fa292420edb16adc6a72933db81ea8ccdf165cc4ce",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.886323+00:00",
+    "answer_id": 24822,
+    "content_md": "## Common Rail Direct Injection (CRDI)\n\n**What it is**: a diesel fuel-injection system in which a high-pressure pump stores fuel at very high pressure in a common rail, and solenoid or piezo injectors supply it to each cylinder under electronic control.\n\n```mermaid\nflowchart LR\n    A[Fuel tank] --> B[Transfer pump and filter]\n    B --> C[High-pressure pump]\n    C --> D[Common rail accumulator]\n    E[ECU] --> F[Injector 1]\n    E --> F2[Injector 2]\n    E --> F3[Injector 3]\n    E --> F4[Injector 4]\n    D --> F\n    D --> F2\n    D --> F3\n    D --> F4\n    D --> G[Rail pressure sensor and regulator]\n    G --> E\n```\n\n**Working**: the high-pressure pump keeps the rail at the required pressure (up to 2000 bar or more). The ECU reads rail pressure, engine speed, air mass and lambda, and opens each injector at the right instant for the right duration - often with a pilot injection before the main injection and a post injection for soot and NOx control. Because pressure is generated independently of the injection event, timing and pressure can be chosen independently for each cycle.\n\n**Advantages**: precise injection timing and quantity, finer atomisation at high pressure, lower emissions and noise, higher power and torque, smoother combustion, easy cold starting and electronic diagnostics.\n\n## Wheel alignment terms\n\n- **Caster**: the angle between the steering axis and vertical, seen from the side. Positive caster means the axis top leans rearward; it makes steering self-centring and stable at speed, at the cost of heavier effort.\n- **Camber**: the angle of the wheel plane from vertical, seen from front or rear. Negative camber leans the top of the wheel inward, improving cornering grip but wearing the inner tyre edge.\n- **Toe-in**: the front of each wheel is turned inward so the wheels converge. It gives straight-line stability and counters the outward tendency of the wheels. **Toe-out** is the opposite, where the wheels diverge; it improves turn-in response but increases wear and reduces stability.\n\n## Worm and roller steering gear box\n\n**Construction**: the steering wheel drives a **worm** shaft mounted on bearings in the housing. A **roller**, carried on a cross shaft perpendicular to the worm, engages the worm thread. The cross shaft ends in the drop arm (Pitman arm) connected to the steering linkage.\n\n```mermaid\nflowchart TD\n    A[Steering wheel] --> B[Steering column]\n    B --> C[Worm shaft]\n    C --> D[Worm thread]\n    D --> E[Roller on cross shaft]\n    E --> F[Drop arm]\n    F --> G[Drag link and tie rods]\n    G --> H[Wheels]\n```\n\n**Working**: turning the worm moves the roller along the thread, so the cross shaft rotates. The drop arm then pushes or pulls the drag link, which turns both road wheels through the tie rods. The worm-and-roller gives a large reduction ratio, is compact and robust, and needs little effort - hence its use in trucks and buses. Its efficiency is moderate because of the sliding contact.\n\n## Ackermann steering principle\n\nWhen a car turns, the inner wheel follows a smaller radius than the outer wheel, so the inner wheel must turn through a larger angle. For true rolling without slip, the axes of all four wheels must meet at a common instantaneous centre:\n\ncot(delta_o) - cot(delta_i) = w / l\n\nwhere delta_o and delta_i are the outer and inner wheel angles, w is the track width and l the wheelbase. This is realised with a trapezoidal linkage: steering arms angled inward so that the inner tie rod turns the inner wheel more. Perfect Ackermann is rarely achieved in practice - most cars use slightly less to suit tyre slip angles - but the principle remains the basis of steering geometry design.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T01:01:42.573483+00:00"
+   },
+   "keep_part": "## Common Rail Direct Injection (CRDI)\n\n**What it is**: a diesel fuel-injection system in which a high-pressure pump stores fuel at very high pressure in a common rail, and solenoid or piezo injectors supply it to each cylinder under electronic control.\n\n```mermaid\nflowchart LR\n    A[Fuel tank] --> B[Transfer pump and filter]\n    B --> C[High-pressure pump]\n    C --> D[Common rail accumulator]\n    E[ECU] --> F[Injector 1]\n    E --> F2[Injector 2]\n    E --> F3[Injector 3]\n    E --> F4[Injector 4]\n    D --> F\n    D --> F2\n    D --> F3\n    D --> F4\n    D --> G[Rail pressure sensor and regulator]\n    G --> E\n```\n\n**Working**: the high-pressure pump keeps the rail at the required pressure (up to 2000 bar or more). The ECU reads rail pressure, engine speed, air mass and lambda, and opens each injector at the right instant for the right duration - often with a pilot injection before the main injection and a post injection for soot and NOx control. Because pressure is generated independently of the injection event, timing and pressure can be chosen independently for each cycle.\n\n**Advantages**: precise injection timing and quantity, finer atomisation at high pressure, lower emissions and noise, higher power and torque, smoother combustion, easy cold starting and electronic diagnostics.",
+   "split_parts": [
+    "## Wheel alignment terms\n\n- **Caster**: the angle between the steering axis and vertical, seen from the side. Positive caster means the axis top leans rearward; it makes steering self-centring and stable at speed, at the cost of heavier effort.\n- **Camber**: the angle of the wheel plane from vertical, seen from front or rear. Negative camber leans the top of the wheel inward, improving cornering grip but wearing the inner tyre edge.\n- **Toe-in**: the front of each wheel is turned inward so the wheels converge. It gives straight-line stability and counters the outward tendency of the wheels. **Toe-out** is the opposite, where the wheels diverge; it improves turn-in response but increases wear and reduces stability.\n",
+    "# Worm and roller steering gear box\n\n**Construction**: the steering wheel drives a **worm** shaft mounted on bearings in the housing. A **roller**, carried on a cross shaft perpendicular to the worm, engages the worm thread. The cross shaft ends in the drop arm (Pitman arm) connected to the steering linkage.\n\n```mermaid\nflowchart TD\n    A[Steering wheel] --> B[Steering column]\n    B --> C[Worm shaft]\n    C --> D[Worm thread]\n    D --> E[Roller on cross shaft]\n    E --> F[Drop arm]\n    F --> G[Drag link and tie rods]\n    G --> H[Wheels]\n```\n\n**Working**: turning the worm moves the roller along the thread, so the cross shaft rotates. The drop arm then pushes or pulls the drag link, which turns both road wheels through the tie rods. The worm-and-roller gives a large reduction ratio, is compact and robust, and needs little effort - hence its use in trucks and buses. Its efficiency is moderate because of the sliding contact.\n",
+    "# Ackermann steering principle\n\nWhen a car turns, the inner wheel follows a smaller radius than the outer wheel, so the inner wheel must turn through a larger angle. For true rolling without slip, the axes of all four wheels must meet at a common instantaneous centre:\n\ncot(delta_o) - cot(delta_i) = w / l\n\nwhere delta_o and delta_i are the outer and inner wheel angles, w is the track width and l the wheelbase. This is realised with a trapezoidal linkage: steering arms angled inward so that the inner tie rod turns the inner wheel more. Perfect Ackermann is rarely achieved in practice - most cars use slightly less to suit tyre slip angles - but the principle remains the basis of steering geometry design.\n"
+   ]
+  }
+ ]
+}

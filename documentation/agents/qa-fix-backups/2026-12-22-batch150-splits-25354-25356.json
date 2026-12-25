@@ -1,0 +1,124 @@
+{
+ "batch": 150,
+ "date": "2026-12-22",
+ "splits": [
+  {
+   "question": {
+    "id": 25354,
+    "paper_id": 1579,
+    "section": "Part B",
+    "question_number": "10",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "State and Prove Reciprocity theorem. Derive the expression for the Radiation Resistance and Directivity of short dipole antenna. Explain Antenna field zones.",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "91a3e1bda47ea05d4ec99a3adbec0b257b3e54426d5de3df5f6abe6dc1c8d089",
+    "semantic_cluster_id": null,
+    "answer_id": 21697,
+    "content_md": "## Reciprocity theorem\n\n**Statement:** in a linear, passive, isotropic medium, if a source at point A produces a field at point B, then interchanging the source and the observation point leaves the coupling unchanged. For antennas: the radiation pattern in transmission equals the receiving pattern, mutual impedance is symmetric (Z12 = Z21), and for a network S12 = S21.\n\n**Proof (Lorentz reciprocity):** consider two source distributions J1, J2 producing fields (E1, H1) and (E2, H2) in the same medium. From Maxwell's equations,\n\n\u2207\u00b7(E1 \u00d7 H2 \u2212 E2 \u00d7 H1) = E2\u00b7J1 \u2212 E1\u00b7J2\n\nIntegrating over a volume bounded by a surface where the fields vanish or radiate harmlessly gives:\n\n\u222b(E2\u00b7J1 \u2212 E1\u00b7J2) dV = 0  \u2192  \u222bE2\u00b7J1 dV = \u222bE1\u00b7J2 dV\n\nFor point sources this reduces to E2\u00b7J1 = E1\u00b7J2, i.e. the reciprocity theorem. Applied to a two-port network, it gives Z12 = Z21 and therefore S12 = S21.\n\n## Radiation resistance and directivity of a short dipole\n\nA short dipole (l \u226a \u03bb) with triangular current I(z) = I0(1 \u2212 2|z|/l) has an effective length l_eff = l/2. Its far field is E_\u03b8 = j\u03b7\u03b2I0 l sin\u03b8 e^(\u2212j\u03b2r)/(8\u03c0r).\n\n**Radiated power:** P = \u222e|E_\u03b8|\u00b2/(2\u03b7) r\u00b2 d\u03a9 = \u03b7\u03b2\u00b2I0\u00b2l\u00b2/(48\u03c0).\n\n**Radiation resistance:** R_r = 2P/I0\u00b2 = 20\u03c0\u00b2(l/\u03bb)\u00b2 \u03a9 (\u2248 197(l/\u03bb)\u00b2 \u03a9; the uniform-current approximation gives 80\u03c0\u00b2(l/\u03bb)\u00b2 \u2248 790(l/\u03bb)\u00b2 \u03a9).\n\n**Maximum directivity:** U(\u03b8) \u221d sin\u00b2\u03b8, so P = U_max\u00b7(8\u03c0/3) and D = 4\u03c0U_max/P = 4\u03c0/(8\u03c0/3) = **1.5** (1.76 dBi), independent of l.\n\n## Antenna field zones\n\nFor an antenna of largest dimension D:\n\n```\n                  reactive      radiating near-field      far-field\n    antenna \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2502\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2502\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u25b6 r\n              0.62\u221a(D\u00b3/\u03bb)          2D\u00b2/\u03bb\n```\n\n1. **Reactive near-field:** r < 0.62\u221a(D\u00b3/\u03bb) - the reactive field dominates; E and H are out of phase and energy is stored rather than radiated.\n2. **Radiating near-field (Fresnel zone):** 0.62\u221a(D\u00b3/\u03bb) < r < 2D\u00b2/\u03bb - the field radiates, but the angular distribution depends on r (phase errors, field not yet a spherical wave).\n3. **Far-field (Fraunhofer zone):** r > 2D\u00b2/\u03bb, r \u226b D and r \u226b \u03bb - the wave is locally spherical; E/H = \u03b7 = 120\u03c0, and the pattern no longer changes with distance. Measurements such as gain and pattern are made in this region.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 25312,
+     "question_id": 25354,
+     "file_path": "/figures/snippets/paper-1579/q25354.png?v=1797663202",
+     "caption": "Original question paper snippet (page 1)",
+     "kind": "snippet",
+     "source_page": 1,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## Reciprocity theorem\n\n**Statement:** in a linear, passive, isotropic medium, if a source at point A produces a field at point B, then interchanging the source and the observation point leaves the coupling unchanged. For antennas: the radiation pattern in transmission equals the receiving pattern, mutual impedance is symmetric (Z12 = Z21), and for a network S12 = S21.\n\n**Proof (Lorentz reciprocity):** consider two source distributions J1, J2 producing fields (E1, H1) and (E2, H2) in the same medium. From Maxwell's equations,\n\n\u2207\u00b7(E1 \u00d7 H2 \u2212 E2 \u00d7 H1) = E2\u00b7J1 \u2212 E1\u00b7J2\n\nIntegrating over a volume bounded by a surface where the fields vanish or radiate harmlessly gives:\n\n\u222b(E2\u00b7J1 \u2212 E1\u00b7J2) dV = 0  \u2192  \u222bE2\u00b7J1 dV = \u222bE1\u00b7J2 dV\n\nFor point sources this reduces to E2\u00b7J1 = E1\u00b7J2, i.e. the reciprocity theorem. Applied to a two-port network, it gives Z12 = Z21 and therefore S12 = S21.\n\n## Radiation resistance and directivity of a short dipole\n\nA short dipole (l \u226a \u03bb) with triangular current I(z) = I0(1 \u2212 2|z|/l) has an effective length l_eff = l/2. Its far field is E_\u03b8 = j\u03b7\u03b2I0 l sin\u03b8 e^(\u2212j\u03b2r)/(8\u03c0r).\n\n**Radiated power:** P = \u222e|E_\u03b8|\u00b2/(2\u03b7) r\u00b2 d\u03a9 = \u03b7\u03b2\u00b2I0\u00b2l\u00b2/(48\u03c0).\n\n**Radiation resistance:** R_r = 2P/I0\u00b2 = 20\u03c0\u00b2(l/\u03bb)\u00b2 \u03a9 (\u2248 197(l/\u03bb)\u00b2 \u03a9; the uniform-current approximation gives 80\u03c0\u00b2(l/\u03bb)\u00b2 \u2248 790(l/\u03bb)\u00b2 \u03a9).\n\n**Maximum directivity:** U(\u03b8) \u221d sin\u00b2\u03b8, so P = U_max\u00b7(8\u03c0/3) and D = 4\u03c0U_max/P = 4\u03c0/(8\u03c0/3) = **1.5** (1.76 dBi), independent of l.\n",
+   "answer_part2": "## Antenna field zones\n\nFor an antenna of largest dimension D:\n\n```\n                  reactive      radiating near-field      far-field\n    antenna \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2502\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2502\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u25b6 r\n              0.62\u221a(D\u00b3/\u03bb)          2D\u00b2/\u03bb\n```\n\n1. **Reactive near-field:** r < 0.62\u221a(D\u00b3/\u03bb) - the reactive field dominates; E and H are out of phase and energy is stored rather than radiated.\n2. **Radiating near-field (Fresnel zone):** 0.62\u221a(D\u00b3/\u03bb) < r < 2D\u00b2/\u03bb - the field radiates, but the angular distribution depends on r (phase errors, field not yet a spherical wave).\n3. **Far-field (Fraunhofer zone):** r > 2D\u00b2/\u03bb, r \u226b D and r \u226b \u03bb - the wave is locally spherical; E/H = \u03b7 = 120\u03c0, and the pattern no longer changes with distance. Measurements such as gain and pattern are made in this region.\n",
+   "kept_question": {
+    "question_text": "State and Prove Reciprocity theorem. Derive the expression for the Radiation Resistance and Directivity of short dipole antenna.",
+    "marks": 14
+   },
+   "new_question": {
+    "question_number": "12",
+    "subquestion": "a",
+    "marks": 6,
+    "question_text": "Explain Antenna field zones."
+   },
+   "renumber": {
+    "qid": 25355,
+    "num": "12",
+    "sub": "b",
+    "marks": 8
+   }
+  },
+  {
+   "question": {
+    "id": 25356,
+    "paper_id": 1579,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": "a",
+    "choice_group": null,
+    "question_text": "With the help of diagram explain the feeding methods of microstrip patch antenna. Page lof Design a rectangular patch antenna using a substrate with dielectric constant of (10) 10.5 and h=0.125cm so as to resonate at 1.62 GHz Draw and Explain the design steps of log periodic dipole array.",
+    "marks": 2,
+    "module_number": null,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "0fbd40ac1bd4c17cb195d4bed76e93ee54553c9df3c82b2e6560a9e1eabd2360",
+    "semantic_cluster_id": null,
+    "answer_id": 21709,
+    "content_md": "## (a) Feeding methods of a microstrip patch antenna\n\n```\n microstrip line feed:      coaxial probe:        aperture coupling:\n \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510           \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510      \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n \u2502   patch      \u2502           \u2502    patch     \u2502      \u2502    patch     \u2502\n \u2502 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500  \u2502           \u2502      \u2502coax   \u2502      \u2502 \u2500\u2500\u2500 slot \u2500\u2500\u2500 \u2502\n \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518           \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518      \u2502   ground     \u2502\n      feed line                    \u2502              \u2502 \u2500\u2500 feed \u2500\u2500   \u2502\n                                  connector       \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n1. **Microstrip line feed** - a conducting strip of width w0 (usually 50 \u03a9) connected directly to the patch edge; an **inset feed** can be used to match the 50 \u03a9 line to the higher edge resistance without a matching transformer. Simple to fabricate (single substrate), but the feed radiates spurious radiation and surface waves.\n2. **Coaxial probe feed** - the centre conductor passes through the substrate and is soldered to the patch; the outer conductor connects to the ground plane. Very low spurious radiation, easy matching by moving the probe point, but the probe inductance limits bandwidth at high frequencies and fabrication is not planar.\n3. **Aperture coupling** - a slot in the ground plane couples the feed line (on the lower substrate) to the patch (on the upper substrate). Non-contacting, good isolation of the feed from the radiating patch, and the two substrates can be optimised separately (thick low-\u03b5 for the patch, thin high-\u03b5 for the feed); more complex multilayer fabrication.\n4. **Proximity (electromagnetic) coupling** - the feed line on the lower substrate couples electromagnetically to the patch on the upper substrate without a slot; good bandwidth and no spurious radiation, but multilayer alignment is needed.\n5. **Coplanar waveguide (CPW) feed** - the patch is fed from a coplanar line on the same side, convenient for monolithic integration.\n\n## (b) Design of a rectangular patch at 1.62 GHz\n\nGiven: f = 1.62 GHz, \u03b5r = 10.5, h = 0.125 cm = 1.25 mm.\n\n**Width:**\nW = (c/2f)\u00b7\u221a(2/(\u03b5r+1)) = (3e8/(2\u00d71.62e9))\u00b7\u221a(2/11.5) = 0.09259 \u00d7 0.41703 = **0.0386 m \u2248 38.6 mm**\n\n**Effective dielectric constant:**\n\u03b5_eff = (\u03b5r+1)/2 + (\u03b5r\u22121)/2 \u00d7 (1 + 12h/W)^(\u22121/2) = 5.75 + 4.75 \u00d7 (1 + 1.3885)^(\u22121/2) = 5.75 + 4.031 = **9.78**\n\n**Extension length:**\n\u0394L = 0.412h \u00d7 [(\u03b5_eff+0.3)(W/h+0.264)] / [(\u03b5_eff\u22120.258)(W/h+0.8)]\nW/h = 30.89 \u2192 \u0394L = 0.412 \u00d7 1.25 mm \u00d7 (10.081 \u00d7 31.156)/(9.523 \u00d7 31.692) = 0.515 \u00d7 1.0407 = **0.536 mm**\n\n**Length:**\nL = c/(2f\u221a\u03b5_eff) \u2212 2\u0394L = 0.09259/3.1275 \u2212 0.001072 = 0.02961 \u2212 0.00107 = **0.0285 m \u2248 28.5 mm**\n\nGround plane: Lg \u2248 L + 6h \u2248 36 mm, Wg \u2248 W + 6h \u2248 46 mm.\nResult: **W \u2248 38.6 mm, L \u2248 28.5 mm** on \u03b5r = 10.5, h = 1.25 mm, with a 50 \u03a9 feed (inset depth chosen to match the edge resistance).\n\n## (c) Design steps of a log-periodic dipole array (LPDA)\n\n```\n long dipoles                                   short dipoles\n \u2500\u2500\u252c\u2500\u2500    \u2500\u252c\u2500     \u2500\u252c\u2500    \u252c\u2500   \u252c   \u252c   \u252c  \u252c  \u2192 feed (criss-cross)\n   \u2502       \u2502       \u2502     \u2502    \u2502   \u2502   \u2502\n \u2500\u2500\u2534\u2500\u2500    \u2500\u2534\u2500     \u2500\u2534\u2500    \u2534\u2500   \u2534   \u2534   \u2534  \u2534\n       \u2190\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 boom \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2192\n```\n\n1. **Choose \u03c4** (scale factor, 0.8-0.95) and **\u03c3** (spacing factor, 0.05-0.2) from the desired gain/bandwidth.\n2. **Apex angle:** tan \u03b1 = (1 \u2212 \u03c4)/(4\u03c3).\n3. **Active-region bandwidth:** B_ar = 1.1 + 7.7(1 \u2212 \u03c4)\u00b2 cot \u03b1.\n4. **Structure bandwidth:** B_s = B \u00d7 B_ar, where B = f_max/f_min.\n5. **Number of elements:** N = 1 + ln(B_s)/ln(1/\u03c4), rounded up.\n6. **Element lengths:** L1 = \u03bb_max/2 (longest dipole), L_n = \u03c4^(n\u22121) L1.\n7. **Positions:** R_n = (L_n/2)cot \u03b1 from the apex; spacing d_n = (L_n \u2212 L_{n+1})cot \u03b1 /2. Boom length = R_1 \u2212 R_N.\n8. **Feed:** a two-wire line inside the boom with elements alternately connected to opposite conductors (criss-cross), so adjacent elements are fed 180\u00b0 out of phase.\n9. **Element diameter:** keep d/L constant (~0.001-0.01) for the required bandwidth; use a balun to match to 50 \u03a9.\n10. Verify with a simulator: at each frequency the active region (L \u2248 \u03bb/2) moves along the boom, so the pattern and impedance remain nearly constant over the band.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 25314,
+     "question_id": 25356,
+     "file_path": "/figures/snippets/paper-1579/q25356.png?v=1797663202",
+     "caption": "Original question paper snippet (page 1)",
+     "kind": "snippet",
+     "source_page": 1,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## (a) Feeding methods of a microstrip patch antenna\n\n```\n microstrip line feed:      coaxial probe:        aperture coupling:\n \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510           \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510      \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n \u2502   patch      \u2502           \u2502    patch     \u2502      \u2502    patch     \u2502\n \u2502 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500  \u2502           \u2502      \u2502coax   \u2502      \u2502 \u2500\u2500\u2500 slot \u2500\u2500\u2500 \u2502\n \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518           \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518      \u2502   ground     \u2502\n      feed line                    \u2502              \u2502 \u2500\u2500 feed \u2500\u2500   \u2502\n                                  connector       \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n1. **Microstrip line feed** - a conducting strip of width w0 (usually 50 \u03a9) connected directly to the patch edge; an **inset feed** can be used to match the 50 \u03a9 line to the higher edge resistance without a matching transformer. Simple to fabricate (single substrate), but the feed radiates spurious radiation and surface waves.\n2. **Coaxial probe feed** - the centre conductor passes through the substrate and is soldered to the patch; the outer conductor connects to the ground plane. Very low spurious radiation, easy matching by moving the probe point, but the probe inductance limits bandwidth at high frequencies and fabrication is not planar.\n3. **Aperture coupling** - a slot in the ground plane couples the feed line (on the lower substrate) to the patch (on the upper substrate). Non-contacting, good isolation of the feed from the radiating patch, and the two substrates can be optimised separately (thick low-\u03b5 for the patch, thin high-\u03b5 for the feed); more complex multilayer fabrication.\n4. **Proximity (electromagnetic) coupling** - the feed line on the lower substrate couples electromagnetically to the patch on the upper substrate without a slot; good bandwidth and no spurious radiation, but multilayer alignment is needed.\n5. **Coplanar waveguide (CPW) feed** - the patch is fed from a coplanar line on the same side, convenient for monolithic integration.\n\n## (b) Design of a rectangular patch at 1.62 GHz\n\nGiven: f = 1.62 GHz, \u03b5r = 10.5, h = 0.125 cm = 1.25 mm.\n\n**Width:**\nW = (c/2f)\u00b7\u221a(2/(\u03b5r+1)) = (3e8/(2\u00d71.62e9))\u00b7\u221a(2/11.5) = 0.09259 \u00d7 0.41703 = **0.0386 m \u2248 38.6 mm**\n\n**Effective dielectric constant:**\n\u03b5_eff = (\u03b5r+1)/2 + (\u03b5r\u22121)/2 \u00d7 (1 + 12h/W)^(\u22121/2) = 5.75 + 4.75 \u00d7 (1 + 1.3885)^(\u22121/2) = 5.75 + 4.031 = **9.78**\n\n**Extension length:**\n\u0394L = 0.412h \u00d7 [(\u03b5_eff+0.3)(W/h+0.264)] / [(\u03b5_eff\u22120.258)(W/h+0.8)]\nW/h = 30.89 \u2192 \u0394L = 0.412 \u00d7 1.25 mm \u00d7 (10.081 \u00d7 31.156)/(9.523 \u00d7 31.692) = 0.515 \u00d7 1.0407 = **0.536 mm**\n\n**Length:**\nL = c/(2f\u221a\u03b5_eff) \u2212 2\u0394L = 0.09259/3.1275 \u2212 0.001072 = 0.02961 \u2212 0.00107 = **0.0285 m \u2248 28.5 mm**\n\nGround plane: Lg \u2248 L + 6h \u2248 36 mm, Wg \u2248 W + 6h \u2248 46 mm.\nResult: **W \u2248 38.6 mm, L \u2248 28.5 mm** on \u03b5r = 10.5, h = 1.25 mm, with a 50 \u03a9 feed (inset depth chosen to match the edge resistance).\n",
+   "answer_part2": "## Design steps of a log-periodic dipole array (LPDA)\n\n```\n long dipoles                                   short dipoles\n \u2500\u2500\u252c\u2500\u2500    \u2500\u252c\u2500     \u2500\u252c\u2500    \u252c\u2500   \u252c   \u252c   \u252c  \u252c  \u2192 feed (criss-cross)\n   \u2502       \u2502       \u2502     \u2502    \u2502   \u2502   \u2502\n \u2500\u2500\u2534\u2500\u2500    \u2500\u2534\u2500     \u2500\u2534\u2500    \u2534\u2500   \u2534   \u2534   \u2534  \u2534\n       \u2190\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 boom \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2192\n```\n\n1. **Choose \u03c4** (scale factor, 0.8-0.95) and **\u03c3** (spacing factor, 0.05-0.2) from the desired gain/bandwidth.\n2. **Apex angle:** tan \u03b1 = (1 \u2212 \u03c4)/(4\u03c3).\n3. **Active-region bandwidth:** B_ar = 1.1 + 7.7(1 \u2212 \u03c4)\u00b2 cot \u03b1.\n4. **Structure bandwidth:** B_s = B \u00d7 B_ar, where B = f_max/f_min.\n5. **Number of elements:** N = 1 + ln(B_s)/ln(1/\u03c4), rounded up.\n6. **Element lengths:** L1 = \u03bb_max/2 (longest dipole), L_n = \u03c4^(n\u22121) L1.\n7. **Positions:** R_n = (L_n/2)cot \u03b1 from the apex; spacing d_n = (L_n \u2212 L_{n+1})cot \u03b1 /2. Boom length = R_1 \u2212 R_N.\n8. **Feed:** a two-wire line inside the boom with elements alternately connected to opposite conductors (criss-cross), so adjacent elements are fed 180\u00b0 out of phase.\n9. **Element diameter:** keep d/L constant (~0.001-0.01) for the required bandwidth; use a balun to match to 50 \u03a9.\n10. Verify with a simulator: at each frequency the active region (L \u2248 \u03bb/2) moves along the boom, so the pattern and impedance remain nearly constant over the band.\n",
+   "kept_question": {
+    "question_text": "With the help of diagram explain the feeding methods of microstrip patch antenna. Design a rectangular patch antenna using a substrate with dielectric constant of 10.5 and h=0.125cm so as to resonate at 1.62 GHz.",
+    "marks": 14
+   },
+   "new_question": {
+    "question_number": "14",
+    "subquestion": "a",
+    "marks": 9,
+    "question_text": "Draw and Explain the design steps of log periodic dipole array."
+   },
+   "renumber": {
+    "qid": 25357,
+    "num": "14",
+    "sub": "b",
+    "marks": 5
+   }
+  }
+ ]
+}

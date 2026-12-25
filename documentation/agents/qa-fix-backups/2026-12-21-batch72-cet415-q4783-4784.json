@@ -1,0 +1,158 @@
+{
+  "created_at": "2026-12-21T02:31:59.494270+00:00",
+  "questions": [
+    {
+      "id": 4783,
+      "paper_id": 324,
+      "section": "Part B",
+      "question_number": "17",
+      "subquestion": "b",
+      "choice_group": null,
+      "question_text": "Discuss the role of Environmental Monitoring program l8 a) Describe the need and procedure for environment audit.",
+      "marks": null,
+      "module_number": 4,
+      "topic": null,
+      "question_type": "program",
+      "has_figure": false,
+      "source_page": 2,
+      "verification_status": "needs_review",
+      "review_flags": [
+        "marks_missing"
+      ],
+      "question_hash": "e73e376234888ac5e62c77885278eea98caac0aec6de7663025316b96df23f0d",
+      "semantic_cluster_id": null,
+      "created_at": "2026-12-18 07:27:14.476551+00:00"
+    },
+    {
+      "id": 4784,
+      "paper_id": 324,
+      "section": "Part B",
+      "question_number": "17",
+      "subquestion": "b",
+      "choice_group": null,
+      "question_text": "Explain the importance and salient features of ISO 14001 standards. Demonstrate the procedure for assessing the impact of a highway project. 20 Discuss how to assess the impact of a quarry mining project. Page2of)",
+      "marks": 19,
+      "module_number": 4,
+      "topic": null,
+      "question_type": "theory",
+      "has_figure": false,
+      "source_page": 2,
+      "verification_status": "auto_extracted",
+      "review_flags": null,
+      "question_hash": "a4b26b6301b6874c43c7ef93836f16efacde5eff770ea7ba8e7a5aa3f1366dc0",
+      "semantic_cluster_id": null,
+      "created_at": "2026-12-18 07:27:14.476552+00:00"
+    }
+  ],
+  "answers": [
+    {
+      "id": 13047,
+      "question_id": 4783,
+      "content_md": "## Role of the Environmental Monitoring Programme\n\nThe Environmental Monitoring Programme is the instrument that checks whether the impacts predicted in the EIA actually occur and whether the mitigation measures in the Environmental Management Plan are working. Its main roles are:\n\n- **Compliance checking:** verifies that emissions, effluents, noise and ambient quality meet the conditions of the Environmental Clearance, the Consent to Establish/Operate and the standards of the Pollution Control Board.\n- **Early warning:** detects deteriorating trends (for example rising PM10 near a plant or falling dissolved oxygen downstream) before they become serious.\n- **Performance feedback:** shows whether treatment systems, dust suppression, noise barriers or greenbelt are effective, so the EMP can be adapted.\n- **Post-project evaluation:** supplies data for periodic compliance reports (in India normally half-yearly to the regulator), audits and public disclosure.\n- **Legal and stakeholder assurance:** recorded data support statutory returns, insurance, lenders and community trust.\n\nA sound programme defines the parameters, monitoring stations (control and impact), frequency, sampling and analytical methods, QA/QC, instruments and reporting formats.\n\n## Need and Procedure for Environmental Audit\n\n**Need.** An environmental audit is a systematic, documented, periodic evaluation of how well an organisation meets environmental law, standards and its own policy. It is needed to confirm legal compliance under the Water Act, Air Act and Environment (Protection) Act; to identify waste, energy and material losses; to verify that the EMS and EMP are effective; to reduce liability, insurance and financial risk; and to support due diligence, ISO 14001 certification and the organisation's public image.\n\n**Procedure.**\n\n1. **Pre-audit planning:** fix objectives, scope (site, processes), criteria (laws, standards, EMS documents), team, schedule and checklist; notify the auditee.\n2. **Document review and data collection:** examine consents, clearance conditions, monitoring reports, effluent and emission data, hazardous-waste records, EMP commitments and incident reports.\n3. **Site inspection and interviews:** walk through processes, storage, effluent and emission treatment, and solid and hazardous waste handling; interview operators and management; collect samples where needed.\n4. **Evaluation:** compare actual performance against legal limits and good practice; classify non-conformities (major/minor) and their root causes.\n5. **Reporting:** prepare an audit report with findings, evidence and recommendations, and present it to management.\n6. **Corrective action and follow-up:** management approves an action plan with responsibilities and timelines; a follow-up audit verifies closure, and the cycle repeats.\n\nIn India the audit builds on the annual Environmental Statement filed with the pollution control boards, internal ISO 14001 audits and statutory inspections.",
+      "provider": "opencode",
+      "model": "SubQ Savant 1.4",
+      "prompt_version": "authored-v1",
+      "quality_status": "ai_generated",
+      "review_status": "not_reviewed",
+      "reviewed_by": null,
+      "references": [],
+      "generation_ms": null,
+      "generated_at": "2026-12-18 18:07:26.361093+00:00"
+    },
+    {
+      "id": 13048,
+      "question_id": 4784,
+      "content_md": "## Part 1: ISO 14001 - Importance and Salient Features\n\nISO 14001 is the international standard for an Environmental Management System (EMS). Its importance lies in giving an organisation a structured, certifiable framework to control its environmental aspects, comply with law and improve continually; clients, lenders and regulators in civil infrastructure work increasingly demand it.\n\nSalient features:\n\n- A documented **environmental policy** committing to prevention of pollution, legal compliance and continual improvement.\n- **Aspects and impacts** identification, with significant aspects prioritised.\n- A register of **legal and other requirements**.\n- **Objectives, targets and programmes** with responsibility and time frames.\n- **Implementation and operation:** roles, training and competence, communication, documented procedures, operational control of significant aspects, contractor control and emergency preparedness.\n- **Checking:** monitoring and measurement, evaluation of compliance, internal audit and management review.\n- **Continual improvement** through corrective and preventive action, summarised as the Plan-Do-Check-Act cycle.\n- Voluntary, certifiable by accredited bodies, and applicable to any size or sector.\n\n## Part 2: Procedure for Assessing the Impact of a Highway Project\n\n1. **Screening and scoping:** classify the project under the EIA Notification 2006 (highways are listed), obtain Terms of Reference, and identify valued environmental components.\n2. **Project description:** alignment, length, land width, bridges, cut-and-fill, borrow areas and traffic projections.\n3. **Baseline studies:** ambient air (PM, NOx, SO2, CO), noise, water and drainage, soil, geology, ecology (forests, wildlife corridors), land use, and socio-economic surveys (land acquisition, settlements).\n4. **Impact identification:** checklists, matrices, overlay maps and network analysis linking actions (cutting, embankment, quarrying, traffic) to receptors.\n5. **Impact prediction:** traffic-based emission factors and dispersion models for air; noise propagation models for Leq/L10; hydrology and sediment modelling for runoff; habitat-fragmentation and roadkill analysis; and land-acquisition estimates.\n6. **Evaluation of significance:** compare predicted levels with the National Ambient Air Quality Standards and noise standards, and assess ecological and social significance.\n7. **Mitigation and EMP:** bypasses and alignment optimisation, noise barriers and plantation, runoff and sediment traps, wildlife crossings and fencing, compensatory afforestation, resettlement and rehabilitation, traffic management, and a monitoring plan.\n8. **Public consultation, appraisal and decision:** public hearing, appraisal by the EAC/SEIAA, and Environmental Clearance with conditions; then implementation and post-project monitoring.\n\n## Part 3: Assessing Impacts of a Quarry Mining Project\n\nQuarrying for stone, aggregates or sand is a listed mining activity and also supplies highway and building projects. The assessment follows the same logic but focuses on its specific stresses:\n\n- **Baseline:** dust and PM10 near the quarry and villages, noise and vibration, groundwater level and nearby wells, surface drainage, soil, vegetation and fauna, slope stability, occupational health, traffic and settlement patterns.\n- **Impacts:** land degradation and pit formation; dust from drilling, blasting, crushing and hauling; noise and ground vibration from blasting; water-table lowering from dewatering; sediment-laden runoff into streams; loss of vegetation and topsoil; wildlife disturbance; hazards to workers and nearby homes; and heavy truck traffic.\n- **Prediction tools:** air dispersion modelling, noise attenuation calculations, hydrogeological studies, slope-stability analysis, and matrices or overlays for cumulative effects.\n- **Mitigation:** a scientific quarrying plan with benching, controlled blasting within vibration limits, wet drilling and dust suppression, greenbelt and buffer zones, settling ponds and garland drains, topsoil conservation, mine-closure and rehabilitation plans, and occupational safety measures.\n- **Decision and monitoring:** Environmental Clearance from the competent authority, consent from the State Pollution Control Board, and periodic monitoring of dust, noise, water and blasting vibrations.",
+      "provider": "opencode",
+      "model": "SubQ Savant 1.4",
+      "prompt_version": "authored-v1",
+      "quality_status": "ai_generated",
+      "review_status": "not_reviewed",
+      "reviewed_by": null,
+      "references": [],
+      "generation_ms": null,
+      "generated_at": "2026-12-18 18:07:26.361096+00:00"
+    }
+  ],
+  "answer_versions": [
+    {
+      "answer_id": 13047,
+      "version": 1,
+      "length": 2991
+    },
+    {
+      "answer_id": 13048,
+      "version": 1,
+      "length": 4353
+    }
+  ],
+  "question_figures": [
+    {
+      "id": 4741,
+      "question_id": 4783,
+      "file_path": "/figures/snippets/paper-324/q4783.png?v=1797662971",
+      "caption": "Original question paper snippet (page 2)",
+      "kind": "snippet",
+      "source_page": 2,
+      "verification_status": "auto_cropped"
+    },
+    {
+      "id": 4742,
+      "question_id": 4784,
+      "file_path": "/figures/snippets/paper-324/q4784.png?v=1797662971",
+      "caption": "Original question paper snippet (page 2)",
+      "kind": "snippet",
+      "source_page": 2,
+      "verification_status": "auto_cropped"
+    }
+  ],
+  "plan": {
+    "4783": {
+      "keep": {
+        "question_number": "17",
+        "subquestion": "b",
+        "marks": 6,
+        "text": "Discuss the role of Environmental Monitoring program."
+      },
+      "new": [
+        {
+          "question_number": "18",
+          "subquestion": "a",
+          "marks": 9,
+          "module_number": 4,
+          "question_type": "theory",
+          "text": "Describe the need and procedure for environment audit.",
+          "section_marker": "## Need and Procedure for Environmental Audit"
+        }
+      ]
+    },
+    "4784": {
+      "keep": {
+        "question_number": "18",
+        "subquestion": "b",
+        "marks": 6,
+        "text": "Explain the importance and salient features of ISO 14001 standards."
+      },
+      "new": [
+        {
+          "question_number": "19",
+          "subquestion": null,
+          "marks": 14,
+          "module_number": 5,
+          "question_type": "theory",
+          "text": "Demonstrate the procedure for assessing the impact of a highway project.",
+          "section_marker": "## Part 2: Procedure for Assessing the Impact of a Highway Project"
+        },
+        {
+          "question_number": "20",
+          "subquestion": null,
+          "marks": 14,
+          "module_number": 5,
+          "question_type": "theory",
+          "text": "Discuss how to assess the impact of a quarry mining project.",
+          "section_marker": "## Part 3: Assessing Impacts of a Quarry Mining Project"
+        }
+      ]
+    }
+  }
+}

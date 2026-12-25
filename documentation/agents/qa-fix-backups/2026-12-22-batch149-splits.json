@@ -1,0 +1,112 @@
+{
+ "batch": 149,
+ "date": "2026-12-22",
+ "splits": [
+  {
+   "question": {
+    "id": 25283,
+    "paper_id": 1576,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "What is binning, and what are the different functions used for binning data. Explain any four summarizing functions in R with appropriate example programs Dealing with missing values is an important part of data preprocessing and analysis in R. How we could find the missing values in R, what is its importance and how we could handle the missing data in R Explain sorting in R programming. With suitable example explain how sorting is done in data frame. Miodule III",
+    "marks": null,
+    "module_number": 2,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "18dd2ad5c0585f975209e465cda662fcce4af12cd339998f7af4fcd053aecd49",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.218615+00:00"
+   },
+   "answer": {
+    "id": 11406,
+    "question_id": 25283,
+    "content_md": "## Binning data and the functions used for it\n\nBinning groups a numeric variable into intervals. Main functions: `cut()` (equal-width or custom breaks), `findInterval()` (integer bin index), ggplot2's `cut_number()`/`cut_interval()`/`cut_width()` (equal-count/equal-width), `discretize()` (arules), and `table()` to count after binning.\n\n```r\nx <- c(12, 15, 18, 22, 25, 31, 44, 51)\nbins <- cut(x, breaks = c(0, 20, 40, 60), labels = c(\"low\", \"medium\", \"high\"))\ntable(bins)\n```\n\n## Four summarizing functions with examples\n\n```r\nx <- c(4, 8, 15, 16, 23, 42)\nmean(x)    # 18\nmedian(x)  # 15.5\nsd(x)      # 13.7\nsummary(x) # min, quartiles, median, mean, max\ntable(c(\"a\", \"b\", \"a\"))   # frequency counts\n```\n\n`aggregate(mpg ~ cyl, data = mtcars, mean)` or `dplyr::summarise()` apply summaries by group.\n\n## Missing values in R: finding, importance and handling\n\n```r\nis.na(x)                # find\nanyNA(x)\ncolSums(is.na(df))\ncomplete.cases(df)\n\nna.omit(df)             # delete\nmean(x, na.rm = TRUE)    # ignore\ndf[[\"col\"]][is.na(df[[\"col\"]])] <- median(df[[\"col\"]], na.rm = TRUE)  # impute\n```\n\nImportance: many R functions return `NA` when any input is missing; models may silently drop rows; missingness can bias estimates if ignored. Handlers range from deletion to mean/median imputation, interpolation (`zoo::na.approx`) and multiple imputation (`mice`).\n\n## Sorting in R\n\n```r\nsort(x)                                       # values\norder(x)                                      # indices that sort x\ndf[order(df[[\"score\"]], decreasing = TRUE), ]  # sort a data frame\n# dplyr:\n# arrange(df, desc(score))\n```\n\n`order()` is the key function for data frames: it returns the row order, which is then used to index the frame. Multiple keys are given as `order(df[[\"year\"]], df[[\"sales\"]])`, and `na.last` controls where missing values go.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T16:57:10.923948+00:00"
+   },
+   "figures": [
+    {
+     "id": 25241,
+     "question_id": 25283,
+     "file_path": "/figures/snippets/paper-1576/q25283.png?v=1797663201",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "combined_answer": "## Binning data and the functions used for it\n\nBinning groups a numeric variable into intervals. Main functions: `cut()` (equal-width or custom breaks), `findInterval()` (integer bin index), ggplot2's `cut_number()`/`cut_interval()`/`cut_width()` (equal-count/equal-width), `discretize()` (arules), and `table()` to count after binning.\n\n```r\nx <- c(12, 15, 18, 22, 25, 31, 44, 51)\nbins <- cut(x, breaks = c(0, 20, 40, 60), labels = c(\"low\", \"medium\", \"high\"))\ntable(bins)\n```\n\n## Four summarizing functions with examples\n\n```r\nx <- c(4, 8, 15, 16, 23, 42)\nmean(x)    # 18\nmedian(x)  # 15.5\nsd(x)      # 13.7\nsummary(x) # min, quartiles, median, mean, max\ntable(c(\"a\", \"b\", \"a\"))   # frequency counts\n```\n\n`aggregate(mpg ~ cyl, data = mtcars, mean)` or `dplyr::summarise()` apply summaries by group.\n\n## Missing values in R: finding, importance and handling\n\n```r\nis.na(x)                # find\nanyNA(x)\ncolSums(is.na(df))\ncomplete.cases(df)\n\nna.omit(df)             # delete\nmean(x, na.rm = TRUE)    # ignore\ndf[[\"col\"]][is.na(df[[\"col\"]])] <- median(df[[\"col\"]], na.rm = TRUE)  # impute\n```\n\nImportance: many R functions return `NA` when any input is missing; models may silently drop rows; missingness can bias estimates if ignored. Handlers range from deletion to mean/median imputation, interpolation (`zoo::na.approx`) and multiple imputation (`mice`).\n\n## Sorting in R\n\n```r\nsort(x)                                       # values\norder(x)                                      # indices that sort x\ndf[order(df[[\"score\"]], decreasing = TRUE), ]  # sort a data frame\n# dplyr:\n# arrange(df, desc(score))\n```\n\n`order()` is the key function for data frames: it returns the row order, which is then used to index the frame. Multiple keys are given as `order(df[[\"year\"]], df[[\"sales\"]])`, and `na.last` controls where missing values go.",
+   "old_answer_part": "## Binning data and the functions used for it\n\nBinning groups a numeric variable into intervals. Main functions: `cut()` (equal-width or custom breaks), `findInterval()` (integer bin index), ggplot2's `cut_number()`/`cut_interval()`/`cut_width()` (equal-count/equal-width), `discretize()` (arules), and `table()` to count after binning.\n\n```r\nx <- c(12, 15, 18, 22, 25, 31, 44, 51)\nbins <- cut(x, breaks = c(0, 20, 40, 60), labels = c(\"low\", \"medium\", \"high\"))\ntable(bins)\n```\n\n## Four summarizing functions with examples\n\n```r\nx <- c(4, 8, 15, 16, 23, 42)\nmean(x)    # 18\nmedian(x)  # 15.5\nsd(x)      # 13.7\nsummary(x) # min, quartiles, median, mean, max\ntable(c(\"a\", \"b\", \"a\"))   # frequency counts\n```\n\n`aggregate(mpg ~ cyl, data = mtcars, mean)` or `dplyr::summarise()` apply summaries by group.",
+   "new_answer_part": "## Missing values in R: finding, importance and handling\n\n```r\nis.na(x)                # find\nanyNA(x)\ncolSums(is.na(df))\ncomplete.cases(df)\n\nna.omit(df)             # delete\nmean(x, na.rm = TRUE)    # ignore\ndf[[\"col\"]][is.na(df[[\"col\"]])] <- median(df[[\"col\"]], na.rm = TRUE)  # impute\n```\n\nImportance: many R functions return `NA` when any input is missing; models may silently drop rows; missingness can bias estimates if ignored. Handlers range from deletion to mean/median imputation, interpolation (`zoo::na.approx`) and multiple imputation (`mice`).\n\n## Sorting in R\n\n```r\nsort(x)                                       # values\norder(x)                                      # indices that sort x\ndf[order(df[[\"score\"]], decreasing = TRUE), ]  # sort a data frame\n# dplyr:\n# arrange(df, desc(score))\n```\n\n`order()` is the key function for data frames: it returns the row order, which is then used to index the frame. Multiple keys are given as `order(df[[\"year\"]], df[[\"sales\"]])`, and `na.last` controls where missing values go.",
+   "old_question_text": "What is binning, and what are the different functions used for binning data. Explain any four summarizing functions in R with appropriate example programs",
+   "new_question_text": "Dealing with missing values is an important part of data preprocessing and analysis in R. How we could find the missing values in R, what is its importance and how we could handle the missing data in R Explain sorting in R programming. With suitable example explain how sorting is done in data frame.",
+   "new_question_number": "14"
+  },
+  {
+   "question": {
+    "id": 25286,
+    "paper_id": 1576,
+    "section": "Part B",
+    "question_number": "17",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Explain Lattice Graphics in R, its working mechanism, and provide a suitable programming example. Write an R program to create a barplot for a given dataset. Discuss the importance of ggplot2. Write a R prograrn and explain how to create a Pie Chart.",
+    "marks": null,
+    "module_number": 4,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "6ed22fb2498c6f65c7d0ed4a7ef0ed38f5d312642ab6ede4116170a7253f6ab4",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.218617+00:00"
+   },
+   "answer": {
+    "id": 11409,
+    "question_id": 25286,
+    "content_md": "## Lattice Graphics in R\n\nLattice produces multi-panel \"trellis\" plots. A high-level call (e.g., `xyplot`) returns a trellis object that is printed to draw it.\n\n```r\nlibrary(lattice)\nxyplot(mpg ~ hp | factor(cyl), data = mtcars,\n       layout = c(3, 1), type = c(\"p\", \"g\"),\n       main = \"MPG vs HP by cylinders\",\n       xlab = \"Horsepower\", ylab = \"MPG\",\n       panel = function(x, y, ...) {\n         panel.xyplot(x, y, ...)\n         panel.loess(x, y, col = \"red\")\n       })\n```\n\nWorking mechanism: lattice functions build a trellis object from the formula `y ~ x | conditioning`, split the data by the conditioning variable(s), draw each panel with the `panel` function, and add strips, axes and keys. Unlike base graphics, drawing happens when the object is printed, and settings are controlled with `trellis.par.set` rather than `par`.\n\n## Barplot for a dataset\n\n```r\ncounts <- table(mtcars[[\"cyl\"]])\nbarplot(counts, col = c(\"red\", \"green\", \"blue\"),\n        xlab = \"Cylinders\", ylab = \"Number of cars\", main = \"Cars by cylinders\")\n\nmean_mpg <- tapply(mtcars[[\"mpg\"]], mtcars[[\"cyl\"]], mean)\nbarplot(mean_mpg, beside = TRUE, legend.text = names(mean_mpg))\n```\n\n## Importance of ggplot2\n\nggplot2 implements the grammar of graphics: data are mapped to aesthetics (`aes`) and composed with layers (`geom_*`), scales, facets and themes. Benefits: declarative readable code, automatic legends, consistent defaults, faceting for multi-panel views, a theme system and a large extension ecosystem (patchwork, plotly, sf). It has become the standard for reproducible, publication-quality graphics in R.\n\n## Pie chart program\n\n```r\nslices <- c(30, 25, 20, 15, 10)\nlabels <- c(\"A\", \"B\", \"C\", \"D\", \"E\")\npie(slices, labels = paste0(labels, \" (\", slices, \"%)\"),\n    col = rainbow(length(slices)), main = \"Share by category\")\n```\n\n`pie()` draws one slice per value, sized proportionally to the total; `labels`, `col` and `main` control text, colours and title.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T16:57:10.92395+00:00"
+   },
+   "figures": [
+    {
+     "id": 25244,
+     "question_id": 25286,
+     "file_path": "/figures/snippets/paper-1576/q25286.png?v=1797663201",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "combined_answer": "## Lattice Graphics in R\n\nLattice produces multi-panel \"trellis\" plots. A high-level call (e.g., `xyplot`) returns a trellis object that is printed to draw it.\n\n```r\nlibrary(lattice)\nxyplot(mpg ~ hp | factor(cyl), data = mtcars,\n       layout = c(3, 1), type = c(\"p\", \"g\"),\n       main = \"MPG vs HP by cylinders\",\n       xlab = \"Horsepower\", ylab = \"MPG\",\n       panel = function(x, y, ...) {\n         panel.xyplot(x, y, ...)\n         panel.loess(x, y, col = \"red\")\n       })\n```\n\nWorking mechanism: lattice functions build a trellis object from the formula `y ~ x | conditioning`, split the data by the conditioning variable(s), draw each panel with the `panel` function, and add strips, axes and keys. Unlike base graphics, drawing happens when the object is printed, and settings are controlled with `trellis.par.set` rather than `par`.\n\n## Barplot for a dataset\n\n```r\ncounts <- table(mtcars[[\"cyl\"]])\nbarplot(counts, col = c(\"red\", \"green\", \"blue\"),\n        xlab = \"Cylinders\", ylab = \"Number of cars\", main = \"Cars by cylinders\")\n\nmean_mpg <- tapply(mtcars[[\"mpg\"]], mtcars[[\"cyl\"]], mean)\nbarplot(mean_mpg, beside = TRUE, legend.text = names(mean_mpg))\n```\n\n## Importance of ggplot2\n\nggplot2 implements the grammar of graphics: data are mapped to aesthetics (`aes`) and composed with layers (`geom_*`), scales, facets and themes. Benefits: declarative readable code, automatic legends, consistent defaults, faceting for multi-panel views, a theme system and a large extension ecosystem (patchwork, plotly, sf). It has become the standard for reproducible, publication-quality graphics in R.\n\n## Pie chart program\n\n```r\nslices <- c(30, 25, 20, 15, 10)\nlabels <- c(\"A\", \"B\", \"C\", \"D\", \"E\")\npie(slices, labels = paste0(labels, \" (\", slices, \"%)\"),\n    col = rainbow(length(slices)), main = \"Share by category\")\n```\n\n`pie()` draws one slice per value, sized proportionally to the total; `labels`, `col` and `main` control text, colours and title.",
+   "old_answer_part": "## Lattice Graphics in R\n\nLattice produces multi-panel \"trellis\" plots. A high-level call (e.g., `xyplot`) returns a trellis object that is printed to draw it.\n\n```r\nlibrary(lattice)\nxyplot(mpg ~ hp | factor(cyl), data = mtcars,\n       layout = c(3, 1), type = c(\"p\", \"g\"),\n       main = \"MPG vs HP by cylinders\",\n       xlab = \"Horsepower\", ylab = \"MPG\",\n       panel = function(x, y, ...) {\n         panel.xyplot(x, y, ...)\n         panel.loess(x, y, col = \"red\")\n       })\n```\n\nWorking mechanism: lattice functions build a trellis object from the formula `y ~ x | conditioning`, split the data by the conditioning variable(s), draw each panel with the `panel` function, and add strips, axes and keys. Unlike base graphics, drawing happens when the object is printed, and settings are controlled with `trellis.par.set` rather than `par`.\n\n## Barplot for a dataset\n\n```r\ncounts <- table(mtcars[[\"cyl\"]])\nbarplot(counts, col = c(\"red\", \"green\", \"blue\"),\n        xlab = \"Cylinders\", ylab = \"Number of cars\", main = \"Cars by cylinders\")\n\nmean_mpg <- tapply(mtcars[[\"mpg\"]], mtcars[[\"cyl\"]], mean)\nbarplot(mean_mpg, beside = TRUE, legend.text = names(mean_mpg))\n```",
+   "new_answer_part": "## Importance of ggplot2\n\nggplot2 implements the grammar of graphics: data are mapped to aesthetics (`aes`) and composed with layers (`geom_*`), scales, facets and themes. Benefits: declarative readable code, automatic legends, consistent defaults, faceting for multi-panel views, a theme system and a large extension ecosystem (patchwork, plotly, sf). It has become the standard for reproducible, publication-quality graphics in R.\n\n## Pie chart program\n\n```r\nslices <- c(30, 25, 20, 15, 10)\nlabels <- c(\"A\", \"B\", \"C\", \"D\", \"E\")\npie(slices, labels = paste0(labels, \" (\", slices, \"%)\"),\n    col = rainbow(length(slices)), main = \"Share by category\")\n```\n\n`pie()` draws one slice per value, sized proportionally to the total; `labels`, `col` and `main` control text, colours and title.",
+   "old_question_text": "Explain Lattice Graphics in R, its working mechanism, and provide a suitable programming example. Write an R program to create a barplot for a given dataset.",
+   "new_question_text": "Discuss the importance of ggplot2. Write a R prograrn and explain how to create a Pie Chart.",
+   "new_question_number": "18"
+  }
+ ]
+}

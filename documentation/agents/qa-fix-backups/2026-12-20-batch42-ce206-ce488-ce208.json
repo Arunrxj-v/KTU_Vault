@@ -1,0 +1,109 @@
+{
+ "created_at": "2026-12-20T11:33:38.775730+00:00",
+ "description": "batch 42 split of CE206 row 2747 (5 b + 6 a), CE488 row 2757 (Part A Q1 a-Q3 b) and CE208 row 2785 (Q1 a + Q1 b)",
+ "rows": [
+  {
+   "question": {
+    "id": 2747,
+    "paper_id": 183,
+    "section": "Part B",
+    "question_number": "5",
+    "subquestion": "b",
+    "marks": 6,
+    "question_text": "Explain the geometric elements of a rectangular channel section. r a) The loss of energy head in a hydraulic jump in a rectangular channel is 4.25 m. (10) The Froude's number just before the jump is 7.50. Find lil ri::ft:{hi:-; (iv) Percentage loss of energy t \"uilAu\" to the jump",
+    "question_hash": "5b8bf4f73416408f89f8eb07738af48f708ba086cd50f7ca1d219944fe9383b5",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "semantic_cluster_id": null,
+    "review_flags": [
+     "marks_position_uncertain"
+    ]
+   },
+   "answer": {
+    "id": 2056,
+    "question_id": 2747,
+    "content_md": "## Geometric elements of a rectangular channel section\n\nFor a rectangular channel of bottom width b carrying water at depth y:\n- **Area of flow:** A = b y\n- **Wetted perimeter:** P = b + 2 y (bed plus two sides)\n- **Hydraulic radius:** R = A/P = b y/(b + 2y)\n- **Hydraulic depth (mean depth):** D = A/T = b y/b = y (top width T = b)\n- **Top width:** T = b\n- **Section factor for critical flow:** Zc = A sqrt(A/T) = b y^(3/2)\n- **Section factor for uniform flow:** Z = A R^(2/3)\n- **Aspect ratio:** b/y; the most economical section has b = 2y, giving R = y/2.\n\n## Hydraulic jump: sequent depths and energy loss\n\n**Given:** energy loss dE = 4.25 m; upstream Froude number F1 = 7.5.\n\n**Sequent depth ratio:**\nr = y2/y1 = 0.5 (sqrt(1 + 8 F1^2) - 1) = 0.5 (sqrt(1 + 450) - 1) = 0.5 (21.237 - 1) = 10.12\n\n**Energy loss formula:**\ndE = (y2 - y1)^3/(4 y1 y2) = y1 (r - 1)^3/(4 r) = y1 × 9.12^3/(40.47) = 18.75 y1\nHence y1 = 4.25/18.75 = 0.2267 m and y2 = 10.12 × 0.2267 = 2.294 m.\n\n**Specific energies:**\nV1 = F1 sqrt(g y1) = 7.5 × sqrt(2.224) = 11.19 m/s; E1 = y1 + V1^2/2g = 0.227 + 6.377 = 6.604 m\nE2 = E1 - dE = 2.354 m\n\n**Percentage loss of energy:**\n(dE/E1) × 100 = (4.25/6.604) × 100 = 64.4%\n\n**Result:** y1 = 0.227 m, y2 = 2.294 m, E1 = 6.60 m, E2 = 2.35 m, energy loss 64.4%.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": []
+   },
+   "versions": []
+  },
+  {
+   "question": {
+    "id": 2757,
+    "paper_id": 184,
+    "section": "Part A",
+    "question_number": "1",
+    "subquestion": null,
+    "marks": 20,
+    "question_text": "Marks I a) Difference between hazard and disaster. b) Explain the various reasons for the occurence of an earthquake. 2 a) Explain the different types of landslides. b) Discuss the various components of an environment. 3 a) Explain the term global warming and green house effect. b) What pre-disaster measures are taken to prevent loss of life due to an earthquake (10) hazard2",
+    "question_hash": "491a58d9e2370e92d2c339309a511c8d8f495dc8f5be52e7e9e2442594c7146b",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "semantic_cluster_id": null,
+    "review_flags": [
+     "question_number_inferred",
+     "marks_inferred_from_instructions"
+    ]
+   },
+   "answer": {
+    "id": 8053,
+    "question_id": 2757,
+    "content_md": "## 1 a) Hazard versus disaster\n\nA **hazard** is a potentially damaging natural or man-made event or phenomenon - e.g. an earthquake fault, a cyclone-prone coast, an industrial tank. It exists even when nobody is affected. A **disaster** is the actual disruption of society caused when a hazard strikes exposed and vulnerable people and exceeds their capacity to cope - it involves loss of life, damage and suffering. Thus hazard is a potential, disaster is a realised event: the same magnitude-6 earthquake causes a disaster in a poorly built town and only minor damage in a well-prepared one. Disaster risk = hazard × exposure × vulnerability ÷ capacity.\n\n## 1 b) Reasons for the occurrence of earthquakes\n\nEarthquakes occur when stored elastic strain energy in the Earth's crust is suddenly released. The main cause is plate tectonics: the lithosphere is divided into plates that move over the asthenosphere; at their boundaries (convergent, divergent, transform) friction locks the rocks while the plates continue to move, so elastic strain accumulates (the elastic-rebound theory). When the stress exceeds the rock strength, the fault slips, radiating seismic waves. Other causes: volcanic activity (magma movement), collapse of underground cavities (mining, karst), reservoir-induced seismicity from the weight of water, and human-induced seismic activity (fluid injection, fracking). Himalayan earthquakes - as in Kerala, which is far from plate boundary but has intraplate faults - occur along such faults.\n\n## 2 a) Types of landslides (mass movements)\n\nClassified by type of movement and material: **falls** (rock falls), **topples**, **slides** (rotational slump, translational rock or debris slide), **flows** (debris flow, mud flow, earth flow), and **lateral spreading**. They range from a few cubic metres to millions of cubic metres; in Kerala the debris flow/landslide in Idukki and Wayanad districts is the common hazard.\n\n## 2 b) Components of the environment\n\n**Biotic:** plants, animals, microorganisms (including humans). **Abiotic:** atmosphere, hydrosphere, lithosphere (rocks and soil), and the solar energy that drives it. **Cultural:** human-made settlements, institutions and social systems. These components interact through energy and nutrient cycles - the biosphere exchanges carbon with the atmosphere, water cycles between ocean, atmosphere and land, and society modifies all of them.\n\n## 3 a) Global warming and greenhouse effect\n\nThe **greenhouse effect** is the natural warming of the Earth's surface because greenhouse gases absorb outgoing infrared radiation and re-radiate it back. It keeps the Earth about 33 °C warmer than it would otherwise be, and is essential for life. **Global warming** is the amplification of this effect by human emissions (CO₂, CH₄, N₂O, CFCs) from fossil fuels, deforestation and agriculture, measured as the rise in global mean temperature - the observed climate change.\n\n## 3 b) Pre-disaster measures against earthquake hazard\n\n- Earthquake-resistant building design and retrofitting (ductile detailing per IS 1893/IS 13920);\n- Seismic zonation maps and land-use planning, banning construction on liquefaction-prone or fault-adjacent areas;\n- Public education, school drills, and \"Drop, Cover, Hold on\" training;\n- Emergency preparedness: first-aid kits, stockpiles, trained search-and-rescue teams, emergency communication;\n- Early-warning and rapid-response systems (sirens, automatic gas shut-off);\n- Insurance and micro-finance, and post-event shelter planning;\n- Monitoring and research on seismicity, and enforcement of building bylaws.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": []
+   },
+   "versions": []
+  },
+  {
+   "question": {
+    "id": 2785,
+    "paper_id": 186,
+    "section": "Part A",
+    "question_number": "1",
+    "subquestion": null,
+    "marks": 5,
+    "question_text": "Marks a) Define void ratio, porosity, degree of safuration, air content and percentage of air voids. b) List the major soil deposits in India and explain the properties of any 2 types of deposits.",
+    "question_hash": "7148621af66df15a749a3cb0855e8de0486620f05b1922f363190f72ba8da35a",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "needs_review",
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "semantic_cluster_id": null,
+    "review_flags": [
+     "question_number_inferred"
+    ]
+   },
+   "answer": {
+    "id": 5063,
+    "question_id": 2785,
+    "content_md": "## Phase definitions and major soil deposits of India\n\n**(a) Definitions**\n\n- **Void ratio:** e = Vv/Vs, the volume of voids per unit volume of solids.\n- **Porosity:** n = Vv/V = e/(1 + e), the volume of voids as a fraction of the total volume.\n- **Degree of saturation:** S = Vw/Vv, the water volume as a fraction of the void volume (0-100%).\n- **Air content:** a_c = Va/Vv = 1 - S, the air volume as a fraction of the void volume.\n- **Percentage air voids:** n_a = Va/V = n(1 - S), the air volume as a fraction of the total volume.\n\n**(b) Major soil deposits of India**\n\n1. **Alluvial deposits** - the Indo-Gangetic plain, the deltas and the coastal plains.\n2. **Black cotton soils** - the Deccan trap region (Maharashtra, MP, Gujarat, Andhra, Karnataka).\n3. **Laterite soils** - the Western Ghats, Kerala, Karnataka, Tamil Nadu.\n4. **Red soils** - Tamil Nadu, Karnataka, Andhra, Odisha.\n5. **Desert (aeolian) soils** - Rajasthan and Gujarat.\n6. **Mountain and glacial soils** - the Himalaya.\n7. **Marine deposits** - the coastal belts.\n8. **Peaty and organic soils** - Kerala (Kuttanad), Tamil Nadu, the Sundarbans.\n\n**Two explained:**\n\n- **Alluvial deposits:** transported by rivers, generally fine to medium sands with silts and clays, loose to medium dense, often stratified and highly permeable in the sand layers; they can liquefy when saturated and loose, and settlement problems are common in the deltaic clays. They are generally good agricultural soils but need care for foundations.\n- **Black cotton soils (expansive clays):** dark residual soils of high montmorillonite content, with high liquid limit and plasticity, high swelling and shrinkage on wetting and drying, low permeability and low bearing capacity when wet. They cause severe cracking of pavements and light structures, so under-reamed piles and raft foundations with a cushion are often used.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": []
+   },
+   "versions": []
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-20T10:32:21.354950+00:00",
+  "description": "batch 40 split of CE202 row 2683",
+  "rows": [
+    {
+      "question_id": 2683,
+      "question_text": "Marks I a) Write the steps in the analysis of determinate truss by the 'method of sections', indicating the conditions for selection of section. b) Analyse the truss shown in Fig.l and tabulate the member forces.",
+      "question_number": "1",
+      "subquestion": null,
+      "section": "Part A",
+      "marks": 5,
+      "question_hash": "8bf5723b1e357ff9d1612a96f1884cea2f4e9f54b006e5285b9a225e4e22fb56",
+      "answer_id": 6308,
+      "answer_content_md": "### (a) Method of sections - steps and selection of the section\n1. Check determinacy (`m + r = 2j`) and compute the reactions.\n2. Choose a section line that cuts the members whose forces are wanted.\n3. Ensure the section cuts **at most three** members (only three equilibrium equations are available), and preferably members that are neither all concurrent nor all parallel.\n4. Consider one part of the truss as a free body; replace the cut members by axial forces assumed tensile (away from the cut).\n5. Apply `\u03a3Fx = 0`, `\u03a3Fy = 0`, `\u03a3M = 0`. To obtain one force directly, take moments about the intersection of the other two, or resolve perpendicular to two of them.\n6. Repeat at other sections; check the results with a joint.\n7. Tabulate the member forces (positive = tension, negative = compression).\n\n**Conditions for choosing the section:** cut no more than three members; prefer a cut where two of the cut members meet at a convenient point (or are parallel); make the cut pass through the wanted member; the section may be vertical, inclined or curved, as long as it completely divides the truss.\n\n### (b) Truss in Fig. 1 (figure not extracted)\nThe figure with the truss geometry and loads was not available, so the member forces cannot be tabulated. The procedure is the one above (or the method of joints) and the table has the form:\n\n| Member | L (m) | Force (kN) | Nature |\n|---|---|---|---|\n| ... | ... | ... | Tension/Compression |\n\nOnce Fig. 1 is available, the reactions are found first, then each wanted member by an appropriate three-member cut."
+    }
+  ]
+}

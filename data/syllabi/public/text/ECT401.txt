@@ -1,0 +1,351 @@
+SEMESTER S6 
+MICROWAVES & ANTENNAS 
+Course Code 
+PCECT602 
+ 
+CIE Marks 
+40 
+Teaching Hours/Week 
+(L: T:P: R) 
+3:0:0:0 
+ESE Marks 
+60 
+Credits 
+3 
+Exam Hours 
+2 Hrs. 30 Min. 
+Prerequisites (if any) 
+Electromagnetics 
+(PCECT501) 
+Course Type 
+Theory 
+ 
+Course Objectives: 
+1. To gain knowledge on the basic parameters, types and design of antennas 
+2. To gain an insight into the principles of operations of microwave sources, hybrid circuits and 
+semiconductor devices. 
+SYLLABUS 
+Module 
+No. 
+Syllabus Description 
+Contact 
+Hours 
+1 
+Microwaves: Electromagnetic spectrum, Frequency Bands, Features of 
+microwaves, advantages & disadvantages, Applications, Atmospheric 
+propagation effects. 
+Cavity Resonator: TE and TM modes in waveguides (Review only)- 
+Rectangular Cavity Resonator- Resonance frequency, Q factor, Excitation 
+and Tuning, Re-entrant cavity. 
+Microwave Hybrid Circuits: E plane Tee, H plane Tee, Hybrid Tee, Hybrid 
+Ring, Two-hole directional coupler, Isolator, Circulator, Phase shifter, 
+Attenuator 
+Scattering parameters: Properties of S matrix, S matrix formulation of E 
+plane Tee, H plane Tee, Magic Tee, Directional coupler. 
+Microwave Semiconductor Devices: Principle of operation of Tunnel 
+diode, Gunn diode- Different modes. 
+ 
+9 
+2 
+Microwave tubes: Types, Structure and Principles of operation of  
+Two Cavity Klystron- Velocity Modulation, Bunching  
+ 
+9 
+Downloaded from KTUNOTES.LIVE
+
+ 
+ 
+Reflex Klystron- Velocity Modulation, Power output and efficiency 
+Traveling Wave Tube Amplifier- Slow wave structures, Helix TWT 
+amplification process. 
+Magnetron 
+Oscillator- 
+Cylindrical 
+magnetron, 
+Cyclotron 
+angular 
+frequency, 
+Microwave measurements: Measurement of Power, VSWR, frequency, 
+wavelength, insertion loss, impedance and attenuation; Basic concept of 
+Network Analyzer and Anechoic chamber 
+3 
+Antennas: 
+Definition, 
+Radiation 
+mechanism, 
+Polarisation, 
+Types, 
+Applications 
+Basic antenna parameters: Radiation Pattern, Radiation Power Density, 
+Radiation Intensity, Radiation resistance, Beamwidth, Directivity, Antenna 
+Efficiency, Gain, Beam Efficiency, Bandwidth, Input Impedance, Antenna 
+Radiation Efficiency, Effective aperture area, Effective height, Antenna 
+noise temperature 
+Reciprocity theorem, Helmholtz theorem, Duality Theorem (No proof 
+required) 
+Field, directivity and radiation resistance of a short dipole and half wave 
+dipole (far field derivation). 
+9 
+4 
+Antenna arrays: Field of two isotropic point sources, Principle of pattern 
+multiplication, Array factor, Linear arrays of ‘n’ isotropic point sources 
+with equal amplitude, Grating lobes, Design of Broadside and End fire 
+arrays, Phased array principle, Adaptive antenna array principle. 
+Broad band antennas: Log periodic antenna array – Principle and design 
+equations 
+Helical antenna: Design equations, modes 
+Micro strip Rectangular Patch Antennas -Design equations, important 
+feeding methods.  
+Horn antenna- Types, principles, expressions for E, H and gain (no 
+derivation required) 
+Parabolic dish antenna –Principle, Cassegrain feed, expression for E, H and 
+Gain without derivation, 
+ Mobile phone antenna – Inverted F antenna. 
+ 
+9 
+ 
+ 
+ 
+ 
+Downloaded from KTUNOTES.LIVE
+
+ 
+ 
+Course Assessment Method 
+(CIE: 40 marks, ESE: 60 marks) 
+ 
+Continuous Internal Evaluation Marks (CIE): 
+ 
+Attendance 
+Assignment/ 
+Microproject 
+Internal 
+Examination-1 
+(Written) 
+Internal 
+Examination- 2 
+(Written ) 
+Total 
+5 
+15 
+10 
+10 
+40 
+ 
+End Semester Examination Marks (ESE) 
+In Part A, all questions need to be answered and in Part B, each student can choose any one 
+full question out of two questions 
+Part A 
+Part B 
+Total
+● 2 Questions from each 
+module.  
+● Total of 8 Questions, each 
+carrying 3 marks 
+ 
+(8x3 =24 marks) 
+● Each question carries 9 marks.  
+● Two questions will be given from each module, out 
+of which 1 question should be answered.  
+● Each question can have a maximum of 3 sub 
+divisions.  
+(4x9 = 36 marks) 
+60 
+Course Outcomes (COs) 
+At the end of the course students should be able to:  
+Course Outcome 
+Bloom’s 
+Knowledge 
+Level (KL) 
+CO1 
+Explain the basic mechanism of operation of cavity resonator and 
+microwave sources 
+K2 
+CO2 
+Apply the S parameter theory to obtain the S matrices of various 
+microwave hybrid circuits 
+K3 
+CO3 
+Illustrate the basic concepts of antenna radiation antenna parameters 
+and their measurement techniques 
+K2 
+CO4 
+Design important broadband antennas and arrays 
+K3 
+Note: K1- Remember, K2- Understand, K3- Apply, K4- Analyse, K5- Evaluate, K6- Create 
+Downloaded from KTUNOTES.LIVE
+
+ 
+ 
+CO-PO Mapping Table (Mapping od Course Outcomes to Program Outcomes) 
+Note: 1: Slight (Low), 2: Moderate (Medium), 3: Substantial (High), -: No Correlation 
+Text Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition 
+and Year 
+1 
+Microwave Engineering, 
+Annapurna Das and Sisir 
+K Das 
+McGraw Hill 
+4th edition 
+2 
+Microwave Devices & Circuits, 
+Samuel Y Liao, 
+Pearson Education 
+3rd edition 
+3 
+Antennas for all Applications, 
+John D. 
+Krauss,Marhefka,Khan 
+Tata McGraw Hill 
+4th edition 
+4 
+Antennas and Wave 
+Propagation 
+G S N Raju 
+Pearson Education 
+3rd edition 
+ 
+Reference Books 
+Sl. No 
+Title of the Book 
+Name of the Author/s 
+Name of the 
+Publisher 
+Edition 
+and Year 
+1 
+Electromagnetic Waves and 
+Radiating Systems 
+Jordan and Balmain, E 
+Pearson Education 
+2nd edition 
+2 
+Concepts & Applications of 
+Microwave Engineering 
+Sanjay Kumar Saurabh 
+Shukla 
+PHI 
+2014 
+3 
+Microwave Engineering 
+R.S.Rao 
+PHI 
+2nd edition 
+2015 
+4 
+Antennas and Wave 
+Propagation 
+R L yadava 
+PHI 
+2nd edition 
+5 
+Microwave Engineering: 
+Fundamentals, Design and 
+Applications 
+Subal Kar 
+Universities press 
+2022 
+ 
+ 
+PO1 
+PO2 
+PO3 
+PO4 
+PO5 
+PO6 
+PO7 
+PO8 
+PO9 
+PO10
+PO11
+PO12
+CO1 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+CO2 
+3 
+3 
+3 
+2 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+CO3 
+3 
+ 
+ 
+2 
+2 
+1 
+ 
+ 
+ 
+ 
+ 
+2 
+CO4 
+3 
+3 
+3 
+2 
+2 
+1 
+ 
+ 
+ 
+ 
+ 
+2 
+Downloaded from KTUNOTES.LIVE
+
+ 
+ 
+Video Links (NPTEL, SWAYAM…) 
+Module 
+No. 
+Link ID 
+1 
+https://youtu.be/I2OxOOmE0h8 
+2 
+https://youtu.be/NW1NXoM4q5c 
+3 
+https://youtu.be/h51mFbIgZRI 
+4 
+https://youtu.be/t-AP3ya8Pao 
+Downloaded from KTUNOTES.LIVE
+
+website for more  materials 
+OUR TELEGRAM CHANNEL 
+for notes and discussion and updates 
+SCAN THE QR CODES
+KTUNOTES.LIVE
+2024 SCHEME
+For WhatsApp group 
+join our WhatsApp group 
+get into our website 
+CLICK THE LOGO TO JOIN  
+OUR WHATSAPP GROUP 
+for note updates and notifications 
+OUR WEBSITE 
+get in and download all 2024 materials

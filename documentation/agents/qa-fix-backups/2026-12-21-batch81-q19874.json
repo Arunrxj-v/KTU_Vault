@@ -1,0 +1,50 @@
+{
+  "question": {
+    "id": 19874,
+    "paper_id": 1272,
+    "section": "Part B",
+    "question_number": "12",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": ". Discuss the various material handling cost components and explain how this cost (8) can be minimised. l3 a) List four maintenance related material handling issues observed in industries .",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "marks_missing"
+    ],
+    "question_hash": "3dd7d5280a24c42f54e499fe6fe4814c3172b7ac6783c11c3f8d8233d42d8424",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:58:43.308941+00:00"
+  },
+  "answer": {
+    "id": 20599,
+    "question_id": 19874,
+    "content_md": "## Material handling cost components and their minimisation\n\n**Cost components**\n\n- **Capital cost** - purchase price of equipment, installation and commissioning; interest on the investment.\n- **Depreciation, insurance and taxes** - fixed overheads spread over the equipment life.\n- **Operating costs** - wages of operators and maintenance staff, fuel, electricity, lubricants and consumables.\n- **Maintenance and repair cost** - preventive maintenance, spares and breakdown repairs.\n- **Space cost of handling and storage areas**, including racks and aisles.\n- **Cost of inefficiency** - delays, idle labour and machines, product damage, accidents, lost inventory accuracy, energy waste.\n- **Disposal/salvage value** at the end of life.\n\n**How the cost can be minimised**\n\n1. Select equipment that fits the load, distance and throughput (avoid over-sizing).\n2. Improve layout so that travel distances and handling operations are minimised (flow analysis, SLP).\n3. Standardise unit loads and containers (pallets, bins) so one device handles many products.\n4. Maximise equipment utilisation and schedule handling work to avoid idle time.\n5. Follow preventive maintenance to avoid expensive breakdowns and extend life.\n6. Train operators to reduce damage and accidents.\n7. Use life-cycle costing when comparing manual, powered, and automated alternatives.\n8. Eliminate unnecessary moves (the best handling is no handling).\n\n**Four maintenance-related issues seen in industry**\n\n- Worn conveyor belts and misaligned idlers,\n- Bearing/seal failures and hydraulic oil leaks,\n- Brake and clutch wear on trucks and cranes,\n- Frayed wire ropes, worn chains and hooks needing replacement.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18 23:02:05.772756+00:00"
+  },
+  "figures": [
+    {
+      "id": 19832,
+      "question_id": 19874,
+      "file_path": "/figures/snippets/paper-1272/q19874.png?v=1797663135",
+      "caption": "Original question paper snippet (page 2)",
+      "kind": "snippet",
+      "source_page": 2,
+      "verification_status": "auto_cropped"
+    }
+  ],
+  "answer_versions": []
+}

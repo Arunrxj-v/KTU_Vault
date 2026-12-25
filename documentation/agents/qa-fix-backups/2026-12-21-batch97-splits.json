@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-12-21T15:01:38.422614+00:00",
+  "splits": [
+    {
+      "question_id": 21259,
+      "answer_id": 22047,
+      "old_question_number": "14",
+      "old_subquestion": "b",
+      "old_marks": null,
+      "old_prompt_version": "authored-v1",
+      "head_text": "Explain the point by point method and average lumen method for designing the lighting systems.",
+      "head_marks": 8,
+      "head_answer_len": 1230,
+      "new_rows": [
+        {
+          "new_question_id": 27382,
+          "new_answer_id": 26982,
+          "new_figure_id": 29525,
+          "qno": "15",
+          "sub": "a",
+          "marks": 6,
+          "answer_len": 883
+        }
+      ]
+    }
+  ]
+}

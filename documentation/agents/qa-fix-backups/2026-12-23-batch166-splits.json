@@ -1,0 +1,361 @@
+{
+ "batch": 166,
+ "date": "2026-12-23",
+ "splits": [
+  {
+   "question": {
+    "id": 26514,
+    "paper_id": 1632,
+    "section": "Part B",
+    "question_number": "14",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Implement the conversion of SR Flipflop to JK Flip flop Explain the operation of a master slave JK flip flop. Explain the operation of parallel in serial out shift register. Design a mod 5 asynchronous counter using JK flip flop. Show the timing diagram.",
+    "marks": null,
+    "module_number": 3,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+     "question_number_inferred"
+    ],
+    "question_hash": "ccd38317f75d931dd96933ba0ac5a46dcbca150df7fb8820d8d178fffc9a17ec",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.910003+00:00",
+    "answer_id": 25728,
+    "content_md": "## 1. Conversion of an SR flip-flop to a JK flip-flop\n\nThe SR flip-flop has\n\n$$Q^*=S+R'Q\\quad(SR=0)$$\n\nand the JK flip-flop has\n\n$$Q^*=JQ'+K'Q$$\n\nEquate the two by choosing\n\n$$S=JQ',\\qquad R=KQ$$\n\nThen $Q^*=JQ'+(KQ)'Q=JQ'+K'Q+Q'Q=JQ'+K'Q$ \u2713, and $S$ and $R$ can never both be 1.\n\n```\n J \u2500\u2500\u25b6\u250c\u2500\u2500\u2500\u2500\u2500\u2510\n      \u2502 AND \u2502\u2500\u2500\u25b6 S   \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n Q'\u2500\u2500\u25b6\u2514\u2500\u2500\u2500\u2500\u2500\u2518        \u2502  SR FF  \u2502\u2500\u2500\u25b6 Q\n K \u2500\u2500\u25b6\u250c\u2500\u2500\u2500\u2500\u2500\u2510        \u2502         \u2502\n      \u2502 AND \u2502\u2500\u2500\u25b6 R   \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n Q \u2500\u2500\u25b6\u2514\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n## 2. Master\u2013slave JK flip-flop\n\n```\n        \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510    \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n J \u2500\u2500\u2500\u2500\u25b6\u2502  Master JK \u2502\u2500\u2500\u2500\u25b6\u2502  Slave JK  \u2502\u2500\u2500\u2500\u25b6 Q\n K \u2500\u2500\u2500\u2500\u25b6\u2502            \u2502    \u2502            \u2502\n CLK \u2500\u2500\u25b6\u2502 enable     \u2502    \u2502 enable     \u2502\u25c0\u2500\u2500 CLK' (inverted)\n        \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518    \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n**Operation:** when CLK = 1 the master is enabled and samples J and K; the slave is disabled and holds its old value. When CLK goes to 0 the master holds what it sampled and the slave is enabled, copying the master's state to the output. The output therefore changes only on the **falling edge** of the clock.\n\n**Race-around elimination:** a simple JK flip-flop with J = K = 1 can toggle many times during one wide clock pulse, ending in an unpredictable state. In the master\u2013slave version the master samples once while CLK is high; the slave only updates during the low phase, so the output changes at most once per clock period. (A pulse narrower than the propagation delay is still required.)\n\n## 3. Parallel-in serial-out (PISO) shift register\n\n```\n        \u250c\u2500\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2500\u2510\n D3 \u2500\u2500\u2500\u25b6\u2502     \u2502   \u2502     \u2502   \u2502     \u2502   \u2502     \u2502\n D2 \u2500\u2500\u2500\u25b6\u2502 MUX \u2502\u2500\u2500\u25b6\u2502 DFF \u2502\u2500\u2500\u25b6\u2502 DFF \u2502\u2500\u2500\u25b6\u2502 DFF \u2502\u2500\u2500\u25b6 Serial out\n D1 \u2500\u2500\u2500\u25b6\u2502     \u2502   \u2502     \u2502   \u2502     \u2502   \u2502     \u2502\n D0 \u2500\u2500\u2500\u25b6\u2514\u2500\u2500\u2500\u2500\u2500\u2518   \u2514\u2500\u2500\u2500\u2500\u2500\u2518   \u2514\u2500\u2500\u2500\u2500\u2500\u2518   \u2514\u2500\u2500\u2500\u2500\u2500\u2518\n         SH/LD \u2500\u2500\u2500\u25b6 (all)\n```\n\n**Operation:** with SH/LD = 0 (load), all $D_3\\dots D_0$ bits are loaded into the four flip-flops in parallel. With SH/LD = 1 (shift), each flip-flop takes the value of its left neighbour on every clock, so the word leaves the last flip-flop one bit per clock.\n\nExample for the word 1011 ($Q_3Q_2Q_1Q_0$, shift right, output $Q_0$):\n\n| Clock | $Q_3Q_2Q_1Q_0$ | Serial out |\n|---|---|---|\n| Load | 1 0 1 1 | 1 |\n| 1 | 0 1 0 1 | 1 |\n| 2 | 0 0 1 0 | 0 |\n| 3 | 0 0 0 1 | 1 |\n| 4 | 0 0 0 0 | 0 |\n\nThe output sequence 1,1,0,1 reproduces the loaded word LSB first.\n\n## 4. Mod-5 asynchronous counter using JK flip-flops\n\nThree JK flip-flops in toggle mode ($J=K=1$), connected as a ripple counter: CLK to FF0, $Q_0$ to FF1, $Q_1$ to FF2 (falling-edge triggering). The counter is cleared asynchronously when it reaches 101:\n\n$$\\text{CLR}=\\overline{Q_2Q_0}$$\n\n```\n CLK \u2500\u2500\u25b6\u250c\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2510\n        \u2502FF0 \u2502\u2500\u2500\u25b6\u2502FF1 \u2502\u2500\u2500\u25b6\u2502FF2 \u2502\n        \u2502J=K=1    \u2502J=K=1    \u2502J=K=1\n        \u2514\u2500\u2500\u2500\u2500\u2518Q0 \u2514\u2500\u2500\u2500\u2500\u2518Q1 \u2514\u2500\u2500\u2500\u2500\u2518Q2\n                                  \u2502\n        Q2 \u2500\u2500\u25b6\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2510             \u2502\n        Q0 \u2500\u2500\u25b6\u2502 NAND \u2502\u2500\u2500\u25b6 CLR \u25c0\u2500\u2500\u2500\u2518 (to all FFs)\n              \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n| Clock | $Q_2Q_1Q_0$ | Count | Remark |\n|---|---|---|---|\n| 0 | 000 | 0 | |\n| 1 | 001 | 1 | |\n| 2 | 010 | 2 | |\n| 3 | 011 | 3 | |\n| 4 | 100 | 4 | |\n| 5 | 101 | 5 | cleared to 000 |\n\n```\n CLK \u2500\u2510\u250c\u2500\u2510\u250c\u2500\u2510\u250c\u2500\u2510\u250c\u2500\u2510\u250c\u2500\n      \u2514\u2518 \u2514\u2518 \u2514\u2518 \u2514\u2518 \u2514\u2518\n Q0 \u2500\u2500\u2500\u2510 \u250c\u2500\u2510 \u250c\u2500\u2510 \u250c\u2500\n       \u2514\u2500\u2518 \u2514\u2500\u2518 \u2514\u2500\u2518\n Q1 \u2500\u2500\u2500\u2500\u2500\u2510 \u250c\u2500\u2500\u2500\u2510 \u250c\u2500\u2500\n         \u2514\u2500\u2518   \u2514\u2500\u2518\n Q2 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510 \u250c\u2500\u2500\u2500\u2500\n             \u2514\u2500\u2518\n count 0  1  2  3  4  (5\u21920)\n```\n\nThe state 101 exists only for the short clearing delay, giving the sequence 000\u2013001\u2013010\u2013011\u2013100 (mod-5).",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T01:46:23.215375+00:00"
+   },
+   "keep": {
+    "text": "Implement the conversion of SR Flipflop to JK Flip flop.",
+    "num": "15",
+    "sub": "a",
+    "marks": 7
+   },
+   "keep_part": "## 1. Conversion of an SR flip-flop to a JK flip-flop\n\nThe SR flip-flop has\n\n$$Q^*=S+R'Q\\quad(SR=0)$$\n\nand the JK flip-flop has\n\n$$Q^*=JQ'+K'Q$$\n\nEquate the two by choosing\n\n$$S=JQ',\\qquad R=KQ$$\n\nThen $Q^*=JQ'+(KQ)'Q=JQ'+K'Q+Q'Q=JQ'+K'Q$ \u2713, and $S$ and $R$ can never both be 1.\n\n```\n J \u2500\u2500\u25b6\u250c\u2500\u2500\u2500\u2500\u2500\u2510\n      \u2502 AND \u2502\u2500\u2500\u25b6 S   \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n Q'\u2500\u2500\u25b6\u2514\u2500\u2500\u2500\u2500\u2500\u2518        \u2502  SR FF  \u2502\u2500\u2500\u25b6 Q\n K \u2500\u2500\u25b6\u250c\u2500\u2500\u2500\u2500\u2500\u2510        \u2502         \u2502\n      \u2502 AND \u2502\u2500\u2500\u25b6 R   \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n Q \u2500\u2500\u25b6\u2514\u2500\u2500\u2500\u2500\u2500\u2518\n```",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## 2. Master\u2013slave JK flip-flop",
+      "num": "15",
+      "sub": "b",
+      "marks": 7,
+      "text": "Explain the operation of a master slave JK flip flop."
+     },
+     "content": "## 2. Master\u2013slave JK flip-flop\n\n```\n        \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510    \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n J \u2500\u2500\u2500\u2500\u25b6\u2502  Master JK \u2502\u2500\u2500\u2500\u25b6\u2502  Slave JK  \u2502\u2500\u2500\u2500\u25b6 Q\n K \u2500\u2500\u2500\u2500\u25b6\u2502            \u2502    \u2502            \u2502\n CLK \u2500\u2500\u25b6\u2502 enable     \u2502    \u2502 enable     \u2502\u25c0\u2500\u2500 CLK' (inverted)\n        \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518    \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n**Operation:** when CLK = 1 the master is enabled and samples J and K; the slave is disabled and holds its old value. When CLK goes to 0 the master holds what it sampled and the slave is enabled, copying the master's state to the output. The output therefore changes only on the **falling edge** of the clock.\n\n**Race-around elimination:** a simple JK flip-flop with J = K = 1 can toggle many times during one wide clock pulse, ending in an unpredictable state. In the master\u2013slave version the master samples once while CLK is high; the slave only updates during the low phase, so the output changes at most once per clock period. (A pulse narrower than the propagation delay is still required.)\n"
+    },
+    {
+     "meta": {
+      "marker": "## 3. Parallel-in serial-out (PISO) shift register",
+      "num": "16",
+      "sub": "a",
+      "marks": 7,
+      "text": "Explain the operation of parallel in serial out shift register."
+     },
+     "content": "## 3. Parallel-in serial-out (PISO) shift register\n\n```\n        \u250c\u2500\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2500\u2510\n D3 \u2500\u2500\u2500\u25b6\u2502     \u2502   \u2502     \u2502   \u2502     \u2502   \u2502     \u2502\n D2 \u2500\u2500\u2500\u25b6\u2502 MUX \u2502\u2500\u2500\u25b6\u2502 DFF \u2502\u2500\u2500\u25b6\u2502 DFF \u2502\u2500\u2500\u25b6\u2502 DFF \u2502\u2500\u2500\u25b6 Serial out\n D1 \u2500\u2500\u2500\u25b6\u2502     \u2502   \u2502     \u2502   \u2502     \u2502   \u2502     \u2502\n D0 \u2500\u2500\u2500\u25b6\u2514\u2500\u2500\u2500\u2500\u2500\u2518   \u2514\u2500\u2500\u2500\u2500\u2500\u2518   \u2514\u2500\u2500\u2500\u2500\u2500\u2518   \u2514\u2500\u2500\u2500\u2500\u2500\u2518\n         SH/LD \u2500\u2500\u2500\u25b6 (all)\n```\n\n**Operation:** with SH/LD = 0 (load), all $D_3\\dots D_0$ bits are loaded into the four flip-flops in parallel. With SH/LD = 1 (shift), each flip-flop takes the value of its left neighbour on every clock, so the word leaves the last flip-flop one bit per clock.\n\nExample for the word 1011 ($Q_3Q_2Q_1Q_0$, shift right, output $Q_0$):\n\n| Clock | $Q_3Q_2Q_1Q_0$ | Serial out |\n|---|---|---|\n| Load | 1 0 1 1 | 1 |\n| 1 | 0 1 0 1 | 1 |\n| 2 | 0 0 1 0 | 0 |\n| 3 | 0 0 0 1 | 1 |\n| 4 | 0 0 0 0 | 0 |\n\nThe output sequence 1,1,0,1 reproduces the loaded word LSB first.\n"
+    },
+    {
+     "meta": {
+      "marker": "## 4. Mod-5 asynchronous counter using JK flip-flops",
+      "num": "16",
+      "sub": "b",
+      "marks": 7,
+      "text": "Design a mod 5 asynchronous counter using JK flip flop. Show the timing diagram."
+     },
+     "content": "## 4. Mod-5 asynchronous counter using JK flip-flops\n\nThree JK flip-flops in toggle mode ($J=K=1$), connected as a ripple counter: CLK to FF0, $Q_0$ to FF1, $Q_1$ to FF2 (falling-edge triggering). The counter is cleared asynchronously when it reaches 101:\n\n$$\\text{CLR}=\\overline{Q_2Q_0}$$\n\n```\n CLK \u2500\u2500\u25b6\u250c\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2510   \u250c\u2500\u2500\u2500\u2500\u2510\n        \u2502FF0 \u2502\u2500\u2500\u25b6\u2502FF1 \u2502\u2500\u2500\u25b6\u2502FF2 \u2502\n        \u2502J=K=1    \u2502J=K=1    \u2502J=K=1\n        \u2514\u2500\u2500\u2500\u2500\u2518Q0 \u2514\u2500\u2500\u2500\u2500\u2518Q1 \u2514\u2500\u2500\u2500\u2500\u2518Q2\n                                  \u2502\n        Q2 \u2500\u2500\u25b6\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2510             \u2502\n        Q0 \u2500\u2500\u25b6\u2502 NAND \u2502\u2500\u2500\u25b6 CLR \u25c0\u2500\u2500\u2500\u2518 (to all FFs)\n              \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n| Clock | $Q_2Q_1Q_0$ | Count | Remark |\n|---|---|---|---|\n| 0 | 000 | 0 | |\n| 1 | 001 | 1 | |\n| 2 | 010 | 2 | |\n| 3 | 011 | 3 | |\n| 4 | 100 | 4 | |\n| 5 | 101 | 5 | cleared to 000 |\n\n```\n CLK \u2500\u2510\u250c\u2500\u2510\u250c\u2500\u2510\u250c\u2500\u2510\u250c\u2500\u2510\u250c\u2500\n      \u2514\u2518 \u2514\u2518 \u2514\u2518 \u2514\u2518 \u2514\u2518\n Q0 \u2500\u2500\u2500\u2510 \u250c\u2500\u2510 \u250c\u2500\u2510 \u250c\u2500\n       \u2514\u2500\u2518 \u2514\u2500\u2518 \u2514\u2500\u2518\n Q1 \u2500\u2500\u2500\u2500\u2500\u2510 \u250c\u2500\u2500\u2500\u2510 \u250c\u2500\u2500\n         \u2514\u2500\u2518   \u2514\u2500\u2518\n Q2 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510 \u250c\u2500\u2500\u2500\u2500\n             \u2514\u2500\u2518\n count 0  1  2  3  4  (5\u21920)\n```\n\nThe state 101 exists only for the short clearing delay, giving the sequence 000\u2013001\u2013010\u2013011\u2013100 (mod-5).\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26530,
+    "paper_id": 1633,
+    "section": "Part B",
+    "question_number": "26",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Compute the area by 1) Simpsons rule 2) Trapezoidal rule. Explain the procedure of horizontal angle measurement using theodolite. Explain the terms: Strength of Figure and Reduction to centre Two triangulation stations A and B are 60 Kms apart and have elevations 240 m and 280 m respectively. Find the minimum height of signal required at B so that the line of sight may not pass near the ground than 2 m. The intervening ground may be assumed to have a uniform elevation of200 m. Explain the significance of Satellite Stations",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "numerical",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "22f9aa1712c38ec97e9c567570ecc40cc26c816e3667dc873bc24f60bc66fb24",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.921514+00:00",
+    "answer_id": 6836,
+    "content_md": "This entry merges several questions; each is answered.\n\n## (a) Area by Simpson's and Trapezoidal Rules\n\nThe offsets are missing, so an illustrative table is used (spacing $h = 10$ m):\n\n| Chainage (m) | 0 | 10 | 20 | 30 | 40 | 50 | 60 |\n|---|---|---|---|---|---|---|---|\n| Offset (m) | 0 | 2.4 | 3.6 | 4.1 | 3.9 | 2.8 | 1.5 |\n\n**Trapezoidal rule:**\n\n$$\nA = h\\left[\\frac{o_1+o_n}{2} + o_2 + \\dots + o_{n-1}\\right] = 10[0.75 + 2.4+3.6+4.1+3.9+2.8] = 175.5\\ \\text{m}^2\n$$\n\n**Simpson's rule** (7 ordinates, 6 equal intervals):\n\n$$\nA = \\frac{h}{3}\\left[(o_1+o_7) + 4(o_2+o_4+o_6) + 2(o_3+o_5)\\right]\n$$\n\n$$\nA = \\frac{10}{3}\\left[1.5 + 4(2.4+4.1+2.8) + 2(3.6+3.9)\\right] = \\frac{10}{3}[1.5+37.2+15] = 179.0\\ \\text{m}^2\n$$\n\nSimpson's rule is more accurate for a curved boundary; it requires an odd number of ordinates.\n\n## (b) Horizontal Angle Measurement with a Theodolite\n\n1. Set up the theodolite at the station, centre it with the plumb bob, and level it with the foot screws.\n2. Focus the eye-piece and the object glass; set the horizontal circle roughly to zero on vernier A.\n3. With the upper clamp released, sight the first station, clamp, and fine-focus with the tangent screw.\n4. Read the two verniers A and B and record the angle.\n5. Release the upper clamp, turn to the second station, clamp, and read both verniers.\n6. The horizontal angle is the difference of the readings; the mean of the A and B readings eliminates the index error.\n7. Change the face and repeat; the mean of the faces is the final angle.\n8. For greater precision use the repetition method - the angle is accumulated several times and divided by the number of repetitions.\n\n## (c) Strength of Figure and Reduction to Centre\n\n**Strength of figure** measures how well a triangulation figure transmits errors into the computed sides. A figure is \"strong\" when its angles are close to 60\u00b0, the triangles are nearly equilateral, the number of computed sides needed is small, and the distances are short relative to the baseline. It is judged by the factor\n\n$$\nR = \\frac{D - C}{D}\n$$\n\nwhere $D$ is the number of observed directions and $C$ the number of conditions to be satisfied, together with the sum of the squared distance factors of the sides used.\n\n**Reduction to centre** is applied when the instrument must be set eccentrically at E instead of the station S. In the small triangle S-E-T (T is the target), with eccentric distance $e = SE$, distance $d = ET$ and the angle $\\alpha$ at E, the correction to the observed direction is\n\n$$\n\\delta = \\frac{e\\,\\sin\\alpha}{d}\\,\\rho\n$$\n\nwhere $\\rho = 206{,}265''$ if \u03b4 is in seconds. It is added to or subtracted from the observed angle depending on the side of the eccentric point. The corrections are computed for each observed direction and applied before the angles are adjusted.\n\n## (d) Minimum Height of Signal at B\n\n**Data:** A and B are 60 km apart, RL 240 m and 280 m; intervening ground RL 200 m; minimum clearance 2 m.\n\nLet the signal height at B be $h$, and take the line of sight from A at ground level. At distance $x$ km from A the elevation of the line of sight is\n\n$$\ny = 240 + (40+h)\\frac{x}{60}\n$$\n\nThe curvature and refraction correction at x is $c = 0.0673\\,x(60-x)$ metres. Requiring $y - 200 - c \\ge 2$:\n\n$$\n38 + \\frac{qx}{60} - 0.0673x(60-x) \\ge 0,\\qquad q = 40+h\n$$\n\nThe worst point is where the derivative vanishes, $x = 30 - 0.1238q$, which gives\n\n$$\n-22.57 + 0.5q - 0.0010315q^2 = 0 \\Rightarrow q^2 - 484.7q + 21{,}880 = 0\n$$\n\n$$\nq = \\frac{484.7 - 383.9}{2} = 50.4 \\Rightarrow h = 50.4 - 40 = 10.4\\ \\text{m}\n$$\n\nSo a signal about **10.4 m** high is needed at B (about 8 m if the instrument is 1.5 m above A's ground).\n\n## (e) Significance of Satellite Stations\n\nSatellite stations are secondary stations established close to a main triangulation station when the main station is inaccessible, unsuitable for an instrument, or obstructed. Observations are taken from the satellite station and the angles are reduced to the main station by the reduction-to-centre method. They are significant because they preserve the geometry of the main triangulation net while allowing practical observation, and they are used in hill triangulation and around obstacles.\n\n*The illustrative offsets are not the original data; the area formulas are applied to them to demonstrate the method.*",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T14:12:51.143787+00:00"
+   },
+   "keep": {
+    "text": "Compute the area by 1) Simpsons rule 2) Trapezoidal rule.",
+    "num": "4",
+    "sub": "a",
+    "marks": 8
+   },
+   "keep_part": "## (a) Area by Simpson's and Trapezoidal Rules\n\nThe offsets are missing, so an illustrative table is used (spacing $h = 10$ m):\n\n| Chainage (m) | 0 | 10 | 20 | 30 | 40 | 50 | 60 |\n|---|---|---|---|---|---|---|---|\n| Offset (m) | 0 | 2.4 | 3.6 | 4.1 | 3.9 | 2.8 | 1.5 |\n\n**Trapezoidal rule:**\n\n$$\nA = h\\left[\\frac{o_1+o_n}{2} + o_2 + \\dots + o_{n-1}\\right] = 10[0.75 + 2.4+3.6+4.1+3.9+2.8] = 175.5\\ \\text{m}^2\n$$\n\n**Simpson's rule** (7 ordinates, 6 equal intervals):\n\n$$\nA = \\frac{h}{3}\\left[(o_1+o_7) + 4(o_2+o_4+o_6) + 2(o_3+o_5)\\right]\n$$\n\n$$\nA = \\frac{10}{3}\\left[1.5 + 4(2.4+4.1+2.8) + 2(3.6+3.9)\\right] = \\frac{10}{3}[1.5+37.2+15] = 179.0\\ \\text{m}^2\n$$\n\nSimpson's rule is more accurate for a curved boundary; it requires an odd number of ordinates.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## (b) Horizontal Angle Measurement with a Theodolite",
+      "num": "4",
+      "sub": "b",
+      "marks": 7,
+      "text": "Explain the procedure of horizontal angle measurement using theodolite."
+     },
+     "content": "## (b) Horizontal Angle Measurement with a Theodolite\n\n1. Set up the theodolite at the station, centre it with the plumb bob, and level it with the foot screws.\n2. Focus the eye-piece and the object glass; set the horizontal circle roughly to zero on vernier A.\n3. With the upper clamp released, sight the first station, clamp, and fine-focus with the tangent screw.\n4. Read the two verniers A and B and record the angle.\n5. Release the upper clamp, turn to the second station, clamp, and read both verniers.\n6. The horizontal angle is the difference of the readings; the mean of the A and B readings eliminates the index error.\n7. Change the face and repeat; the mean of the faces is the final angle.\n8. For greater precision use the repetition method - the angle is accumulated several times and divided by the number of repetitions.\n"
+    },
+    {
+     "meta": {
+      "marker": "## (c) Strength of Figure and Reduction to Centre",
+      "num": "5",
+      "sub": "a",
+      "marks": 6,
+      "text": "Explain the terms: Strength of Figure and Reduction to centre"
+     },
+     "content": "## (c) Strength of Figure and Reduction to Centre\n\n**Strength of figure** measures how well a triangulation figure transmits errors into the computed sides. A figure is \"strong\" when its angles are close to 60\u00b0, the triangles are nearly equilateral, the number of computed sides needed is small, and the distances are short relative to the baseline. It is judged by the factor\n\n$$\nR = \\frac{D - C}{D}\n$$\n\nwhere $D$ is the number of observed directions and $C$ the number of conditions to be satisfied, together with the sum of the squared distance factors of the sides used.\n\n**Reduction to centre** is applied when the instrument must be set eccentrically at E instead of the station S. In the small triangle S-E-T (T is the target), with eccentric distance $e = SE$, distance $d = ET$ and the angle $\\alpha$ at E, the correction to the observed direction is\n\n$$\n\\delta = \\frac{e\\,\\sin\\alpha}{d}\\,\\rho\n$$\n\nwhere $\\rho = 206{,}265''$ if \u03b4 is in seconds. It is added to or subtracted from the observed angle depending on the side of the eccentric point. The corrections are computed for each observed direction and applied before the angles are adjusted.\n"
+    },
+    {
+     "meta": {
+      "marker": "## (d) Minimum Height of Signal at B",
+      "num": "5",
+      "sub": "b",
+      "marks": 9,
+      "text": "Two triangulation stations A and B are 60 Kms apart and have elevations 240 m and 280 m respectively. Find the minimum height of signal required at B so that the line of sight may not pass near the ground than 2 m. The intervening ground may be assumed to have a uniform elevation of 200 m."
+     },
+     "content": "## (d) Minimum Height of Signal at B\n\n**Data:** A and B are 60 km apart, RL 240 m and 280 m; intervening ground RL 200 m; minimum clearance 2 m.\n\nLet the signal height at B be $h$, and take the line of sight from A at ground level. At distance $x$ km from A the elevation of the line of sight is\n\n$$\ny = 240 + (40+h)\\frac{x}{60}\n$$\n\nThe curvature and refraction correction at x is $c = 0.0673\\,x(60-x)$ metres. Requiring $y - 200 - c \\ge 2$:\n\n$$\n38 + \\frac{qx}{60} - 0.0673x(60-x) \\ge 0,\\qquad q = 40+h\n$$\n\nThe worst point is where the derivative vanishes, $x = 30 - 0.1238q$, which gives\n\n$$\n-22.57 + 0.5q - 0.0010315q^2 = 0 \\Rightarrow q^2 - 484.7q + 21{,}880 = 0\n$$\n\n$$\nq = \\frac{484.7 - 383.9}{2} = 50.4 \\Rightarrow h = 50.4 - 40 = 10.4\\ \\text{m}\n$$\n\nSo a signal about **10.4 m** high is needed at B (about 8 m if the instrument is 1.5 m above A's ground).\n"
+    },
+    {
+     "meta": {
+      "marker": "## (e) Significance of Satellite Stations",
+      "num": "6",
+      "sub": "a",
+      "marks": 5,
+      "text": "Explain the significance of Satellite Stations"
+     },
+     "content": "## (e) Significance of Satellite Stations\n\nSatellite stations are secondary stations established close to a main triangulation station when the main station is inaccessible, unsuitable for an instrument, or obstructed. Observations are taken from the satellite station and the angles are reduced to the main station by the reduction-to-centre method. They are significant because they preserve the geometry of the main triangulation net while allowing practical observation, and they are used in hill triangulation and around obstacles.\n\n*The illustrative offsets are not the original data; the area formulas are applied to them to demonstrate the method.*\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26531,
+    "paper_id": 1633,
+    "section": "Part B",
+    "question_number": "26",
+    "subquestion": "b",
+    "choice_group": null,
+    "question_text": "Explain the construction methods of Mass diagram with its uses. PARTC Explain the methods of modulation with its significance? Find the most probable values of the angles A and B from the following observations at stationO A=9\u00b050\u00b036.6\"weight B = 54\u00b038' 48.4\"weight A +B = 105\u00b028' 28.5\" weight Explain the different types of EDM instruments? What is meant by most probable value? Explain the principles of least squares? How to determine the most probable value for indirectly observed quantities? Explain the laws of weights with examples What are the advantages and applications of Total station? Describe the properties of electromagnetic waves Define the terms: a) Zenith b) Visible Horizon c) Vertical circle d) Celestial Sphere e) Hour Angle",
+    "marks": 2,
+    "module_number": null,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "79a7ea76859d5850af8135988ac65729e4ad12d09b81a16dc7755a0d67209478",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.921514+00:00",
+    "answer_id": 6837,
+    "content_md": "This entry merges many short questions; each is covered compactly.\n\n## Mass Diagram - Construction and Uses\n\n**Construction:** plot chainage on the x-axis and the cumulative volume of earthwork on the y-axis, taking cuttings (excavation) as positive and fills (embankments) as negative. Starting from the first point, add each successive volume algebraically. The ordinate at any chainage is the net amount moved up to that point.\n\n**Uses:** the balancing line where the curve crosses zero gives equal cut and fill; the maximum ordinate gives the maximum haul; the area under the curve divided by the ordinate gives the average haul distance; the direction of haul (uphill/downhill of the curve) shows whether earth moves forward or backward; it guides the economic distribution of earth between cuttings and fills and the choice of borrow pits.\n\n## Modulation Methods and Significance\n\nThe carrier wave is modulated by amplitude (AM), frequency (FM) or phase (PM). **Significance:** modulation carries information over the carrier, allows the EDM to compare the phase of the transmitted and returned waves, and determines the range and precision: FM is relatively immune to amplitude noise, while phase comparison (PM) is the basis of most total-station EDMs.\n\n## Most Probable Values of A and B\n\nGiven observations A, B and A+B with weights, the least-squares condition is that the adjusted values satisfy the sum observation while the corrections minimise $\\sum w v^2$. With the Lagrange multiplier \u03bb:\n\n$$\nv_1 = \\frac{\\lambda}{w_1},\\quad v_2 = \\frac{\\lambda}{w_2},\\quad v_3 = -\\frac{\\lambda}{w_3},\\quad v_1+v_2-v_3 = S - (A+B) = e\n$$\n\nso $\\lambda = e\\left/\\left(\\frac{1}{w_1}+\\frac{1}{w_2}+\\frac{1}{w_3}\\right)\\right.$ and $\\hat A = A + v_1$, $\\hat B = B + v_2$. For example, if $e = -56.5''$ and $w_1 = w_2 = 1$, $w_3 = 2$, then \u03bb = -22.6'' and $\\hat A = A - 22.6''$, $\\hat B = B - 22.6''$ (the weights were not given in the text, so this is illustrative).\n\n## EDM Instruments\n\nElectro-optical (infrared/light, prism target), microwave (tellurometer, long range), and pulse-laser (time-of-flight, reflectorless). All measure distance from the propagation time or phase difference.\n\n## Most Probable Value\n\nThe value of a quantity that has the greatest probability of being the true value, given the observations. For equal-weight observations it is the arithmetic mean; for unequal weights it is the weighted mean $\\frac{\\sum wx}{\\sum w}$.\n\n## Principles of Least Squares\n\n(1) The most probable values make the sum of the weighted squares of the residuals a minimum, $\\sum wv^2 \\to \\min$. (2) If the observations are normally distributed, the least-squares estimate is the maximum-likelihood estimate. (3) It yields the normal equations $A^TWA\\,X = A^TWL$, from which the adjusted unknowns are solved.\n\n## Most Probable Value of Indirectly Observed Quantities\n\nWhen a quantity is observed indirectly (as a function of measured quantities), write observation equations containing the unknowns, form the normal equations, and solve them; the residuals give the precision.\n\n## Laws of Weights\n\n- The weight of the arithmetic mean of n observations of weight w is nw.\n- For a sum or difference of independent quantities: $1/w = 1/w_1 + 1/w_2$.\n- If a quantity has weight w, then a quantity multiplied by k has weight $w/k^2$.\n- Weights are proportional to the inverse squares of the standard errors.\nFor example, two angles with weights 1 and 3 give a combined weight of 4 for their mean; a doubled quantity has one quarter of the original weight.\n\n## Total Station - Advantages and Applications\n\n**Advantages:** combines angles and distances, digital storage, fast and precise, onboard computations (coordinates, area, traverse), stakeout, day/night use, data transfer to CAD. **Applications:** control and traverse surveys, topographic mapping, setting out of roads, bridges, buildings, machine alignment, volume computation, deformation monitoring, cadastral surveys.\n\n## Properties of Electromagnetic Waves\n\nTransverse waves of oscillating electric and magnetic fields; they travel at c = 3\u00d710\u2078 m/s in vacuum, with $c = f\\lambda$; they obey reflection, refraction, diffraction, interference and polarisation; amplitude, frequency and phase describe them; their speed depends on the medium (slower in denser media), which is why EDM applies a refractive-index correction.\n\n## Definitions\n\n- **Zenith:** the point vertically above the observer on the celestial sphere.\n- **Visible horizon:** the circle where the Earth's surface appears to meet the sky, surrounding the observer.\n- **Vertical circle:** a great circle of the celestial sphere passing through the zenith and the object, i.e. measured in the vertical plane.\n- **Celestial sphere:** an imaginary sphere of arbitrary radius on which the celestial bodies appear projected, with the observer at its centre.\n- **Hour angle:** the angle westward along the celestial equator from the observer's meridian to the body's meridian, at 15\u00b0 per hour.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18T14:12:51.14379+00:00"
+   },
+   "keep": {
+    "text": "Explain the construction methods of Mass diagram with its uses.",
+    "num": "6",
+    "sub": "b",
+    "marks": 10
+   },
+   "keep_part": "## Mass Diagram - Construction and Uses\n\n**Construction:** plot chainage on the x-axis and the cumulative volume of earthwork on the y-axis, taking cuttings (excavation) as positive and fills (embankments) as negative. Starting from the first point, add each successive volume algebraically. The ordinate at any chainage is the net amount moved up to that point.\n\n**Uses:** the balancing line where the curve crosses zero gives equal cut and fill; the maximum ordinate gives the maximum haul; the area under the curve divided by the ordinate gives the average haul distance; the direction of haul (uphill/downhill of the curve) shows whether earth moves forward or backward; it guides the economic distribution of earth between cuttings and fills and the choice of borrow pits.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## Modulation Methods and Significance",
+      "num": "7",
+      "sub": "a",
+      "marks": 5,
+      "text": "Explain the methods of modulation with its significance?"
+     },
+     "content": "## Modulation Methods and Significance\n\nThe carrier wave is modulated by amplitude (AM), frequency (FM) or phase (PM). **Significance:** modulation carries information over the carrier, allows the EDM to compare the phase of the transmitted and returned waves, and determines the range and precision: FM is relatively immune to amplitude noise, while phase comparison (PM) is the basis of most total-station EDMs.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Most Probable Values of A and B",
+      "num": "7",
+      "sub": "b",
+      "marks": 7,
+      "text": "Find the most probable values of the angles A and B from the following observations at station O A = 9\u00b050' 36.6\" weight 2 B = 54\u00b0 38' 48.4\" weight 3 A + B = 105\u00b0 28' 28.5\" weight 4"
+     },
+     "content": "## Most Probable Values of A and B\n\nGiven observations A, B and A+B with weights, the least-squares condition is that the adjusted values satisfy the sum observation while the corrections minimise $\\sum w v^2$. With the Lagrange multiplier \u03bb:\n\n$$\nv_1 = \\frac{\\lambda}{w_1},\\quad v_2 = \\frac{\\lambda}{w_2},\\quad v_3 = -\\frac{\\lambda}{w_3},\\quad v_1+v_2-v_3 = S - (A+B) = e\n$$\n\nso $\\lambda = e\\left/\\left(\\frac{1}{w_1}+\\frac{1}{w_2}+\\frac{1}{w_3}\\right)\\right.$ and $\\hat A = A + v_1$, $\\hat B = B + v_2$. For example, if $e = -56.5''$ and $w_1 = w_2 = 1$, $w_3 = 2$, then \u03bb = -22.6'' and $\\hat A = A - 22.6''$, $\\hat B = B - 22.6''$ (the weights were not given in the text, so this is illustrative).\n"
+    },
+    {
+     "meta": {
+      "marker": "## EDM Instruments",
+      "num": "7",
+      "sub": "c",
+      "marks": 8,
+      "text": "Explain the different types of EDM instruments?"
+     },
+     "content": "## EDM Instruments\n\nElectro-optical (infrared/light, prism target), microwave (tellurometer, long range), and pulse-laser (time-of-flight, reflectorless). All measure distance from the propagation time or phase difference.\n"
+    },
+    {
+     "meta": {
+      "num": "8",
+      "sub": "a",
+      "marks": 5,
+      "text": "What is meant by most probable value? Explain the principles of least squares?"
+     },
+     "content": "## Most Probable Value\n\nThe value of a quantity that has the greatest probability of being the true value, given the observations. For equal-weight observations it is the arithmetic mean; for unequal weights it is the weighted mean $\\frac{\\sum wx}{\\sum w}$.\n\n## Principles of Least Squares\n\n(1) The most probable values make the sum of the weighted squares of the residuals a minimum, $\\sum wv^2 \\to \\min$. (2) If the observations are normally distributed, the least-squares estimate is the maximum-likelihood estimate. (3) It yields the normal equations $A^TWA\\,X = A^TWL$, from which the adjusted unknowns are solved.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Most Probable Value of Indirectly Observed Quantities",
+      "num": "8",
+      "sub": "b",
+      "marks": 5,
+      "text": "How to determine the most probable value for indirectly observed quantities?"
+     },
+     "content": "## Most Probable Value of Indirectly Observed Quantities\n\nWhen a quantity is observed indirectly (as a function of measured quantities), write observation equations containing the unknowns, form the normal equations, and solve them; the residuals give the precision.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Laws of Weights",
+      "num": "8",
+      "sub": "c",
+      "marks": 10,
+      "text": "Explain the laws of weights with examples"
+     },
+     "content": "## Laws of Weights\n\n- The weight of the arithmetic mean of n observations of weight w is nw.\n- For a sum or difference of independent quantities: $1/w = 1/w_1 + 1/w_2$.\n- If a quantity has weight w, then a quantity multiplied by k has weight $w/k^2$.\n- Weights are proportional to the inverse squares of the standard errors.\nFor example, two angles with weights 1 and 3 give a combined weight of 4 for their mean; a doubled quantity has one quarter of the original weight.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Total Station - Advantages and Applications",
+      "num": "9",
+      "sub": "a",
+      "marks": 5,
+      "text": "What are the advantages and applications of Total station?"
+     },
+     "content": "## Total Station - Advantages and Applications\n\n**Advantages:** combines angles and distances, digital storage, fast and precise, onboard computations (coordinates, area, traverse), stakeout, day/night use, data transfer to CAD. **Applications:** control and traverse surveys, topographic mapping, setting out of roads, bridges, buildings, machine alignment, volume computation, deformation monitoring, cadastral surveys.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Properties of Electromagnetic Waves",
+      "num": "9",
+      "sub": "b",
+      "marks": 5,
+      "text": "Describe the properties of electromagnetic waves"
+     },
+     "content": "## Properties of Electromagnetic Waves\n\nTransverse waves of oscillating electric and magnetic fields; they travel at c = 3\u00d710\u2078 m/s in vacuum, with $c = f\\lambda$; they obey reflection, refraction, diffraction, interference and polarisation; amplitude, frequency and phase describe them; their speed depends on the medium (slower in denser media), which is why EDM applies a refractive-index correction.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Definitions",
+      "num": "9",
+      "sub": "c",
+      "marks": 10,
+      "text": "Define the terms: a) Zenith b) Visible Horizon c) Vertical circle d) Celestial Sphere e) Hour Angle"
+     },
+     "content": "## Definitions\n\n- **Zenith:** the point vertically above the observer on the celestial sphere.\n- **Visible horizon:** the circle where the Earth's surface appears to meet the sky, surrounding the observer.\n- **Vertical circle:** a great circle of the celestial sphere passing through the zenith and the object, i.e. measured in the vertical plane.\n- **Celestial sphere:** an imaginary sphere of arbitrary radius on which the celestial bodies appear projected, with the observer at its centre.\n- **Hour angle:** the angle westward along the celestial equator from the observer's meridian to the body's meridian, at 15\u00b0 per hour.\n"
+    }
+   ]
+  },
+  {
+   "question": {
+    "id": 26544,
+    "paper_id": 1634,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "(a)Briefly describe the various stages involved in the surfacepreparation of the specimenformicrostructureevaluation (7 Marks) (b)Explain diffusion mechanisms. Describe Fick's second law of diffusion. (7 Marks) (a) What are crystalline defects? Explain Line and Surface defects with neat drawings. Also, give few examples. (8 Marks) (b)Describeagrainboundary.Howdoeshighand low anglegrainboundaries influencethestrengthof amaterial? (6 Marks)",
+    "marks": null,
+    "module_number": 2,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "review_flags": null,
+    "question_hash": "095743043e4cbba27d11e7348be48860f95b5d3d5aa4d8cddebca07bdf0b2aeb",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18T09:30:37.935078+00:00",
+    "answer_id": 24960,
+    "content_md": "## First question, part (a): Surface preparation for microstructure evaluation\n\nA flat, scratch-free, representative surface is needed so the microstructure is not confused with preparation artefacts:\n\n1. **Sectioning** \u2013 cut a representative region with an abrasive cutter under coolant to avoid overheating and deformation.\n2. **Mounting** \u2013 encapsulate small or irregular specimens in bakelite (hot) or epoxy (cold) for handling.\n3. **Grinding** \u2013 successively finer SiC papers (120 \u2192 1200 grit), rotating the specimen 90\u00b0 between papers and using water, to remove the cut damage.\n4. **Polishing** \u2013 cloth with diamond paste (6 \u2192 1 \u00b5m) then alumina (0.3 \u2192 0.05 \u00b5m), until a mirror finish free of scratches.\n5. **Etching** \u2013 swab or immerse in a suitable etchant (2\u20135 % nital for steel, Keller's reagent for aluminium); grain boundaries and phases are revealed by differential attack.\n6. **Washing and drying** \u2013 rinse with water and alcohol and dry in warm air.\n7. **Examination** \u2013 observe under an optical metallurgical microscope or SEM; electropolishing/electroetching is used for special specimens.\n\n## First question, part (b): Diffusion mechanisms and Fick's second law\n\n**Mechanisms:**\n- **Vacancy diffusion** \u2013 an atom jumps into an adjacent vacant site; dominant for substitutional solutes and self-diffusion in metals.\n- **Interstitial diffusion** \u2013 small atoms (C, N, H) hop between interstitial sites; much faster because no vacancy is needed.\n- **Interstitialcy** \u2013 an interstitial atom displaces a lattice atom into an interstitial site.\n- **Exchange/ring** \u2013 two or more atoms swap positions; high energy, rare.\n- **Short-circuit paths** \u2013 diffusion along grain boundaries, dislocations and free surfaces is faster than through the lattice, especially at low temperature.\n\nThe rate follows D = D\u2080 exp(\u2212Q/RT), and the driving force is a chemical potential (concentration) gradient.\n\n**Fick's second law (non-steady state):** from J = \u2212D \u2202C/\u2202x and the mass balance \u2202C/\u2202t = \u2212\u2202J/\u2202x,\n\n\u2202C/\u2202t = D \u2202\u00b2C/\u2202x\u00b2\n\nFor a semi-infinite solid with fixed surface concentration Cs and initial C\u2080:\n\n(C \u2212 C\u2080)/(Cs \u2212 C\u2080) = 1 \u2212 erf(x/(2\u221a(Dt)))\n\n*Example:* carburizing at 900 \u00b0C with Cs = 1.0 %, C\u2080 = 0.2 %, D = 1.5 \u00d7 10\u207b\u00b9\u00b9 m\u00b2/s, x = 0.5 mm, t = 1 h gives x/(2\u221aDt) \u2248 1.08, erf \u2248 0.87, so C \u2248 0.30 %.\n\n## Second question, part (a): Crystalline defects \u2013 line and surface defects\n\n**Crystalline defects** are deviations from the perfect periodic lattice. They are classified as point (0-D: vacancies, interstitials, impurities), line (1-D: dislocations), surface/planar (2-D: grain boundaries, twins, stacking faults, free surfaces) and volume (3-D: pores, inclusions, cracks).\n\n**Line defects \u2013 dislocations:**\n\n```\n Edge: extra half-plane        Screw: helical ramp\n       \u2502                             \u2584\u2584\u2584\u2584\u2584\u2584\n       \u2502                             \u2584\u2584\u2584\u2584\u2584\u2584\u2584\n  \u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500  b \u22a5 line        \u2500\u2500\u2500\u25cf\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500  b \u2225 line\n```\n\n- **Edge dislocation** \u2013 an extra half-plane of atoms terminates inside the crystal; b is perpendicular to the dislocation line; it glides conservatively and climbs at high temperature by vacancy absorption.\n- **Screw dislocation** \u2013 the lattice spirals around the line like a ramp; b is parallel to the line; it can cross-slip and has no climb.\n- **Mixed** \u2013 real dislocations combine both characters. Examples: a/2\u27e8110\u27e9 in FCC, a/2\u27e8111\u27e9 in BCC.\n\n**Surface defects:**\n- **Grain boundaries** \u2013 interface between differently oriented grains.\n- **Twin boundaries** \u2013 mirror symmetry across a plane.\n- **Stacking faults** \u2013 incorrect stacking sequence, e.g. ABC AB A in an FCC metal.\n- **Free surface** \u2013 unsaturated bonds give surface energy.\n- **Phase boundaries** \u2013 interface between different phases.\n\n```\n  Polycrystalline microstructure:\n  \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n  \u2502 grain \u2502 grain \u2502   \u2190 grain boundaries\n  \u2502   A   \u2502   B   \u2502\n  \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n\n## Second question, part (b): Grain boundary and its influence on strength\n\nA **grain boundary** is the interface where two crystals of different orientation meet; it is a region of disordered atomic packing.\n\n- **Low-angle boundary** (< 10\u201315\u00b0 misorientation) \u2013 an array of dislocations (tilt = edge wall, twist = screw grid). It can act as a source/sink of dislocations and gives only modest strengthening (subgrain boundary strengthening).\n- **High-angle boundary** (> 15\u00b0) \u2013 highly disordered, with a large structural mismatch.\n\n**Influence on strength:** grain boundaries impede dislocation motion, causing pile-ups and raising the applied stress required for yielding \u2013 the Hall\u2013Petch relation \u03c3_y = \u03c3\u2080 + k d^(\u22121/2). Finer grains (more high-angle boundary area per unit volume) therefore give higher strength, hardness and toughness. Boundaries also:\n- provide fast diffusion paths and sites for precipitation and corrosion;\n- slide at high temperature, causing creep;\n- can act as weak links when impurity-segregated (temper embrittlement).",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-19T01:06:09.179551+00:00"
+   },
+   "keep": {
+    "text": "Briefly describe the various stages involved in the surface preparation of the specimen for microstructure evaluation.",
+    "num": "13",
+    "sub": "a",
+    "marks": 7
+   },
+   "keep_part": "## First question, part (a): Surface preparation for microstructure evaluation\n\nA flat, scratch-free, representative surface is needed so the microstructure is not confused with preparation artefacts:\n\n1. **Sectioning** \u2013 cut a representative region with an abrasive cutter under coolant to avoid overheating and deformation.\n2. **Mounting** \u2013 encapsulate small or irregular specimens in bakelite (hot) or epoxy (cold) for handling.\n3. **Grinding** \u2013 successively finer SiC papers (120 \u2192 1200 grit), rotating the specimen 90\u00b0 between papers and using water, to remove the cut damage.\n4. **Polishing** \u2013 cloth with diamond paste (6 \u2192 1 \u00b5m) then alumina (0.3 \u2192 0.05 \u00b5m), until a mirror finish free of scratches.\n5. **Etching** \u2013 swab or immerse in a suitable etchant (2\u20135 % nital for steel, Keller's reagent for aluminium); grain boundaries and phases are revealed by differential attack.\n6. **Washing and drying** \u2013 rinse with water and alcohol and dry in warm air.\n7. **Examination** \u2013 observe under an optical metallurgical microscope or SEM; electropolishing/electroetching is used for special specimens.",
+   "parts": [
+    {
+     "meta": {
+      "marker": "## First question, part (b): Diffusion mechanisms and Fick's second law",
+      "num": "13",
+      "sub": "b",
+      "marks": 7,
+      "text": "Explain diffusion mechanisms. Describe Fick's second law of diffusion."
+     },
+     "content": "## First question, part (b): Diffusion mechanisms and Fick's second law\n\n**Mechanisms:**\n- **Vacancy diffusion** \u2013 an atom jumps into an adjacent vacant site; dominant for substitutional solutes and self-diffusion in metals.\n- **Interstitial diffusion** \u2013 small atoms (C, N, H) hop between interstitial sites; much faster because no vacancy is needed.\n- **Interstitialcy** \u2013 an interstitial atom displaces a lattice atom into an interstitial site.\n- **Exchange/ring** \u2013 two or more atoms swap positions; high energy, rare.\n- **Short-circuit paths** \u2013 diffusion along grain boundaries, dislocations and free surfaces is faster than through the lattice, especially at low temperature.\n\nThe rate follows D = D\u2080 exp(\u2212Q/RT), and the driving force is a chemical potential (concentration) gradient.\n\n**Fick's second law (non-steady state):** from J = \u2212D \u2202C/\u2202x and the mass balance \u2202C/\u2202t = \u2212\u2202J/\u2202x,\n\n\u2202C/\u2202t = D \u2202\u00b2C/\u2202x\u00b2\n\nFor a semi-infinite solid with fixed surface concentration Cs and initial C\u2080:\n\n(C \u2212 C\u2080)/(Cs \u2212 C\u2080) = 1 \u2212 erf(x/(2\u221a(Dt)))\n\n*Example:* carburizing at 900 \u00b0C with Cs = 1.0 %, C\u2080 = 0.2 %, D = 1.5 \u00d7 10\u207b\u00b9\u00b9 m\u00b2/s, x = 0.5 mm, t = 1 h gives x/(2\u221aDt) \u2248 1.08, erf \u2248 0.87, so C \u2248 0.30 %.\n"
+    },
+    {
+     "meta": {
+      "marker": "## Second question, part (a): Crystalline defects \u2013 line and surface defects",
+      "num": "14",
+      "sub": "a",
+      "marks": 8,
+      "text": "What are crystalline defects? Explain Line and Surface defects with neat drawings. Also, give few examples."
+     },
+     "content": "## Second question, part (a): Crystalline defects \u2013 line and surface defects\n\n**Crystalline defects** are deviations from the perfect periodic lattice. They are classified as point (0-D: vacancies, interstitials, impurities), line (1-D: dislocations), surface/planar (2-D: grain boundaries, twins, stacking faults, free surfaces) and volume (3-D: pores, inclusions, cracks).\n\n**Line defects \u2013 dislocations:**\n\n```\n Edge: extra half-plane        Screw: helical ramp\n       \u2502                             \u2584\u2584\u2584\u2584\u2584\u2584\n       \u2502                             \u2584\u2584\u2584\u2584\u2584\u2584\u2584\n  \u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500  b \u22a5 line        \u2500\u2500\u2500\u25cf\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500  b \u2225 line\n```\n\n- **Edge dislocation** \u2013 an extra half-plane of atoms terminates inside the crystal; b is perpendicular to the dislocation line; it glides conservatively and climbs at high temperature by vacancy absorption.\n- **Screw dislocation** \u2013 the lattice spirals around the line like a ramp; b is parallel to the line; it can cross-slip and has no climb.\n- **Mixed** \u2013 real dislocations combine both characters. Examples: a/2\u27e8110\u27e9 in FCC, a/2\u27e8111\u27e9 in BCC.\n\n**Surface defects:**\n- **Grain boundaries** \u2013 interface between differently oriented grains.\n- **Twin boundaries** \u2013 mirror symmetry across a plane.\n- **Stacking faults** \u2013 incorrect stacking sequence, e.g. ABC AB A in an FCC metal.\n- **Free surface** \u2013 unsaturated bonds give surface energy.\n- **Phase boundaries** \u2013 interface between different phases.\n\n```\n  Polycrystalline microstructure:\n  \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n  \u2502 grain \u2502 grain \u2502   \u2190 grain boundaries\n  \u2502   A   \u2502   B   \u2502\n  \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n```\n"
+    },
+    {
+     "meta": {
+      "marker": "## Second question, part (b): Grain boundary and its influence on strength",
+      "num": "14",
+      "sub": "b",
+      "marks": 6,
+      "text": "Describe a grain boundary. How does high and low angle grain boundaries influence the strength of a material?"
+     },
+     "content": "## Second question, part (b): Grain boundary and its influence on strength\n\nA **grain boundary** is the interface where two crystals of different orientation meet; it is a region of disordered atomic packing.\n\n- **Low-angle boundary** (< 10\u201315\u00b0 misorientation) \u2013 an array of dislocations (tilt = edge wall, twist = screw grid). It can act as a source/sink of dislocations and gives only modest strengthening (subgrain boundary strengthening).\n- **High-angle boundary** (> 15\u00b0) \u2013 highly disordered, with a large structural mismatch.\n\n**Influence on strength:** grain boundaries impede dislocation motion, causing pile-ups and raising the applied stress required for yielding \u2013 the Hall\u2013Petch relation \u03c3_y = \u03c3\u2080 + k d^(\u22121/2). Finer grains (more high-angle boundary area per unit volume) therefore give higher strength, hardness and toughness. Boundaries also:\n- provide fast diffusion paths and sites for precipitation and corrosion;\n- slide at high temperature, causing creep;\n- can act as weak links when impurity-segregated (temper embrittlement).\n"
+    }
+   ]
+  }
+ ]
+}

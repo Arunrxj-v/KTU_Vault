@@ -7,7 +7,7 @@ import rehypeKatex from "rehype-katex";
 
 export function Markdown({ children, className }: { children: string; className?: string }) {
   return (
-    <div className={`prose-exam ${className || ""}`}>
+    <div className={`prose-exam min-w-0 max-w-full ${className || ""}`}>
       <ReactMarkdown
         remarkPlugins={[remarkGfm, remarkMath]}
         rehypePlugins={[rehypeKatex]}

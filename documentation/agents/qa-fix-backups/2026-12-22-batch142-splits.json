@@ -1,0 +1,126 @@
+{
+ "batch": 142,
+ "date": "2026-12-22",
+ "splits": [
+  {
+   "question": {
+    "id": 24818,
+    "paper_id": 1555,
+    "section": "Part B",
+    "question_number": "17",
+    "subquestion": "a",
+    "choice_group": null,
+    "question_text": ".-Describe the Monte Carlo Simulation technique.and provide a business scenario where it is particularly useful. Define Data Abstractions and explain,their necessity when analysing large-scale social media data. Discuss how Text Mining from opinion platforms is used to decode customer sentiments and consumer intent. from.opinion platforms.",
+    "marks": null,
+    "module_number": 3,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "semantic_cluster_id": null,
+    "answer_id": 11081,
+    "content_md": "## Monte Carlo simulation\n\nMonte Carlo simulation estimates the distribution of outcomes by repeated random sampling:\n\n1. **Define the model** - the output (profit, project cost, claim reserve) as a function of uncertain inputs.\n2. **Assign probability distributions** to each input (normal, triangular, lognormal) from historical data or expert judgement.\n3. **Sample** one random value from each input distribution and compute the output - one trial.\n4. **Repeat** thousands of times, recording each outcome.\n5. **Analyse** the resulting distribution: mean, percentiles (P5, P95), probability of loss, worst case; visualise as a histogram.\n\n**Business scenario.** A manufacturer evaluates a new plant where unit price, demand, raw-material cost and construction delay are uncertain. Simulating 10,000 trials gives the probability that NPV is negative and a P90 capital requirement - far more informative than a single-point estimate. Other uses include insurance reserves, portfolio VaR, project scheduling and inventory policy.\n\n## Data abstractions\n\nA data abstraction is a simplified representation that hides detail and exposes only what an analysis needs: a logical view, an aggregated table, a schema, a sample or a feature vector. For large-scale social media data (millions of posts per hour, mixed text/images/links) abstractions are necessary because:\n\n- raw data is too large and heterogeneous to process directly;\n- aggregation and sampling make processing feasible in time and memory;\n- a clean schema (user, post, timestamp, sentiment) lets different teams work consistently;\n- privacy and governance rules can be enforced at the abstraction layer;\n- models consume feature vectors, not raw text, so abstraction bridges data and insight.\n\n## Text mining opinion platforms for sentiment and intent\n\n1. **Collect** reviews, comments and posts via APIs or scrapers.\n2. **Clean** - deduplicate, normalise text, drop spam and boilerplate.\n3. **Tokenise and extract features** - n-grams, TF-IDF or embeddings; entity extraction for product and brand.\n4. **Classify sentiment** - lexicon (VADER) baseline or trained models (Naive Bayes, logistic regression, BERT) into positive/negative/neutral; aspect-based models attribute sentiment to features such as battery or delivery.\n5. **Detect intent** - classify posts into complaint, purchase inquiry, comparison, churn signal, praise or support request using keywords, classifiers or LLM tagging.\n6. **Aggregate** by product, time and segment; trend charts and topic models surface emerging issues.\n7. **Act** - route issues to product or support teams and measure sentiment again afterwards.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 24776,
+     "question_id": 24818,
+     "file_path": "/figures/snippets/paper-1555/q24818.png?v=1797663196",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## Monte Carlo simulation\n\nMonte Carlo simulation estimates the distribution of outcomes by repeated random sampling:\n\n1. **Define the model** - the output (profit, project cost, claim reserve) as a function of uncertain inputs.\n2. **Assign probability distributions** to each input (normal, triangular, lognormal) from historical data or expert judgement.\n3. **Sample** one random value from each input distribution and compute the output - one trial.\n4. **Repeat** thousands of times, recording each outcome.\n5. **Analyse** the resulting distribution: mean, percentiles (P5, P95), probability of loss, worst case; visualise as a histogram.\n\n**Business scenario.** A manufacturer evaluates a new plant where unit price, demand, raw-material cost and construction delay are uncertain. Simulating 10,000 trials gives the probability that NPV is negative and a P90 capital requirement - far more informative than a single-point estimate. Other uses include insurance reserves, portfolio VaR, project scheduling and inventory policy.\n\n## Data abstractions\n\nA data abstraction is a simplified representation that hides detail and exposes only what an analysis needs: a logical view, an aggregated table, a schema, a sample or a feature vector. For large-scale social media data (millions of posts per hour, mixed text/images/links) abstractions are necessary because:\n\n- raw data is too large and heterogeneous to process directly;\n- aggregation and sampling make processing feasible in time and memory;\n- a clean schema (user, post, timestamp, sentiment) lets different teams work consistently;\n- privacy and governance rules can be enforced at the abstraction layer;\n- models consume feature vectors, not raw text, so abstraction bridges data and insight.\n",
+   "answer_part2": "## Text mining opinion platforms for sentiment and intent\n\n1. **Collect** reviews, comments and posts via APIs or scrapers.\n2. **Clean** - deduplicate, normalise text, drop spam and boilerplate.\n3. **Tokenise and extract features** - n-grams, TF-IDF or embeddings; entity extraction for product and brand.\n4. **Classify sentiment** - lexicon (VADER) baseline or trained models (Naive Bayes, logistic regression, BERT) into positive/negative/neutral; aspect-based models attribute sentiment to features such as battery or delivery.\n5. **Detect intent** - classify posts into complaint, purchase inquiry, comparison, churn signal, praise or support request using keywords, classifiers or LLM tagging.\n6. **Aggregate** by product, time and segment; trend charts and topic models surface emerging issues.\n7. **Act** - route issues to product or support teams and measure sentiment again afterwards.\n"
+  },
+  {
+   "question": {
+    "id": 24833,
+    "paper_id": 1556,
+    "section": "Part B",
+    "question_number": "15",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Describe the aspects of engineering that make it appropriate to view engineeringprojects as experiments. Explain the Challenger Space Shuttle disaster. Discuss the violation of (14) moral, ethics, and professional codes of standards in it.",
+    "marks": null,
+    "module_number": 3,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "auto_extracted",
+    "semantic_cluster_id": null,
+    "answer_id": 6712,
+    "content_md": "## Engineering projects as experiments\n\nMartin and Schinzinger argue that engineering is a form of **social experimentation**. Aspects that make engineering experimental:\n\n1. **Every project is a hypothesis** - a design is tested in the real world; no full-scale prototype can predict everything.\n2. **Human subjects** - workers, consumers and the public are affected, often without informed consent.\n3. **No rigid laboratory control** - weather, ageing, human error and scale differ from the laboratory.\n4. **Uncertainty and risk** - materials, models and simulations have limits; failures may appear only after years.\n5. **Scale and irreversibility** - consequences can be huge, long-lasting or irreversible (dams, nuclear plants, chemical factories).\n6. **Continuous monitoring** - engineers must observe performance, learn from failure and be ready to stop the \"experiment\".\n7. **Responsibility** - like an experimenter, the engineer must warn subjects, inform them and treat them with respect; codes of ethics substitute for informed consent.\n\n## The Challenger Space Shuttle disaster (28 January 1986)\n\nThe shuttle broke apart 73 seconds after launch, killing all seven crew members (including schoolteacher Christa McAuliffe). The technical cause was failure of the O-ring seal in the right solid rocket booster field joint. The night before launch the temperature was about 2\u00b0C, far below the range in which the O-rings had been tested. Morton Thiokol engineers, notably Roger Boisjoly, warned that cold would make the O-rings brittle and allow hot gases to escape. Thiokol management first recommended \"no launch\", but under pressure from NASA launch-schedule concerns it reversed that decision, and NASA proceeded. The Rogers Commission confirmed the cause; member Richard Feynman demonstrated it by dipping a piece of the O-ring in ice water.\n\n## Violations of moral, ethical and professional standards\n\n- **Moral**: schedule and institutional prestige were placed above the lives of the crew; dissenting engineers were silenced; the crew were effectively experimental subjects without informed risk information.\n- **Ethical**: risks were not honestly communicated; \"normalization of deviance\" (earlier O-ring erosion had been accepted as normal) and groupthink replaced critical judgement; responsibility was diffused between NASA and contractors.\n- **Professional codes**: the NSPE code and NASA's own safety principles require engineers to hold paramount the safety, health and welfare of the public, to be honest about risk, and to guarantee the right to dissent. Managers with non-technical authority made technical decisions, and warnings were overruled.\n\n**Lessons**: independent safety reporting lines, protection for dissenters, testing at every operating condition, and a culture in which bad news is heard before, not after, an accident.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 24791,
+     "question_id": 24833,
+     "file_path": "/figures/snippets/paper-1556/q24833.png?v=1797663196",
+     "caption": "Original question paper snippet (page 2)",
+     "kind": "snippet",
+     "source_page": 2,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## Engineering projects as experiments\n\nMartin and Schinzinger argue that engineering is a form of **social experimentation**. Aspects that make engineering experimental:\n\n1. **Every project is a hypothesis** - a design is tested in the real world; no full-scale prototype can predict everything.\n2. **Human subjects** - workers, consumers and the public are affected, often without informed consent.\n3. **No rigid laboratory control** - weather, ageing, human error and scale differ from the laboratory.\n4. **Uncertainty and risk** - materials, models and simulations have limits; failures may appear only after years.\n5. **Scale and irreversibility** - consequences can be huge, long-lasting or irreversible (dams, nuclear plants, chemical factories).\n6. **Continuous monitoring** - engineers must observe performance, learn from failure and be ready to stop the \"experiment\".\n7. **Responsibility** - like an experimenter, the engineer must warn subjects, inform them and treat them with respect; codes of ethics substitute for informed consent.\n",
+   "answer_part2": "## The Challenger Space Shuttle disaster (28 January 1986)\n\nThe shuttle broke apart 73 seconds after launch, killing all seven crew members (including schoolteacher Christa McAuliffe). The technical cause was failure of the O-ring seal in the right solid rocket booster field joint. The night before launch the temperature was about 2\u00b0C, far below the range in which the O-rings had been tested. Morton Thiokol engineers, notably Roger Boisjoly, warned that cold would make the O-rings brittle and allow hot gases to escape. Thiokol management first recommended \"no launch\", but under pressure from NASA launch-schedule concerns it reversed that decision, and NASA proceeded. The Rogers Commission confirmed the cause; member Richard Feynman demonstrated it by dipping a piece of the O-ring in ice water.\n\n## Violations of moral, ethical and professional standards\n\n- **Moral**: schedule and institutional prestige were placed above the lives of the crew; dissenting engineers were silenced; the crew were effectively experimental subjects without informed risk information.\n- **Ethical**: risks were not honestly communicated; \"normalization of deviance\" (earlier O-ring erosion had been accepted as normal) and groupthink replaced critical judgement; responsibility was diffused between NASA and contractors.\n- **Professional codes**: the NSPE code and NASA's own safety principles require engineers to hold paramount the safety, health and welfare of the public, to be honest about risk, and to guarantee the right to dissent. Managers with non-technical authority made technical decisions, and warnings were overruled.\n\n**Lessons**: independent safety reporting lines, protection for dissenters, testing at every operating condition, and a culture in which bad news is heard before, not after, an accident.\n"
+  },
+  {
+   "question": {
+    "id": 24851,
+    "paper_id": 1557,
+    "section": "Part B",
+    "question_number": "13",
+    "subquestion": null,
+    "choice_group": null,
+    "question_text": "Describe the procedure and steps of EIA with the help of a flow chart. Discuss the impact of a proposed thermal power plant on air quality. Explain the generic structure of EIA report. Differentiate rapid and comprehensive EIA. Page lof Modulelll",
+    "marks": 2,
+    "module_number": null,
+    "topic": null,
+    "question_type": "theory",
+    "has_figure": false,
+    "source_page": 1,
+    "verification_status": "auto_extracted",
+    "semantic_cluster_id": null,
+    "answer_id": 13072,
+    "content_md": "## Procedure and Steps of EIA with Flow Chart\n\n```mermaid\nflowchart TD\n    P[Project proposal] --> S[Screening: Category A or B]\n    S --> SC[Scoping and Terms of Reference]\n    SC --> BL[Baseline environmental studies]\n    BL --> IA[Impact identification and prediction]\n    IA --> EV[Impact evaluation and significance]\n    EV --> M[Mitigation measures and EMP]\n    M --> PC[Public consultation]\n    PC --> AP[Appraisal by EAC or SEIAA]\n    AP --> DEC[Decision: Environmental Clearance or rejection]\n    DEC --> IMP[Implementation, monitoring and audit]\n```\n\n## Impact of a Thermal Power Plant on Air Quality\n\nA coal-based thermal plant emits sulphur dioxide (SO2), oxides of nitrogen (NOx), particulate matter (PM) and mercury from tall stacks, plus fugitive dust from coal handling, coal yards and ash ponds, and CO2. The assessment uses stack height, exit velocity, emission rates, local meteorology and a Gaussian dispersion model (e.g. AERMOD) to predict ground-level concentrations for 24-hour and annual averaging periods, compared with the National Ambient Air Quality Standards. Impacts include respiratory disease in nearby communities, acid deposition, visibility reduction, ash deposition, and contributions to regional ozone and climate change. Mitigation includes electrostatic precipitators or bag filters, flue-gas desulphurisation, low-NOx burners, taller stacks, covered coal and ash handling, dust suppression, greenbelt, continuous emission monitoring and ash utilisation.\n\n## Generic Structure of an EIA Report\n\n1. Introduction: project, proponent, purpose and terms of reference.\n2. Project description and site setting.\n3. Baseline environmental status: air, water, soil, noise, ecology and socio-economic conditions.\n4. Impact identification, prediction and evaluation.\n5. Analysis of alternatives.\n6. Mitigation measures and Environmental Management Plan.\n7. Public consultation and its outcome.\n8. Risk assessment and disaster management.\n9. Summary and conclusions, consultant disclosure, and annexures (baseline data, NOCs, ToR compliance).\n\n## Rapid versus Comprehensive EIA\n\n| Aspect | Rapid EIA | Comprehensive EIA |\n|---|---|---|\n| Baseline data | One season (about 3 months, non-monsoon) | Three seasons or one full year |\n| Depth | Secondary data plus limited primary monitoring | Detailed primary data, more monitoring stations |\n| Modelling | Simple or screening models | Detailed models and sensitivity analysis |\n| Time and cost | Short and lower cost | Longer and costlier |\n| Typical use | Smaller or lower-risk Category B projects | Large Category A projects such as major thermal and river valley projects |\n\nRapid EIA gives a first snapshot and often precedes a comprehensive study; the regulator decides which is required.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed"
+   },
+   "figures": [
+    {
+     "id": 24809,
+     "question_id": 24851,
+     "file_path": "/figures/snippets/paper-1557/q24851.png?v=1797663196",
+     "caption": "Original question paper snippet (page 1)",
+     "kind": "snippet",
+     "source_page": 1,
+     "verification_status": "auto_cropped"
+    }
+   ],
+   "answer_versions": [],
+   "answer_part1": "## Procedure and Steps of EIA with Flow Chart\n\n```mermaid\nflowchart TD\n    P[Project proposal] --> S[Screening: Category A or B]\n    S --> SC[Scoping and Terms of Reference]\n    SC --> BL[Baseline environmental studies]\n    BL --> IA[Impact identification and prediction]\n    IA --> EV[Impact evaluation and significance]\n    EV --> M[Mitigation measures and EMP]\n    M --> PC[Public consultation]\n    PC --> AP[Appraisal by EAC or SEIAA]\n    AP --> DEC[Decision: Environmental Clearance or rejection]\n    DEC --> IMP[Implementation, monitoring and audit]\n```\n\n## Impact of a Thermal Power Plant on Air Quality\n\nA coal-based thermal plant emits sulphur dioxide (SO2), oxides of nitrogen (NOx), particulate matter (PM) and mercury from tall stacks, plus fugitive dust from coal handling, coal yards and ash ponds, and CO2. The assessment uses stack height, exit velocity, emission rates, local meteorology and a Gaussian dispersion model (e.g. AERMOD) to predict ground-level concentrations for 24-hour and annual averaging periods, compared with the National Ambient Air Quality Standards. Impacts include respiratory disease in nearby communities, acid deposition, visibility reduction, ash deposition, and contributions to regional ozone and climate change. Mitigation includes electrostatic precipitators or bag filters, flue-gas desulphurisation, low-NOx burners, taller stacks, covered coal and ash handling, dust suppression, greenbelt, continuous emission monitoring and ash utilisation.\n",
+   "answer_part2": "## Generic Structure of an EIA Report\n\n1. Introduction: project, proponent, purpose and terms of reference.\n2. Project description and site setting.\n3. Baseline environmental status: air, water, soil, noise, ecology and socio-economic conditions.\n4. Impact identification, prediction and evaluation.\n5. Analysis of alternatives.\n6. Mitigation measures and Environmental Management Plan.\n7. Public consultation and its outcome.\n8. Risk assessment and disaster management.\n9. Summary and conclusions, consultant disclosure, and annexures (baseline data, NOCs, ToR compliance).\n\n## Rapid versus Comprehensive EIA\n\n| Aspect | Rapid EIA | Comprehensive EIA |\n|---|---|---|\n| Baseline data | One season (about 3 months, non-monsoon) | Three seasons or one full year |\n| Depth | Secondary data plus limited primary monitoring | Detailed primary data, more monitoring stations |\n| Modelling | Simple or screening models | Detailed models and sensitivity analysis |\n| Time and cost | Short and lower cost | Longer and costlier |\n| Typical use | Smaller or lower-risk Category B projects | Large Category A projects such as major thermal and river valley projects |\n\nRapid EIA gives a first snapshot and often precedes a comprehensive study; the regulator decides which is required.\n"
+  }
+ ]
+}

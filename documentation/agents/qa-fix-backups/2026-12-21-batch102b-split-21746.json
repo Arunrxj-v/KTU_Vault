@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-12-21T17:32:19.463569+00:00",
+  "question": {
+    "id": 21746,
+    "paper_id": 1390,
+    "section": "Part B",
+    "question_number": "9",
+    "subquestion": "a",
+    "choice_group": null,
+    "question_text": "Draw the block diagram of generalized measurement system and explain (6) different stages with examples. ' b) What is the difference between range and sensitivity of a measuring instrument? (4) l0 a) What are the factors affecting the inherent characteristics of measuring (4) instruments?",
+    "marks": null,
+    "module_number": null,
+    "topic": null,
+    "question_type": "diagram",
+    "has_figure": false,
+    "source_page": 2,
+    "verification_status": "needs_review",
+    "review_flags": [
+      "marks_missing"
+    ],
+    "question_hash": "c9499e8433ca857429a1d9c193bb5eb008ac6d92bdfac31c34e0b49c6be8ddd1",
+    "semantic_cluster_id": null,
+    "created_at": "2026-12-18 07:58:45.663289+00:00"
+  },
+  "answer": {
+    "id": 19675,
+    "question_id": 21746,
+    "content_md": "## (a) Block Diagram of a Generalised Measurement System\n\n```\n physical quantity\n       |\n [1] Primary detector / transducer   (thermocouple, strain gauge, diaphragm)\n       |\n [2] Variable conversion element     (LVDT, ADC, bridge)\n       |\n [3] Variable manipulation element   (amplifier, filter, lineariser)\n       |\n [4] Data transmission               (cable, 4-20 mA, telemetry)\n       |\n [5] Data processing                 (microcontroller, computer)\n       |\n [6] Data presentation               (display, recorder, data logger)\n```\n\n**Example:** a thermocouple (1) produces a small emf \u2192 a cold-junction compensation and amplifier (2, 3) \u2192 ADC and microcontroller (5) \u2192 digital display (6).\n\n## (b) Difference between Range and Sensitivity\n\n- **Range** is the set of values the instrument can measure, expressed by its minimum and maximum input (e.g. 0-1000 \u00b0C); the **span** is the difference between them.\n- **Sensitivity** is the ratio of output change to input change, $S = \\Delta\\text{output}/\\Delta\\text{input}$ (e.g. 40 \u00b5V/\u00b0C for a thermocouple), i.e. how much the output moves per unit input.\n\nRange says *where* the instrument works; sensitivity says *how strongly* it responds. An instrument may have a large range but low sensitivity (a wide-scale voltmeter) or a small range with very high sensitivity (a galvanometer).\n\n## (c) Factors Affecting Inherent Characteristics of Measuring Instruments\n\n- Friction and wear in moving parts (hysteresis, dead band)\n- Backlash and mechanical play\n- Elastic deformation and loading effect on the workpiece\n- Temperature changes (thermal expansion, drift)\n- Ageing, creep and fatigue of components\n- Vibration and shock\n- Magnetic/electric fields and stray capacitance\n- Calibration and zero errors\n- Resolution of the scale or encoder\n- Human factors (parallax, reading error)\n\nThese are inherent to the instrument's construction and can be minimised by good design, compensation and calibration.",
+    "provider": "opencode",
+    "model": "SubQ Savant 1.4",
+    "prompt_version": "authored-v1",
+    "quality_status": "ai_generated",
+    "review_status": "not_reviewed",
+    "reviewed_by": null,
+    "references": [],
+    "generation_ms": null,
+    "generated_at": "2026-12-18 22:24:34.302068+00:00"
+  },
+  "figures": [
+    {
+      "id": 21704,
+      "question_id": 21746,
+      "file_path": "/figures/snippets/paper-1390/q21746.png?v=1797663157",
+      "caption": "Original question paper snippet (page 2)",
+      "kind": "snippet",
+      "source_page": 2,
+      "verification_status": "auto_cropped"
+    }
+  ],
+  "new_question_id": 27391
+}

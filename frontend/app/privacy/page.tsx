@@ -4,8 +4,8 @@ export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
       <h1 className="text-3xl font-bold tracking-tight">Privacy Policy</h1>
-      <p className="mt-2 text-sm text-slate-500">Last updated: December 2026</p>
-      <div className="mt-8 space-y-6 text-sm leading-7 text-slate-600 dark:text-slate-300">
+      <p className="mt-2 text-sm text-ink-secondary">Last updated: December 2026</p>
+      <div className="mt-8 space-y-6 text-sm leading-7 text-ink-secondary dark:text-slate-300">
         <section>
           <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">What we collect</h2>
           <p className="mt-2">When you sign in with Google we receive your name, email address and profile

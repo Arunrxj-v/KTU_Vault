@@ -1,0 +1,30 @@
+{
+  "created": "2026-12-22",
+  "batch": 157,
+  "rows": {
+    "25838": {
+      "old_text": "Analyse the plane truss given in Figure 1 by the method of joints and tabulate the",
+      "old_hash": "a17526c9d4866a4b7cdde427bd1ac52711ffc18aacd3cffe297d7c40b4f42b7b",
+      "new_text": "Analyse the plane truss given in Figure 1 by the method of joints and tabulate the forces in all the members. Figure",
+      "new_hash": "d839e214ec69b6170ea12cf8253cffc82e68d2cae0300d945a4f9630902113d1"
+    },
+    "25839": {
+      "old_text": "forces in all the members. Figure Determine the slope and deflection at the free end of a cantilever beam of span 4m using Moment Area method. The cantilever has a concentrated load of 2OkN at a distance of 2 m from the fixed end and another concentrated load of 10 kN at the free end. Take EI = 4000 kNm?. Determine the slope and deflection at the free end of a cantilever with udl ‘w' on whole span using double integration method.",
+      "old_hash": "89dcbf7faca1d08f21b79c07c6b781fad30f0a8e6135612a3f5b02b624143778",
+      "new_text": "Determine the slope and deflection at the free end of a cantilever beam of span 4m using Moment Area method. The cantilever has a concentrated load of 2OkN at a distance of 2 m from the fixed end and another concentrated load of 10 kN at the free end. Take EI = 4000 kNm?. Determine the slope and deflection at the free end of a cantilever with udl ‘w' on whole span using double integration method.",
+      "new_hash": "f84462c8718f286dbfc2dba3ffca41670c5fddef8d424a91c1d6cb9afd5c29f4"
+    },
+    "25840": {
+      "old_text": "Describe the steps involved in analysis of indeterminate beams by consistent deformation method. Using the Method of Consistent Deformation, determine the reaction at the prop of a propped cantilever beam of span L, subjected to a uniformly distributed load w over the entire span. Determine the deflection at the free end of the cantilever using strain energy",
+      "old_hash": "b34d946068b8a6ab369ad47e8f92b658bb4641f146f84de0048c1968926a358d",
+      "new_text": "Describe the steps involved in analysis of indeterminate beams by consistent deformation method. Using the Method of Consistent Deformation, determine the reaction at the prop of a propped cantilever beam of span L, subjected to a uniformly distributed load w over the entire span.",
+      "new_hash": "110c69729a49acf7aef7b06de739b7585a6a8deb3858dfe13a84cf0ad46cdd57"
+    },
+    "25841": {
+      "old_text": "method. Given E = 2x 105 N/mm? and I = 12x 10° mm4",
+      "old_hash": "ea6b8155daac643c1290d05a75085bc6a5b119dfc456a73f056f90b491323a75",
+      "new_text": "Determine the deflection at the free end of the cantilever using strain energy method. Given E = 2x 105 N/mm? and I = 12x 10° mm4",
+      "new_hash": "08e3aa07a5cf43e94f7ccaf074c3f4152ceced6fc4f5ed33dd880f8384366bf1"
+    }
+  }
+}

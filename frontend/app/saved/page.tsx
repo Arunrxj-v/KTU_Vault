@@ -57,11 +57,11 @@ export default function SavedPage() {
   });
 
   if (loading || items === null) {
-    return <div className="mx-auto max-w-6xl px-4 py-8"><LoadingBlock /></div>;
+    return <div className="mx-auto min-w-0 max-w-6xl px-3 py-8"><LoadingBlock /></div>;
   }
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
+    <div className="mx-auto min-w-0 max-w-6xl px-3 py-6 sm:px-6">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold tracking-heading text-ink">Saved questions</h1>
@@ -99,13 +99,13 @@ export default function SavedPage() {
             <article key={item.question_id}
               className="rounded-card border border-line bg-paper p-4 sm:p-5">
               <div className="flex flex-wrap items-center gap-1.5">
-                <span className="rounded bg-brand-info px-1.5 py-0.5 text-[11px] font-semibold text-brand">
+                <span className="rounded bg-brand-info px-1.5 py-0.5 text-[12px] font-semibold text-brand">
                   Q{item.question_number}{item.subquestion || ""}
                 </span>
                 {item.marks != null && <Badge tone="indigo">{item.marks} marks</Badge>}
                 {item.module != null && <Badge>Module {item.module}</Badge>}
                 <Badge>{item.exam_month} {item.exam_year}</Badge>
-                <span className="text-[11px] text-ink-muted">saved {formatDate(item.bookmarked_at)}</span>
+                <span className="text-[12px] text-ink-muted">saved {formatDate(item.bookmarked_at)}</span>
               </div>
               <p className="mt-2 line-clamp-3 whitespace-pre-wrap text-[14px] leading-6 text-ink-body">
                 {item.question_text}
