@@ -46,7 +46,7 @@ export default function LandingPage() {
         <div className="relative mx-auto grid max-w-6xl gap-12 px-5 pb-20 pt-16 sm:px-8 sm:pt-24 lg:grid-cols-[1.15fr_0.85fr] lg:items-start lg:gap-16 lg:pb-28">
           <div>
             <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-[var(--lp-faint)]">
-              KTU Prep · A study archive for B.Tech exams
+              KTU Vault · A study archive for B.Tech exams
             </p>
 
             <h1 className="mt-7 font-serif text-[2.75rem] font-medium leading-[1.06] tracking-[-0.025em] sm:text-[3.75rem] lg:text-[4.1rem]">
@@ -142,7 +142,7 @@ export default function LandingPage() {
 
         <p className="mt-10 max-w-2xl text-xs leading-6 text-[var(--lp-faint)]">
           Papers come from public KTU archives. Answers are AI-assisted study material,
-          not official answer keys. KTU Prep is not affiliated with KTU.
+          not official answer keys. KTU Vault is not affiliated with KTU.
         </p>
       </section>
     </div>

@@ -11,7 +11,7 @@ class Settings(BaseSettings):
 
     model_config = SettingsConfigDict(env_file=str(PROJECT_ROOT / ".env"), extra="ignore")
 
-    app_name: str = "KTU Prep"
+    app_name: str = "KTU Vault"
     app_env: str = "development"  # development | test | production
     debug: bool = False
     api_prefix: str = "/api"

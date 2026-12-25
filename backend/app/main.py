@@ -19,7 +19,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="KTU Prep API",
+    title="KTU Vault API",
     version="0.1.0",
     description="Supplementary examination preparation platform for KTU B.Tech students.",
     lifespan=lifespan,

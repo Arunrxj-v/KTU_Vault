@@ -14,7 +14,7 @@ export function Footer() {
     return (
       <footer className="mt-10 border-t border-line bg-paper">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-2 gap-y-1 px-4 py-3 text-[12px] text-ink-muted sm:px-6">
-          <span className="font-medium text-ink-secondary">KTU Prep</span>
+          <span className="font-medium text-ink-secondary">KTU Vault</span>
           <span aria-hidden>·</span>
           <Link href="/privacy" className="hover:text-brand">Privacy Policy</Link>
           <span aria-hidden>·</span>
@@ -34,7 +34,7 @@ export function Footer() {
             <span className="flex h-7 w-7 items-center justify-center rounded-md bg-brand text-white">
               <GraduationCap className="h-4 w-4" />
             </span>
-            <span className="text-[14px] font-semibold text-ink">KTU Prep</span>
+            <span className="text-[14px] font-semibold text-ink">KTU Vault</span>
           </div>
           <p className="mt-3 max-w-md text-[13px] leading-6 text-ink-secondary">
             Supplementary examination preparation for APJ Abdul Kalam Technological University
@@ -62,7 +62,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-line-subtle py-4 text-center text-[12px] text-ink-muted">
-        © {new Date().getFullYear()} KTU Prep · Academic data sourced from public KTU materials
+        © {new Date().getFullYear()} KTU Vault · Academic data sourced from public KTU materials
       </div>
     </footer>
   );

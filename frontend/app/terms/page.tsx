@@ -8,7 +8,7 @@ export default function TermsPage() {
       <div className="mt-8 space-y-6 text-sm leading-7 text-ink-secondary dark:text-slate-300">
         <section>
           <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">Study support, not official advice</h2>
-          <p className="mt-2">KTU Prep is an independent study aid. It is not affiliated with,
+          <p className="mt-2">KTU Vault is an independent study aid. It is not affiliated with,
             endorsed by, or operated by APJ Abdul Kalam Technological University. Answers are
             AI-assisted and are not official KTU answer keys. Predicted papers are practice material
             and do not guarantee what will appear in any examination.</p>

@@ -79,7 +79,7 @@ export function Navbar() {
               <GraduationCap className="h-4 w-4" />
             </span>
             <span className="text-[15px] font-semibold tracking-tight text-ink">
-              KTU Prep
+              KTU Vault
             </span>
           </Link>
 

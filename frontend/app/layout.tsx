@@ -6,8 +6,8 @@ import { Footer } from "@/components/footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "KTU Prep — Classes, Notes & PYQs",
-    template: "%s · KTU Prep",
+    default: "KTU Vault — Classes, Notes & PYQs",
+    template: "%s · KTU Vault",
   },
   description:
     "KTU B.Tech exam preparation: module notes, previous year questions with answers, syllabus-linked study material, predicted papers, video classes and progress tracking.",
