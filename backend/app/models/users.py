@@ -220,6 +220,7 @@ class ErrorReport(Base):
         ForeignKey("questions.id", ondelete="SET NULL")
     )
     answer_id: Mapped[int | None] = mapped_column(ForeignKey("answers.id", ondelete="SET NULL"))
+    category: Mapped[str | None] = mapped_column(String(48), nullable=True, default=None)
     description: Mapped[str] = mapped_column(Text)
     status: Mapped[str] = mapped_column(String(24), default="open")
     admin_note: Mapped[str | None] = mapped_column(Text)

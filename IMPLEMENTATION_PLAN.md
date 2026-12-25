@@ -17,10 +17,10 @@ Priority order: Phase 1 (academic data correctness) → Phase 2 (answer reliabil
 ## Phase 2 — AI answer quality and reliability
 | Task | Acceptance criteria | Status |
 |---|---|---|
-| 2.1 Answer verification stage & statuses | Separate `answer_verifications` or status columns; never labels auto-check as human-verified | PENDING |
+| 2.1 Answer verification stage & statuses | Separate `answer_verifications` or status columns; never labels auto-check as human-verified | DONE (`0002`, pure `answer_verification.evaluate_answer`; admin-only `human_verified`) |
 | 2.2 Source-grounded answer workflow & modes | Stored structured Exam Answer / Detailed Explanation / Quick Revision; no 3x LLM calls per page load | PENDING |
 | 2.3 Missing-answer admin queue & retry limits | Bounded retries, duplicate-job guard, failure reasons, cost estimate before bulk | PENDING |
-| 2.4 Student issue reporting categories | Categories stored in `ErrorReport.category`; admin review UI | PENDING |
+| 2.4 Student issue reporting categories | Categories stored in `ErrorReport.category`; admin review UI | DONE (backend schema/API/filter; admin review UI deferred to Phase 5) |
 
 ## Phase 3 — Study resource quality
 | Task | Acceptance criteria | Status |

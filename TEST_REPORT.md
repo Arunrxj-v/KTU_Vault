@@ -1,6 +1,6 @@
 # KTU Vault — Test Report
 
-Updated: 2026-12-25 12:10 UTC
+Updated: 2026-12-25 12:20 UTC
 
 ## Baseline (before implementation)
 - Audit method: source inspection + read-only PostgreSQL queries + PDF text extraction.
@@ -45,5 +45,13 @@ Updated: 2026-12-25 12:10 UTC
 - `.venv/bin/pytest -q` → **63 passed, 3 warnings** (65.35s), including read-only live CST402 check (`unique_concepts == semantic_clusters == 42`).
 - Note: no headless browser / Playwright installed; mobile layout verification is static/runtime class + formatter checks, with browser E2E deferred to Phase 6.2.
 
+## Phase 2.1 + 2.4 (answer verification statuses + error-report categories)
+- New files: `backend/app/services/answer_verification.py`, `database/migrations/0002_answer_verification_status.py`, `tests/test_answer_verification.py`.
+- Pure checks verified: empty/placeholder, length-for-marks, balanced code fences and `$`/`$$`/`\(...\)`/`\[...\]` delimiters, topic-word overlap (with optional `syllabus_context`); explicit `human_verified: False`, `automatic_only: True`, and no claim of technical correctness in any result.
+- Migration `0002` upgrade/downgrade verified twice each (idempotency) on a dedicated throwaway PostgreSQL database created and dropped by the test fixture; legacy rows preserved and default `ai_generated_unverified` applied. No live DB writes.
+- API verified on isolated test DB: question detail/list and `/answer` expose `verification_status` + `verified_at`; admin `PATCH /api/admin/answers/{id}` sets `human_verified` with `verified_at` and `AdminAuditLog` details, rejects invalid statuses (422), requires admin (403), and clears verification on content edit; `/api/error-reports` accepts all 7 categories, rejects invalid categories and blank descriptions (422), and `/api/admin/error-reports` returns and filters by `category`.
+- `.venv/bin/pytest -q tests/test_answer_verification.py` → **26 passed, 2 warnings** (5.31s).
+- `.venv/bin/pytest -q` → **89 passed, 3 warnings** (56.82s).
+
 ## Pending
-- Phase 1.8 live browser E2E, Phase 2–6 tests.
+- Phase 1.8 live browser E2E, Phase 2.2–2.3 and Phase 3–6 tests/admin review UI.
