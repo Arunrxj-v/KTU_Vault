@@ -9,6 +9,10 @@ import {
   Youtube,
 } from "lucide-react";
 import { api, API_URL, formatBytes, formatDate } from "@/lib/api";
+import {
+  formatPercentage, formatUniqueProgress, normalizeProgress, uniqueConceptCount,
+  type SubjectProgress,
+} from "@/lib/metrics";
 import { useAuth } from "@/components/providers";
 import type {
   Analysis, ImportantPayload, ModuleItem, ModuleNote, PaperSummary, PredictedPaper,
@@ -70,10 +74,15 @@ export default function SubjectWorkspacePage() {
   const [analysis, setAnalysis] = useState<Analysis | null>(null);
   const [important, setImportant] = useState<ImportantPayload | null>(null);
   const [predicted, setPredicted] = useState<PredictedPaper[] | null>(null);
-  const [progress, setProgress] = useState<{ completed_unique: number; total_unique: number; percentage: number } | null>(null);
+  const [progress, setProgress] = useState<SubjectProgress | null>(null);
   const activeGroup = TAB_GROUPS.find((group) => group.tabs.includes(tab)) ?? TAB_GROUPS[0];
   const [error, setError] = useState<string | null>(null);
   const [openModules, setOpenModules] = useState<number[]>([]);
+  const totalConcepts = uniqueConceptCount(analysis);
+  const subjectProgress = useMemo(
+    () => normalizeProgress(progress, totalConcepts),
+    [progress, totalConcepts]
+  );
 
   useEffect(() => {
     if (!loading && !user) router.replace("/login");
@@ -86,13 +95,18 @@ export default function SubjectWorkspacePage() {
     api<ModuleNote[]>(`/api/subjects/${subjectId}/notes`).then(setNotes).catch(() => setNotes([]));
     api<SubjectClasses>(`/api/subjects/${subjectId}/classes`).then(setClasses).catch(() => setClasses(null));
     api<Analysis>(`/api/subjects/${subjectId}/analysis`).then(setAnalysis).catch(() => {});
-    api<{ subjects: { id: number; progress: { completed_unique: number; total_unique: number; percentage: number } }[] }>("/api/me/dashboard")
-      .then((d) => {
-        const mine = d.subjects.find((s) => s.id === subjectId);
-        if (mine) setProgress(mine.progress);
-        else setProgress({ completed_unique: 0, total_unique: 0, percentage: 0 });
-      })
-      .catch(() => setProgress(null));
+    // Look up this subject across both dashboard scopes: a regular-semester subject
+    // may not be in the user's backlog list, so a backlog-only lookup would yield 0/0.
+    Promise.all(
+      (["backlog", "regular"] as const).map((scope) =>
+        api<{ subjects: { id: number; progress: SubjectProgress }[] }>(
+          `/api/me/dashboard?scope=${scope}`
+        ).catch(() => ({ subjects: [] }))
+      )
+    ).then((responses) => {
+      const mine = responses.flatMap((d) => d.subjects).find((s) => s.id === subjectId);
+      setProgress(mine ? normalizeProgress(mine.progress) : null);
+    });
   }, [user, subjectId]);
 
   useEffect(() => {
@@ -137,7 +151,9 @@ export default function SubjectWorkspacePage() {
             <h1 className="mt-2 text-xl font-bold tracking-tight sm:text-2xl">{subject.name}</h1>
             <p className="mt-0.5 text-sm font-medium text-brand dark:text-link">{subject.code}</p>
           </div>
-          {progress && <ProgressRing value={progress.percentage} size={84} label="prepared" />}
+          {subjectProgress.total_unique > 0 && (
+            <ProgressRing value={subjectProgress.percentage} size={84} label="prepared" />
+          )}
         </div>
         <div className="mt-5 grid min-w-0 grid-cols-2 gap-3 sm:grid-cols-4">
           {[
@@ -204,7 +220,7 @@ export default function SubjectWorkspacePage() {
               <div>
                 <SectionTitle title="Preparation snapshot" />
                 <div className="grid min-w-0 gap-4 sm:grid-cols-3">
-                  <Stat label="Concepts collected" value={analysis?.distinct_concepts ?? "…"} hint="Semantic clusters" icon={<Brain className="h-4 w-4" />} />
+                  <Stat label="Concepts collected" value={analysis ? totalConcepts : "…"} hint="Semantic clusters" icon={<Brain className="h-4 w-4" />} />
                   <Stat label="Repeated concepts" value={analysis?.repeated_concepts ?? "…"} hint="Seen in 2+ papers" icon={<RotateCcw className="h-4 w-4" />} />
                   <Stat label="Papers" value={analysis?.paper_count ?? "…"} hint="Supplementary archive" icon={<FileText className="h-4 w-4" />} />
                 </div>
@@ -263,19 +279,19 @@ export default function SubjectWorkspacePage() {
               </div>
             </div>
             <div className="min-w-0 space-y-6">
-              <Card className="p-5">
+              <Card className="min-w-0 p-5">
                 <h3 className="text-sm font-semibold">Preparation progress</h3>
-                {progress ? (
-                  <>
-                    <ProgressBar value={progress.percentage} className="mt-3" />
-                    <p className="mt-2 text-xs text-ink-secondary">
-                      {progress.completed_unique} of {progress.total_unique} unique concepts completed
-                    </p>
-                    <p className="mt-1 text-[12px] text-ink-muted">
-                      Progress is not proof of mastery or a guaranteed pass.
-                    </p>
-                  </>
-                ) : <p className="mt-2 text-sm text-ink-secondary">Add this subject to your list to track progress.</p>}
+                <ProgressBar value={subjectProgress.percentage} className="mt-3" />
+                <p className="mt-2 break-words text-xs text-ink-secondary">
+                  {subjectProgress.total_unique > 0
+                    ? `${formatUniqueProgress(subjectProgress)} completed (${formatPercentage(subjectProgress.percentage)})`
+                    : "No question-based progress yet (0.0%)"}
+                </p>
+                <p className="mt-1 break-words text-[12px] text-ink-muted">
+                  {!progress && subjectProgress.total_unique > 0
+                    ? "Add this subject to your list to track completion. Progress is not proof of mastery."
+                    : "Progress is not proof of mastery or a guaranteed pass."}
+                </p>
               </Card>
             </div>
           </div>
@@ -369,7 +385,9 @@ export default function SubjectWorkspacePage() {
 
         {tab === "mock" && <MockTab subjectId={subjectId} />}
         {tab === "revision" && <RevisionTab />}
-        {tab === "progress" && <ProgressTab analysis={analysis} progress={progress} subject={subject} />}
+        {tab === "progress" && (
+          <ProgressTab analysis={analysis} progress={subjectProgress} totalConcepts={totalConcepts} subject={subject} />
+        )}
       </div>
     </div>
   );
@@ -691,9 +709,10 @@ function RevisionTab() {
   );
 }
 
-function ProgressTab({ analysis, progress, subject }: {
+function ProgressTab({ analysis, progress, totalConcepts, subject }: {
   analysis: Analysis | null;
-  progress: { completed_unique: number; total_unique: number; percentage: number } | null;
+  progress: SubjectProgress;
+  totalConcepts: number;
   subject: SubjectDetail;
 }) {
   const moduleTotal = useMemo(
@@ -722,11 +741,11 @@ function ProgressTab({ analysis, progress, subject }: {
         <Card className="p-5">
           <h3 className="text-sm font-semibold">Marks distribution</h3>
           {analysis ? (
-            <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div className="mt-4 grid min-w-0 grid-cols-2 gap-3 sm:grid-cols-4">
               {analysis.marks_distribution.map((m) => (
-                <div key={String(m.marks)} className="rounded-lg border border-slate-100 p-3 dark:border-slate-800">
-                  <p className="text-lg font-semibold">{m.marks ?? "?"}</p>
-                  <p className="text-[12px] text-ink-secondary">marks × {m.questions}</p>
+                <div key={String(m.marks)} className="min-w-0 rounded-lg border border-slate-100 p-3 dark:border-slate-800">
+                  <p className="break-words text-lg font-semibold">{m.marks ?? "?"}</p>
+                  <p className="break-words text-[12px] text-ink-secondary">marks × {m.questions}</p>
                 </div>
               ))}
             </div>
@@ -734,20 +753,22 @@ function ProgressTab({ analysis, progress, subject }: {
         </Card>
       </div>
       <div className="space-y-6">
-        <Card className="p-5 text-center">
-          <ProgressRing value={progress?.percentage ?? 0} size={120} stroke={9} label="unique concepts" />
-          <p className="mt-3 text-sm font-medium">
-            {progress ? `${progress.completed_unique} / ${progress.total_unique} completed` : "No progress data"}
+        <Card className="min-w-0 p-5 text-center">
+          <ProgressRing value={progress.percentage} size={120} stroke={9} label="unique concepts" />
+          <p className="mt-3 break-words text-sm font-medium">
+            {progress.total_unique > 0
+              ? `${progress.completed_unique} / ${progress.total_unique} completed · ${formatPercentage(progress.percentage)}`
+              : `No question-based progress yet · ${formatPercentage(progress.percentage)}`}
           </p>
           <p className="mt-1 text-[12px] text-ink-muted">
             Question completion is not proof of mastery.
           </p>
         </Card>
-        <Card className="p-5">
+        <Card className="min-w-0 p-5">
           <h3 className="text-sm font-semibold">Dataset notes</h3>
-          <ul className="mt-2 space-y-1.5 text-xs text-ink-secondary">
+          <ul className="mt-2 space-y-1.5 break-words text-xs text-ink-secondary">
             <li>• {subject.paper_count} papers collected, {subject.supplementary_paper_count} supplementary.</li>
-            <li>• {analysis?.distinct_concepts ?? "…"} distinct concepts after clustering.</li>
+            <li>• {analysis ? totalConcepts : "…"} unique concepts after clustering.</li>
             <li>• Repeats are deduplicated so progress is not inflated.</li>
             <li>• Predicted-paper accuracy is not claimed without documented backtesting.</li>
           </ul>

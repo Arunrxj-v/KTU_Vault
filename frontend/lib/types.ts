@@ -124,20 +124,22 @@ export interface AnswerPayload {
   notice: string;
 }
 
+import type { SubjectProgress } from "@/lib/metrics";
+
 export interface Dashboard {
   user: { id: number; name: string; email: string; avatar_url?: string | null };
   scheme?: { id: number; code: string; name: string } | null;
   branch_id?: number | null;
   semester?: number | null;
   scope?: "backlog" | "regular";
-  overall: { completed_unique: number; total_unique: number; percentage: number };
+  overall: SubjectProgress;
   subjects: {
     id: number;
     code: string;
     name: string;
     semester?: number | null;
     in_backlog?: boolean;
-    progress: { completed_unique: number; total_unique: number; percentage: number };
+    progress: SubjectProgress;
     note_count?: number;
     class_count?: number;
     has_predicted: boolean;
@@ -332,7 +334,11 @@ export interface MockDetail {
 export interface Analysis {
   paper_count: number;
   question_count: number;
-  distinct_concepts: number;
+  raw_questions: number;
+  validated_questions: number;
+  semantic_clusters: number;
+  unique_concepts: number;
+  distinct_concepts: number; // alias of unique_concepts from centralized metrics
   repeated_concepts: number;
   module_distribution: { module: number | null; questions: number }[];
   marks_distribution: { marks: number | null; questions: number }[];

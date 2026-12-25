@@ -1,6 +1,6 @@
 # KTU Vault — Test Report
 
-Updated: 2026-12-25 12:15 UTC
+Updated: 2026-12-25 12:10 UTC
 
 ## Baseline (before implementation)
 - Audit method: source inspection + read-only PostgreSQL queries + PDF text extraction.
@@ -35,5 +35,15 @@ Updated: 2026-12-25 12:15 UTC
 - `.venv/bin/pytest -q tests/test_marks_and_metadata.py` → **21 passed, 2 warnings** (2.87s).
 - `.venv/bin/pytest -q` → **58 passed, 3 warnings** (52.97s).
 
+## Phase 1.7 frontend wiring + 1.8 responsive/metric checks
+- Root cause confirmed: `me.subject_progress` previously folded unclustered questions via `COALESCE(semantic_cluster_id, -id)` (92 for CST402) while `study.subject_analysis` counted distinct non-null clusters (42); subject workspace looked up `/api/me/dashboard` with default `scope=backlog` only and fell back to `{0, 0, 0}` for subjects outside the user's backlog list, rendering `0 of 0 unique concepts completed`. Frontend also read the `distinct_concepts` alias without guarding NaN percentages.
+- Changes: `frontend/lib/metrics.ts` (`uniqueConceptCount`, `normalizeProgress`, `formatPercentage`, `formatUniqueProgress`), both dashboard scopes queried by subject workspace, `Analysis` type extended with centralized fields, overflow-safe responsive metric cards + explicit mobile viewport.
+- `npm run typecheck` (`tsc --noEmit`) → **passed** (no errors).
+- `npm run build` (`next build`) → **passed** (15/15 static pages; compiled and type-checked successfully).
+- `npm run check:metrics` → **7 assertions passed** (empty/NaN → `0.0%` and "No question-based progress yet"; `normalizeProgress(null, 42)` → `0 of 42 unique concepts` / `0.0%`; canonical `unique_concepts` wins over alias; clamped 0–100%).
+- `tests/test_frontend_mobile_layout.py`: 5 tests (viewport meta, dashboard/workspace overflow-safe grids & cards, consistent metric wiring, runtime helper checks).
+- `.venv/bin/pytest -q` → **63 passed, 3 warnings** (65.35s), including read-only live CST402 check (`unique_concepts == semantic_clusters == 42`).
+- Note: no headless browser / Playwright installed; mobile layout verification is static/runtime class + formatter checks, with browser E2E deferred to Phase 6.2.
+
 ## Pending
-- Phase 1.8 remaining checks, Phase 2–6 tests.
+- Phase 1.8 live browser E2E, Phase 2–6 tests.

@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start -p 3000",
     "lint": "next lint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "check:metrics": "node scripts/check-metrics.mjs"
   },
   "dependencies": {
     "katex": "^0.16.11",
