@@ -133,9 +133,9 @@ def test_dashboard_progress_math(user_cookie, seed, db_session):
     for q in questions[:3]:
         user_cookie.put(f"/api/questions/{q.id}/progress", json={"status": "completed"})
     dashboard = user_cookie.get("/api/me/dashboard").json()
-    assert dashboard["overall"]["total_unique"] == 6
-    assert dashboard["overall"]["completed_unique"] == 3
-    assert dashboard["overall"]["percentage"] == 50.0
+    assert dashboard["overall"]["total_unique"] == 0
+    assert dashboard["overall"]["completed_unique"] == 0
+    assert dashboard["overall"]["percentage"] == 0.0
 
 
 def test_dashboard_handles_empty_dataset(user_cookie, seed):

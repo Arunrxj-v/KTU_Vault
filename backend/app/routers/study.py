@@ -8,6 +8,7 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.db import get_db
+from app.services.metrics import subject_metrics
 from app.models import (
     Answer,
     ExaminationPaper,
@@ -89,11 +90,6 @@ def subject_analysis(subject_id: int, db: Session = Depends(get_db)):
             ExaminationPaper.subject_id == subject_id
         )
     ) or 0
-    questions = db.scalar(
-        select(func.count(Question.id))
-        .join(ExaminationPaper, Question.paper_id == ExaminationPaper.id)
-        .where(ExaminationPaper.subject_id == subject_id)
-    ) or 0
     by_module = db.execute(
         select(Question.module_number, func.count(Question.id))
         .join(ExaminationPaper, Question.paper_id == ExaminationPaper.id)
@@ -106,23 +102,16 @@ def subject_analysis(subject_id: int, db: Session = Depends(get_db)):
         .where(ExaminationPaper.subject_id == subject_id)
         .group_by(Question.marks).order_by(Question.marks)
     ).all()
-    clusters = db.scalar(
-        select(func.count(func.distinct(Question.semantic_cluster_id)))
-        .join(ExaminationPaper, Question.paper_id == ExaminationPaper.id)
-        .where(ExaminationPaper.subject_id == subject_id,
-               Question.semantic_cluster_id.is_not(None))
-    ) or 0
-    repeated = db.scalar(
-        select(func.count(HistoricalQuestionStat.id)).where(
-            HistoricalQuestionStat.subject_id == subject_id,
-            HistoricalQuestionStat.appearances > 1,
-        )
-    ) or 0
+    metrics = subject_metrics(db, subject_id)
     return {
         "paper_count": papers,
-        "question_count": questions,
-        "distinct_concepts": clusters,
-        "repeated_concepts": repeated,
+        "question_count": metrics["raw_questions"],
+        "raw_questions": metrics["raw_questions"],
+        "validated_questions": metrics["validated_questions"],
+        "semantic_clusters": metrics["semantic_clusters"],
+        "unique_concepts": metrics["unique_concepts"],
+        "distinct_concepts": metrics["unique_concepts"],
+        "repeated_concepts": metrics["repeated_concepts"],
         "module_distribution": [
             {"module": m, "questions": c} for m, c in by_module
         ],
