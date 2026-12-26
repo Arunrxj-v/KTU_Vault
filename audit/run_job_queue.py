@@ -253,6 +253,7 @@ class OpenCodeWorkerSession:
             "title": f"KTU Job Queue Worker ({self.model_key})",
             "agent": "build",
             "model": self.model_ref,
+            "permission": {"read": "allow", "write": "deny", "edit": "deny", "bash": "deny", "webfetch": "deny"},
             "location": {"directory": str(PROJECT_ROOT)},
         }
         payload = self._unwrap(self._api("session.create", body))
