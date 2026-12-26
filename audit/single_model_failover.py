@@ -52,7 +52,7 @@ def main() -> None:
 
     log("start", concurrency=args.concurrency, limit=args.limit)
     while switches <= args.max_switches:
-        jobs = store.load()
+        jobs = store.snapshot()
         selected = rq.select_jobs(jobs, limit=None)
         pending = [j for j in selected if str(j.get("status")) == "PENDING"]
         if not pending:
@@ -62,7 +62,7 @@ def main() -> None:
         for j in pending:
             if str(j.get("assigned_model")) != active:
                 store.update_job(str(j["job_id"]), assigned_model=active)
-        batch = rq.select_jobs(store.load(), limit=args.concurrency)
+        batch = rq.select_jobs(store.snapshot(), limit=args.concurrency)
         if not batch:
             log("no_pending")
             break
@@ -70,8 +70,11 @@ def main() -> None:
         session = rq.OpenCodeWorkerSession(active)
         log("batch_start", job_ids=[j["job_id"] for j in batch])
         import concurrent.futures
+        import threading
+        sessions = {active: session}
+        sessions_lock = threading.Lock()
         with concurrent.futures.ThreadPoolExecutor(max_workers=len(batch)) as ex:
-            futs = {ex.submit(rq.run_worker, j, store, usage, {"iceman": session} if active == "iceman" else {"beam": session}, __import__("threading").Lock(), False, 2): j["job_id"] for j in batch}
+            futs = {ex.submit(rq.run_worker, j, store, usage, sessions, sessions_lock, False, 2): j["job_id"] for j in batch}
             for fut in concurrent.futures.as_completed(futs):
                 try:
                     res = fut.result()
@@ -83,7 +86,7 @@ def main() -> None:
                     switches += 1
                     last_switch = time.time()
                     # Reset running jobs from failed model back to pending.
-                    for j in store.load():
+                    for j in store.snapshot():
                         if j["status"] == "RUNNING":
                             store.update_job(j["job_id"], status="PENDING", retry_count=0, last_error=None)
                     log("failover", reason="rate_limit", switches=switches)
