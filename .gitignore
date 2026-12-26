@@ -26,4 +26,8 @@ build/
 audit/RESULT_CACHE.jsonl
 audit/ERRORS.jsonl
 audit/USAGE_LOG.jsonl
+audit/PILOT_CACHE.jsonl
+audit/PILOT_ERRORS.jsonl
+audit/PILOT_ANSWERS.jsonl
+audit/PILOT_VIDEOS.jsonl
 audit/*.tmp
