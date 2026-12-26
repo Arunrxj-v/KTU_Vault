@@ -21,3 +21,9 @@ data/predicted-papers/**
 dist/
 build/
 .DS_Store
+
+# Audit engine local runtime artifacts (checkpoints and results are tracked)
+audit/RESULT_CACHE.jsonl
+audit/ERRORS.jsonl
+audit/USAGE_LOG.jsonl
+audit/*.tmp
