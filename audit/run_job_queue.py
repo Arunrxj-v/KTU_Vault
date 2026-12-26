@@ -334,10 +334,16 @@ def build_prompt(job: dict[str, Any], manifest: dict[str, Any]) -> str:
         "You are a KTU Vault audit worker. "
         "Do NOT write to any database. Do NOT apply fixes. "
         "Do NOT include credentials or student data. "
-        "Return ONLY a JSON object with key 'verdicts' containing one object per input record, "
-        "matching the required fields and allowed statuses. "
-        "If evidence is insufficient from the provided metadata, use UNVERIFIABLE/NEEDS_HUMAN_REVIEW "
-        "with an evidence-based reason. "
+        "You have no tools and no file/database access. Decide ONLY from the JSON below. "
+        "Do not think about searching the repository. "
+        "For each input record, emit one verdict object with every required field. "
+        "Use evidence_level='metadata_only'. "
+        "For stage C, allowed_statuses are CORRECT, PARTIALLY_CORRECT, INCORRECT, INCOMPLETE, IRRELEVANT, MARKS_MISMATCH, NEEDS_HUMAN_REVIEW, UNVERIFIABLE; "
+        "for stage D, use the allowed_statuses in the payload. "
+        "If the record's status is UNVERIFIABLE or evidence is insufficient, use status='UNVERIFIABLE' (or 'NEEDS_HUMAN_REVIEW' when flags conflict) "
+        "with a concise reason citing the flags. "
+        "Set model='opencode-go/beam-contributor' or 'opencode-go/iceman-contributor-free' to match your actual model, and route_model to the same value. "
+        "Return ONLY a JSON object with key 'verdicts' containing an array of exactly the same verdict_key values in the same order. "
         "Input:\n" + json.dumps(payload, ensure_ascii=False)
     )
 
