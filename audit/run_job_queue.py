@@ -376,7 +376,14 @@ def execute_job(job: dict[str, Any], session: OpenCodeWorkerSession, usage_store
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     output_path = PROJECT_ROOT / str(job["output_file_location"])
     if output_path.exists() and output_path.stat().st_size > 0:
-        # Never overwrite other workers' output files.
+        # Never overwrite other workers' output files; reuse and validate existing verdicts.
+        try:
+            existing = [json.loads(line) for line in output_path.read_text(encoding="utf-8").splitlines() if line.strip()]
+            errs = validate_output(job, manifest, existing)
+            if not errs:
+                return {"status": "COMPLETED", "reused_existing_output": True, "verdicts": len(existing)}
+        except Exception:
+            pass
         return {"status": "NEEDS_REVIEW", "error": f"output_exists:{output_path}"}
 
     prompt = build_prompt(job, manifest)
