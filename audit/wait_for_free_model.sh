@@ -40,7 +40,7 @@ PY
     echo "$LINE" | tee -a "$LOG"
     if [[ "$OUT" == *":READY" ]]; then
       echo "$(date -u +%FT%TZ) STARTED_FAILOVER_MODEL=$KEY" | tee -a "$LOG"
-      nohup .venv/bin/python audit/single_model_failover.py --start-model "$KEY" --concurrency 8 > /tmp/opencode/single_model_failover_recovery.log 2>&1 &
+      nohup audit/finalize_free_model_audit.sh "$KEY" > /tmp/opencode/single_model_failover_recovery.log 2>&1 &
       exit 0
     fi
   done
