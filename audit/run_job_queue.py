@@ -142,7 +142,7 @@ def load_usage(path: Path) -> dict[str, Any]:
     if path.is_file():
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
-            if isinstance(data, dict) and "models" in data:
+            if isinstance(data, dict) and isinstance(data.get("models"), dict):
                 return data
         except Exception:
             pass
@@ -280,11 +280,15 @@ class OpenCodeWorkerSession:
             if model.get("id") != self.model_id.split("/")[-1] and model.get("providerID") != "opencode-go":
                 # still accept; session is model-specific
                 pass
-            parts = msg.get("parts") or []
+            parts = msg.get("content") or msg.get("parts") or []
             text_parts = [p.get("text", "") for p in parts if isinstance(p, dict) and p.get("type") == "text"]
             joined = "\n".join(t for t in text_parts if t).strip()
             tokens = msg.get("tokens") or {}
+            if not isinstance(tokens, dict):
+                tokens = {}
             cache = tokens.get("cache") or {}
+            if not isinstance(cache, dict):
+                cache = {}
             usage = {
                 "input_tokens": int(tokens.get("input") or 0),
                 "output_tokens": int(tokens.get("output") or 0),
@@ -300,6 +304,10 @@ class OpenCodeWorkerSession:
 def build_prompt(job: dict[str, Any], manifest: dict[str, Any]) -> str:
     # No credentials, no student data, no DB writes.
     records = manifest.get("records", [])
+    # manifest may embed its own job dict; unwrap to the actual record list
+    # build_job_queue writes [job_dict, record_list] in manifest["records"]
+    if len(records)==2 and isinstance(records[0], dict) and isinstance(records[1], list):
+        records = records[1]
     # Keep prompt compact and deterministic.
     slim = []
     for r in records:
@@ -338,7 +346,10 @@ def parse_verdicts(text: str) -> list[dict[str, Any]]:
 
 def validate_output(job: dict[str, Any], manifest: dict[str, Any], verdicts: list[dict[str, Any]]) -> list[str]:
     errors: list[str] = []
-    expected_keys = [r.get("verdict_key") for r in manifest.get("records", [])]
+    recs = manifest.get("records", [])
+    if len(recs) == 2 and isinstance(recs[0], dict) and isinstance(recs[1], list):
+        recs = recs[1]
+    expected_keys = [r.get("verdict_key") for r in recs if isinstance(r, dict)]
     got_keys = [v.get("verdict_key") for v in verdicts if isinstance(v, dict)]
     if len(got_keys) != len(expected_keys):
         errors.append(f"count_mismatch expected={len(expected_keys)} got={len(got_keys)}")
