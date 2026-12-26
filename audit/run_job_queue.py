@@ -351,7 +351,17 @@ def validate_output(job: dict[str, Any], manifest: dict[str, Any], verdicts: lis
     if len(recs) == 2 and isinstance(recs[0], dict) and isinstance(recs[1], list):
         recs = recs[1]
     expected_keys = [r.get("verdict_key") for r in recs if isinstance(r, dict)]
-    got_keys = [v.get("verdict_key") for v in verdicts if isinstance(v, dict)]
+    orig = [v.get("verdict_key") for v in verdicts if isinstance(v, dict)]
+    # Keep only verdicts for the exact requested keys, in requested order.
+    expected_set = set(expected_keys)
+    by_key = {}
+    for v in verdicts:
+        if isinstance(v, dict) and v.get("verdict_key") in expected_set:
+            by_key.setdefault(v["verdict_key"], v)
+    verdicts[:] = [by_key[k] for k in expected_keys if k in by_key]
+    got_keys = [v.get("verdict_key") for v in verdicts]
+    if orig != got_keys:
+        errors.append(f"filtered_extra_or_reordered expected={len(expected_keys)} orig={len(orig)} kept={len(got_keys)}")
     if len(got_keys) != len(expected_keys):
         errors.append(f"count_mismatch expected={len(expected_keys)} got={len(got_keys)}")
     if set(got_keys) != set(expected_keys):
