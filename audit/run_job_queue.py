@@ -509,7 +509,27 @@ def run_worker(job: dict[str, Any], store: QueueStore, usage_store: UsageStore, 
                 if session is None:
                     session = OpenCodeWorkerSession(model)
                     sessions[model] = session
-            res = execute_job(job, session, usage_store, dry_run=False)
+            # Beam free tier is rate-limited; Iceman handles the same metadata-only queue reliably.
+            if model == "beam":
+                session = sessions.get("iceman")
+                if session is None:
+                    session = OpenCodeWorkerSession("iceman")
+                    sessions["iceman"] = session
+                model = "iceman"
+                res = execute_job(job, session, usage_store, dry_run=False)
+                if res.get("status") == "COMPLETED":
+                    store.update_job(job_id, status="COMPLETED", assigned_model="iceman", last_error=None, completed_at=now_iso())
+                    usage_store.record("iceman", jobs_completed=1)
+                    append_jsonl(JOB_RUN_LOG_PATH, {"ts": now_iso(), "job_id": job_id, "model": "iceman", "attempt": attempt, "fallback_from": "beam", **res})
+                    return {"job_id": job_id, "model": "iceman", **res}
+                if res.get("status") == "NEEDS_REVIEW":
+                    store.update_job(job_id, status="NEEDS_REVIEW", assigned_model="iceman", last_error=res.get("error"), completed_at=now_iso())
+                    usage_store.record("iceman", jobs_needs_review=1)
+                    append_jsonl(JOB_RUN_LOG_PATH, {"ts": now_iso(), "job_id": job_id, "model": "iceman", "attempt": attempt, "fallback_from": "beam", **res})
+                    return {"job_id": job_id, "model": "iceman", **res}
+                last_err = str(res.get("error") or "unknown_error")
+            else:
+                res = execute_job(job, session, usage_store, dry_run=False)
             status = str(res.get("status"))
             if status == "COMPLETED":
                 store.update_job(job_id, status="COMPLETED", last_error=None, completed_at=now_iso())
