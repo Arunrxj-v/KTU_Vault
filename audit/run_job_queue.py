@@ -221,6 +221,7 @@ class OpenCodeWorkerSession:
         if self.password:
             self.env["OPENCODE_PASSWORD"] = self.password
         self.session_id: str | None = None
+        self.turn = 0
 
     def _api(self, operation: str, data: dict | None = None, params: dict | None = None) -> Any:
         cmd = [self.cli, "api"]
@@ -253,8 +254,7 @@ class OpenCodeWorkerSession:
             "title": f"KTU Job Queue Worker ({self.model_key})",
             "agent": "build",
             "model": self.model_ref,
-            "permission": {"read": "deny", "write": "deny", "edit": "deny", "bash": "deny", "webfetch": "deny"},
-            "tools": {"write": False, "edit": False, "bash": False, "webfetch": False, "read": False, "grep": False, "glob": False, "list": False},
+            "permissions": [{"action": "*", "resource": "*", "effect": "deny"}],
             "location": {"directory": str(PROJECT_ROOT)},
         }
         payload = self._unwrap(self._api("session.create", body))
@@ -264,10 +264,19 @@ class OpenCodeWorkerSession:
         return self.session_id
 
     def prompt(self, text: str) -> dict[str, Any]:
-        sid = self.ensure_session()
+        # Fresh session per job prevents context/session contamination between jobs.
+        body = {
+            "title": f"KTU Job ({self.model_key})",
+            "agent": "build",
+            "model": self.model_ref,
+            "permissions": [{"action": "*", "resource": "*", "effect": "deny"}],
+            "location": {"directory": str(PROJECT_ROOT)},
+        }
+        sid = self._unwrap(self._api("session.create", body))["id"]
+        self.turn += 1
         self._api(
             "session.prompt",
-            {"id": f"msg_job_{self.model_key}_{int(time.time()*1000)}", "text": text, "resume": True},
+            {"id": f"msg_job_{self.model_key}_{self.turn}_{int(time.time()*1000)}", "text": text, "resume": True},
             {"sessionID": sid},
         )
         self._api("experimental.session.wait", params={"sessionID": sid})
