@@ -254,7 +254,7 @@ class OpenCodeWorkerSession:
             "agent": "build",
             "model": self.model_ref,
             "permission": {"read": "deny", "write": "deny", "edit": "deny", "bash": "deny", "webfetch": "deny"},
-            "tools": {"write": False, "edit": False, "bash": False, "webfetch": False},
+            "tools": {"write": False, "edit": False, "bash": False, "webfetch": False, "read": False, "grep": False, "glob": False, "list": False},
             "location": {"directory": str(PROJECT_ROOT)},
         }
         payload = self._unwrap(self._api("session.create", body))
