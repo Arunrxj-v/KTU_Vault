@@ -252,7 +252,7 @@ class OpenCodeWorkerSession:
             return self.session_id
         body = {
             "title": f"KTU Job Queue Worker ({self.model_key})",
-            "agent": "build",
+            "agent": "plan",
             "model": self.model_ref,
             "permissions": [{"action": "*", "resource": "*", "effect": "deny"}],
             "location": {"directory": str(PROJECT_ROOT)},
@@ -267,7 +267,7 @@ class OpenCodeWorkerSession:
         # Fresh session per job prevents context/session contamination between jobs.
         body = {
             "title": f"KTU Job ({self.model_key})",
-            "agent": "build",
+            "agent": "plan",
             "model": self.model_ref,
             "permissions": [{"action": "*", "resource": "*", "effect": "deny"}],
             "location": {"directory": str(PROJECT_ROOT)},
