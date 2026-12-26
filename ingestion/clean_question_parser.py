@@ -11,6 +11,7 @@ from pathlib import Path
 
 import pymupdf
 
+from ingestion.non_question_detection import is_non_question_line
 from ingestion.question_parser import (
     MODULE_HEADING,
     PART_HEADING,
@@ -153,7 +154,7 @@ def parse_clean_paper(path: Path) -> ParsedPaper:
             module = _module_value(MODULE_HEADING.match(line).group(1))
             finalize()
             continue
-        if NOISE_LINE.match(line):
+        if NOISE_LINE.match(line) or is_non_question_line(line):
             continue
         bare = BARE_NUMBER.match(line)
         marks_only = _is_marks_only(line)

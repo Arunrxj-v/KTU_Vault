@@ -179,12 +179,16 @@ def _ocr_lines(ocr_pg, page_no: int, page: pymupdf.Page) -> list[dict[str, Any]]
 
 
 def _is_noise(text: str) -> bool:
+    from ingestion.non_question_detection import is_non_question_line
+
     t = text.strip()
     if not t:
         return True
     if re.fullmatch(r"[a-d]\)?\.?", t, re.I):
         return False
     if NOISE_RE.search(t):
+        return True
+    if is_non_question_line(t):
         return True
     if re.fullmatch(r"[-\u2013\u2014*.\s]+", t):
         return True

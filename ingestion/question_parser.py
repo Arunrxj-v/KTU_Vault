@@ -232,7 +232,7 @@ def _classify(text: str) -> str:
 
 def _extract_marks(text: str, *, allow_midline: bool) -> tuple[str, int | None, bool]:
     """Return (text, marks, position_uncertain)."""
-    m = re.search(r"(?:^|\s)(\d{1,2})\s*['\"‘’“”]*\s*$", text)
+    m = re.search(r"(?:^|\s)(\d{1,2})\s*['\"‘’“”]*[.;:]?\s*$", text)
     if m and 1 <= int(m.group(1)) <= 20:
         return text[: m.start()].rstrip(), int(m.group(1)), False
     if allow_midline:
@@ -253,11 +253,15 @@ def _split_subquestion(text: str) -> tuple[str | None, str]:
 
 
 def _iter_lines(pages: list[str]) -> list[tuple[int, str]]:
+    from ingestion.non_question_detection import is_non_question_line
+
     out: list[tuple[int, str]] = []
     for page_no, page_text in enumerate(pages, start=1):
         for line in _normalize(page_text).splitlines():
             stripped = line.strip()
             if not stripped or NOISE.search(stripped) or INSTRUCTION.match(stripped):
+                continue
+            if is_non_question_line(stripped) and not PART_HEADING.match(stripped) and not MODULE_HEADING.match(stripped):
                 continue
             letters = len(re.findall(r"[A-Za-z]", stripped))
             if re.fullmatch(r"[-–—•.\s]+", stripped):
@@ -266,6 +270,12 @@ def _iter_lines(pages: list[str]) -> list[tuple[int, str]]:
                 continue  # OCR junk or marks line handled separately
             out.append((page_no, stripped))
     return out
+
+
+def _is_non_question_record(text: str) -> bool:
+    from ingestion.non_question_detection import is_non_question_record
+
+    return is_non_question_record(text)
 
 
 def parse_paper_pdf(path: Path, *, use_ocr: bool = True) -> ParsedPaper:
@@ -305,7 +315,7 @@ def _parse_once(path: Path, *, use_ocr: bool, force_ocr: bool) -> ParsedPaper:
         if current is None:
             return
         current.text = _clean_question_text(current.text)
-        if not current.text:
+        if not current.text or _is_non_question_record(current.text):
             current = None
             return
         questions.append(current)
@@ -361,8 +371,25 @@ def _parse_once(path: Path, *, use_ocr: bool, force_ocr: bool) -> ParsedPaper:
         number_match = QUESTION_START.match(line)
 
         if section == "Part A":
+            boundary_matches = list(QUESTION_BOUNDARY.finditer(line))
+            # Also detect a second question starter after an inline marks token,
+            # e.g. "2. Explain OSI model. 3 Explain routing in networks. 3".
+            for m in re.finditer(r"\b\d{1,2}\s+(?=(?:Draw|Explain|What|Define|Discuss|Compare|"
+                                 r"Differentiate|List|Mention|State|Write|Describe|Illustrate|"
+                                 r"Identify|Name|Classify|How|Why|Give|Show|Derive|Prove|"
+                                 r"Calculate|Find|Determine|Design|Construct|Justify|Analyse|"
+                                 r"Analyze|Consider|If)\b)", line):
+                if m.start() > 0 and not any(abs(m.start() - bm.start()) <= 1 for bm in boundary_matches):
+                    boundary_matches.append(m)
+            boundary_matches.sort(key=lambda m: m.start())
             segments = QUESTION_BOUNDARY.split(line)
-            if len(segments) > 1 and current is not None:
+            if boundary_matches and current is not None:
+                segments = []
+                last = 0
+                for m in boundary_matches:
+                    segments.append(line[last:m.start()])
+                    last = m.start()
+                segments.append(line[last:])
                 first = segments[0]
                 current.text += " " + first
                 current.text, marks, _ = _extract_marks(current.text, allow_midline=False)
@@ -371,9 +398,16 @@ def _parse_once(path: Path, *, use_ocr: bool, force_ocr: bool) -> ParsedPaper:
                 for segment in segments[1:]:
                     if not segment.strip():
                         continue
-                    start(section, str(part_a_counter + 1), None, segment, page_no, None)
-                    part_a_counter += 1
-                    current.review_flags.append("question_number_inferred")
+                    seg_explicit = QUESTION_START.match(segment.strip())
+                    if seg_explicit:
+                        seg_number = seg_explicit.group(1)
+                        seg_body = segment.strip()[seg_explicit.end():]
+                    else:
+                        part_a_counter += 1
+                        seg_number = str(part_a_counter)
+                        seg_body = segment.strip()
+                        current.review_flags.append("question_number_inferred")
+                    start(section, seg_number, None, seg_body, page_no, None)
                     current.review_flags.append("split_from_merged_ocr_line")
                 continue
             if re.fullmatch(r"\d{1,2}", line) and current is not None and current.marks is None:

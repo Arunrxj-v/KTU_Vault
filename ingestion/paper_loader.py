@@ -82,12 +82,56 @@ def _get_or_create_document(db: Session, payload: dict) -> SourceDocument:
     return doc
 
 
+def _filter_and_normalize_questions(payload: dict) -> list[dict]:
+    """Drop non-question records and annotate numbering issues without renumbering."""
+    from ingestion.non_question_detection import is_non_question_record, normalize_question_numbering
+
+    questions = list(payload.get("questions") or [])
+    filtered: list[dict] = []
+    for q in questions:
+        text = (q.get("text") or "")
+        if is_non_question_record(text, section=q.get("section"), question_number=q.get("question_number")):
+            continue
+        # Preserve original question_number/subquestion as-is.
+        filtered.append(q)
+    return normalize_question_numbering(filtered)
+
+
+def load_questions(db: Session, payload: dict, paper: ExaminationPaper) -> int:
+    """Load question records for a paper, skipping non-question leaks.
+
+    Preserves original question numbers/subquestions. Numbering anomalies are
+    flagged by normalize_question_numbering (no blind renumbering).
+    """
+    count = 0
+    for q in _filter_and_normalize_questions(payload):
+        flags = q.get("review_flags") or []
+        db.add(Question(
+            paper_id=paper.id,
+            section=q.get("section"),
+            question_number=str(q.get("question_number")) if q.get("question_number") is not None else "",
+            subquestion=q.get("subquestion"),
+            choice_group=q.get("choice_group"),
+            question_text=q.get("text") or "",
+            marks=q.get("marks"),
+            module_number=q.get("module_number"),
+            question_type=q.get("question_type"),
+            source_page=q.get("source_page"),
+            verification_status="needs_review" if flags else "auto_extracted",
+            review_flags=flags or None,
+            question_hash=question_hash(q.get("text") or ""),
+        ))
+        count += 1
+    return count
+
+
 def load_papers(db: Session) -> dict:
     stats = {"papers": 0, "skipped": 0, "questions": 0, "review_jobs": 0}
     files = sorted(PROCESSED_PAPERS.glob("*.json"))
     for file in files:
         payload = json.loads(file.read_text())
-        if not payload.get("questions"):
+        questions_payload = _filter_and_normalize_questions(payload)
+        if not questions_payload:
             continue
         doc = _get_or_create_document(db, payload)
         code = (payload.get("subject_code") or payload.get("subject_code_expected") or "")
@@ -134,12 +178,12 @@ def load_papers(db: Session) -> dict:
         db.add(paper)
         db.flush()
         stats["papers"] += 1
-        for q in payload["questions"]:
+        for q in questions_payload:
             flags = q.get("review_flags") or []
             db.add(Question(
                 paper_id=paper.id,
                 section=q.get("section"),
-                question_number=str(q.get("question_number")),
+                question_number=str(q.get("question_number")) if q.get("question_number") is not None else "",
                 subquestion=q.get("subquestion"),
                 choice_group=q.get("choice_group"),
                 question_text=q.get("text") or "",
@@ -152,7 +196,7 @@ def load_papers(db: Session) -> dict:
                 question_hash=question_hash(q.get("text") or ""),
             ))
             stats["questions"] += 1
-        if payload.get("review_flags") or any(q.get("review_flags") for q in payload["questions"]):
+        if payload.get("review_flags") or any(q.get("review_flags") for q in questions_payload):
             db.add(ContentReviewJob(
                 entity_type="examination_paper",
                 entity_id=paper.id,
