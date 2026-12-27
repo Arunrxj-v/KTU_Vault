@@ -264,3 +264,45 @@ def test_paper_loader_filters_non_question_records_and_flags_numbering(tmp_path,
         any(f.startswith("missing_question_numbers:") and "3" in f for f in (q.get("review_flags") or []))
         for q in out
     )
+
+
+def test_part_a_continuation_give_reason_not_split_as_question(tmp_path):
+    """HUT300 Dec 2022 layout: 'Give reason.' continues the preceding question."""
+    text = """APJ ABDUL KALAM TECHNOLOGICAL UNIVERSITY
+Fifth Semester B.Tech Degree Regular and Supplementary Examination
+Course Code: HUT 300
+Course Name: INDUSTRIAL ECONOMICS & FOREIGN TRADE
+Max. Marks: 100
+Duration: 3 Hours
+
+PART A
+(Answer all questions; each question carries 3 marks)
+Marks
+1 Why does the problem of choice arise in an economy? 3
+2 What is inelastic demand? 3
+3 What do you mean by labour augmenting technical progress? 3
+4 Suppose AC>Price>AVC. Will a producer produce or shutdown
+Give reason. 3
+5 Why a firm under perfect competition is called a price taker? 3
+6 What ii collusive oligopoly? 3
+7 Distinguish between final goods and intermediate goods. in the short run? 3
+8 What is a Trading account? 3
+9 Point out any three items coming under unilateral transfers account. 3
+10 What is balance of payments? 3
+
+PART B
+(Answer one full question from each module, each question carries 14 marks)
+Module -1
+11 a) Draw total utility and marginal utility curves and derive the three relations 7
+between marginal utility and total utility.
+b) What is cross elasticity of demand? 7
+"""
+    path = _make_pdf(tmp_path, text)
+    parsed = parse_paper_pdf(path, use_ocr=False)
+    part_a = [q for q in parsed.questions if q.section == "Part A"]
+    assert len(part_a) == 10
+    assert not any((q.text or "").strip().lower() == "give reason." for q in part_a)
+    assert "give reason" in part_a[3].text.lower()
+    assert "shutdown" in part_a[3].text.lower()
+    assert "price taker" in part_a[4].text.lower()
+    assert [q.question_number for q in part_a] == [str(i) for i in range(1, 11)]

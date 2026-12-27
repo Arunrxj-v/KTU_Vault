@@ -416,6 +416,14 @@ def _parse_once(path: Path, *, use_ocr: bool, force_ocr: bool) -> ParsedPaper:
             explicit = bool(number_match) and not subq_match
             previous_complete = bool(re.search(r"(?:^|\s)\d{1,2}\s*$", current.text)) if current else True
             starter = bool(STARTS_WITH_STARTER.match(line))
+            continuation_phrase = bool(
+                current is not None
+                and re.match(
+                    r"^(?:give\s+reasons?|justify(?:\s+it)?|explain\s+why|state\s+why|why\?)(?:\s*[.?!])?\s*(?:\d{1,2})?\s*$",
+                    line,
+                    re.I,
+                )
+            )
             continues = (
                 current is not None
                 and not explicit
@@ -424,10 +432,13 @@ def _parse_once(path: Path, *, use_ocr: bool, force_ocr: bool) -> ParsedPaper:
                     bool(CONTINUATION_END.search(current.text))
                     or bool(SUBPART_ONLY.match(line))
                     or line[:1].islower()
+                    or continuation_phrase
                 )
             )
             if current is None or explicit:
                 starts_new = True
+            elif continuation_phrase:
+                starts_new = False
             elif continues:
                 starts_new = False
             elif starter:
@@ -448,6 +459,8 @@ def _parse_once(path: Path, *, use_ocr: bool, force_ocr: bool) -> ParsedPaper:
                 current.text, marks, _ = _extract_marks(current.text, allow_midline=False)
                 if marks is not None:
                     current.marks = marks
+                    if "question_number_inferred" in current.review_flags:
+                        current.review_flags.remove("question_number_inferred")
             continue
 
         # Part B
