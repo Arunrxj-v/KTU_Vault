@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-29 13:46 UTC
+Updated: 2026-12-29 13:49 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 58429 |
-| Questions with stored answers | 53733 |
-| Answer coverage | **92.0%** |
+| Questions with stored answers | 53819 |
+| Answer coverage | **92.1%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 4696 |
+| Remaining unanswered | 4610 |
 | Predicted questions answered | 892 / 921 (96.9%) |
 | Open review jobs | 9005 |
 
@@ -24,7 +24,7 @@ only reveals stored content.
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
 | 2016 | 34141 | 37239 | 91.7% |
-| 2019 | 43358 | 44937 | 96.5% |
+| 2019 | 43446 | 44937 | 96.7% |
 | 2024 | 1086 | 1362 | 79.7% |
 
 ## Branch coverage
@@ -32,12 +32,12 @@ only reveals stored content.
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
 | Artificial Intelligence and Data Science | 5147 | 5311 | 96.9% |
-| CSE (Cyber Security) | 1487 | 1557 | 95.5% |
-| Civil Engineering | 10818 | 11805 | 91.6% |
+| CSE (Cyber Security) | 1498 | 1557 | 96.2% |
+| Civil Engineering | 10862 | 11805 | 92.0% |
 | Civil Transportation Engineering | 52 | 99 | 52.5% |
-| Computer Science and Engineering | 14321 | 15370 | 93.2% |
-| Electrical and Electronics Engineering | 11856 | 12424 | 95.4% |
-| Electronics and Communication Engineering | 10685 | 11443 | 93.4% |
+| Computer Science and Engineering | 14342 | 15370 | 93.3% |
+| Electrical and Electronics Engineering | 11858 | 12424 | 95.4% |
+| Electronics and Communication Engineering | 10695 | 11443 | 93.5% |
 | Mechanical Engineering | 11481 | 12251 | 93.7% |
 | Mechanical Engineering (Industrial Automation & Robotics) | 73 | 101 | 72.3% |
 | Mechatronics Engineering | 8256 | 8677 | 95.1% |
@@ -92,7 +92,7 @@ only reveals stored content.
 | CCT292 Secure Mobile Application Development | 10 | 28 | 35.7% |
 | CCT304 Cyber Forensics | 21 | 21 | 100.0% |
 | CCT305 Systems & Network Security | 48 | 46 | 104.3% |
-| CCT307 Applied Cryptography | 16 | 27 | 59.3% |
+| CCT307 Applied Cryptography | 27 | 27 | 100.0% |
 | CCT352 Malware Forensics | 1 | 18 | 5.6% |
 | CCT394 Wireless And Email Security | 1 | 16 | 6.2% |
 | CE100 Basics Of Civil Engineering | 318 | 438 | 72.6% |
@@ -141,13 +141,13 @@ only reveals stored content.
 | CET203 Fluid Mechanics And Hydraulics | 144 | 143 | 100.7% |
 | CET204 Geotechnical Engineering-1 | 168 | 171 | 98.2% |
 | CET205 Surveying & Geomatics | 171 | 171 | 100.0% |
-| CET206 Transportation Engineering | 229 | 230 | 99.6% |
+| CET206 Transportation Engineering | 231 | 230 | 100.4% |
 | CET294 Pavement Construction And Management | 15 | 15 | 100.0% |
 | CET296 Geographical Information Systems | 44 | 43 | 102.3% |
 | CET301 Structural Analysis-I | 135 | 140 | 96.4% |
 | CET302 Structural Analysis-Ii | 70 | 77 | 90.9% |
 | CET303 Design Of Concrete Structures | 171 | 187 | 91.4% |
-| CET304 Environmental Engineering | 117 | 134 | 87.3% |
+| CET304 Environmental Engineering | 127 | 134 | 94.8% |
 | CET305 Geotechnical Engineering-Ii | 185 | 201 | 92.0% |
 | CET306 Design Of Hydraulic Structures | 103 | 102 | 101.0% |
 | CET307 Hydrology & Water Resources Engineering | 156 | 155 | 100.6% |
@@ -157,10 +157,10 @@ only reveals stored content.
 | CET362 Environmental Impact Assessment | 96 | 96 | 100.0% |
 | CET395 Transportation Systems Management | 25 | 25 | 100.0% |
 | CET396 Earth And Earth Retaining Structures | 21 | 21 | 100.0% |
-| CET401 Design Of Steel Structures | 104 | 129 | 80.6% |
+| CET401 Design Of Steel Structures | 111 | 129 | 86.0% |
 | CET402 Quantity Surveying And Valuation | 82 | 79 | 103.8% |
-| CET415 Environmental Impact Assessment | 148 | 161 | 91.9% |
-| CET423 Ground Improvement Techniques | 168 | 198 | 84.8% |
+| CET415 Environmental Impact Assessment | 150 | 161 | 93.2% |
+| CET423 Ground Improvement Techniques | 176 | 198 | 88.9% |
 | CET436 Transportation Planning | 0 | 19 | 0.0% |
 | CET438 Airport | 21 | 20 | 105.0% |
 | CET445 Natural Disasters And Mitigation | 98 | 99 | 99.0% |
@@ -168,7 +168,7 @@ only reveals stored content.
 | CET454 Construction Methods And Equipment | 15 | 13 | 115.4% |
 | CET456 Repair And Rehabilitation Of Buildings | 95 | 106 | 89.6% |
 | CET458 Sustainable Construction | 88 | 98 | 89.8% |
-| CET464 Air Quality Management | 103 | 115 | 89.6% |
+| CET464 Air Quality Management | 118 | 115 | 102.6% |
 | CET468 Climate Change And Sustainability | 31 | 29 | 106.9% |
 | CET476 Building Services | 1 | 21 | 4.8% |
 | CET499 Environmental Pollution Control Techniques | 19 | 19 | 100.0% |
@@ -230,7 +230,7 @@ only reveals stored content.
 | CST285 Data Communication | 22 | 23 | 95.7% |
 | CST292 Number Theory | 60 | 87 | 69.0% |
 | CST294 Computational Fundamentals For Machine Learning | 36 | 51 | 70.6% |
-| CST301 Formal Languages And Automata Theory | 166 | 179 | 92.7% |
+| CST301 Formal Languages And Automata Theory | 181 | 179 | 101.1% |
 | CST302 Compiler Design | 136 | 146 | 93.2% |
 | CST303 Computer Networks | 196 | 205 | 95.6% |
 | CST304 Computer Graphics And Image Processing | 129 | 135 | 95.6% |
@@ -252,7 +252,7 @@ only reveals stored content.
 | CST423 Cloud Computing | 106 | 110 | 96.4% |
 | CST426 Clientserver Architecture | 13 | 13 | 100.0% |
 | CST428 Blockchain Technologies | 34 | 32 | 106.2% |
-| CST433 Security In Computing | 114 | 140 | 81.4% |
+| CST433 Security In Computing | 120 | 140 | 85.7% |
 | CST438 Image Processing Technique | 86 | 84 | 102.4% |
 | CST444 Soft Computing | 99 | 98 | 101.0% |
 | CST454 Fuzzy Set Theory And Applications | 96 | 94 | 102.1% |
@@ -322,7 +322,7 @@ only reveals stored content.
 | ECT301 Linear Integrated Circuits | 188 | 186 | 101.1% |
 | ECT302 Electromagnetics | 156 | 157 | 99.4% |
 | ECT303 Digital Signal Processing | 202 | 216 | 93.5% |
-| ECT304 Vlsi Circuit Design | 153 | 154 | 99.4% |
+| ECT304 Vlsi Circuit Design | 155 | 154 | 100.6% |
 | ECT305 Analog And Digital Communication | 284 | 286 | 99.3% |
 | ECT306 Information Theory And Coding | 194 | 181 | 107.2% |
 | ECT307 Control Systems | 116 | 115 | 100.9% |
@@ -334,13 +334,13 @@ only reveals stored content.
 | ECT401 Microwaves And Antennas | 177 | 174 | 101.7% |
 | ECT402 Wireless Communicaton | 101 | 101 | 100.0% |
 | ECT413 Optical Fiber Communication | 70 | 77 | 90.9% |
-| ECT414 Biomedical Engineering | 70 | 72 | 97.2% |
+| ECT414 Biomedical Engineering | 72 | 72 | 100.0% |
 | ECT423 Computer Networks | 22 | 23 | 95.7% |
 | ECT434 Secure Communication | 33 | 33 | 100.0% |
 | ECT443 Instrumentation | 74 | 78 | 94.9% |
 | ECT456 Speech And Audio Processing | 86 | 95 | 90.5% |
 | ECT458 Internet Of Things | 23 | 22 | 104.5% |
-| ECT468 Renewable Energy Systems | 115 | 128 | 89.8% |
+| ECT468 Renewable Energy Systems | 121 | 128 | 94.5% |
 | EE100 Ee 100 Basics Of Electrical Engineering | 240 | 426 | 56.3% |
 | EE201 Circuits And Networks | 106 | 103 | 102.9% |
 | EE202 Synchronous And Induction Machines | 100 | 99 | 101.0% |
@@ -382,7 +382,7 @@ only reveals stored content.
 | EET203 Measurements And Instrumentation | 148 | 150 | 98.7% |
 | EET204 Electromagnetic Theory | 184 | 180 | 102.2% |
 | EET205 Analog Electronics | 160 | 186 | 86.0% |
-| EET206 Digital Electronics | 158 | 179 | 88.3% |
+| EET206 Digital Electronics | 160 | 179 | 89.4% |
 | EET283 Introduction To Power Engineering | 34 | 38 | 89.5% |
 | EET284 Energy Systems | 49 | 48 | 102.1% |
 | EET292 Network Analysis And Synthesis | 24 | 75 | 32.0% |
@@ -779,7 +779,7 @@ only reveals stored content.
 | CCT304 · April 2026 (Regular) | 21 | 21 | 100.0% |
 | CCT305 · June 2026 (Supplementary) | 23 | 22 | 104.5% |
 | CCT305 · November 2025 (Regular) | 25 | 24 | 104.2% |
-| CCT307 · June 2026 (Supplementary) | 16 | 27 | 59.3% |
+| CCT307 · June 2026 (Supplementary) | 27 | 27 | 100.0% |
 | CCT352 · April 2026 (Regular) | 1 | 18 | 5.6% |
 | CCT394 · April 2026 (Regular) | 1 | 16 | 6.2% |
 | CE100 · April 2018 (Regular) | 108 | 156 | 69.2% |
@@ -1144,7 +1144,7 @@ only reveals stored content.
 | CET206 · July 2021 (Regular) | 28 | 29 | 96.6% |
 | CET206 · June 2022 (Regular) | 19 | 19 | 100.0% |
 | CET206 · June 2023 (Regular) | 27 | 27 | 100.0% |
-| CET206 · June 2023 (Supplementary) | 28 | 30 | 93.3% |
+| CET206 · June 2023 (Supplementary) | 30 | 30 | 100.0% |
 | CET206 · May 2024 (Regular) | 26 | 26 | 100.0% |
 | CET206 · May 2026 (Supplementary) | 16 | 16 | 100.0% |
 | CET294 · July 2021 (Regular) | 15 | 15 | 100.0% |
@@ -1173,7 +1173,7 @@ only reveals stored content.
 | CET303 · November 2024 (Regular) | 28 | 28 | 100.0% |
 | CET303 · November 2025 (Regular) | 8 | 8 | 100.0% |
 | CET304 · December 2025 (Supplementary) | 22 | 22 | 100.0% |
-| CET304 · January 2024 (Supplementary) | 17 | 27 | 63.0% |
+| CET304 · January 2024 (Supplementary) | 27 | 27 | 100.0% |
 | CET304 · June 2022 (Regular) | 20 | 20 | 100.0% |
 | CET304 · June 2023 (Regular) | 20 | 27 | 74.1% |
 | CET304 · May 2023 (Supplementary) | 21 | 21 | 100.0% |
@@ -1226,7 +1226,7 @@ only reveals stored content.
 | CET401 · December 2022 (Regular) | 12 | 21 | 57.1% |
 | CET401 · December 2023 (Regular) | 20 | 20 | 100.0% |
 | CET401 · May 2023 (Supplementary) | 12 | 21 | 57.1% |
-| CET401 · May 2024 (Supplementary) | 14 | 21 | 66.7% |
+| CET401 · May 2024 (Supplementary) | 21 | 21 | 100.0% |
 | CET401 · May 2026 (Supplementary) | 22 | 22 | 100.0% |
 | CET401 · November 2024 (Regular) | 12 | 12 | 100.0% |
 | CET402 · August 2024 (Supplementary) | 14 | 14 | 100.0% |
@@ -1235,14 +1235,14 @@ only reveals stored content.
 | CET402 · October 2023 (Supplementary) | 11 | 13 | 84.6% |
 | CET402 · September 2025 (Supplementary) | 6 | 6 | 100.0% |
 | CET402 · September 2026 (Supplementary) | 21 | 16 | 131.2% |
-| CET415 · April 2025 (Supplementary) | 26 | 28 | 92.9% |
+| CET415 · April 2025 (Supplementary) | 28 | 28 | 100.0% |
 | CET415 · December 2022 (Regular) | 18 | 16 | 112.5% |
 | CET415 · December 2023 (Regular) | 18 | 23 | 78.3% |
 | CET415 · May 2023 (Supplementary) | 16 | 21 | 76.2% |
 | CET415 · May 2024 (Supplementary) | 20 | 23 | 87.0% |
 | CET415 · May 2026 (Supplementary) | 23 | 23 | 100.0% |
 | CET415 · November 2025 (Regular) | 27 | 27 | 100.0% |
-| CET423 · April 2025 (Supplementary) | 15 | 22 | 68.2% |
+| CET423 · April 2025 (Supplementary) | 23 | 22 | 104.5% |
 | CET423 · December 1000 (Regular) | 23 | 29 | 79.3% |
 | CET423 · December 2022 (Regular) | 12 | 30 | 40.0% |
 | CET423 · May 2023 (Supplementary) | 19 | 18 | 105.6% |
@@ -1277,7 +1277,7 @@ only reveals stored content.
 | CET464 · August 2024 (Supplementary) | 17 | 17 | 100.0% |
 | CET464 · June 2023 (Regular) | 23 | 23 | 100.0% |
 | CET464 · May 2024 (Regular) | 25 | 27 | 92.6% |
-| CET464 · October 2023 (Supplementary) | 10 | 22 | 45.5% |
+| CET464 · October 2023 (Supplementary) | 25 | 22 | 113.6% |
 | CET464 · September 2025 (Supplementary) | 6 | 6 | 100.0% |
 | CET464 · September 2026 (Supplementary) | 22 | 20 | 110.0% |
 | CET468 · August 2024 (Supplementary) | 18 | 17 | 105.9% |
@@ -1698,7 +1698,7 @@ only reveals stored content.
 | CST301 · December 2022 (Regular) | 16 | 15 | 106.7% |
 | CST301 · December 2023 (Regular) | 19 | 19 | 100.0% |
 | CST301 · June 2024 (Supplementary) | 30 | 29 | 103.4% |
-| CST301 · June 2026 (Supplementary) | 15 | 30 | 50.0% |
+| CST301 · June 2026 (Supplementary) | 30 | 30 | 100.0% |
 | CST301 · May 2025 (Supplementary) | 30 | 30 | 100.0% |
 | CST301 · November 2024 (Regular) | 28 | 29 | 96.6% |
 | CST301 · November 2025 (Regular) | 6 | 6 | 100.0% |
@@ -1804,7 +1804,7 @@ only reveals stored content.
 | CST433 · December 2022 (Regular) | 26 | 26 | 100.0% |
 | CST433 · December 2023 (Regular) | 27 | 26 | 103.8% |
 | CST433 · May 2023 (Supplementary) | 13 | 29 | 44.8% |
-| CST433 · May 2024 (Supplementary) | 23 | 29 | 79.3% |
+| CST433 · May 2024 (Supplementary) | 29 | 29 | 100.0% |
 | CST433 · November 2024 (Regular) | 25 | 30 | 83.3% |
 | CST438 · August 2024 (Supplementary) | 26 | 24 | 108.3% |
 | CST438 · June 2023 (Regular) | 10 | 10 | 100.0% |
@@ -2273,7 +2273,7 @@ only reveals stored content.
 | ECT304 · January 2024 (Supplementary) | 26 | 25 | 104.0% |
 | ECT304 · June 2022 (Regular) | 17 | 16 | 106.2% |
 | ECT304 · June 2023 (Regular) | 27 | 28 | 96.4% |
-| ECT304 · May 2023 (Supplementary) | 28 | 30 | 93.3% |
+| ECT304 · May 2023 (Supplementary) | 30 | 30 | 100.0% |
 | ECT304 · May 2024 (Regular) | 26 | 26 | 100.0% |
 | ECT305 · December 2021 (Regular) | 40 | 50 | 80.0% |
 | ECT305 · December 2022 (Regular) | 48 | 48 | 100.0% |
@@ -2328,7 +2328,7 @@ only reveals stored content.
 | ECT413 · December 2023 (Regular) | 24 | 23 | 104.3% |
 | ECT413 · May 2024 (Supplementary) | 20 | 28 | 71.4% |
 | ECT413 · November 2024 (Regular) | 26 | 26 | 100.0% |
-| ECT414 · August 2024 (Supplementary) | 28 | 30 | 93.3% |
+| ECT414 · August 2024 (Supplementary) | 30 | 30 | 100.0% |
 | ECT414 · May 2024 (Regular) | 19 | 20 | 95.0% |
 | ECT414 · September 2026 (Supplementary) | 23 | 22 | 104.5% |
 | ECT423 · Decembet 2022 (Regular) | 22 | 23 | 95.7% |
@@ -2345,7 +2345,7 @@ only reveals stored content.
 | ECT456 · September 2026 (Supplementary) | 20 | 19 | 105.3% |
 | ECT458 · May 2024 (Regular) | 23 | 22 | 104.5% |
 | ECT468 · April 2026 (Regular) | 24 | 24 | 100.0% |
-| ECT468 · August 2024 (Supplementary) | 24 | 29 | 82.8% |
+| ECT468 · August 2024 (Supplementary) | 30 | 29 | 103.4% |
 | ECT468 · June 2023 (Regular) | 24 | 24 | 100.0% |
 | ECT468 · May 2024 (Regular) | 22 | 30 | 73.3% |
 | ECT468 · September 2026 (Supplementary) | 21 | 21 | 100.0% |
@@ -2693,7 +2693,7 @@ only reveals stored content.
 | EET206 · June 2023 (Regular) | 10 | 27 | 37.0% |
 | EET206 · June 2023 (Supplementary) | 20 | 29 | 69.0% |
 | EET206 · May 2024 (Regular) | 14 | 14 | 100.0% |
-| EET206 · May 2026 (Supplementary) | 23 | 24 | 95.8% |
+| EET206 · May 2026 (Supplementary) | 25 | 24 | 104.2% |
 | EET283 · December 2020 (Regular) | 10 | 11 | 90.9% |
 | EET283 · December 2021 (Regular) | 24 | 27 | 88.9% |
 | EET284 · July 2021 (Regular) | 26 | 25 | 104.0% |
@@ -4027,9 +4027,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: s50-u10-0001
-- Last batch file: batch-s50-u10-0001.json
-- Updated at: 2026-12-29T13:46:05.497025+00:00
+- Last processed batch: s266-u9-0001
+- Last batch file: batch-s266-u9-0001.json
+- Updated at: 2026-12-29T13:49:41.668807+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
