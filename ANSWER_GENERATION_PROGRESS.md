@@ -1,6 +1,6 @@
 # Answer Generation Progress
 
-Updated: 2026-12-29 13:45 UTC
+Updated: 2026-12-29 13:46 UTC
 
 Answers are authored during content preparation and stored permanently in
 PostgreSQL. The running application never calls an AI model: "See Answer"
@@ -11,11 +11,11 @@ only reveals stored content.
 | Metric | Value |
 |---|---|
 | Total eligible questions | 58429 |
-| Questions with stored answers | 53730 |
+| Questions with stored answers | 53733 |
 | Answer coverage | **92.0%** |
 | Answers requiring review | 0 |
 | Human-reviewed answers | 0 |
-| Remaining unanswered | 4699 |
+| Remaining unanswered | 4696 |
 | Predicted questions answered | 892 / 921 (96.9%) |
 | Open review jobs | 9005 |
 
@@ -24,21 +24,21 @@ only reveals stored content.
 | Scheme | Answered | Eligible | Coverage |
 |---|---|---|---|
 | 2016 | 34141 | 37239 | 91.7% |
-| 2019 | 43337 | 44937 | 96.4% |
+| 2019 | 43358 | 44937 | 96.5% |
 | 2024 | 1086 | 1362 | 79.7% |
 
 ## Branch coverage
 
 | Branch | Answered | Eligible | Coverage |
 |---|---|---|---|
-| Artificial Intelligence and Data Science | 5144 | 5311 | 96.9% |
-| CSE (Cyber Security) | 1484 | 1557 | 95.3% |
-| Civil Engineering | 10815 | 11805 | 91.6% |
+| Artificial Intelligence and Data Science | 5147 | 5311 | 96.9% |
+| CSE (Cyber Security) | 1487 | 1557 | 95.5% |
+| Civil Engineering | 10818 | 11805 | 91.6% |
 | Civil Transportation Engineering | 52 | 99 | 52.5% |
-| Computer Science and Engineering | 14318 | 15370 | 93.2% |
-| Electrical and Electronics Engineering | 11853 | 12424 | 95.4% |
-| Electronics and Communication Engineering | 10682 | 11443 | 93.3% |
-| Mechanical Engineering | 11478 | 12251 | 93.7% |
+| Computer Science and Engineering | 14321 | 15370 | 93.2% |
+| Electrical and Electronics Engineering | 11856 | 12424 | 95.4% |
+| Electronics and Communication Engineering | 10685 | 11443 | 93.4% |
+| Mechanical Engineering | 11481 | 12251 | 93.7% |
 | Mechanical Engineering (Industrial Automation & Robotics) | 73 | 101 | 72.3% |
 | Mechatronics Engineering | 8256 | 8677 | 95.1% |
 | Robotics and Automation | 4409 | 4500 | 98.0% |
@@ -411,7 +411,7 @@ only reveals stored content.
 | EST103 Basics Of Electrical And Electronics Engineering | 14 | 15 | 93.3% |
 | EST120 Basics Of Civil & Mechanical Engineering | 936 | 936 | 100.0% |
 | EST130 Basics Of Electrical & Electronics Engineering | 720 | 710 | 101.4% |
-| EST200 Design & Engineering | 1946 | 2058 | 94.6% |
+| EST200 Design & Engineering | 1967 | 2058 | 95.6% |
 | GAEST305 Digital Electronics And Logic Design | 13 | 28 | 46.4% |
 | GAMAT101 Mathematics For Information Science-I | 30 | 30 | 100.0% |
 | GAMAT201 Mathematics For Information Science -2 | 4 | 6 | 66.7% |
@@ -2837,11 +2837,11 @@ only reveals stored content.
 | EST200 · December 2023 (Regular) | 105 | 105 | 100.0% |
 | EST200 · December 2023 (Supplementary) | 147 | 147 | 100.0% |
 | EST200 · December 2025 (Supplementary) | 140 | 140 | 100.0% |
-| EST200 · January 2024 (Supplementary) | 133 | 140 | 95.0% |
+| EST200 · January 2024 (Supplementary) | 140 | 140 | 100.0% |
 | EST200 · January 2026 (Supplementary) | 154 | 147 | 104.8% |
 | EST200 · July 2021 (Regular) | 105 | 105 | 100.0% |
 | EST200 · June 2023 (Regular) | 126 | 140 | 90.0% |
-| EST200 · June 2023 (Supplementary) | 126 | 126 | 100.0% |
+| EST200 · June 2023 (Supplementary) | 140 | 126 | 111.1% |
 | EST200 · June 2026 (Supplementary) | 140 | 140 | 100.0% |
 | EST200 · May 2024 (Regular) | 70 | 140 | 50.0% |
 | EST200 · May 2025 (Supplementary) | 133 | 133 | 100.0% |
@@ -4027,9 +4027,9 @@ only reveals stored content.
 
 ## Checkpoint
 
-- Last processed batch: s181-u9-0001
-- Last batch file: batch-s181-u9-0001.json
-- Updated at: 2026-12-29T13:45:33.472570+00:00
+- Last processed batch: s50-u10-0001
+- Last batch file: batch-s50-u10-0001.json
+- Updated at: 2026-12-29T13:46:05.497025+00:00
 - Generator: SubQ Savant 1.4 (OpenCode)
 
 ## Notes
