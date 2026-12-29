@@ -11,6 +11,7 @@ import type { AnswerPayload, InlineAnswer, QuestionItem } from "@/lib/types";
 import { Badge, Button, Card, Spinner } from "@/components/ui";
 import { Markdown } from "@/components/markdown";
 import { QuestionSnippet } from "@/components/question-snippet";
+import { VideoReportButton } from "@/components/video-report-button";
 import { useAuth } from "@/components/providers";
 
 const statusTone: Record<string, "green" | "amber" | "indigo"> = {
@@ -35,7 +36,7 @@ export function QuestionCard({
   const [answer, setAnswer] = useState<AnswerPayload | InlineAnswer | null>(question.answer ?? null);
   const [answerError, setAnswerError] = useState<string | null>(null);
   const [loadingAnswer, setLoadingAnswer] = useState(false);
-  const [topicVideo, setTopicVideo] = useState<{ title: string; url: string; channel?: string } | null>(null);
+  const [topicVideo, setTopicVideo] = useState<{ title: string; url: string; channel?: string; reason?: string; kind?: string } | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
 
   const update = (patch: Partial<QuestionItem>) => {
@@ -71,7 +72,7 @@ export function QuestionCard({
   };
 
   useEffect(() => {
-    api<{ video: { title: string; url: string; channel?: string } | null }>(
+    api<{ video: { title: string; url: string; channel?: string; reason?: string; kind?: string } | null }>(
       `/api/questions/${item.id}/topic-video`
     ).then((d) => setTopicVideo(d.video)).catch(() => setTopicVideo(null));
   }, [item.id]);
@@ -223,12 +224,13 @@ export function QuestionCard({
             href={topicVideo.url}
             target="_blank"
             rel="noreferrer"
-            title={topicVideo.title}
+            title={topicVideo.reason || topicVideo.title}
             className="inline-flex max-w-full items-center gap-1.5 rounded-md border border-line bg-paper px-2.5 py-1.5 text-[12px] font-medium text-ink transition-colors hover:bg-surface"
           >
             <Youtube className="h-3.5 w-3.5 shrink-0 text-red-500" />
-            <span className="min-w-0 truncate">Watch topic class: {topicVideo.title}</span>
+            <span className="min-w-0 truncate">{topicVideo.kind || "Recommended explanation"}: {topicVideo.title}</span>
           </a>
+          <VideoReportButton questionId={item.id} videoUrl={topicVideo.url} />
         </div>
       )}
 

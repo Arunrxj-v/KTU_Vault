@@ -8,7 +8,7 @@ from starlette.middleware.sessions import SessionMiddleware
 
 from app.config import get_settings
 from app.db import engine
-from app.routers import admin, auth, catalog, me, notes, questions, study
+from app.routers import admin, auth, catalog, me, notes, questions, study, video_quality
 
 settings = get_settings()
 
@@ -45,7 +45,7 @@ app.add_middleware(
 
 api = "/api"
 for router in (auth.router, catalog.router, questions.router, me.router,
-               study.router, notes.router, admin.router):
+               study.router, notes.router, admin.router, video_quality.router):
     app.include_router(router, prefix=api)
 
 figures_dir = settings.data_dir / "extracted-figures"

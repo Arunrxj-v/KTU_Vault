@@ -42,6 +42,12 @@ ERROR_REPORT_CATEGORIES = frozenset({
     "incomplete_answer",
     "incorrect_diagram",
     "other",
+    "video_poor_audio",
+    "video_unclear_explanation",
+    "video_unreadable_writing",
+    "video_wrong_topic",
+    "video_incorrect_teaching",
+    "video_broken_link",
 })
 
 
@@ -317,11 +323,32 @@ def admin_stats(admin: User = Depends(require_admin), db: Session = Depends(get_
     }
 
 
+VIDEO_URL_PREFIX = "Video: "
+YOUTUBE_URL_PREFIXES = (
+    "https://www.youtube.com/watch?v=",
+    "https://youtu.be/",
+)
+
+
+def _parse_video_url(description: str | None) -> str | None:
+    if not description or not description.startswith(VIDEO_URL_PREFIX):
+        return None
+    remainder = description[len(VIDEO_URL_PREFIX):]
+    if " | " in remainder:
+        candidate = remainder.split(" | ", 1)[0]
+    else:
+        candidate = remainder.split(" |", 1)[0]
+    if candidate.startswith(YOUTUBE_URL_PREFIXES):
+        return candidate
+    return None
+
+
 class ErrorReportCreate(BaseModel):
     question_id: int | None = None
     answer_id: int | None = None
     category: str | None = None
     description: str = Field(..., min_length=1)
+    video_url: str | None = None
 
 
 @router.post("/error-reports")
@@ -337,9 +364,22 @@ def report_error(
         raise HTTPException(
             422, f"category must be one of {sorted(ERROR_REPORT_CATEGORIES)}"
         )
+    video_url = payload.video_url
+    if video_url is not None:
+        video_url = video_url.strip()
+        if (
+            len(video_url) > 300
+            or not video_url.startswith(YOUTUBE_URL_PREFIXES)
+        ):
+            raise HTTPException(
+                422, "video_url must be a YouTube watch or youtu.be URL (max 300 chars)"
+            )
+    description = payload.description
+    if video_url:
+        description = f"Video: {video_url} | {description}"
     report = ErrorReport(user_id=user.id, question_id=payload.question_id,
                          answer_id=payload.answer_id, category=category,
-                         description=payload.description)
+                         description=description)
     db.add(report)
     db.commit()
     return {"id": report.id, "status": "open", "category": category}
@@ -362,7 +402,7 @@ def list_error_reports(
     return [
         {"id": r.id, "question_id": r.question_id, "answer_id": r.answer_id,
          "category": r.category, "description": r.description, "status": r.status,
-         "created_at": r.created_at}
+         "created_at": r.created_at, "video_url": _parse_video_url(r.description)}
         for r in rows
     ]
 

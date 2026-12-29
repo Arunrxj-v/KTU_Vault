@@ -16,6 +16,13 @@ export const metadata: Metadata = {
   },
   description:
     "KTU B.Tech exam preparation: module notes, previous year questions with answers, syllabus-linked study material, predicted papers, video classes and progress tracking.",
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    apple: "/apple-icon.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

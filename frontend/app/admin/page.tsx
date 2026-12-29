@@ -6,6 +6,7 @@ import { Activity, AlertTriangle, Database, FileText, HardDrive, ShieldCheck } f
 import { api, formatBytes, formatDate } from "@/lib/api";
 import { useAuth } from "@/components/providers";
 import { Badge, Card, EmptyState, LoadingBlock, SectionTitle, Stat } from "@/components/ui";
+import { VideoReviewQueue } from "@/components/video-review-queue";
 
 interface CoverageRow {
   scheme: string; branch: string | null; semester: number | null;
@@ -151,6 +152,10 @@ export default function AdminPage() {
             ))}
           </Card>
         </div>
+      </div>
+
+      <div className="mt-8">
+        <VideoReviewQueue />
       </div>
     </div>
   );

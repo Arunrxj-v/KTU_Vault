@@ -31,3 +31,6 @@ audit/PILOT_ERRORS.jsonl
 audit/PILOT_ANSWERS.jsonl
 audit/PILOT_VIDEOS.jsonl
 audit/*.tmp
+
+# Local recommendation audit artifacts
+/audit/video-recommendation-run/

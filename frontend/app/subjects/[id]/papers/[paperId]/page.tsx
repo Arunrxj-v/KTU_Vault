@@ -30,13 +30,13 @@ export default function PaperQuestionListPage() {
   const [loading, setLoading] = useState(true);
   const [part, setPart] = useState<string>("all");
   const [search, setSearch] = useState("");
-  const [topicVideos, setTopicVideos] = useState<Record<string, { title: string; url: string; channel?: string }>>({});
+  const [topicVideos, setTopicVideos] = useState<Record<string, { title: string; url: string; channel?: string; reason?: string; kind?: string }>>({});
 
   useEffect(() => {
     if (!subjectId) return;
     api<SubjectDetail>(`/api/subjects/${subjectId}`).then(setSubject).catch(() => {});
     api<PaperSummary[]>(`/api/subjects/${subjectId}/papers`).then(setPapers).catch(() => {});
-    api<{ videos: Record<string, { title: string; url: string; channel?: string }> }>(
+    api<{ videos: Record<string, { title: string; url: string; channel?: string; reason?: string; kind?: string }> }>(
       `/api/subjects/${subjectId}/question-topic-videos`
     ).then((d) => setTopicVideos(d.videos || {})).catch(() => {});
   }, [subjectId]);
@@ -192,11 +192,11 @@ export default function PaperQuestionListPage() {
                     href={topicVideos[String(q.id)].url}
                     target="_blank"
                     rel="noreferrer"
-                    title={topicVideos[String(q.id)].title}
+                    title={topicVideos[String(q.id)].reason || topicVideos[String(q.id)].title}
                     className="inline-flex max-w-full items-center gap-1.5 rounded-md border border-line bg-paper px-2.5 py-1.5 text-[12px] font-medium text-ink transition-colors hover:bg-surface"
                   >
                     <Youtube className="h-3.5 w-3.5 shrink-0 text-red-500" />
-                    <span className="min-w-0 truncate">Watch topic class: {topicVideos[String(q.id)].title}</span>
+                    <span className="min-w-0 truncate">{topicVideos[String(q.id)].kind || "Recommended explanation"}: {topicVideos[String(q.id)].title}</span>
                   </a>
                 </div>
               )}

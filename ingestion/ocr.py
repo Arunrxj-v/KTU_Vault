@@ -21,9 +21,39 @@ from ingestion.config import EXTRACTED_TEXT_DIR
 _engine: RapidOCR | None = None
 
 
+def _limit_onnx_threads(n_threads: int) -> None:
+    """RapidOCR's OrtInferSession leaves ONNX thread counts at all-cores.
+
+    In worker pools this oversubscribes badly; allow a bounded per-process
+    thread count via EXTRACTION_OCR_THREADS (0/empty keeps library default).
+    """
+    if n_threads <= 0:
+        return
+    import rapidocr_onnxruntime.utils as _rou
+    if getattr(_rou, "_thread_limit_applied", None) == n_threads:
+        return
+    orig_so = getattr(_rou, "_orig_SessionOptions", None) or _rou.SessionOptions
+    _rou._orig_SessionOptions = orig_so
+
+    class _LimitedSessionOptions(orig_so):  # type: ignore[misc, valid-type]
+        def __init__(self):
+            super().__init__()
+            self.intra_op_num_threads = n_threads
+            self.inter_op_num_threads = 1
+
+    _rou.SessionOptions = _LimitedSessionOptions
+    _rou._thread_limit_applied = n_threads
+
+
 def _get_engine() -> RapidOCR:
     global _engine
     if _engine is None:
+        import os
+        try:
+            threads = int(os.environ.get("EXTRACTION_OCR_THREADS", "0") or 0)
+        except ValueError:
+            threads = 0
+        _limit_onnx_threads(threads)
         _engine = RapidOCR()
     return _engine
 
