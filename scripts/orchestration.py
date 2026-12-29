@@ -116,7 +116,9 @@ def _unanswered_by_subject(db, include_short: bool = False) -> list[tuple[int, s
     if not include_short:
         stmt = stmt.where(func.length(Question.question_text) > 30)
     reviewed = set(db.scalars(
-        select(ContentReviewJob.entity_id).where(ContentReviewJob.entity_type == "question")
+        select(ContentReviewJob.entity_id).where(
+            ContentReviewJob.entity_type == "question", ContentReviewJob.status == "open"
+        )
     ).all()) if include_short else set()
     grouped: dict[int, tuple[str, str, list[int]]] = {}
     for sid, code, name, qid, text in db.execute(stmt).all():
