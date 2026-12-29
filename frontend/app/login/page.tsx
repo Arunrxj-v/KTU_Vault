@@ -1,5 +1,8 @@
 "use client";
 
+import { track } from "@/lib/analytics";
+import { BRAND } from "@/lib/brand";
+
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { AlertCircle, GraduationCap, ShieldCheck } from "lucide-react";
@@ -43,7 +46,9 @@ export default function LoginPage() {
       );
       return;
     }
-    window.location.href = `${API_URL}/api/auth/google`;
+    track("registration_initiated");
+    const return_to = new URLSearchParams(window.location.search).get("return_to") ?? "";
+    window.location.href = `${API_URL}/api/auth/google?${new URLSearchParams({ return_to })}`;
   };
 
   return (
@@ -65,7 +70,7 @@ export default function LoginPage() {
       </div>
 
       <Card className="w-full max-w-md p-6 sm:p-8">
-        <h2 className="text-lg font-semibold">Sign in to KTU Vault</h2>
+        <h2 className="text-lg font-semibold">Sign in to {BRAND.name}</h2>
         <p className="mt-1 text-sm text-ink-secondary">Use your Google account to continue.</p>
 
         <Button className="mt-6 w-full" size="lg" onClick={googleSignIn}>

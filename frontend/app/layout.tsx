@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { BRAND } from "@/lib/brand";
+import { publicOrigin } from "@/lib/public";
 import { AuthProvider, ThemeProvider } from "@/components/providers";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
@@ -9,21 +11,16 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-export const metadata: Metadata = {
-  title: {
-    default: "KTU Vault — Classes, Notes & PYQs",
-    template: "%s · KTU Vault",
-  },
-  description:
-    "KTU B.Tech exam preparation: module notes, previous year questions with answers, syllabus-linked study material, predicted papers, video classes and progress tracking.",
-  icons: {
-    icon: [
-      { url: "/icon.svg", type: "image/svg+xml" },
-      { url: "/favicon.ico", sizes: "any" },
-    ],
-    apple: "/apple-icon.png",
-  },
-};
+export function generateMetadata(): Metadata {
+  const origin = publicOrigin();
+  return {
+    title: { default: BRAND.name, template: `%s | ${BRAND.name}` },
+    description: BRAND.tagline,
+    metadataBase: origin ? new URL(origin) : undefined,
+    robots: { index: false, follow: true },
+    verification: { google: process.env.GOOGLE_SITE_VERIFICATION },
+  };
+}
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

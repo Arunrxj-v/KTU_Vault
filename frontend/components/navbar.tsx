@@ -1,5 +1,7 @@
 "use client";
 
+import { BRAND } from "@/lib/brand";
+
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -62,12 +64,12 @@ export function Navbar() {
     user?.preferred_semester ? `S${user.preferred_semester}` : null,
   ].filter(Boolean).join(" · ");
 
-  const links = [
+  const links = user ? [
     { href: "/dashboard?scope=regular", label: "Regular", icon: LayoutDashboard, scope: "regular" as const },
     { href: "/dashboard?scope=backlog", label: "Supply", icon: LayoutDashboard, scope: "backlog" as const },
     { href: "/subjects", label: "Subjects", icon: BookOpen },
     { href: "/profile", label: "Profile", icon: UserRound },
-  ];
+  ] : [{ href: "/search", label: "Academic resources", icon: BookOpen, scope: undefined }];
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-paper">
@@ -79,7 +81,7 @@ export function Navbar() {
               <GraduationCap className="h-4 w-4" />
             </span>
             <span className="text-[15px] font-semibold tracking-tight text-ink">
-              KTU Vault
+              {BRAND.name}
             </span>
           </Link>
 

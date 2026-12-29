@@ -1,6 +1,6 @@
-# KTU SupplyPrep
+# KTU Mate
 
-Supplementary-examination preparation platform for APJ Abdul Kalam Technological University (KTU)
+Regular and supplementary examination preparation platform for APJ Abdul Kalam Technological University (KTU)
 B.Tech students. Built around **real KTU supplementary question papers**, the **official KTU
 curriculum**, exam-oriented answers, historical pattern analysis, predicted practice papers,
 mock exams and persistent progress tracking.
@@ -9,6 +9,8 @@ mock exams and persistent progress tracking.
 > the university. AI-assisted answers are **not** official KTU answer keys.
 
 ---
+
+The [controlled public launch guide](documentation/KTU_MATE_LAUNCH.md) covers academic publication, canonical routes, indexing, configuration and rollback.
 
 ## 1. What works today
 

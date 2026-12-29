@@ -1,6 +1,7 @@
 """Authentication: Google OAuth plus a development-only email sign-in."""
 
 from datetime import UTC, datetime
+from urllib.parse import parse_qsl, unquote, urlencode, urlsplit
 
 from authlib.integrations.starlette_client import OAuth
 from fastapi import APIRouter, Depends, HTTPException, Request
@@ -66,13 +67,26 @@ def auth_providers():
     }
 
 
+def safe_return_path(value: str) -> str:
+    if len(value) > 500 or not value.startswith("/"):
+        return "/dashboard?login=1"
+    decoded = unquote(value)
+    if decoded.startswith("//") or "\\" in decoded or any(ord(char) <= 32 for char in decoded):
+        return "/dashboard?login=1"
+    parsed = urlsplit(value)
+    if parsed.scheme or parsed.netloc or parsed.path.startswith(("/api/", "/login")):
+        return "/dashboard?login=1"
+    return value
+
+
 @router.get("/google")
-async def google_login(request: Request):
+async def google_login(request: Request, return_to: str = ""):
     if "google" not in oauth._clients:  # credentials not configured
         raise HTTPException(
             503,
             "Google OAuth is not configured. Set GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET.",
         )
+    request.session["login_return"] = safe_return_path(return_to)
     return await oauth.google.authorize_redirect(request, settings.google_redirect_uri)
 
 
@@ -83,8 +97,11 @@ async def google_callback(request: Request, db: Session = Depends(get_db)):
     token = await oauth.google.authorize_access_token(request)
     info = token.get("userinfo") or {}
     email = info.get("email")
-    if not email:
-        raise HTTPException(400, "Google account did not provide an email")
+    if not email or info.get("email_verified") is not True or not info.get("sub"):
+        raise HTTPException(400, "Google account did not provide a verified identity")
+    existing = db.scalar(select(User).where(User.email == email.lower().strip()))
+    if existing and existing.google_sub not in (None, info["sub"]):
+        raise HTTPException(403, "Google identity does not match this account")
     user = _upsert_user(
         db,
         email=email,
@@ -92,7 +109,13 @@ async def google_callback(request: Request, db: Session = Depends(get_db)):
         google_sub=info.get("sub"),
         avatar_url=info.get("picture"),
     )
-    response = RedirectResponse(f"{settings.frontend_url}/dashboard?login=1")
+    destination = safe_return_path(request.session.pop("login_return", ""))
+    if existing is None:
+        parsed = urlsplit(destination)
+        query = dict(parse_qsl(parsed.query, keep_blank_values=True))
+        query["registration_completed"] = "1"
+        destination = parsed._replace(query=urlencode(query)).geturl()
+    response = RedirectResponse(settings.frontend_url.rstrip("/") + destination)
     set_session_cookie(response, user.id)
     return response
 

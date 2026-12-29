@@ -12,14 +12,15 @@ from fastapi.responses import FileResponse
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.config import get_settings
 from app.db import get_db
 from app.models import SourceDocument, Subject
 
 router = APIRouter(tags=["notes"])
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
-CLASSES = PROJECT_ROOT / "data" / "youtube-classes.json"
-QUESTION_VIDEOS = PROJECT_ROOT / "data" / "question-topic-videos.json"
+CLASSES = get_settings().data_dir / "youtube-classes.json"
+QUESTION_VIDEOS = get_settings().data_dir / "question-topic-videos.json"
 
 
 def _note_path(document: SourceDocument) -> Path | None:

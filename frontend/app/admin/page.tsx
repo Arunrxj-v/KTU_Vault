@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Activity, AlertTriangle, Database, FileText, HardDrive, ShieldCheck } from "lucide-react";
@@ -60,6 +61,7 @@ export default function AdminPage() {
       <div className="flex items-center gap-2">
         <ShieldCheck className="h-6 w-6 text-brand" />
         <h1 className="text-2xl font-bold tracking-tight">Administration</h1>
+        <Link href="/admin/seo" className="text-link underline">Publication readiness</Link>
       </div>
       <p className="mt-1 text-sm text-ink-secondary">Dataset coverage, review queue and background jobs.</p>
 

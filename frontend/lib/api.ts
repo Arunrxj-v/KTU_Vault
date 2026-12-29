@@ -1,3 +1,5 @@
+import { track } from "./analytics";
+
 export const API_URL =
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
@@ -34,6 +36,8 @@ export async function api<T>(
     }
     throw new ApiError(response.status, detail);
   }
+  if (rest.method === "PUT" && /^\/api\/questions\/\d+\/bookmark$/.test(path)) track("bookmark_created");
+  if (rest.method === "POST" && /^\/api\/questions\/\d+\/revision$/.test(path)) track("revision_plan_created");
   if (response.status === 204) return undefined as T;
   return (await response.json()) as T;
 }

@@ -2,6 +2,7 @@
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, ReactNode } from "react";
 import { useRouter } from "next/navigation";
+import { track } from "@/lib/analytics";
 import { api } from "@/lib/api";
 import type { User } from "@/lib/types";
 
@@ -28,6 +29,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     try {
       const me = await api<User>("/api/auth/me");
       setUser(me);
+      const location = new URL(window.location.href);
+      if (location.searchParams.get("registration_completed") === "1") {
+        location.searchParams.delete("registration_completed");
+        window.history.replaceState(window.history.state, "", location);
+        track("registration_completed");
+      }
     } catch {
       setUser(null);
     } finally {
