@@ -41,6 +41,7 @@ services:
     environment:
       DATABASE_URL: postgresql+psycopg://supplyprep:${POSTGRES_PASSWORD:-supplyprep}@db:5432/supplyprep
       REDIS_URL: redis://redis:6379/0
+      DATA_DIR: /app/data
     depends_on:
       db:
         condition: service_healthy
@@ -65,6 +66,7 @@ services:
     environment:
       DATABASE_URL: postgresql+psycopg://supplyprep:${POSTGRES_PASSWORD:-supplyprep}@db:5432/supplyprep
       REDIS_URL: redis://redis:6379/0
+      DATA_DIR: /app/data
     depends_on:
       db:
         condition: service_healthy
@@ -75,9 +77,17 @@ services:
     build:
       context: ./frontend
       dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
     restart: unless-stopped
     environment:
       NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+      INTERNAL_API_URL: http://backend:8000
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-}
+      PUBLIC_ANALYTICS: ${PUBLIC_ANALYTICS:-false}
+      PUBLIC_INDEXING: ${PUBLIC_INDEXING:-false}
+      GOOGLE_SITE_VERIFICATION: ${GOOGLE_SITE_VERIFICATION:-}
+      PUBLIC_CONTACT_EMAIL: ${PUBLIC_CONTACT_EMAIL:-}
     ports:
       - "127.0.0.1:${FRONTEND_PORT:-3000}:3000"
     depends_on:

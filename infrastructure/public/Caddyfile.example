@@ -1,0 +1,26 @@
+# Apply only after owner approval. TLS is provisioned by Caddy for the configured domain.
+{$PUBLIC_HOST} {
+    encode zstd gzip
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy strict-origin-when-cross-origin
+        X-Frame-Options DENY
+    }
+
+    # These upstreams assume a host reverse proxy and the default localhost bindings.
+    @analytics path /api/analytics
+    handle @analytics {
+        reverse_proxy 127.0.0.1:3000
+    }
+    @internal path /api/public/* /docs /redoc /openapi.json
+    handle @internal {
+        respond 404
+    }
+    @backend path /api/* /figures/*
+    handle @backend {
+        reverse_proxy 127.0.0.1:8000
+    }
+    handle {
+        reverse_proxy 127.0.0.1:3000
+    }
+}

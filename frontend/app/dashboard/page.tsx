@@ -7,6 +7,7 @@ import {
   ArrowRight, BookMarked, BookOpen, GraduationCap, RotateCcw,
 } from "lucide-react";
 import { api } from "@/lib/api";
+import { formatPercentage, formatUniqueProgress, normalizeProgress } from "@/lib/metrics";
 import { useAuth } from "@/components/providers";
 import type { Dashboard } from "@/lib/types";
 import {
@@ -76,6 +77,7 @@ export default function DashboardPage() {
   if (!data) return null;
 
   const firstName = data.user.name.split(" ")[0];
+  const overall = normalizeProgress(data.overall);
 
   return (
     <div className="mx-auto min-w-0 max-w-7xl px-3 py-8 sm:px-6">
@@ -104,18 +106,17 @@ export default function DashboardPage() {
       </div>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <Card className="flex items-center gap-4 p-5">
-          <div>
+        <Card className="flex min-w-0 items-center gap-4 p-5">
+          <div className="min-w-0">
             <p className="text-sm font-semibold">Preparation progress</p>
-            <p className="mt-1 text-xs text-ink-secondary"
+            <p className="mt-1 break-words text-xs text-ink-secondary"
               title="Repeated questions are counted once using semantic clusters.">
-              {data.overall.total_unique > 0
-                ? `${data.overall.completed_unique} of ${data.overall.total_unique} unique concepts`
-                : "No question-based progress yet"}
+              {formatUniqueProgress(overall)}
             </p>
-            <p className="mt-1 text-[12px] text-ink-muted"
+            <ProgressBar value={overall.percentage} className="mt-2" />
+            <p className="mt-1 break-words text-[12px] text-ink-muted"
               title="A concept repeated across papers counts once.">
-              Unique concepts · repeats count once
+              {formatPercentage(overall.percentage)} · Unique concepts · repeats count once
             </p>
           </div>
         </Card>
@@ -146,8 +147,10 @@ export default function DashboardPage() {
               </Link>} />
           ) : (
             <div className="grid gap-4 sm:grid-cols-2">
-              {data.subjects.map((s) => (
-                <Card key={s.id} className="group p-5 transition-shadow hover:shadow-lg">
+              {data.subjects.map((s) => {
+                const prog = normalizeProgress(s.progress);
+                return (
+                <Card key={s.id} className="group min-w-0 p-5 transition-shadow hover:shadow-lg">
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <div className="flex flex-wrap items-center gap-1">
@@ -158,21 +161,22 @@ export default function DashboardPage() {
                       <h3 className="mt-1 font-semibold leading-snug">{s.name}</h3>
                     </div>
                   </div>
-                  <p className="mt-2 text-xs text-ink-secondary">
-                    {s.progress.total_unique > 0
-                      ? `${s.progress.completed_unique}/${s.progress.total_unique} unique concepts done`
+                  <p className="mt-2 break-words text-xs text-ink-secondary">
+                    {prog.total_unique > 0
+                      ? `${prog.completed_unique}/${prog.total_unique} unique concepts done · ${formatPercentage(prog.percentage)}`
                       : (s.note_count || s.class_count)
                         ? `${s.note_count ?? 0} module notes · ${s.class_count ?? 0} class videos`
                         : "No study material yet"}
                   </p>
-                  <ProgressBar value={s.progress.percentage} className="mt-3" />
+                  <ProgressBar value={prog.percentage} className="mt-3" />
                   <div className="mt-4 flex items-center justify-between">
                     <Link href={`/subjects/${s.id}`}>
                       <Button size="sm" variant="secondary">Open workspace <ArrowRight className="h-3.5 w-3.5" /></Button>
                     </Link>
                   </div>
                 </Card>
-              ))}
+                );
+              })}
             </div>
           )}
         </div>

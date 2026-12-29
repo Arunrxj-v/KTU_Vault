@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "note": "Trusted channels are used for ranking only and never auto-approve a replacement. Every candidate still requires full media, transcript and model review.",
+  "channels": [
+    "NPTEL",
+    "NPTEL-NOC IITM",
+    "MIT OpenCourseWare",
+    "Gate Smashers",
+    "Neso Academy",
+    "Engineering Funda",
+    "Ekeeda",
+    "Mahesh Huddar",
+    "Sudhakar Atchala",
+    "ALL ABOUT ELECTRONICS",
+    "Tutorials Point",
+    "Education 4u",
+    "Abdul Bari",
+    "Jenny's Lectures CS IT",
+    "Learn Engineering",
+    "KTU Online",
+    "KTU Classes",
+    "KTU Notes",
+    "KTU eLearning",
+    "KTU CSE Tutorials",
+    "KTU ECE Tutorials",
+    "KTU Mechanical Tutorials",
+    "KTU Civil Tutorials",
+    "Simply Coding",
+    "Gate Lectures by Ravindrababu Ravula"
+  ]
+}

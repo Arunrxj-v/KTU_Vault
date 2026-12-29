@@ -108,6 +108,10 @@ class Question(Base):
     semantic_cluster_id: Mapped[int | None] = mapped_column(
         ForeignKey("semantic_clusters.id", ondelete="SET NULL")
     )
+    bbox: Mapped[dict | list | None] = mapped_column(JSON, nullable=True)
+    ocr_confidence: Mapped[float | None] = mapped_column(Float, nullable=True)
+    marks_source: Mapped[str | None] = mapped_column(String(24), nullable=True, default=None)
+    extraction_version: Mapped[str | None] = mapped_column(String(32), nullable=True, default=None)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
 
     paper: Mapped[ExaminationPaper] = relationship(back_populates="questions")
@@ -171,6 +175,11 @@ class Answer(Base):
     quality_status: Mapped[str] = mapped_column(String(48), default="ai_generated")
     review_status: Mapped[str] = mapped_column(String(32), default="not_reviewed")
     reviewed_by: Mapped[int | None] = mapped_column(ForeignKey("users.id", ondelete="SET NULL"))
+    verification_status: Mapped[str] = mapped_column(
+        String(32), default="ai_generated_unverified",
+        server_default="ai_generated_unverified",
+    )
+    verified_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     references: Mapped[list | None] = mapped_column(JSON)
     generation_ms: Mapped[int | None] = mapped_column(Integer)
     generated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)

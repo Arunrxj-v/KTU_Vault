@@ -138,13 +138,13 @@ export function Stat({ label, value, hint, icon }: {
   label: string; value: ReactNode; hint?: string; icon?: ReactNode;
 }) {
   return (
-    <Card className="p-4">
-      <div className="flex items-center justify-between">
-        <p className="text-[12px] font-medium uppercase tracking-wide text-ink-muted">{label}</p>
-        {icon && <span className="text-brand">{icon}</span>}
+    <Card className="min-w-0 p-4">
+      <div className="flex min-w-0 items-center justify-between gap-2">
+        <p className="min-w-0 break-words text-[12px] font-medium uppercase tracking-wide text-ink-muted">{label}</p>
+        {icon && <span className="shrink-0 text-brand">{icon}</span>}
       </div>
-      <p className="mt-1.5 text-xl font-semibold text-ink">{value}</p>
-      {hint && <p className="mt-0.5 text-[12px] text-ink-muted">{hint}</p>}
+      <p className="mt-1.5 break-words text-xl font-semibold text-ink">{value}</p>
+      {hint && <p className="mt-0.5 break-words text-[12px] text-ink-muted">{hint}</p>}
     </Card>
   );
 }

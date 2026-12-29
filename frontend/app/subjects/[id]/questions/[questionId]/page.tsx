@@ -13,6 +13,7 @@ import type { QuestionItem, QuestionPage } from "@/lib/types";
 import { Badge, Button, LoadingBlock, cn } from "@/components/ui";
 import { Markdown } from "@/components/markdown";
 import { QuestionSnippet } from "@/components/question-snippet";
+import { VideoReportButton } from "@/components/video-report-button";
 
 interface SubjectDetail {
   id: number;
@@ -32,7 +33,7 @@ export default function QuestionAnswerPage() {
   const [question, setQuestion] = useState<QuestionItem | null>(null);
   const [paperQuestions, setPaperQuestions] = useState<QuestionItem[]>([]);
   const [subject, setSubject] = useState<SubjectDetail | null>(null);
-  const [topicVideo, setTopicVideo] = useState<{ title: string; url: string; channel?: string } | null>(null);
+  const [topicVideo, setTopicVideo] = useState<{ title: string; url: string; channel?: string; reason?: string; kind?: string } | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
 
@@ -40,7 +41,7 @@ export default function QuestionAnswerPage() {
     if (!questionId) return;
     api<QuestionItem>(`/api/questions/${questionId}`).then(setQuestion).catch(() => {});
     api<SubjectDetail>(`/api/subjects/${subjectId}`).then(setSubject).catch(() => {});
-    api<{ video: { title: string; url: string; channel?: string } | null }>(
+    api<{ video: { title: string; url: string; channel?: string; reason?: string; kind?: string } | null }>(
       `/api/questions/${questionId}/topic-video`
     ).then((d) => setTopicVideo(d.video)).catch(() => setTopicVideo(null));
   }, [questionId, subjectId]);
@@ -150,12 +151,13 @@ export default function QuestionAnswerPage() {
                 href={topicVideo.url}
                 target="_blank"
                 rel="noreferrer"
-                title={topicVideo.title}
+                title={topicVideo.reason || topicVideo.title}
                 className="inline-flex max-w-full items-center gap-1.5 rounded-md border border-line bg-paper px-2.5 py-1.5 text-[12px] font-medium text-ink transition-colors hover:bg-surface"
               >
                 <Youtube className="h-3.5 w-3.5 shrink-0 text-red-500" />
-                <span className="min-w-0 truncate">Watch topic class: {topicVideo.title}</span>
+                <span className="min-w-0 truncate">{topicVideo.kind || "Recommended explanation"}: {topicVideo.title}</span>
               </a>
+              <VideoReportButton questionId={questionId} videoUrl={topicVideo.url} />
             </div>
           )}
 

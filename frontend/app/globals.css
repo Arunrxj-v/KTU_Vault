@@ -164,3 +164,10 @@ h1, h2, h3, h4 {
     scroll-behavior: auto !important;
   }
 }
+
+.academic-markdown p + p { margin-top: .75rem; }
+.academic-markdown table { border-collapse: collapse; }
+.academic-markdown th, .academic-markdown td { border: 1px solid var(--line); padding: .4rem; }
+.academic-markdown pre { overflow: auto; background: var(--code); padding: .75rem; }
+.academic-markdown ul { list-style: disc; margin-left: 1.25rem; }
+.academic-markdown ol { list-style: decimal; margin-left: 1.25rem; }

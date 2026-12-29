@@ -5,7 +5,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-COPY backend/requirements.txt ./requirements.txt
+COPY backend/requirements.txt backend/requirements-web.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY backend/app ./backend/app

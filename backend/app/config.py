@@ -11,7 +11,9 @@ class Settings(BaseSettings):
 
     model_config = SettingsConfigDict(env_file=str(PROJECT_ROOT / ".env"), extra="ignore")
 
-    app_name: str = "KTU Prep"
+    app_name: str = "KTU Mate"
+    app_tagline: str = "Your semester. Your study companion."
+    restrict_legacy_content: bool = False
     app_env: str = "development"  # development | test | production
     debug: bool = False
     api_prefix: str = "/api"
@@ -40,6 +42,12 @@ class Settings(BaseSettings):
 
     data_dir: Path = PROJECT_ROOT / "data"
     admin_emails: str = ""
+
+    @property
+    def display_name(self) -> str:
+        if self.app_name in {"KTU Vault", "KTU SupplyPrep"}:
+            return "KTU Mate"
+        return self.app_name
 
     @property
     def is_production(self) -> bool:

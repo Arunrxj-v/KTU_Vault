@@ -1,10 +1,13 @@
+import { AnalyticsPreference } from "@/components/public-analytics";
+
+export const dynamic = "force-dynamic";
 export const metadata = { title: "Privacy Policy" };
 
 export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
       <h1 className="text-3xl font-bold tracking-tight">Privacy Policy</h1>
-      <p className="mt-2 text-sm text-ink-secondary">Last updated: December 2026</p>
+      <p className="mt-2 text-sm text-ink-secondary">Draft for owner review</p>
       <div className="mt-8 space-y-6 text-sm leading-7 text-ink-secondary dark:text-slate-300">
         <section>
           <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">What we collect</h2>
@@ -21,6 +24,10 @@ export default function PrivacyPage() {
           <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">Cookies</h2>
           <p className="mt-2">A single secure, HTTP-only session cookie keeps you signed in. No advertising
             or third-party tracking cookies are used.</p>
+          {process.env.PUBLIC_ANALYTICS === "true" && <>
+            <p>Optional usage analytics record action types and a broad arrival channel without account identifiers or full URLs.</p>
+            <AnalyticsPreference />
+          </>}
         </section>
         <section>
           <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">Academic documents</h2>

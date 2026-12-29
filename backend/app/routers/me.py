@@ -10,6 +10,7 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.db import get_db
+from app.services.metrics import subject_metrics
 from app.models import (
     Answer,
     Bookmark,
@@ -34,25 +35,11 @@ router = APIRouter(tags=["me"])
 
 def subject_progress(db: Session, user_id: int, subject_id: int) -> dict:
     """Unique-cluster based progress. Repeats of the same cluster count once."""
-    total = db.scalar(
-        select(func.count(func.distinct(func.coalesce(Question.semantic_cluster_id, -Question.id))))
-        .join(ExaminationPaper, Question.paper_id == ExaminationPaper.id)
-        .where(ExaminationPaper.subject_id == subject_id)
-    ) or 0
-    completed = db.scalar(
-        select(func.count(func.distinct(func.coalesce(Question.semantic_cluster_id, -Question.id))))
-        .join(ExaminationPaper, Question.paper_id == ExaminationPaper.id)
-        .join(UserQuestionProgress, UserQuestionProgress.question_id == Question.id)
-        .where(
-            ExaminationPaper.subject_id == subject_id,
-            UserQuestionProgress.user_id == user_id,
-            UserQuestionProgress.status.in_(["completed", "confident"]),
-        )
-    ) or 0
+    m = subject_metrics(db, subject_id, user_id=user_id)
     return {
-        "completed_unique": completed,
-        "total_unique": total,
-        "percentage": min(100.0, round(completed / total * 100, 1)) if total else 0.0,
+        "completed_unique": m["completed_unique"],
+        "total_unique": m["total_unique"],
+        "percentage": m["percentage"],
     }
 
 
