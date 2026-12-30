@@ -4,7 +4,7 @@ from datetime import UTC, datetime, timedelta
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
-from sqlalchemy import func, or_, select
+from sqlalchemy import Integer, cast, func, or_, select
 from sqlalchemy.orm import Session
 
 from app.db import get_db
@@ -184,8 +184,18 @@ def list_questions(
             stmt = stmt.where(Question.id.in_(rv) if revision else Question.id.not_in(rv))
 
     total = db.scalar(select(func.count()).select_from(stmt.subquery())) or 0
+    question_number_int = cast(
+        func.nullif(func.regexp_replace(Question.question_number, r"[^0-9]", "", "g"), ""),
+        Integer,
+    )
     questions = db.scalars(
-        stmt.order_by(ExaminationPaper.exam_year.desc(), Question.id).limit(limit).offset(offset)
+        stmt.order_by(
+            ExaminationPaper.exam_year.desc(),
+            Question.paper_id,
+            question_number_int.asc().nulls_last(),
+            Question.subquestion.asc().nulls_last(),
+            Question.id,
+        ).limit(limit).offset(offset)
     ).all()
     return {
         "total": total,
