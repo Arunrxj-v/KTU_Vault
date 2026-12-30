@@ -109,7 +109,7 @@ export default async function Home() {
               <span className="size-1.5 rounded-full bg-blue-400" aria-hidden />
               KTU 2019 Scheme · Regular &amp; Supplementary
             </p>
-            <h1 className="mt-7 max-w-[19ch] text-balance text-[2.35rem] font-semibold leading-[1.06] tracking-[-0.04em] sm:text-5xl lg:text-[3.55rem]">
+            <h1 className="mt-7 max-w-[19ch] text-balance text-[2.35rem] font-semibold leading-[1.06] tracking-[-0.04em] text-white sm:text-5xl lg:text-[3.55rem]">
               Video classes, module-wise notes, and previous year questions{" "}
               <span className="text-blue-300">with answers.</span>
             </h1>
