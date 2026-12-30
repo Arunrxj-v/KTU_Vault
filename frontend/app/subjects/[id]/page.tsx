@@ -42,30 +42,19 @@ interface SubjectDetail {
 }
 
 const TABS = [
-  { key: "overview", label: "Overview", icon: Layers },
-  { key: "questions", label: "Previous Year Questions", icon: FileQuestion },
-  { key: "syllabus", label: "Syllabus", icon: BookOpen },
-  { key: "important", label: "Important Questions", icon: Target },
-  { key: "predicted", label: "Predicted Paper", icon: Sparkles },
-  { key: "mock", label: "Mock Exam", icon: ClipboardCheck },
-  { key: "revision", label: "Revision", icon: RotateCcw },
-  { key: "progress", label: "Progress", icon: BarChart3 },
+  { key: "classes", label: "Video classes", icon: Youtube },
+  { key: "notes", label: "Notes", icon: BookOpen },
+  { key: "pyqs", label: "PYQs", icon: FileQuestion },
 ] as const;
 
 type TabKey = (typeof TABS)[number]["key"];
-
-const TAB_GROUPS: { key: string; label: string; icon: typeof Layers; tabs: TabKey[] }[] = [
-  { key: "study", label: "Study", icon: Layers, tabs: ["overview"] },
-  { key: "syllabus", label: "Syllabus", icon: BookOpen, tabs: ["syllabus"] },
-  { key: "progress", label: "Progress", icon: BarChart3, tabs: ["revision", "progress"] },
-];
 
 export default function SubjectWorkspacePage() {
   const params = useParams<{ id: string }>();
   const router = useRouter();
   const { user, loading } = useAuth();
   const subjectId = Number(params.id);
-  const [tab, setTab] = useState<TabKey>("overview");
+  const [tab, setTab] = useState<TabKey>("classes");
   const [subject, setSubject] = useState<SubjectDetail | null>(null);
   const [papers, setPapers] = useState<PaperSummary[]>([]);
   const [notes, setNotes] = useState<ModuleNote[] | null>(null);
@@ -75,7 +64,6 @@ export default function SubjectWorkspacePage() {
   const [important, setImportant] = useState<ImportantPayload | null>(null);
   const [predicted, setPredicted] = useState<PredictedPaper[] | null>(null);
   const [progress, setProgress] = useState<SubjectProgress | null>(null);
-  const activeGroup = TAB_GROUPS.find((group) => group.tabs.includes(tab)) ?? TAB_GROUPS[0];
   const [error, setError] = useState<string | null>(null);
   const [openModules, setOpenModules] = useState<number[]>([]);
   const totalConcepts = uniqueConceptCount(analysis);
@@ -109,23 +97,6 @@ export default function SubjectWorkspacePage() {
     });
   }, [user, subjectId]);
 
-  useEffect(() => {
-    if (tab === "syllabus" && !syllabus && subjectId) {
-      api<SyllabusPayload>(`/api/subjects/${subjectId}/syllabus`).then((s) => {
-        setSyllabus(s);
-        setOpenModules(s.modules.slice(0, 1).map((m) => m.id));
-      }).catch((e) => setError(e.message));
-    }
-    if (tab === "important" && !important && subjectId) {
-      api<ImportantPayload>(`/api/subjects/${subjectId}/important-questions`).then(setImportant).catch((e) => setError(e.message));
-    }
-    if (tab === "predicted" && !predicted && subjectId) {
-      api<PredictedPaper[]>(`/api/subjects/${subjectId}/predicted-papers`).then(setPredicted).catch((e) => setError(e.message));
-    }
-  }, [tab, syllabus, important, predicted, subjectId]);
-
-  const activeTab = TABS.find((t) => t.key === tab)!;
-
   if (loading || (!subject && !error)) {
     return <div className="mx-auto max-w-7xl px-4 py-12"><LoadingBlock /></div>;
   }
@@ -151,16 +122,13 @@ export default function SubjectWorkspacePage() {
             <h1 className="mt-2 text-xl font-bold tracking-tight sm:text-2xl">{subject.name}</h1>
             <p className="mt-0.5 text-sm font-medium text-brand dark:text-link">{subject.code}</p>
           </div>
-          {subjectProgress.total_unique > 0 && (
-            <ProgressRing value={subjectProgress.percentage} size={84} label="prepared" />
-          )}
         </div>
         <div className="mt-5 grid min-w-0 grid-cols-2 gap-3 sm:grid-cols-4">
           {[
             { label: "Supplementary papers", value: subject.supplementary_paper_count, icon: FileText },
             { label: "Total papers", value: subject.paper_count, icon: FileQuestion },
             { label: "Questions extracted", value: subject.question_count, icon: ListChecks },
-            { label: "Syllabus", value: subject.syllabus_available ? "Official" : "Unavailable", icon: BookOpen },
+            { label: "Module notes", value: notes ? notes.length : "…", icon: BookOpen },
           ].map((s) => (
             <div key={s.label} className="min-w-0 rounded-lg border border-slate-100 p-3 dark:border-slate-800">
               <s.icon className="h-4 w-4 text-brand" />
@@ -176,37 +144,18 @@ export default function SubjectWorkspacePage() {
         <div className="relative">
           <div className="w-full overflow-x-auto no-scrollbar">
             <div className="flex w-max min-w-full gap-1 py-1">
-              {TAB_GROUPS.map((group) => (
-                <button key={group.key} onClick={() => setTab(group.tabs[0])}
+              {TABS.map((item) => (
+                <button key={item.key} onClick={() => setTab(item.key)}
                   className={cn(
                     "flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-medium transition-colors sm:text-sm",
-                    activeGroup.key === group.key
+                    tab === item.key
                       ? "bg-brand text-white shadow-sm"
                       : "text-ink-secondary hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
                   )}>
-                  <group.icon className="h-3.5 w-3.5" /> {group.label}
+                  <item.icon className="h-3.5 w-3.5" /> {item.label}
                 </button>
               ))}
             </div>
-            {activeGroup.tabs.length > 1 && (
-              <div className="flex w-max min-w-full gap-1 border-t border-line-subtle py-1">
-                {activeGroup.tabs.map((key) => {
-                  const item = TABS.find((entry) => entry.key === key);
-                  if (!item) return null;
-                  return (
-                    <button key={key} onClick={() => setTab(key)}
-                      className={cn(
-                        "whitespace-nowrap rounded-md px-2.5 py-1 text-[12px] font-medium transition-colors",
-                        tab === key
-                          ? "bg-brand-info text-brand dark:bg-brand-selected dark:text-link"
-                          : "text-ink-muted hover:bg-slate-100 hover:text-ink dark:hover:bg-slate-800"
-                      )}>
-                      {item.label}
-                    </button>
-                  );
-                })}
-              </div>
-            )}
           </div>
           <span aria-hidden
             className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-slate-50 to-transparent dark:from-slate-950 sm:hidden" />
@@ -214,179 +163,62 @@ export default function SubjectWorkspacePage() {
       </div>
 
       <div className="mt-6">
-        {tab === "overview" && (
-          <div className="grid min-w-0 gap-6 lg:grid-cols-3">
-            <div className="min-w-0 space-y-6 lg:col-span-2">
-              <div>
-                <SectionTitle title="Preparation snapshot" />
-                <div className="grid min-w-0 gap-4 sm:grid-cols-3">
-                  <Stat label="Concepts collected" value={analysis ? totalConcepts : "…"} hint="Semantic clusters" icon={<Brain className="h-4 w-4" />} />
-                  <Stat label="Repeated concepts" value={analysis?.repeated_concepts ?? "…"} hint="Seen in 2+ papers" icon={<RotateCcw className="h-4 w-4" />} />
-                  <Stat label="Papers" value={analysis?.paper_count ?? "…"} hint="Supplementary archive" icon={<FileText className="h-4 w-4" />} />
-                </div>
-              </div>
-              <div>
-                <SectionTitle title="Watch classes"
-                  subtitle="Video classes found for this subject" />
-                <ClassesSection classes={classes} />
-              </div>
-              <div>
-                <SectionTitle title="Module notes"
-                  subtitle="Syllabus-based and collected notes, grouped by module" />
-                <ModuleNotesSection notes={notes} />
-              </div>
-              <div>
-                <SectionTitle title="Previous Year Questions With Answers"
-                  subtitle="Every paper keeps its source and verification status" />
-                <div className="space-y-2">
-                  {papers.map((p) => (
-                    <Card key={p.id} className="flex flex-wrap items-center justify-between gap-2 p-3.5">
-                      <div className="flex items-center gap-3">
-                        <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-info text-brand dark:bg-brand-info dark:text-link">
-                          <FileText className="h-4 w-4" />
-                        </span>
-                        <div>
-                          <p className="text-sm font-medium">{p.exam_month} {p.exam_year}</p>
-                          <p className="text-[12px] text-ink-secondary">{p.exam_type} · {p.question_count} questions · {p.max_marks ? `${p.max_marks} marks` : "marks unreadable"}{p.duration_minutes ? ` · ${p.duration_minutes / 60} h` : ""}</p>
-                        </div>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        {p.pdf_available && (
-                          <a href={`${API_URL}/api/papers/${p.id}/pdf`}
-                            target="_blank" rel="noreferrer"
-                            className="inline-flex items-center gap-1 rounded-md border border-line px-2 py-1 text-[12px] font-medium text-link transition-colors hover:bg-surface">
-                            <Download className="h-3 w-3" /> PDF
-                          </a>
-                        )}
-                        <Link href={`/subjects/${subjectId}/papers/${p.id}`}
-                          className="inline-flex items-center gap-0.5 rounded-md bg-brand px-2.5 py-1 text-[12px] font-medium text-white transition-colors hover:bg-brand-hover">
-                          Open <ChevronRight className="h-3 w-3" />
-                        </Link>
-                      </div>
-                    </Card>
-                  ))}
-                  {papers.length === 0 && <EmptyState title="No papers collected yet" />}
-                  {notes && notes.some((note) => note.resource_kind === "previous_year_questions") && (
-                    <div className="pt-2">
-                      <NoteGroupCard
-                        title="Additional PYQ files"
-                        tone="amber"
-                        items={notes.filter((note) => note.resource_kind === "previous_year_questions")}
-                      />
-                    </div>
-                  )}
-                </div>
-              </div>
-            </div>
-            <div className="min-w-0 space-y-6">
-              <Card className="min-w-0 p-5">
-                <h3 className="text-sm font-semibold">Preparation progress</h3>
-                <ProgressBar value={subjectProgress.percentage} className="mt-3" />
-                <p className="mt-2 break-words text-xs text-ink-secondary">
-                  {subjectProgress.total_unique > 0
-                    ? `${formatUniqueProgress(subjectProgress)} completed (${formatPercentage(subjectProgress.percentage)})`
-                    : "No question-based progress yet (0.0%)"}
-                </p>
-                <p className="mt-1 break-words text-[12px] text-ink-muted">
-                  {!progress && subjectProgress.total_unique > 0
-                    ? "Add this subject to your list to track completion. Progress is not proof of mastery."
-                    : "Progress is not proof of mastery or a guaranteed pass."}
-                </p>
-              </Card>
-            </div>
+        {tab === "classes" && (
+          <div>
+            <SectionTitle title="Video classes" subtitle="Lectures matched to this subject and its modules" />
+            <ClassesSection classes={classes} />
           </div>
         )}
 
-        {tab === "questions" && <QuestionsTab subjectId={subjectId} papers={papers} />}
-
-        {tab === "syllabus" && (
+        {tab === "notes" && (
           <div>
-            {!syllabus ? <LoadingBlock label="Loading official syllabus…" /> : (
-              <div className="grid gap-6 lg:grid-cols-3">
-                <div className="space-y-3 lg:col-span-2">
-                  {syllabus.modules.map((m) => {
-                    const open = openModules.includes(m.id);
-                    return (
-                      <Card key={m.id} className="overflow-hidden">
-                        <button
-                          onClick={() => setOpenModules((cur) => open ? cur.filter((id) => id !== m.id) : [...cur, m.id])}
-                          className="flex w-full items-center justify-between gap-3 p-4 text-left">
-                          <div className="flex items-center gap-3">
-                            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-info text-xs font-bold text-brand dark:bg-brand-info dark:text-link">
-                              M{m.number}
-                            </span>
-                            <div>
-                              <p className="text-sm font-semibold">{m.title || `Module ${m.number}`}</p>
-                              <p className="text-[12px] text-ink-secondary">{m.question_count} historical questions</p>
-                            </div>
-                          </div>
-                          {open ? <ChevronDown className="h-4 w-4 text-ink-muted" /> : <ChevronRight className="h-4 w-4 text-ink-muted" />}
-                        </button>
-                        {open && (
-                          <div className="border-t border-slate-100 px-4 py-3 dark:border-slate-800">
-                            <p className="whitespace-pre-wrap text-sm leading-6 text-ink-secondary dark:text-slate-300">{m.content}</p>
-                            <div className="mt-3 flex flex-wrap gap-2">
-                              <Button size="sm" variant="secondary" onClick={() => setTab("questions")}>
-                                Questions from this module
-                              </Button>
-                            </div>
-                          </div>
-                        )}
-                      </Card>
-                    );
-                  })}
-                </div>
-                <div className="space-y-6">
-                  <Card className="p-5">
-                    <h3 className="text-sm font-semibold">Course information</h3>
-                    <dl className="mt-3 space-y-3 text-sm">
-                      {syllabus.prerequisites && (
-                        <div><dt className="text-xs font-medium uppercase text-ink-muted">Prerequisites</dt>
-                          <dd className="mt-0.5 text-ink-secondary dark:text-slate-300">{syllabus.prerequisites}</dd></div>
-                      )}
-                      <div><dt className="text-xs font-medium uppercase text-ink-muted">Examination pattern</dt>
-                        <dd className="mt-0.5 whitespace-pre-wrap text-xs leading-5 text-ink-secondary dark:text-slate-300">
-                          {syllabus.exam_pattern || "Not available in the parsed syllabus."}
-                        </dd></div>
-                    </dl>
-                    {syllabus.official_url && (
-                      <a href={syllabus.official_url} target="_blank" rel="noreferrer"
-                        className="mt-3 inline-block text-xs font-medium text-brand hover:underline">
-                        Original syllabus document ↗
+            <SectionTitle title="Module notes" subtitle="Syllabus-based and collected notes, grouped by module" />
+            <ModuleNotesSection notes={notes} />
+          </div>
+        )}
+
+        {tab === "pyqs" && (
+          <div>
+            <SectionTitle title="Previous year questions" subtitle="Papers with answers, sources and verification status" />
+            <div className="space-y-2">
+              {papers.map((p) => (
+                <Card key={p.id} className="flex flex-wrap items-center justify-between gap-2 p-3.5">
+                  <div className="flex items-center gap-3">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-info text-brand dark:bg-brand-info dark:text-link">
+                      <FileText className="h-4 w-4" />
+                    </span>
+                    <div>
+                      <p className="text-sm font-medium">{p.exam_month} {p.exam_year}</p>
+                      <p className="text-[12px] text-ink-secondary">{p.exam_type} · {p.question_count} questions · {p.max_marks ? `${p.max_marks} marks` : "marks unreadable"}{p.duration_minutes ? ` · ${p.duration_minutes / 60} h` : ""}</p>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    {p.pdf_available && (
+                      <a href={`${API_URL}/api/papers/${p.id}/pdf`}
+                        target="_blank" rel="noreferrer"
+                        className="inline-flex items-center gap-1 rounded-md border border-line px-2 py-1 text-[12px] font-medium text-link transition-colors hover:bg-surface">
+                        <Download className="h-3 w-3" /> PDF
                       </a>
                     )}
-                  </Card>
-                  {syllabus.course_outcomes && (
-                    <Card className="p-5">
-                      <h3 className="text-sm font-semibold">Course outcomes</h3>
-                      <p className="mt-2 whitespace-pre-wrap text-xs leading-5 text-ink-secondary dark:text-slate-300">
-                        {syllabus.course_outcomes}
-                      </p>
-                    </Card>
-                  )}
+                    <Link href={`/subjects/${subjectId}/papers/${p.id}`}
+                      className="inline-flex items-center gap-0.5 rounded-md bg-brand px-2.5 py-1 text-[12px] font-medium text-white transition-colors hover:bg-brand-hover">
+                      Open <ChevronRight className="h-3 w-3" />
+                    </Link>
+                  </div>
+                </Card>
+              ))}
+              {papers.length === 0 && <EmptyState title="No papers collected yet" />}
+              {notes && notes.some((note) => note.resource_kind === "previous_year_questions") && (
+                <div className="pt-2">
+                  <NoteGroupCard
+                    title="Additional PYQ files"
+                    tone="amber"
+                    items={notes.filter((note) => note.resource_kind === "previous_year_questions")}
+                  />
                 </div>
-              </div>
-            )}
+              )}
+            </div>
           </div>
-        )}
-
-        {tab === "important" && <ImportantTab subjectId={subjectId} data={important} />}
-
-        {tab === "predicted" && (
-          <div>
-            {predicted === null ? <LoadingBlock label="Loading predicted papers…" /> : predicted.length === 0 ? (
-              <EmptyState icon={<Sparkles className="h-8 w-8" />} title="No predicted papers generated yet"
-                description="Prediction needs verified historical questions for this subject." />
-            ) : (
-              <PredictedView papers={predicted} />
-            )}
-          </div>
-        )}
-
-        {tab === "mock" && <MockTab subjectId={subjectId} />}
-        {tab === "revision" && <RevisionTab />}
-        {tab === "progress" && (
-          <ProgressTab analysis={analysis} progress={subjectProgress} totalConcepts={totalConcepts} subject={subject} />
         )}
       </div>
     </div>
