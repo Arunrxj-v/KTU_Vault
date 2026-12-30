@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Search } from "lucide-react";
 import { PublicAnalytics } from "./public-analytics";
 import ReactMarkdown from "react-markdown";
 import rehypeKatex from "rehype-katex";
@@ -31,12 +32,15 @@ function VideoLinks({ videos }: { videos: VideoLink[] }) {
 }
 
 export function SearchForm({ query = "" }: { query?: string }) {
-  return <form action="/search" className="flex flex-col gap-2 sm:flex-row">
+  return <form action="/search" className="flex flex-col gap-2.5 sm:flex-row">
     <label htmlFor="resource-search" className="sr-only">Find academic resources</label>
-    <input id="resource-search" name="q" defaultValue={query} maxLength={120}
-      className="min-w-0 flex-1 rounded-xl border border-line bg-paper px-4 py-3 text-ink"
-      placeholder="Subject code, semester, exam date or topic" />
-    <button className="rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white" type="submit">Search</button>
+    <div className="relative min-w-0 flex-1">
+      <Search aria-hidden className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-ink-muted" />
+      <input id="resource-search" name="q" defaultValue={query} maxLength={120}
+        className="h-12 w-full rounded-xl border border-line bg-paper pl-10 pr-4 text-[15px] text-ink placeholder:text-ink-muted focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
+        placeholder="Subject code, semester, exam date or topic" />
+    </div>
+    <button className="h-12 rounded-xl bg-blue-600 px-6 font-semibold text-white transition-colors hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2" type="submit">Search</button>
   </form>;
 }
 

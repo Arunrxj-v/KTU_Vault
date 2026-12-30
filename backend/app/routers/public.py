@@ -8,6 +8,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from app.config import get_settings
 from app.db import get_db
 from app.models.catalog import Scheme, Subject, Syllabus, Module, Topic
 from app.models.content import ExaminationPaper, Question, SourceDocument
@@ -61,6 +62,25 @@ def search(q: str = Query("", max_length=120), offset: int = Query(0, ge=0, le=1
         haystack = " ".join(corpus).casefold()
         if all(word in haystack for word in words):
             results.append(pub.subject_link(subject))
+    if not results and words:
+        settings = get_settings()
+        if not (settings.is_production or settings.restrict_legacy_content):
+            # During controlled-launch/development the study catalog is still
+            # available without publication approval. Keep search useful in
+            # that mode by pointing at the existing subject pages.
+            for subject_id, code, name, scheme_code in db.execute(
+                select(Subject.id, Subject.code, Subject.name, Scheme.code)
+                .join(Scheme, Scheme.id == Subject.scheme_id)
+                .where(Subject.is_active.is_(True), Scheme.is_active.is_(True))
+                .order_by(Scheme.code, Subject.code)
+            ):
+                haystack = f"{code} {name} {scheme_code} KTU semester scheme".casefold()
+                if all(word in haystack for word in words):
+                    results.append({
+                        "title": f"{code} · {name}",
+                        "path": f"/subjects/{subject_id}",
+                        "description": f"{scheme_code} scheme subject",
+                    })
     return {"items": results[offset:offset + 24], "total": len(results)}
 
 
