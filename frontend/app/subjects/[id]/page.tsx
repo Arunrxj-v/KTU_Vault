@@ -44,7 +44,7 @@ interface SubjectDetail {
 const TABS = [
   { key: "classes", label: "Video classes", icon: Youtube },
   { key: "notes", label: "Notes", icon: BookOpen },
-  { key: "pyqs", label: "PYQs", icon: FileQuestion },
+  { key: "pyqs", label: "PYQs & Answers", icon: FileQuestion },
 ] as const;
 
 type TabKey = (typeof TABS)[number]["key"];
@@ -179,7 +179,7 @@ export default function SubjectWorkspacePage() {
 
         {tab === "pyqs" && (
           <div>
-            <SectionTitle title="Previous year questions" subtitle="Papers with answers, sources and verification status" />
+            <SectionTitle title="PYQs & Answers" subtitle="Previous year question papers with answers, sources and verification status" />
             <div className="space-y-2">
               {papers.map((p) => (
                 <Card key={p.id} className="flex flex-wrap items-center justify-between gap-2 p-3.5">
