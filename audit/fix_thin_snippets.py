@@ -108,7 +108,8 @@ def find_block(lines: list, text: str, qno: int | None, page_width: float,
                baselines: list[float] | None = None) -> tuple[int, int]:
     """Return (start_index, end_index_exclusive) of the printed question block."""
     needle = set(words(text))
-    left = min((b[0] for b, _ in lines), default=120.0)
+    xs = sorted(b[0] for b, _ in lines)
+    left = xs[int(0.1 * (len(xs) - 1))] if xs else 120.0
     num_x_max = min(left + 30, page_width * 0.32)
 
     # Locate printed question numbers on the left margin.
@@ -174,11 +175,12 @@ def find_block(lines: list, text: str, qno: int | None, page_width: float,
     # or a structural section header (PART A/B, Module N, OR) which must never be part of a question crop.
     cut = y_at(len(lines) - 1) + 10
     next_y = None
-    section_head = re.compile(r"^(PART\s+[AB]|Module\s*-?\s*(?:\d+|[IVXl]+)\b|OR)\b", re.I)
+    section_head = re.compile(r"^(PART\s+[AB]|Modul[e€]\s*-?\s*(?:\d+|[IVXl]+)\b|OR)\b", re.I)
+    block_top = min(lines[j][0][1] for j in range(start, min(start + 3, len(lines))))
     for i in range(start + 1, len(lines)):
         b, t = lines[i]
         by = y_at(i)
-        if by <= sy + 8:
+        if by <= block_top + 6:
             continue
         s = t.strip()
         if section_head.match(s):
