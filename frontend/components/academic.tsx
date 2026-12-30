@@ -5,6 +5,7 @@ import ReactMarkdown from "react-markdown";
 import rehypeKatex from "rehype-katex";
 import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
+import { normalizeMath } from "@/lib/markdown";
 import { publicOrigin, type AcademicPage, type ResourceLink, type VideoLink } from "@/lib/public";
 
 export function StructuredData({ data }: { data: object }) {
@@ -91,13 +92,13 @@ export function AcademicContent({ page, marks }: { page: AcademicPage; marks?: n
       <h2 className="text-lg font-semibold">{block.title}{block.marks ? ` · ${block.marks} marks` : ""}</h2>
       {block.text && <div className="academic-markdown overflow-x-auto whitespace-pre-wrap">
         <ReactMarkdown skipHtml disallowedElements={["img", "a"]} unwrapDisallowed
-          remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>{block.text}</ReactMarkdown>
+          remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>{normalizeMath(block.text)}</ReactMarkdown>
       </div>}
       {block.markdown && <details open className="space-y-3">
         <summary data-academic-event="answer_expanded" className="cursor-pointer text-link">Verified answer</summary>
         <div className="academic-markdown overflow-x-auto">
           <ReactMarkdown skipHtml disallowedElements={["img", "a"]} unwrapDisallowed
-            remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>{block.markdown}</ReactMarkdown>
+            remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>{normalizeMath(block.markdown)}</ReactMarkdown>
         </div>
       </details>}
       <ResourceLinks links={block.links ?? []} />
