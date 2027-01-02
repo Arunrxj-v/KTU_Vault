@@ -35,14 +35,16 @@ def main() -> None:
     ap.add_argument("--apply", action="store_true")
     args = ap.parse_args()
     report = json.loads(Path(args.report).read_text())
+    issues = report.get("question_issues", []) if isinstance(report, dict) else report
     targets: dict[int, list[str]] = {}
     counts = collections.Counter()
-    for issue in report.get("question_issues", []):
-        if issue.get("issue_type") not in ISSUE_TYPES:
+    for issue in issues:
+        itype = issue.get("issue_type") or issue.get("defect_type")
+        if itype not in ISSUE_TYPES:
             continue
         qid = int(issue["question_id"])
-        targets.setdefault(qid, []).append(issue["issue_type"])
-        counts[issue["issue_type"]] += 1
+        targets.setdefault(qid, []).append(itype)
+        counts[itype] += 1
     changes = []
     with SessionLocal() as db:
         figs = db.scalars(
